@@ -1,0 +1,20 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-are-part-of-the-dhs-fema-federal-operations",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-800.D: National Response Framework",
+  "title": "DHS/FEMA federal operations centers: NOC and NRCC",
+  "subtitle": "The NRF sorts federal coordination centers by headquarters, regional and incident level",
+  "blocks": [
+    {"type": "table", "columns": ["Level", "Center", "Run by", "DHS/FEMA ops center?"], "rows": [
+      ["Headquarters", "National Operations Center (NOC)", "DHS", "Yes"],
+      ["Headquarters", "National Response Coordination Center", "FEMA, part of the NOC", "Yes"],
+      ["Headquarters", "NMCC / SIOC", "DoD / FBI", "No"],
+      ["Regional", "Regional Response Coordination Center", "FEMA region", "No"],
+      ["Incident", "Joint Field Office", "Unified Coordination Group", "No"]
+    ], "highlight": [0, 1]},
+    {"type": "callout", "label": "NOC components (NRF footnote 22):", "tone": "teal", "text": "NOC Watch, Intelligence Watch, FEMA National Watch Center, NRCC and CISA's Integrated Operations Coordination Center."}
+  ],
+  "source": "National Response Framework, 4th ed. (October 28, 2019), pp. 19-25"
+}

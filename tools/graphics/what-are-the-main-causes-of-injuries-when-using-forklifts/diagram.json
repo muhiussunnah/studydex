@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-the-main-causes-of-injuries-when-using-forklifts/diagram.png",
+  "slug": "study-guides/osha-safety/what-are-the-main-causes-of-injuries-when-using-forklifts",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA forklifts",
+  "title": "Overturns are the leading cause of forklift deaths",
+  "subtitle": "Share of 1,021 U.S. forklift-related deaths by incident type, 1980 to 1994",
+  "blocks": [
+    {"row": [
+      {"type": "bars", "unit": "%", "max": 25, "items": [
+        {"label": "Forklift overturn", "value": 22, "tone": "bad", "text": "22%"},
+        {"label": "Worker on foot struck by forklift", "value": 20, "tone": "warn", "text": "20%"},
+        {"label": "Victim crushed by forklift", "value": 16, "tone": "teal", "text": "16%"},
+        {"label": "Fall from forklift", "value": 9, "tone": "gray", "text": "9%"}
+      ]},
+      {"type": "stats", "items": [
+        {"value": "~100", "label": "Workers killed each year", "tone": "bad"},
+        {"value": "20,000", "label": "Seriously injured each year", "tone": "warn"}
+      ]}
+    ], "widths": [2, 1]},
+    {"type": "callout", "label": "Tipping over?", "tone": "teal", "text": "On a sit-down truck, do not jump: stay belted in, hold the wheel, lean away from the impact."}
+  ],
+  "source": "NIOSH Alert 2001-109 (NTOF data 1980-1994; annual figures from BLS 1997, 1998); OSHA forklift eTool"
+}

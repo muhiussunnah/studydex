@@ -1,0 +1,64 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-do-if-there-are-incorrect-transactions/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-should-you-do-if-there-are-incorrect-transactions",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Banking: statement errors",
+  "title": "Report it fast and dispute within 60 days",
+  "subtitle": "Credit cards follow Regulation Z; debit cards and bank accounts follow Regulation E",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Check the charge",
+          "text": "Rule out holds, subscriptions and unfamiliar merchant names."
+        },
+        {
+          "title": "Contact the issuer",
+          "text": "Call the bank or card issuer right away."
+        },
+        {
+          "title": "Dispute within 60 days",
+          "text": "In writing for a credit card; by phone or letter for debit."
+        },
+        {
+          "title": "Keep records",
+          "text": "Copies, dates and names until it is resolved."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Rule",
+        "Credit card",
+        "Debit card or bank account"
+      ],
+      "rows": [
+        [
+          "Deadline",
+          "60 days after the first statement",
+          "60 days after the statement is sent"
+        ],
+        [
+          "Notice",
+          "Written",
+          "Oral or written"
+        ],
+        [
+          "Investigation",
+          "Resolve within 2 cycles, max 90 days",
+          "10 business days, or 45 with credit"
+        ],
+        [
+          "Most you lose",
+          "$50",
+          "$50 in 2 business days, then up to $500"
+        ]
+      ]
+    }
+  ],
+  "source": "12 CFR 1026.12, 1026.13 (Regulation Z); 12 CFR 1005.6, 1005.11 (Regulation E)"
+}

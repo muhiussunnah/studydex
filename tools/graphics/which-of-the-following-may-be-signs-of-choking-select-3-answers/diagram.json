@@ -1,0 +1,32 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-may-be-signs-of-choking-select-3-answers/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/which-of-the-following-may-be-signs-of-choking-select-3-answers",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Choking: signs and response",
+  "title": "No speech or cough, hands at the throat, bluish skin",
+  "subtitle": "Signs of severe obstruction call for back blows first under the 2025 AHA Guidelines",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "Severe: act now", "tone": "bad", "points": [
+         "Weak or absent cough",
+         "Unable to speak",
+         "Bluish color (cyanosis)",
+         "Altered mental status, no breathing"]},
+       "right": {"title": "Mild: encourage coughing", "tone": "ok", "points": [
+         "Forceful cough",
+         "Can speak or cry",
+         "Breathing, air moving",
+         "Watch and be ready to act"]}},
+      {"type": "table", "title": "2025 AHA relief cycles", "columns": ["Age", "Cycle"], "rows": [
+        ["Adult", "5 back blows, 5 abdominal thrusts"],
+        ["Child", "5 back blows, 5 abdominal thrusts"],
+        ["Infant", "5 back blows, 5 chest thrusts"]
+      ]}
+    ], "widths": [3, 2]},
+    {"type": "callout", "label": "2020 version:", "tone": "gray", "text": "Adults and children got abdominal thrusts only. Back blows first is the 2025 change."}
+  ],
+  "source": "AHA 2025 Guidelines Highlights (Adult FBAO Algorithm); AHA 2025 BLS Science Summary; MedlinePlus"
+}

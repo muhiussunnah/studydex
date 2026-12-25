@@ -1,0 +1,166 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-a-scif/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-a-scif",
+ "kicker": "SCIF basics",
+ "title": "SCIF rules on one page: devices, clocks and visitors",
+ "subtitle": "What stays outside, how medical devices get approved, and the timers that keep a facility accredited.",
+ "hero": {
+  "value": "No phones",
+  "label": "Personal portable electronic devices stay outside a SCIF, and airplane mode does not change that",
+  "note": "DISA Cyber Awareness Challenge 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How devices are ranked by risk",
+   "icon": "alert",
+   "columns": [
+    "Risk",
+    "Examples",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Low",
+     "Calculator, receive-only radio, infrared mouse",
+     "The accrediting official may allow it"
+    ],
+    [
+     "Medium",
+     "Tablet, voice-only cell phone, device with a microphone",
+     "Only after the risk is cut to low"
+    ],
+    [
+     "High",
+     "Smartphone, Wi-Fi or Bluetooth device, camera, recorder",
+     "Official use only, with mitigation"
+    ]
+   ],
+   "note": "IC Tech Spec, chapter 10. Personal devices are a separate matter: DISA says none are allowed."
+  },
+  {
+   "type": "stats",
+   "title": "The medical device clock",
+   "icon": "check",
+   "items": [
+    {
+     "value": "30 days",
+     "label": "longest wait for an answer to a request",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "1 year",
+     "label": "shortest approval, unless the need is temporary",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "15 days",
+     "label": "to answer an appeal of a denial",
+     "icon": "law",
+     "tone": "amber"
+    }
+   ],
+   "note": "ICD 124, amended March 14, 2025. Days are calendar days. No device enters before approval."
+  },
+  {
+   "type": "bars",
+   "title": "How fast guards must answer the alarm",
+   "icon": "shield",
+   "unit": " min",
+   "max": 15,
+   "items": [
+    {
+     "label": "Closed storage",
+     "value": 15,
+     "text": "15 min",
+     "tone": "navy"
+    },
+    {
+     "label": "Open storage with security in depth",
+     "value": 15,
+     "text": "15 min",
+     "tone": "navy"
+    },
+    {
+     "label": "Open storage without it",
+     "value": 5,
+     "text": "5 min",
+     "tone": "red"
+    }
+   ],
+   "note": "IC Tech Spec, chapter 3, for SCIFs within the United States."
+  },
+  {
+   "type": "compare",
+   "title": "SCIF or secure room?",
+   "icon": "layers",
+   "left": {
+    "title": "SCIF",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "SCI",
+    "caption": "accredited under ICD 705",
+    "points": [
+     "Approved by an accrediting official",
+     "Sound protection for discussions",
+     "Can also hold collateral information"
+    ]
+   },
+   "right": {
+    "title": "Secure room",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "Collateral",
+    "caption": "open storage area under 32 CFR 2001.53",
+    "points": [
+     "Approved by the agency",
+     "Construction, door and vent standards",
+     "SCI may not be kept there"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Timers for people and paperwork",
+   "icon": "info",
+   "columns": [
+    "What",
+    "How often or how long"
+   ],
+   "rows": [
+    [
+     "Visitor logs",
+     "Kept 2 years after the last entry"
+    ],
+    [
+     "Self-inspection by the security officer",
+     "Every year"
+    ],
+    [
+     "Emergency drill",
+     "At least once a year"
+    ],
+    [
+     "Official review of the facility",
+     "At least every 5 years"
+    ]
+   ],
+   "note": "IC Tech Spec, chapter 12."
+  },
+  {
+   "type": "fact",
+   "icon": "eye",
+   "tone": "amber",
+   "title": "Uncleared visitor in the room?",
+   "text": "Cleared staff escort and watch the visitor at all times, and a light, sign or announcement warns everyone inside."
+  }
+ ],
+ "sources": [
+  "IC Technical Specifications for ICD/ICS 705, version 1.5.1 (July 26, 2021)",
+  "ICD 705 (2010, amended 2024); ICD 124 (2024, amended 2025); ICS 705-1 (2010)",
+  "DISA, Cyber Awareness Challenge 2026; 32 CFR Part 2001"
+ ]
+}

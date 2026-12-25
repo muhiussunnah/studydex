@@ -1,0 +1,145 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-documents-are-considered-a-record/infographic-render.webp",
+ "slug": "study-guides/business-management/which-of-the-following-documents-are-considered-a-record",
+ "kicker": "Records management",
+ "title": "Which documents are records?",
+ "subtitle": "The answer key for the six-item question and the federal rules that decide it.",
+ "hero": {
+  "value": "3",
+  "label": "of the 6 items in the Air Force version of the question are records",
+  "note": "Appointment letter, award with order number, official post on Twitter"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The answer key",
+   "icon": "check",
+   "columns": [
+    "Item",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Signed appointment letter",
+     "Record"
+    ],
+    [
+     "Air Force Achievement Medal with order number",
+     "Record"
+    ],
+    [
+     "CMSgt of the Air Force post on Twitter",
+     "Record"
+    ],
+    [
+     "Selfie with the First Sergeant",
+     "Not a record: personal"
+    ],
+    [
+     "Routing slip",
+     "Not a record: only transmits"
+    ],
+    [
+     "Air Force Times",
+     "Not a record: publication"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Record or nonrecord",
+   "icon": "law",
+   "left": {
+    "title": "Record",
+    "icon": "check",
+    "tone": "green",
+    "value": "Keep",
+    "caption": "44 U.S.C. 3301(a)(1)(A)",
+    "points": [
+     "Made or received in public business",
+     "Kept as evidence of what the agency did, or for its information",
+     "Any form, including digital"
+    ]
+   },
+   "right": {
+    "title": "Nonrecord",
+    "icon": "layers",
+    "tone": "red",
+    "value": "Separate",
+    "caption": "36 CFR 1222.14",
+    "points": [
+     "Library and museum material for reference",
+     "Extra copies kept only for convenience",
+     "Stocks of publications such as newspapers and catalogs"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Short-lived records",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "180 days",
+     "label": "Transitory records are generally needed for less than this (GRS 5.2)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "Item 010",
+     "label": "GRS 5.2 lets you destroy them when no longer needed",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "Still records",
+     "label": "Cover memos and fax cover sheets are transitory examples",
+     "icon": "layers",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Formats that can hold a record",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Paper and email",
+     "text": "Paper documents and email messages.",
+     "icon": "check"
+    },
+    {
+     "title": "Messages and voice mail",
+     "text": "Instant messages, chat, text and voice mail.",
+     "icon": "check"
+    },
+    {
+     "title": "Social media and websites",
+     "text": "Content used to conduct official business.",
+     "icon": "check"
+    },
+    {
+     "title": "Systems and files",
+     "text": "Presentations, spreadsheets and information systems.",
+     "icon": "check"
+    }
+   ],
+   "note": "AR 25-400-2, par. 3-2a."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "When in doubt",
+   "text": "AR 25-400-2 says to treat the information as a record and ask your records management official. Copies can be records too when each serves a separate administrative purpose."
+  }
+ ],
+ "sources": [
+  "44 U.S.C. 3301",
+  "36 CFR Part 1222",
+  "NARA GRS 5.2 and GRS 5.2 FAQs",
+  "AR 25-400-2, 18 October 2022"
+ ]
+}

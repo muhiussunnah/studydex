@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-criteria-for-a-guard-having-to-be-used-on-a-machine/diagram-render.webp",
+  "slug": "study-guides/osha-safety/what-is-the-criteria-for-a-guard-having-to-be-used-on-a-machine",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA machine guarding: 1910.212",
+  "title": "If it can injure someone, it must be guarded",
+  "subtitle": "The test is the hazard, not the machine's size, speed or horsepower",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Find the hazard", "text": "Point of operation, nip points, rotating parts, chips and sparks."},
+      {"title": "Can it injure anyone?", "text": "The operator or other employees in the machine area."},
+      {"title": "Guard it", "text": "One or more guarding methods, affixed to the machine where possible."},
+      {"title": "Check the guard", "text": "Prevents contact, secure, durable, adds no new hazard."}
+    ]},
+    {"type": "table", "title": "Triggers written into 1910.212",
+     "columns": ["Situation", "Rule"],
+     "rows": [
+       ["Point of operation exposes an employee to injury", "Must be guarded, (a)(3)(ii)"],
+       ["Fan blades less than 7 ft above floor or working level", "Guard with openings no larger than 1/2 in, (a)(5)"],
+       ["Revolving drums, barrels and containers", "Interlocked enclosure, (a)(4)"]
+     ]}
+  ],
+  "source": "29 CFR 1910.212(a); OSHA Machine Guarding topic page; OSHA 3170-02R (2007)"
+}

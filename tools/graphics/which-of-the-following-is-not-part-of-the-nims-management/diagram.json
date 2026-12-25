@@ -1,0 +1,24 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-is-not-part-of-the-nims-management",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS management characteristic",
+  "title": "Chain of Command does not restrict sharing information",
+  "subtitle": "Authority follows the chain; incident information can move in any direction",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Part of Chain of Command", "tone": "ok", "points": [
+       "Orderly line of authority within the ranks",
+       "Each person reports to one supervisor",
+       "Clear reporting relationships, fewer conflicting orders"]},
+     "right": {"title": "NOT part of it (the answer)", "tone": "bad", "points": [
+       "Restricting personnel from sharing information",
+       "Blocking direct contact to ask for information"]}},
+    {"type": "table", "columns": ["Communication", "Used for", "Follows the chain?"], "rows": [
+      ["Formal", "Assignments, resource requests, progress reports", "Yes"],
+      ["Informal", "Exchanging incident information only", "No"]
+    ]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, 2017), p. 23; IS-700.B Lesson 3; IS-100.C; IS-200.C"
+}

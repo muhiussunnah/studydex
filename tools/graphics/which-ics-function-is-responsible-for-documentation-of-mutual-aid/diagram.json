@@ -1,0 +1,58 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-ics-function-is-responsible-for-documentation-of-mutual-aid/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-ics-function-is-responsible-for-documentation-of-mutual-aid",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS General Staff",
+  "title": "Finance/Administration documents mutual aid",
+  "subtitle": "Mutual aid agreements often address liability, compensation and reimbursement: Finance/Admin territory",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "The four Finance/Administration units (NIMS 2017, pp. 97-98)",
+      "columns": [
+        "Unit",
+        "What its staff record or manage"
+      ],
+      "rows": [
+        [
+          "Cost Unit",
+          "Costs; identifies equipment and personnel for which payment is expected"
+        ],
+        [
+          "Time Unit",
+          "Daily time records for incident personnel and equipment"
+        ],
+        [
+          "Procurement Unit",
+          "Leases, vendor contracts, equipment rental agreements"
+        ],
+        [
+          "Compensation and Claims Unit",
+          "Property damage, injuries, fatalities, claims"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "Finance/Administration",
+        "points": [
+          "Money side: costs, contracts, claims",
+          "Documentation for reimbursement"
+        ],
+        "tone": "ok"
+      },
+      "right": {
+        "title": "Planning (the usual wrong answer)",
+        "points": [
+          "Collects and safeguards incident documents",
+          "Prepares the Incident Action Plan"
+        ],
+        "tone": "bad"
+      }
+    }
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017) pp. 17, 29, 97-98; FEMA IS-100.b Student Manual (2010) p. 5.29"
+}

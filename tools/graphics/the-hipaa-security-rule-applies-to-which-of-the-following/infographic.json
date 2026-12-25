@@ -1,0 +1,44 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-hipaa-security-rule-applies-to-which-of-the-following/infographic-render.webp",
+ "slug": "study-guides/health-medicine/the-hipaa-security-rule-applies-to-which-of-the-following",
+ "kicker": "HIPAA Security Rule",
+ "title": "How the HIPAA Security Rule protects ePHI",
+ "subtitle": "Its three goals, required versus addressable specifications, the fax and phone rule, and where OCR found gaps in 2022.",
+ "hero": {"value": "3", "label": "Goals for all ePHI: confidentiality, integrity and availability", "note": "45 CFR 164.306(a)(1)"},
+ "sections": [
+  {"type": "stats", "title": "The three goals, as the rule defines them", "icon": "shield",
+   "items": [
+    {"value": "Confidential", "label": "not made available or disclosed to unauthorized persons or processes", "icon": "eye", "tone": "blue"},
+    {"value": "Integrity", "label": "not altered or destroyed in an unauthorized manner", "icon": "check", "tone": "cyan"},
+    {"value": "Available", "label": "accessible and usable on demand by an authorized person", "icon": "clock", "tone": "navy"}
+   ],
+   "note": "45 CFR 164.304, definitions"},
+  {"type": "compare", "title": "Required versus addressable", "icon": "layers",
+   "left": {"title": "Required", "icon": "check", "tone": "blue", "value": "Implement", "caption": "164.306(d)(2)",
+    "points": ["Risk analysis and risk management", "Unique user identification", "Data backup and disaster recovery plans"]},
+   "right": {"title": "Addressable", "icon": "info", "tone": "navy", "value": "Assess", "caption": "164.306(d)(3)",
+    "points": ["Implement if reasonable and appropriate", "Otherwise document why", "And adopt an equivalent alternative if reasonable"]}},
+  {"type": "steps", "title": "Is it ePHI? Three quick tests", "icon": "info",
+   "items": [
+    {"title": "Stored electronically?", "text": "Hard drives, USB drives, memory cards, optical disks: ePHI.", "icon": "check"},
+    {"title": "Sent over a network?", "text": "Internet, intranet, private networks, email: ePHI.", "icon": "check"},
+    {"title": "Paper fax or phone call?", "text": "Not electronic media if the information was not electronic immediately before it was sent.", "icon": "alert"}
+   ],
+   "note": "45 CFR 160.103, definition of electronic media"},
+  {"type": "table", "title": "Where OCR found gaps in 2022", "icon": "alert",
+   "columns": ["Area", "45 CFR"],
+   "rows": [
+    ["Risk analysis", "164.308(a)(1)(ii)(A)"],
+    ["Risk management", "164.308(a)(1)(ii)(B)"],
+    ["Information system activity review", "164.308(a)(1)(ii)(D)"],
+    ["Audit controls", "164.312(b)"],
+    ["Response and reporting", "164.308(a)(6)(ii)"],
+    ["Person or entity authentication", "164.312(d)"]
+   ],
+   "note": "HHS OCR Annual Report to Congress on Breaches, CY 2022"},
+  {"type": "fact", "icon": "clock", "tone": "amber", "title": "Keep the paperwork",
+   "text": "Security policies, procedures and required records are kept for six years from creation or the date last in effect, whichever is later (164.316(b)(2)(i)). Most covered entities had to comply by April 20, 2005 (164.318)."}
+ ],
+ "sources": ["45 CFR 160.103 and 164.302-164.318 (eCFR, current to Dec 11, 2026)", "HHS OCR, Annual Report to Congress on Breaches of Unsecured PHI, CY 2022"]
+}

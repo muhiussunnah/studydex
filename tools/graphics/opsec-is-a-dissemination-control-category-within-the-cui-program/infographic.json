@@ -1,0 +1,133 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/opsec-is-a-dissemination-control-category-within-the-cui-program/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/opsec-is-a-dissemination-control-category-within-the-cui-program",
+ "kicker": "OPSEC and CUI",
+ "title": "Who does each control let in?",
+ "subtitle": "OPSEC says what the information is. A control says who may have it.",
+ "hero": {
+  "value": "10",
+  "label": "limited dissemination controls are on the CUI Registry list, and OPSEC is not one of them",
+  "note": "Most course copies we found still mark the exam statement True"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Contractors and foreign recipients",
+   "icon": "eye",
+   "columns": [
+    "Control",
+    "Contractors",
+    "Foreign recipients"
+   ],
+   "rows": [
+    [
+     "NOFORN",
+     "US citizens only",
+     "No"
+    ],
+    [
+     "FED ONLY",
+     "No",
+     "No"
+    ],
+    [
+     "FEDCON",
+     "Yes, for the contract",
+     "No"
+    ],
+    [
+     "NOCON",
+     "No",
+     "Not addressed"
+    ],
+    [
+     "DL ONLY",
+     "If on the list",
+     "If on the list"
+    ],
+    [
+     "REL TO",
+     "Not addressed",
+     "If listed"
+    ],
+    [
+     "DISPLAY ONLY",
+     "Not addressed",
+     "If listed, view only"
+    ]
+   ],
+   "note": "Seven of the ten. The others are RELIDO, Attorney-Client and Attorney-WP. StudyDex summary of NARA descriptions."
+  },
+  {
+   "type": "steps",
+   "title": "How a detail becomes OPSEC CUI",
+   "icon": "check",
+   "items": [
+    {
+     "title": "A formal OPSEC process finds it",
+     "text": "Vetting under NSPM 28, not a gut feeling.",
+     "icon": "eye"
+    },
+    {
+     "title": "It goes on the critical information list",
+     "text": "DoD guidance ties the category to that list.",
+     "icon": "layers"
+    },
+    {
+     "title": "OPSEC goes on the category line",
+     "text": "The banner stays CUI.",
+     "icon": "tool"
+    },
+    {
+     "title": "A control is added only if justified",
+     "text": "The designating agency decides.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five terms on neither list",
+   "icon": "alert",
+   "columns": [
+    "Term",
+    "What it really is"
+   ],
+   "rows": [
+    [
+     "FOUO",
+     "A void legacy marking"
+    ],
+    [
+     "LES",
+     "An older agency label"
+    ],
+    [
+     "SECRET",
+     "A classification level"
+    ],
+    [
+     "Pre-decisional",
+     "An administrative marking"
+    ],
+    [
+     "Distribution Statement D",
+     "A DoD technical document statement"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "green",
+   "title": "Who to contact with an OPSEC concern",
+   "text": "Your OPSEC representative: the OPSEC Coordinator, Signature Manager or OPSEC Program Manager in the Air Force, or the unit OPSEC officer in the Army."
+  }
+ ],
+ "sources": [
+  "NARA CUI Registry: Limited Dissemination Controls (reviewed July 14, 2025) and Operations Security (reviewed May 12, 2025)",
+  "32 CFR 2002.16 and 2002.20 (eCFR)",
+  "DoD CUI Program"
+ ]
+}

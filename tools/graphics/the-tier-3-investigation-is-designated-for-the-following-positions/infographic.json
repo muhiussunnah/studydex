@@ -1,0 +1,61 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-tier-3-investigation-is-designated-for-the-following-positions/infographic-render.webp",
+ "slug": "study-guides/government-civics/the-tier-3-investigation-is-designated-for-the-following-positions",
+ "kicker": "Tier 3 investigation",
+ "title": "From ANACI and NACLC to Tier 3 to the Moderate Tier",
+ "subtitle": "What the Tier 3 investigation covers, where its name came from, and what Trusted Workforce 2.0 is replacing it with.",
+ "hero": {
+  "value": "3 tiers",
+  "label": "replace the five legacy tiers under the 2022 Federal Personnel Vetting Investigative Standards: Low, Moderate and High",
+  "note": "Tier 3 positions map to the Moderate Tier. OPM Suitability and Fitness Processing Manual (2026)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Sensitivity levels in 5 CFR 1400.201",
+   "icon": "shield",
+   "columns": ["Level", "Potential damage", "Examples"],
+   "rows": [
+    ["Noncritical-sensitive", "Significant or serious", "Secret, Confidential or L eligibility; some jobs with no classified access"],
+    ["Critical-sensitive", "Exceptionally grave", "Top Secret or Q eligibility; war plans; policy-making"],
+    ["Special-sensitive", "Inestimable", "SCI; Top Secret special access programs"]
+   ],
+   "note": "Tier 3 serves the noncritical-sensitive level. Higher levels need Tier 5."
+  },
+  {
+   "type": "compare",
+   "title": "Legacy Tier 3 vs Trusted Workforce 2.0",
+   "icon": "layers",
+   "left": {"title": "Legacy (2012 FIS)", "tone": "navy", "value": "T3 + T3R", "caption": "SF 86, then a periodic reinvestigation", "points": ["ANACI renamed T3", "NACLC renamed T3R", "Fixed-interval reinvestigation"]},
+   "right": {"title": "TW 2.0 (2022 FPVIS)", "tone": "cyan", "value": "Moderate Tier", "caption": "PVQ Parts A, B and C, then continuous vetting", "points": ["Same positions, new tier name", "Continuous vetting instead of a T3R", "Five-year PVQ updates"]}
+  },
+  {
+   "type": "table",
+   "title": "Key dates",
+   "icon": "clock",
+   "columns": ["Date", "What happened"],
+   "rows": [
+    ["Oct 6, 2015 and Sep 26, 2016", "OPM FINs 16-02 and 16-07 rename ANACI and NACLC as T3 and T3R"],
+    ["May 17, 2022", "Federal Personnel Vetting Investigative Standards issued"],
+    ["April 2026", "FBI becomes the first investigative service provider approved for the new standards"],
+    ["End of June 2026", "DCSA sunsets legacy periodic reinvestigation products"],
+    ["By end of FY2027", "All investigative service providers to offer the new products"]
+   ],
+   "note": "NRC 87 FR 45237; TW 2.0 Quarterly Progress Report FY2026-Q3."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Not only clearance jobs",
+   "text": "A position can be noncritical-sensitive without any classified access if it could still cause significant or serious damage to national security (5 CFR 1400.201). Those positions also get the Tier 3 level of investigation."
+  }
+ ],
+ "sources": [
+  "NRC final rule, 87 FR 45235 (July 28, 2022)",
+  "5 CFR 1400.201",
+  "OPM Suitability and Fitness Processing Manual (Sept 2, 2026)",
+  "Trusted Workforce 2.0 Quarterly Progress Report, FY2026-Q3"
+ ]
+}

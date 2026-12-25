@@ -1,0 +1,209 @@
+{
+ "kicker": "HIPAA violations",
+ "title": "What HIPAA violations really cost",
+ "subtitle": "Twelve OCR settlements from 2022 and 2023, what happens to complaints, and the current fine levels.",
+ "hero": {
+  "value": "$9,995,640",
+  "label": "paid by 12 organizations to settle with OCR",
+  "note": "Our sum of the 12 settlements on the page"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "What each organization paid",
+   "icon": "dollar",
+   "unit": "",
+   "max": 4750000,
+   "items": [
+    {
+     "label": "Montefiore Medical Center",
+     "value": 4750000,
+     "text": "$4.75M",
+     "tone": "red"
+    },
+    {
+     "label": "L.A. Care Health Plan",
+     "value": 1300000,
+     "text": "$1.3M",
+     "tone": "blue"
+    },
+    {
+     "label": "Banner Health",
+     "value": 1250000,
+     "text": "$1.25M",
+     "tone": "blue"
+    },
+    {
+     "label": "OSU Health Sciences",
+     "value": 875000,
+     "text": "$875,000",
+     "tone": "blue"
+    },
+    {
+     "label": "Lafourche Medical Group",
+     "value": 480000,
+     "text": "$480,000",
+     "tone": "blue"
+    },
+    {
+     "label": "MedEvolve",
+     "value": 350000,
+     "text": "$350,000",
+     "tone": "blue"
+    },
+    {
+     "label": "New England Dermatology",
+     "value": 300640,
+     "text": "$300,640",
+     "tone": "blue"
+    },
+    {
+     "label": "Yakima Valley Memorial",
+     "value": 240000,
+     "text": "$240,000",
+     "tone": "blue"
+    },
+    {
+     "label": "Memorial Hermann",
+     "value": 240000,
+     "text": "$240,000",
+     "tone": "blue"
+    },
+    {
+     "label": "Doctors' Management Services",
+     "value": 100000,
+     "text": "$100,000",
+     "tone": "blue"
+    },
+    {
+     "label": "Saint Joseph's Medical Center",
+     "value": 80000,
+     "text": "$80,000",
+     "tone": "blue"
+    },
+    {
+     "label": "Manasa Health Center",
+     "value": 30000,
+     "text": "$30,000",
+     "tone": "blue"
+    }
+   ],
+   "note": "Settlements resolve potential violations. They are not findings of guilt. OSU is Oklahoma State University."
+  },
+  {
+   "type": "compare",
+   "title": "Size of the leak does not set the price",
+   "icon": "alert",
+   "left": {
+    "title": "Manasa Health Center",
+    "icon": "info",
+    "tone": "navy",
+    "value": "$7,500",
+    "caption": "per person affected",
+    "points": [
+     "4 people",
+     "Details in replies to online reviews"
+    ]
+   },
+   "right": {
+    "title": "Banner Health",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "44 cents",
+    "caption": "per person affected",
+    "points": [
+     "2.81 million people",
+     "Hacking, with no thorough risk analysis"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "What happened to 38,601 complaints resolved in 2023",
+   "icon": "check",
+   "items": [
+    {
+     "value": "30,464",
+     "label": "closed before an investigation",
+     "icon": "alert",
+     "tone": "navy"
+    },
+    {
+     "value": "6,749",
+     "label": "closed with technical assistance",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "1,388",
+     "label": "investigated; half ended in corrective action",
+     "icon": "eye",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Civil fine per violation, by level of fault",
+   "icon": "law",
+   "columns": [
+    "Level of fault",
+    "Lowest",
+    "Highest"
+   ],
+   "rows": [
+    [
+     "Did not know",
+     "$145",
+     "$73,011"
+    ],
+    [
+     "Reasonable cause",
+     "$1,461",
+     "$73,011"
+    ],
+    [
+     "Willful neglect, fixed in 30 days",
+     "$14,602",
+     "$73,011"
+    ],
+    [
+     "Willful neglect, not fixed",
+     "$73,011",
+     "$2,190,294"
+    ]
+   ],
+   "note": "45 CFR 102.3. HHS made no further inflation change for 2026."
+  },
+  {
+   "type": "steps",
+   "title": "Reporting a violation",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Within 180 days",
+     "text": "Send OCR a written complaint naming the organization and the acts.",
+     "icon": "clock"
+    },
+    {
+     "title": "Keep copies",
+     "text": "Save dated requests, letters and screenshots.",
+     "icon": "check"
+    },
+    {
+     "title": "No retaliation",
+     "text": "45 CFR 160.316 bans punishing anyone for filing a complaint.",
+     "icon": "shield"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "HHS OCR reports to Congress, 2022 and 2023",
+  "45 CFR 102.3, 160.306, 160.316, 160.404",
+  "91 FR 66566 (October 21, 2026)"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/hipaa-violation-examples/infographic-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-violation-examples"
+}

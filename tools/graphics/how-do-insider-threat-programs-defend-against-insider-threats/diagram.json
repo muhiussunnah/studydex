@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-do-insider-threat-programs-defend-against-insider-threats/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/how-do-insider-threat-programs-defend-against-insider-threats",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Insider threat programs",
+ "title": "Insider threat programs defend by helping early",
+ "subtitle": "The five things a program does with information, and the course option that matches",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Gather",
+     "text": "Security, HR, IT and coworker reports."
+    },
+    {
+     "title": "Integrate",
+     "text": "Join small pieces from separate offices."
+    },
+    {
+     "title": "Review",
+     "text": "Look for known risk indicators."
+    },
+    {
+     "title": "Assess",
+     "text": "Judge the risk within privacy limits."
+    },
+    {
+     "title": "Respond",
+     "text": "Counseling, training, inquiry or referral."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The 2026 course question: how do programs defend?",
+   "columns": [
+    "Option",
+    "Verdict and reason"
+   ],
+   "rows": [
+    [
+     "Intervening early to help individuals with issues",
+     "CORRECT: the course calls for holistic mitigation"
+    ],
+    [
+     "Imprisoning anyone who shows an indicator",
+     "Wrong: an indicator is not a crime"
+    ],
+    [
+     "Terminating anyone who shows an indicator",
+     "Wrong: responses start with facts, such as an inquiry"
+    ],
+    [
+     "Restricting individuals' access to resources",
+     "Wrong: may follow in a case, but is not the method"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "National Insider Threat Minimum Standards, Sec. E.1 (2012); DISA Cyber Awareness Challenge 2026, Insider Threat"
+}

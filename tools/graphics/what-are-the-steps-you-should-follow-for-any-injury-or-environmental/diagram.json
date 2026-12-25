@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-the-steps-you-should-follow-for-any-injury-or-environmental/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-are-the-steps-you-should-follow-for-any-injury-or-environmental",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "First aid steps",
+  "title": "Check, Call, Care for any emergency",
+  "subtitle": "The American Red Cross sequence; only the care changes with the condition",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Check the scene", "text": "Safe? Initial impression, consent, gloves or PPE"},
+      {"title": "Check the person", "text": "Shout-tap-shout: response, breathing, bleeding, 10 s max"},
+      {"title": "Call 9-1-1", "text": "Get the AED and first aid kit, or send someone"},
+      {"title": "Care", "text": "Based on the condition and your training; keep checking"}
+    ]},
+    {"row": [
+      {"type": "callout", "label": "Heat:", "tone": "warn", "text": "Cool place, feet up about 12 in, wet cloths and a fan, cold packs on neck, groin and armpits."},
+      {"type": "callout", "label": "Cold:", "tone": "teal", "text": "Call 911, move indoors, dry clothes, warm neck, chest wall and groin. No direct heat."}
+    ], "widths": [1, 1]}
+  ],
+  "source": "American Red Cross, First Aid Steps; MedlinePlus, Heat emergencies and Hypothermia (reviewed Oct 2025)"
+}

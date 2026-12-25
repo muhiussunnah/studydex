@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-ics-structure-enables-different-jurisdictions-to-jointly/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-ics-structure-enables-different-jurisdictions-to-jointly",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS command structures",
+  "title": "Jointly managing one incident: Unified Command",
+  "subtitle": "Common objectives, strategies and a single IAP, while each agency keeps its own authority (NIMS 2017, p. 25)",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Structure", "What it manages", "Who leads", "Joint command?"],
+     "rows": [
+       ["Single Incident Commander", "One incident, one jurisdiction", "One Incident Commander", "No"],
+       ["Unified Command", "One incident, several jurisdictions or agencies", "Designated officials, jointly", "YES: single IAP"],
+       ["Area Command", "Several incidents or ICS organizations", "Area Commander or Unified Area Command", "No: prioritizes resources"],
+       ["MAC Group", "Policy and resource priorities", "Agency administrators or executives", "No: policy body"]
+     ], "highlight": [1]},
+    {"type": "callout", "label": "NIMS 2017, p. 23:", "tone": "teal", "text": "Unified Command does not affect individual agency authority, responsibility, or accountability."}
+  ],
+  "source": "FEMA, National Incident Management System, 3rd edition (2017), pp. 4, 22-26 and 33"
+}

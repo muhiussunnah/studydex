@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-item-is-included-in-the-nims-management-characteristic/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-item-is-included-in-the-nims-management-characteristic",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS management characteristic",
+  "title": "Accountability includes check-in/check-out",
+  "subtitle": "The six principles of accountability listed in NIMS 3rd edition, p. 23",
+  "blocks": [
+    {"type": "table", "columns": ["Principle", "What it requires"], "rows": [
+      ["Check-in/check-out", "Check in on arrival (ICS 211), check out at release (ICS 221)"],
+      ["Incident action planning", "Every incident has an action plan; written when needed"],
+      ["Unity of command", "Each individual reports to only one person"],
+      ["Personal responsibility", "Each responder follows the common responsibilities, e.g. ICS 214 log"],
+      ["Span of control", "Manageable number of subordinates; 1:5 is the optimal guideline"],
+      ["Resource tracking", "Status kept as assigned, available or out of service"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Not in Accountability:", "tone": "bad", "text": "Other characteristics, such as Common Terminology, Integrated Communications or Information and Intelligence Management."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 21-23, 91-92, 112; FEMA IS-700.B SM-78"
+}

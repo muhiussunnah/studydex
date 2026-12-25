@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/ppe-for-power-tools-and-equipment-should-include/diagram-render.webp",
+  "slug": "study-guides/osha-safety/ppe-for-power-tools-and-equipment-should-include",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Hand and power tools",
+  "title": "PPE for power tools: all of the above",
+  "subtitle": "Eyes, face and head, plus hearing protection when noise is high",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Body part",
+        "PPE",
+        "When",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "Eyes",
+          "Safety glasses or goggles",
+          "Flying particles",
+          "1926.102"
+        ],
+        [
+          "Face",
+          "Face shield over glasses",
+          "Grinding, chipping",
+          "OSHA 3151"
+        ],
+        [
+          "Head",
+          "Hard hat",
+          "Falling or flying objects",
+          "1926.100"
+        ],
+        [
+          "Ears",
+          "Earplugs or muffs",
+          "Over 90 dBA, 8 h",
+          "1926.52, .101"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not enough:",
+      "tone": "bad",
+      "text": "A face shield alone; it is not impact eye protection (OSHA 3151)."
+    }
+  ],
+  "source": "OSHA 3080 Hand and Power Tools; OSHA 3151; 29 CFR 1926.52, 1926.100-102"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-documents-are-considered-a-record/diagram-render.webp",
+  "slug": "study-guides/business-management/which-of-the-following-documents-are-considered-a-record",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Federal records",
+  "title": "Is it a record? Three questions",
+  "subtitle": "The 44 U.S.C. 3301 test, with the six exam items sorted",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Made or received in government business?", "text": "Any format: paper, email, text, voice mail, social media."},
+      {"title": "Kept as evidence or for its information?", "text": "It shows decisions, actions or functions, or holds useful data."},
+      {"title": "Not a library copy, convenience copy or publication stock?", "text": "Those are nonrecords under 36 CFR 1222.14."},
+      {"title": "Then it is a record", "text": "File it on your file plan. When in doubt, treat it as a record."}
+    ]},
+    {"type": "compare",
+     "left": {"title": "Records", "tone": "ok", "points": ["Signed appointment letter", "Air Force Achievement Medal with order number", "CMSgt of the Air Force post on Twitter"]},
+     "right": {"title": "Not records", "tone": "bad", "points": ["Selfie with the First Sergeant", "Routing slip", "Air Force Times"]}}
+  ],
+  "source": "44 U.S.C. 3301; 36 CFR 1222.10 and 1222.14; AR 25-400-2, pars. 3-2, 3-3 and 3-8"
+}

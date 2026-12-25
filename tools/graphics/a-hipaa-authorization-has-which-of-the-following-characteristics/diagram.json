@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-hipaa-authorization-has-which-of-the-following-characteristics/diagram-render.webp",
+  "slug": "study-guides/health-medicine/a-hipaa-authorization-has-which-of-the-following-characteristics",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "HIPAA authorization",
+  "title": "Plain language, plus six core elements",
+  "subtitle": "What 45 CFR 164.508(c) puts on every valid authorization",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "What information", "text": "Described in a specific, meaningful way"},
+      {"title": "From whom, to whom", "text": "Who may disclose it and who may receive it"},
+      {"title": "Purpose and expiry", "text": "Each purpose, plus an expiration date or event"},
+      {"title": "Signature and date", "text": "And a representative's authority, if one signs"}]},
+    {"type": "table", "title": "CITI version: which statement is right", "columns": ["Option", "Verdict"], "rows": [
+      ["Uses plain language the data subject can understand", "Correct: 164.508(c)(3)"],
+      ["Cannot be combined with any other document", "Wrong: research may combine with consent, 164.508(b)(3)(i)"]], "highlight": [0]}
+  ],
+  "source": "45 CFR 164.508 (eCFR, current Dec 2026); CITI Research and HIPAA Privacy Protections"
+}

@@ -1,0 +1,143 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-included-in-the-opsec-cycle/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/which-of-the-following-are-included-in-the-opsec-cycle",
+ "kicker": "OPSEC cycle",
+ "title": "The OPSEC cycle in different words",
+ "subtitle": "How sources name the steps, one office move worked through, and what counts as a countermeasure.",
+ "hero": {
+  "value": "5 steps",
+  "label": "is the standard count. Some agencies list six, because they count the periodic assessment at the end.",
+  "note": "ICS 700-1; CDSE; NCSC (2023)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Same step, different wording",
+   "icon": "layers",
+   "columns": [
+    "Source",
+    "Threat step",
+    "Last step"
+   ],
+   "rows": [
+    [
+     "ICS 700-1",
+     "Analysis of threats",
+     "Application of appropriate countermeasures"
+    ],
+    [
+     "CDSE guide",
+     "Analyzing threats",
+     "Applying countermeasures"
+    ],
+    [
+     "CDSE text, 2026",
+     "Identify threats",
+     "Apply OPSEC countermeasures"
+    ],
+    [
+     "Army AR 530-1",
+     "Analysis of threats",
+     "Application of appropriate OPSEC measures"
+    ],
+    [
+     "NCSC, 2023",
+     "Listed second",
+     "Periodic assessment"
+    ],
+    [
+     "IOSS, 2021",
+     "Analyze the threat (listed first)",
+     "Assess effectiveness"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "An office move, step by step",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Critical information",
+     "text": "The move date, the new address and when equipment is in the truck.",
+     "icon": "info"
+    },
+    {
+     "title": "Threats",
+     "text": "Thieves who watch for equipment, and anyone tracking the unit.",
+     "icon": "eye"
+    },
+    {
+     "title": "Vulnerabilities",
+     "text": "A notice on the public door, caf\u00e9 talk, boxes labeled by content.",
+     "icon": "alert"
+    },
+    {
+     "title": "Risk",
+     "text": "The notice is easy to see and free to remove. Worth fixing.",
+     "icon": "layers"
+    },
+    {
+     "title": "Countermeasures",
+     "text": "Remove the notice, number the boxes, tell staff in person.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Example written by StudyDex."
+  },
+  {
+   "type": "table",
+   "title": "Is it a countermeasure?",
+   "icon": "shield",
+   "columns": [
+    "Action",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Shred paper before it goes in the trash",
+     "Yes"
+    ],
+    [
+     "Send press questions to public affairs",
+     "Yes"
+    ],
+    [
+     "Turn off location features",
+     "Yes"
+    ],
+    [
+     "Reduce predictable patterns",
+     "Yes"
+    ],
+    [
+     "Suddenly change a set routine",
+     "Disputed: it may alert an adversary"
+    ],
+    [
+     "Mark an unclassified email \"Secret\"",
+     "No: it draws attention"
+    ],
+    [
+     "Post trip dates or a badge photo",
+     "No: it exposes an indicator"
+    ]
+   ],
+   "note": "Based on CDSE OPSEC Awareness material."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Hide a real change among small ones",
+   "text": "CDSE suggests pairing an unusual change in routine with meaningless changes, so the real one does not stand out."
+  }
+ ],
+ "sources": [
+  "ICS 700-1, quoted in the NIST CSRC glossary",
+  "CDSE, OPSEC Awareness student guide (GS130) and March 2026 course text",
+  "NCSC, OPSEC Cycle Bulletin 2 (2023); IOSS, OPSEC for All (2021)",
+  "Army Regulation 530-1 (September 26, 2014)"
+ ]
+}

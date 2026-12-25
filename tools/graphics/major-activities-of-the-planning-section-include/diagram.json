@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/major-activities-of-the-planning-section-include/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/major-activities-of-the-planning-section-include",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS General Staff",
+  "title": "The Planning Section prepares and documents the IAP",
+  "subtitle": "The Planning Section Chief and four primary units each own one major activity",
+  "blocks": [
+    {"type": "table", "columns": ["Position or unit", "Major activity"], "widths": [0.32, 0.68], "rows": [
+      ["Planning Section Chief", "Facilitates planning meetings; prepares the IAP each operational period"],
+      ["Resources Unit", "Tracks location and status of all assigned resources"],
+      ["Situation Unit", "Collects situation information; produces situation reports and forecasts"],
+      ["Documentation Unit", "Keeps incident files; compiles and distributes the IAP"],
+      ["Demobilization Unit", "Writes the Incident Demobilization Plan"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Not Planning:", "tone": "bad", "text": "Directing tactics (Operations), ordering resources (Logistics), tracking costs (Finance/Admin)."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 28-30, 91-92; FEMA ICS Training Reference Guide pp. 51-53"
+}

@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-is-true-regarding-the-responsibilities-of-reviewers/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-statement-is-true-regarding-the-responsibilities-of-reviewers",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: peer review",
+  "title": "Name the strengths, the weaknesses and the fixes",
+  "subtitle": "True: reviewers should identify a manuscript's positive and negative aspects and say where it needs improvement",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Judge the science", "text": "Merit, originality and scope; are methods detailed enough to judge?"},
+      {"title": "Name the strengths", "text": "Acknowledge the positive aspects of the work."},
+      {"title": "Raise weaknesses", "text": "Constructively, citing specific figures, tables or sections."},
+      {"title": "Say what to improve", "text": "Indicate the changes the paper needs."},
+      {"title": "Advise the editor", "text": "Recommend if asked; the editor decides."}
+    ]},
+    {"type": "callout", "label": "Never:", "text": "personal attacks, rude or sarcastic comments, or contacting the authors directly.", "tone": "bad"}
+  ],
+  "source": "CSE Publication Ethics 2.3 (2020); ICMJE Recommendations II.C; Rockwell, Ethics of Peer Review (ORI)"
+}

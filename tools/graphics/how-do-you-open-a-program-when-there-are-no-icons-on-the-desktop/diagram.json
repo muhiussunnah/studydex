@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-do-you-open-a-program-when-there-are-no-icons-on-the-desktop/diagram-render.webp",
+  "slug": "study-guides/computer-technology/how-do-you-open-a-program-when-there-are-no-icons-on-the-desktop",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Windows basics",
+  "title": "No desktop icons? Open the program from Start",
+  "subtitle": "Four built-in ways to launch an installed app in Windows 11 or Windows 10",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Start menu", "text": "Click Start or press the Windows key. All lists every installed app."},
+      {"title": "Search", "text": "Press Windows + S, type the app's name, press Enter."},
+      {"title": "Run box", "text": "Press Windows + R, type a program name such as notepad."},
+      {"title": "File Explorer", "text": "Press Windows + E and open the program's folder."}
+    ]},
+    {"type": "callout", "label": "Why it works:", "tone": "teal",
+     "text": "desktop icons are only shortcuts. Microsoft notes that removing them does not stop you from starting the programs another way."}
+  ],
+  "source": "Microsoft Learn: Start menu configuration, ADMX_Desktop NoDesktop policy; Microsoft Support: Windows keyboard shortcuts"
+}

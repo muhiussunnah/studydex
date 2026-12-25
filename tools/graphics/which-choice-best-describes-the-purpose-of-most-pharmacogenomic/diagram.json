@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-choice-best-describes-the-purpose-of-most-pharmacogenomic/diagram-render.webp",
+  "slug": "study-guides/health-medicine/which-choice-best-describes-the-purpose-of-most-pharmacogenomic",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Pharmacogenomics",
+  "title": "Purpose: match the drug and dose to the genes",
+  "subtitle": "Four gene-drug pairs from the FDA Table of Pharmacogenetic Associations",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Drug", "Gene and group", "Effect", "Label action"],
+     "rows": [
+       ["Codeine", "CYP2D6 ultrarapid metabolizers", "More active metabolite", "Contraindicated under age 12"],
+       ["Clopidogrel", "CYP2C19 poor or intermediate", "Less antiplatelet effect", "Consider another P2Y12 inhibitor"],
+       ["Abacavir", "HLA-B*57:01 positive", "Hypersensitivity risk", "Do not use"],
+       ["Warfarin", "CYP2C9 and VKORC1 variants", "Different dose needed", "Dose using genes, adjust by INR"]
+     ]},
+    {"type": "callout", "label": "Not the purpose:", "tone": "bad", "text": "discovering new diseases, cloning or editing genes, or one dose that fits everyone."}
+  ],
+  "source": "FDA Table of Pharmacogenetic Associations; FDA Table of Pharmacogenomic Biomarkers in Drug Labeling (08/2026)"
+}

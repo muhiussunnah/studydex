@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-one-of-the-most-common-ways-in-which-workers-get-hurt-around/diagram-render.webp",
+  "slug": "study-guides/osha-safety/what-is-one-of-the-most-common-ways-in-which-workers-get-hurt-around",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA machine guarding",
+  "title": "Caught in moving parts: the classic machine injury",
+  "subtitle": "Where workers get hurt around machines, how it happens, and the OSHA control that prevents it",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Danger area", "How the injury happens", "OSHA control"],
+     "rows": [
+       ["Point of operation", "Hand in the zone where material is cut, punched, sheared or bent", "Point-of-operation guard, 1910.212(a)(3)(ii)"],
+       ["In-running nip points", "Fingers drawn between gears, rolls, belts and pulleys", "Barrier guard, 1910.212(a)(1)"],
+       ["Rotating parts", "Hair or clothing gripped by a turning shaft", "Guard; no loose clothing or jewelry"],
+       ["Servicing while running", "Reaching in to clear a jam, clean, adjust or lubricate", "Lockout/tagout, 1910.147"]
+     ], "highlight": [3]},
+    {"type": "callout", "label": "OSHA 3170:", "tone": "warn",
+     "text": "BLS counted 8,450 non-fatal amputation cases with days away from work in 2005; about 44% were in manufacturing."}
+  ],
+  "source": "OSHA Machine Guarding eTool; OSHA 3170-02R (2007); 29 CFR 1910.212, 1910.147"
+}

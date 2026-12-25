@@ -1,0 +1,73 @@
+{
+ "kicker": "TCS food",
+ "title": "Is it TCS food? Four checks and five changes",
+ "subtitle": "TCS means time/temperature control for safety, as defined in the FDA Food Code",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Animal food or cooked plant?",
+     "text": "Meat, fish, eggs, dairy, cooked rice, beans, potatoes: start with yes"
+    },
+    {
+     "title": "One of five raw exceptions?",
+     "text": "Sprouts, cut melon, cut tomato, cut leafy greens, garlic in oil: yes"
+    },
+    {
+     "title": "Sealed or in the shell?",
+     "text": "Unopened sterile can, or air-cooled hard-boiled egg: no"
+    },
+    {
+     "title": "Too dry or too acidic?",
+     "text": "If pH and water activity pass the Food Code tables: no"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Small changes that flip the answer",
+   "columns": [
+    "Before",
+    "What you do",
+    "After"
+   ],
+   "rows": [
+    [
+     "Dry rice: not TCS",
+     "Cook it",
+     "TCS"
+    ],
+    [
+     "Whole melon: not TCS",
+     "Cut it",
+     "TCS"
+    ],
+    [
+     "Canned tuna: not TCS",
+     "Open it",
+     "TCS"
+    ],
+    [
+     "Fresh garlic: not TCS",
+     "Store it in oil",
+     "TCS"
+    ],
+    [
+     "Fresh salsa: TCS",
+     "Add acid until the pH is below 4.2",
+     "Not TCS"
+    ]
+   ],
+   "highlight": [
+    4
+   ]
+  }
+ ],
+ "source": "FDA Food Code 2026, 1-201.10(B); FDA, Storage and Handling of Tomatoes",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-tcs-food/diagram-render.webp",
+ "slug": "study-guides/food-safety/what-is-tcs-food",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

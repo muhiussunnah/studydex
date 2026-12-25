@@ -1,0 +1,62 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/removing-an-apron-before-using-the-restroom-is-an-example-of/diagram-render.webp",
+  "slug": "study-guides/food-safety/removing-an-apron-before-using-the-restroom-is-an-example-of",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: personal hygiene",
+  "title": "Apron off before the restroom: good personal hygiene",
+  "subtitle": "It keeps restroom contamination off the clothing that touches food and food surfaces",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Leave the prep area",
+          "text": "Stop the food task first"
+        },
+        {
+          "title": "Take the apron off",
+          "text": "Hang it in the area set aside for it"
+        },
+        {
+          "title": "Use the restroom",
+          "text": "The apron stays outside"
+        },
+        {
+          "title": "Wash your hands",
+          "text": "At least 20 seconds (§2-301.14(B))"
+        },
+        {
+          "title": "Apron back on",
+          "text": "It stayed clean"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Food-safety area",
+        "What it controls"
+      ],
+      "rows": [
+        [
+          "Personal hygiene",
+          "You: hands, clothing, hair, health. The apron rule"
+        ],
+        [
+          "Time and temperature control",
+          "How long food sits in 41°F to 135°F"
+        ],
+        [
+          "Cleaning and sanitizing",
+          "Surfaces, equipment and utensils"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2022 §§2-301.12, 2-301.14, 2-304.11 and Annex 3; 9 CFR 416.5(b)"
+}

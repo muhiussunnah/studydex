@@ -1,0 +1,50 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-included-in-the-opsec-cycle/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/which-of-the-following-are-included-in-the-opsec-cycle",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "OPSEC cycle",
+ "title": "All five steps belong to the OPSEC cycle",
+ "subtitle": "One plain question for each step, then a check and a fresh start",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Critical information",
+     "text": "What must stay private, and why?"
+    },
+    {
+     "title": "Threats",
+     "text": "Who wants it, and can they get it?"
+    },
+    {
+     "title": "Vulnerabilities",
+     "text": "Where could it leak out?"
+    },
+    {
+     "title": "Risk",
+     "text": "Is the harm worth the cost of a fix?"
+    },
+    {
+     "title": "Countermeasures",
+     "text": "What do we change?"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Step 6 in some sources: periodic assessment",
+   "text": "Check whether the countermeasures work, then return to step 1. This is why it is called a cycle."
+  },
+  {
+   "type": "callout",
+   "tone": "gray",
+   "label": "Not steps",
+   "text": "Indicators, CALI, classifying information, prosecuting adversaries."
+  }
+ ],
+ "source": "ICS 700-1 via the NIST glossary; CDSE OPSEC Awareness (GS130); NCSC OPSEC Cycle bulletin (2023)"
+}

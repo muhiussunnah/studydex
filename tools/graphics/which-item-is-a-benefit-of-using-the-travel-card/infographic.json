@@ -1,0 +1,149 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-item-is-a-benefit-of-using-the-travel-card/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/which-item-is-a-benefit-of-using-the-travel-card",
+ "kicker": "Government travel card",
+ "title": "What the DoD travel card covers, and when an unpaid bill bites",
+ "subtitle": "The coverage that comes with the card, the purchases that do not belong on it, and the day counts after billing.",
+ "hero": {
+  "value": "$250,000",
+  "label": "The most Citi's travel accident insurance pays, at no extra cost, when the entire fare is on your DoD travel card",
+  "note": "Citi, Travel Accident Insurance for DoD travel cards (October 2025)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Coverage that comes with the card",
+   "icon": "shield",
+   "columns": [
+    "Coverage",
+    "Limit",
+    "Condition"
+   ],
+   "rows": [
+    [
+     "Travel accident",
+     "Up to $250,000",
+     "Entire plane, train, ship or bus fare on the card"
+    ],
+    [
+     "Checked and carry-on bags",
+     "Up to $1,500 per person, per occurrence",
+     "Entire fare on the card. Tell the insurer within 45 days"
+    ],
+    [
+     "Rental car damage or theft",
+     "Up to the car's actual cash value",
+     "Whole rental charged and the company's waiver declined. 31 days at most"
+    ],
+    [
+     "Emergency assistance",
+     "Referrals only",
+     "You pay the doctor, lawyer or tow yourself"
+    ]
+   ],
+   "note": "Citi benefit documents (October 2025) and Visa commercial card guide."
+  },
+  {
+   "type": "bars",
+   "title": "Days past billing on an unpaid card",
+   "icon": "alert",
+   "unit": " days",
+   "max": 211,
+   "items": [
+    {
+     "label": "Late",
+     "value": 31,
+     "text": "31",
+     "tone": "cyan"
+    },
+    {
+     "label": "Suspended",
+     "value": 61,
+     "text": "61",
+     "tone": "amber"
+    },
+    {
+     "label": "Late fees begin",
+     "value": 75,
+     "text": "75",
+     "tone": "amber"
+    },
+    {
+     "label": "Salary offset",
+     "value": 126,
+     "text": "126",
+     "tone": "red"
+    },
+    {
+     "label": "Charged off",
+     "value": 211,
+     "text": "211",
+     "tone": "red"
+    }
+   ],
+   "note": "DTMO briefing, February 23, 2026. Pay by the due date even if the voucher is still open."
+  },
+  {
+   "type": "compare",
+   "title": "On the card or not?",
+   "icon": "check",
+   "left": {
+    "title": "Travel expense",
+    "icon": "check",
+    "tone": "green",
+    "value": "Card",
+    "caption": "authorized by the Joint Travel Regulations",
+    "points": [
+     "Hotel, official airfare, approved rental car",
+     "Fuel, taxi or ride share, first checked bag",
+     "Your own meals, up to the meal rate"
+    ]
+   },
+   "right": {
+    "title": "Personal cost",
+    "icon": "alert",
+    "tone": "red",
+    "value": "No card",
+    "caption": "even if you plan to pay it back",
+    "points": [
+     "Extra legroom and loyalty point fees",
+     "A relative's ticket or dinner",
+     "Leave nights, gifts, app subscriptions"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Two laws the course questions mix up",
+   "icon": "law",
+   "columns": [
+    "Law",
+    "What it requires"
+   ],
+   "rows": [
+    [
+     "Public Law 105-264 (1998)",
+     "Federal employees must use a government travel card on official travel"
+    ],
+    [
+     "Public Law 107-314 (2002), now 10 U.S.C. 2784a",
+     "Travel allowances for card charges go straight to the card issuer (split disbursement)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The sixth digit tells you the account type",
+   "text": "On the card number, 1 to 4 means individually billed, and 6 to 9 or 0 means centrally billed. Hotel tax exemption depends on it, and on the state."
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 2784a; 5 U.S.C. 5701 notes (Public Law 105-264)",
+  "Joint Travel Regulations, October 1, 2024 edition",
+  "Citi DoD travel card benefits (2025); Visa commercial card guide (2024)",
+  "DTMO briefing (Feb 23, 2026); GSA SmartPay, recognizing your account"
+ ]
+}

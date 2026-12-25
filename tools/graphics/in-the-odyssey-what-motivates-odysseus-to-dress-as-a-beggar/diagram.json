@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-the-odyssey-what-motivates-odysseus-to-dress-as-a-beggar/diagram-render.webp",
+  "slug": "study-guides/literature-writing/in-the-odyssey-what-motivates-odysseus-to-dress-as-a-beggar",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "The Odyssey: the beggar disguise",
+  "title": "Get in unknown, test who is loyal, then strike",
+  "subtitle": "Why Odysseus comes home as a beggar, book by book (Butcher and Lang translation)",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Book 11", "text": "Agamemnon's ghost: land in secret, not openly"},
+      {"title": "Book 13", "text": "Athena makes him an old beggar so no man knows him"},
+      {"title": "Books 14-20", "text": "He sees who shelters him and who abuses him"},
+      {"title": "Books 21-22", "text": "He strings the bow, reveals himself, kills the suitors"}
+    ]},
+    {"type": "table", "title": "How the household treats the beggar",
+     "columns": ["Who", "What they do", "Book"],
+     "rows": [
+       ["Eumaeus, the swineherd", "Takes the stranger in", "14"],
+       ["Antinous, a suitor", "Hits him with a footstool", "17"],
+       ["Melantho, a maid", "Insults him", "18"],
+       ["Eurycleia, his old nurse", "Knows the boar scar; told to stay silent", "19"]
+     ], "highlight": [0, 3]}
+  ],
+  "source": "Homer, The Odyssey, trans. S. H. Butcher and A. Lang, Project Gutenberg eBook #1728, Books 11-22"
+}

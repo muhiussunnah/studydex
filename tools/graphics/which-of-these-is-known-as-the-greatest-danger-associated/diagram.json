@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-these-is-known-as-the-greatest-danger-associated/diagram.png",
+  "slug": "study-guides/osha-safety/which-of-these-is-known-as-the-greatest-danger-associated",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA excavations",
+  "title": "Cave-ins: the greatest danger in excavation work",
+  "subtitle": "OSHA ranks trench collapse first; the other hazards each have their own rule",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "110-140 lb", "label": "Weight of one cubic foot of soil (or more)", "tone": "bad"},
+      {"value": "5 ft", "label": "Depth that requires a protective system", "tone": "warn"},
+      {"value": "20 ft", "label": "Depth that requires an engineer-designed system", "tone": "teal"}
+    ]},
+    {"type": "table", "columns": ["Other excavation hazard", "Main OSHA control (29 CFR 1926.651)"], "rows": [
+      ["Falls into the excavation", "Walkways with guardrails; ladder or ramp within 25 ft in trenches 4 ft+"],
+      ["Falling loads", "No one under loads handled by lifting or digging equipment"],
+      ["Hazardous atmospheres", "Test before entry in excavations deeper than 4 ft"],
+      ["Mobile equipment", "Barricades, signals or stop logs when the edge is not visible"]
+    ]}
+  ],
+  "source": "OSHA FS-3476 Trenching and Excavation Safety; OSHA Technical Manual V:2; 29 CFR 1926.651, 1926.652"
+}

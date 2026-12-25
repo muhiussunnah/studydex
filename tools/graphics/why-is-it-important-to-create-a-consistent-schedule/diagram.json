@@ -1,0 +1,32 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-is-it-important-to-create-a-consistent-schedule/diagram-render.webp",
+  "slug": "study-guides/fitness-pe/why-is-it-important-to-create-a-consistent-schedule",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "PE: personal training plan",
+  "title": "A schedule turns the guideline into fixed sessions",
+  "subtitle": "CDC's adult example as a week, and the four principles of exercise that depend on regular training",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "Sample adult week (CDC example)",
+       "columns": ["Day", "Session"],
+       "rows": [
+         ["Mon", "30 min brisk walk + strength, all major muscles"],
+         ["Tue", "30 min brisk walk"],
+         ["Wed", "Rest or light movement"],
+         ["Thu", "30 min brisk walk + strength, all major muscles"],
+         ["Fri", "30 min brisk walk"],
+         ["Sat", "30 min brisk walk (150 min reached)"],
+         ["Sun", "Rest"]
+       ]},
+      {"type": "steps", "title": "Principles of exercise", "items": [
+        {"title": "Regularity", "text": "A set schedule helps you improve and keep going."},
+        {"title": "Overload", "text": "Work harder than at rest, but do not overdo it."},
+        {"title": "Specificity", "text": "Train the way you want to improve."},
+        {"title": "Progression", "text": "Increase gradually; gains usually show in 6-8 weeks."}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "CDC Adult Activity overview; Physical Activity Guidelines for Americans, 2nd ed.; President's Council GET FIT! handbook"
+}

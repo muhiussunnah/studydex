@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/foreign-intelligence-entity-threats/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/foreign-intelligence-entity-threats",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Counterintelligence awareness",
+ "title": "Seven ways foreign intelligence entities collect",
+ "subtitle": "CDSE says these methods appear in over 80% of targeting cases",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Method",
+    "How it looks at work"
+   ],
+   "rows": [
+    [
+     "Request for information",
+     "An email from someone you never met, asking about a defense program"
+    ],
+    [
+     "Academic solicitation",
+     "A request to review a research paper, or an overqualified intern"
+    ],
+    [
+     "Suspicious network activity",
+     "Phishing, unauthorized login attempts, a denial of service"
+    ],
+    [
+     "Conferences and trade shows",
+     "An all-expenses-paid invitation, or repeat visits to your booth"
+    ],
+    [
+     "Solicitation or job seeking",
+     "A partner who asks for network access or personnel details"
+    ],
+    [
+     "Foreign visits",
+     "A visitor added at the last minute, or one who wanders off"
+    ],
+    [
+     "Elicitation and recruitment",
+     "Friendly questions about your job, then private meetings"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "If you see one:",
+   "text": "Do not answer. Write down who asked for what, and report it."
+  }
+ ],
+ "source": "CDSE job aid, Foreign Collection Methods: Indicators and Countermeasures (December 2024)"
+}

@@ -1,0 +1,145 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/at-the-time-of-creation-of-cui-material/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/at-the-time-of-creation-of-cui-material",
+ "kicker": "Creating CUI",
+ "title": "The first ten minutes of a CUI document",
+ "subtitle": "Decide while you write, not after you send.",
+ "hero": {
+  "value": "6",
+  "label": "decisions before you share a new CUI document. The exam names three: category, markings and dissemination.",
+  "note": "Decontrol timing: 32 CFR 2002.20(e) and ISOO Notice 2026-07"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "A six-step routine",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Minute 0 to 2: is it in scope?",
+     "text": "Government information, not classified, not public.",
+     "icon": "info"
+    },
+    {
+     "title": "Minute 2 to 5: find the category",
+     "text": "Search the Registry by topic and write down the code.",
+     "icon": "eye"
+    },
+    {
+     "title": "Minute 5 to 6: whose CUI is it?",
+     "text": "If you copied it, carry over the original controls.",
+     "icon": "layers"
+    },
+    {
+     "title": "Minute 6 to 7: who may have it?",
+     "text": "Pick one control, or N/A.",
+     "icon": "shield"
+    },
+    {
+     "title": "Minute 7 to 9: mark it",
+     "text": "Banner, footer and first-page block.",
+     "icon": "tool"
+    },
+    {
+     "title": "Minute 9 to 10: when does control end?",
+     "text": "A date, or an event anyone can verify.",
+     "icon": "clock"
+    }
+   ],
+   "note": "The minutes are StudyDex's pacing for practice, not an official limit."
+  },
+  {
+   "type": "table",
+   "title": "Sample block for a practice memo",
+   "icon": "tool",
+   "columns": [
+    "Line",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Controlled by",
+     "Department of the Army"
+    ],
+    [
+     "Controlled by",
+     "Office A"
+    ],
+    [
+     "CUI Category",
+     "BUDG, PRVCY"
+    ],
+    [
+     "Distribution/Dissemination Control",
+     "N/A"
+    ],
+    [
+     "POC",
+     "Office mailbox"
+    ]
+   ],
+   "note": "Lower right corner of the first page or cover. Placeholder entries only."
+  },
+  {
+   "type": "compare",
+   "title": "Now or later?",
+   "icon": "check",
+   "left": {
+    "title": "Decide now",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "CUI category",
+     "Banner, footer and block",
+     "Who may receive it",
+     "Which approved system you draft on"
+    ]
+   },
+   "right": {
+    "title": "Can wait",
+    "icon": "clock",
+    "tone": "amber",
+    "points": [
+     "Destruction method",
+     "Public release review",
+     "Archiving",
+     "Optional cover sheet"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Four drafting errors",
+   "icon": "alert",
+   "columns": [
+    "Error",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Leaving a working paper unmarked",
+     "Mark it like the finished product: 32 CFR 2002.20(k)"
+    ],
+    [
+     "Using Draft as a control marking",
+     "Draft does not control anything: 32 CFR 2002.20(l)"
+    ],
+    [
+     "Marking CUI to hide a mistake",
+     "Prohibited: 32 CFR 2002.20(a)(6)"
+    ],
+    [
+     "Pasting CUI into a public AI tool",
+     "Prohibited: ISOO Notice 2026-01"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "DoDI 5200.48, para 3.6.a",
+  "DoD Mandatory CUI Training, marking lessons (DCSA)",
+  "32 CFR 2002.20 (eCFR, checked December 25, 2026)",
+  "ISOO Notices 2026-01 and 2026-07"
+ ]
+}

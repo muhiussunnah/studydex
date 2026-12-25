@@ -1,0 +1,58 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/expansion-of-the-ics-modular-organization-is-the-responsibility/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/expansion-of-the-ics-modular-organization-is-the-responsibility",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS 100: modular organization",
+  "title": "Expansion is the Incident Commander's responsibility",
+  "subtitle": "Each new layer is added when a supervisor runs out of span of control, and removed when it is no longer needed",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "What gets added, who adds it and when (NIMS 2017)",
+      "columns": [
+        "Element added",
+        "Added by",
+        "Trigger"
+      ],
+      "rows": [
+        [
+          "Command Staff and section chiefs",
+          "Incident Commander or Unified Command",
+          "As needed for span of control (p. 81)"
+        ],
+        [
+          "Divisions (area) and groups (function)",
+          "Operations Section Chief",
+          "Resources exceed the chief's span (p. 88)"
+        ],
+        [
+          "Branches",
+          "Operations Section Chief",
+          "Divisions or groups exceed span (p. 87)"
+        ],
+        [
+          "Units",
+          "Planning, Logistics or Finance chief",
+          "As the section needs them (p. 81)"
+        ],
+        [
+          "Demobilization of elements",
+          "Incident Commander",
+          "Element no longer needed (p. 81)"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Guideline:",
+      "text": "One supervisor to five subordinates is optimal, but ratios often differ (NIMS 2017, p. 22).",
+      "tone": "teal"
+    }
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017), Modular Organization p. 20 and Appendix A, ICS Tabs 1-2, pp. 81-88"
+}

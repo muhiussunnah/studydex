@@ -1,0 +1,31 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-statements-most-accurately-describes/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-statements-most-accurately-describes",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Hazard mitigation, 44 CFR 201.2",
+  "title": "Mitigation = sustained action to cut long-term risk",
+  "subtitle": "The one statement about lowering future risk to people and property is the mitigation answer",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "Five mission areas (National Preparedness Goal)",
+       "columns": ["Mission area", "What it covers"],
+       "rows": [
+         ["Prevention", "Stop an imminent or actual act of terrorism"],
+         ["Protection", "Secure the homeland against threats and hazards"],
+         ["Mitigation", "Reduce loss of life and property by lessening disaster impact"],
+         ["Response", "Save lives and meet basic needs after an incident"],
+         ["Recovery", "Help affected communities recover effectively"]
+       ], "highlight": [2]},
+      {"type": "steps", "title": "Hazard mitigation plan, 44 CFR 201.6(c)", "items": [
+         {"title": "Planning process", "text": "Who took part, how the public was involved"},
+         {"title": "Risk assessment", "text": "Hazards, vulnerability, potential losses"},
+         {"title": "Mitigation strategy", "text": "Goals, specific actions and projects"},
+         {"title": "Plan maintenance", "text": "Monitor, evaluate and update the plan"},
+         {"title": "Adoption", "text": "Formal approval by the governing body"}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "44 CFR 201.2 and 201.6; FEMA National Preparedness Goal, 2nd ed. (2015), Appendix A"
+}

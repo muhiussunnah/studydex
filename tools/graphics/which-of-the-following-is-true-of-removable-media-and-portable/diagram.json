@@ -1,0 +1,91 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-removable-media-and-portable/diagram-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness: removable media and PEDs",
+ "title": "True: the risks may lead to loss of life",
+ "subtitle": "The risks and consequences the course lists, under one rule set for both kinds of device",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Option",
+    "Verdict and reason"
+   ],
+   "rows": [
+    [
+     "The risks associated with them may lead to loss of life",
+     "TRUE: loss of life is a listed consequence"
+    ],
+    [
+     "They cannot be secured, so DoD prohibits them",
+     "False: organizations may restrict or ban them"
+    ],
+    [
+     "Their utility outweighs any risk",
+     "False: the course lists serious risks"
+    ],
+    [
+     "Removable media pose more risk than PEDs and are banned",
+     "False: the same rules apply to both"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "stats",
+     "title": "Risks",
+     "items": [
+      {
+       "value": "Malware",
+       "label": "Malicious code gets in",
+       "tone": "bad"
+      },
+      {
+       "value": "CIA",
+       "label": "System security compromised",
+       "tone": "warn"
+      },
+      {
+       "value": "Spillage",
+       "label": "Classified data spills",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "Possible consequences",
+     "items": [
+      {
+       "value": "Shutdown",
+       "label": "Systems shut down",
+       "tone": "warn"
+      },
+      {
+       "value": "Mission",
+       "label": "Loss of mission",
+       "tone": "warn"
+      },
+      {
+       "value": "Life",
+       "label": "Loss of life",
+       "tone": "bad"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices"
+}

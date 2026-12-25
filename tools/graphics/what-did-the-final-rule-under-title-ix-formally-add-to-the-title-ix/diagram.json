@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-did-the-final-rule-under-title-ix-formally-add-to-the-title-ix/diagram-render.webp",
+  "slug": "study-guides/government-civics/what-did-the-final-rule-under-title-ix-formally-add-to-the-title-ix",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Title IX, 34 CFR 106.30",
+  "title": "Added: dating violence, domestic violence, stalking",
+  "subtitle": "Sexual harassment under the 2020 Final Rule, the version in force",
+  "blocks": [
+    {"type": "table", "title": "The three prongs of sexual harassment",
+     "columns": ["Prong", "What it covers"],
+     "rows": [
+       ["1. Quid pro quo", "An employee conditions an aid, benefit or service on unwelcome sexual conduct"],
+       ["2. Hostile environment", "Severe, pervasive and objectively offensive conduct that denies equal access"],
+       ["3. Clery/VAWA offenses", "Sexual assault (in the 2018 proposal) plus dating violence, domestic violence and stalking (added)"]
+     ], "highlight": [2]},
+    {"type": "steps", "items": [
+      {"title": "Aug. 14, 2020", "text": "2020 rule takes effect."},
+      {"title": "Aug. 1, 2024", "text": "2024 rule's date; enjoined in 26 states."},
+      {"title": "Jan. 9, 2025", "text": "2024 rule vacated in full."},
+      {"title": "Sept. 29, 2026", "text": "2020 text restored to the CFR."}
+    ]}
+  ],
+  "source": "85 FR 30026 (2020); 89 FR 33474 (2024); 91 FR 61308 (2026); Tennessee v. Cardona (E.D. Ky. 2025)"
+}

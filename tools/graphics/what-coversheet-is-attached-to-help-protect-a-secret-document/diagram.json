@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-coversheet-is-attached-to-help-protect-a-secret-document/diagram-render.webp",
+  "slug": "study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Classified cover sheets",
+  "title": "A Secret document gets the red SF 704 cover sheet",
+  "subtitle": "One standard form per classification level; classified media get a label instead of a cover sheet",
+  "blocks": [
+    {"type": "table", "title": "Match the cover sheet to the level",
+     "columns": ["Level", "Cover sheet", "Colour", "Damage if disclosed", "Media label"],
+     "rows": [
+       ["Top Secret", "SF 703", "Orange", "Exceptionally grave", "SF 706"],
+       ["Secret", "SF 704", "Red", "Serious", "SF 707"],
+       ["Confidential", "SF 705", "Blue", "Damage", "SF 708"]
+     ], "highlight": [1]},
+    {"type": "steps", "title": "How long the SF 704 stays on",
+     "items": [
+       {"title": "Affix it on top", "text": "Place it on the top of the Secret document."},
+       {"title": "Keep it attached", "text": "It stays on while the document exists at Secret."},
+       {"title": "Downgraded?", "text": "Swap it for the cover sheet of the new level."},
+       {"title": "Declassified or destroyed", "text": "Then remove it. Reuse it if it is in good condition."}
+     ]}
+  ],
+  "source": "32 CFR 2001.80(d)(6)-(11); E.O. 13526 Sec. 1.2; colours: NRC Announcement No. 034 (2003)"
+}

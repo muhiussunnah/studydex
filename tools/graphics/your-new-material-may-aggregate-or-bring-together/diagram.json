@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/your-new-material-may-aggregate-or-bring-together/diagram-render.webp",
+  "slug": "study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Classification by compilation",
+  "title": "Unclassified + unclassified can equal Secret",
+  "subtitle": "When combined items reveal an association that meets the classification standard, the whole document is classified",
+  "blocks": [
+    {"type": "steps", "title": "How a derivative classifier handles it",
+     "items": [
+       {"title": "You combine items", "text": "Your new material brings separate facts together."},
+       {"title": "Check the SCG", "text": "The OCA's guide says which combinations are classified."},
+       {"title": "Combination listed?", "text": "Mark the whole at the compiled level. New aspect? Refer it to the OCA."},
+       {"title": "Explain it", "text": "Portions stay (U); add a clear compilation statement."}
+     ]},
+    {"type": "table", "title": "ISOO's training example: widget A",
+     "columns": ["Portion", "Alone", "Combined with"],
+     "rows": [
+       ["Weight of widget A", "(U)", "Height of widget A: SECRET"],
+       ["Height of widget A", "(U)", "Weight of widget A: SECRET"],
+       ["Length, cost of widget A", "(U)", "Any other portion: still (U)"]
+     ], "highlight": [0, 1]}
+  ],
+  "source": "E.O. 13526 Sec. 1.7(e); 32 CFR 2001.13(c), 2001.24(g); ISOO marking booklet (fictional example)"
+}

@@ -1,0 +1,80 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/administrative-civil-or-criminal-sanctions-may-be-imposed/infographic-render.webp",
+ "slug": "study-guides/government-civics/administrative-civil-or-criminal-sanctions-may-be-imposed",
+ "kicker": "CUI sanctions",
+ "title": "Unclassified does not mean penalty-free",
+ "subtitle": "What counts as an unauthorized disclosure of CUI, what the laws behind some CUI categories allow, and what DoD does next.",
+ "hero": {
+  "value": "True",
+  "label": "Administrative, civil or criminal sanctions may be imposed for an unauthorized disclosure of CUI",
+  "note": "CDSE IF142 (2024): sanctions apply to knowing, willful or negligent disclosure of classified information or CUI."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two terms the CUI rule defines",
+   "icon": "law",
+   "left": {
+    "title": "Unauthorized disclosure",
+    "icon": "alert",
+    "tone": "red",
+    "value": "UD",
+    "caption": "32 CFR 2002.4(rr)",
+    "points": ["An authorized holder discloses CUI without a lawful government purpose", "Intentional or unintentional", "Or contrary to its safeguarding or dissemination controls"]
+   },
+   "right": {
+    "title": "Misuse",
+    "icon": "info",
+    "tone": "navy",
+    "value": "Misuse",
+    "caption": "32 CFR 2002.4(ee)",
+    "points": ["Using CUI in a way the CUI rules do not allow", "Includes unintentional safeguarding errors", "Includes marking information CUI when it does not qualify"]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Maximums in laws behind some CUI categories",
+   "icon": "dollar",
+   "items": [
+    {"value": "$5,000", "label": "Privacy Act: willful disclosure of protected records by an employee is a misdemeanor", "icon": "law", "tone": "amber"},
+    {"value": "$1M", "label": "Arms Export Control Act or ECRA: criminal fine per violation", "icon": "dollar", "tone": "red"},
+    {"value": "20 years", "label": "Arms Export Control Act or ECRA: maximum prison term", "icon": "clock", "tone": "red"},
+    {"value": "$300,000", "label": "ECRA civil penalty, or twice the transaction value (adjusted for inflation)", "icon": "percent", "tone": "navy"}
+   ],
+   "note": "5 U.S.C. 552a(i)(1); 22 U.S.C. 2778(c); 50 U.S.C. 4819(b)-(c). Statutory maximums, not typical outcomes."
+  },
+  {
+   "type": "table",
+   "title": "The sanction ladder CDSE lists",
+   "icon": "layers",
+   "columns": ["Sanction", "Type"],
+   "rows": [
+    ["Warning or reprimand", "Administrative"],
+    ["Loss or denial of classified access", "Administrative"],
+    ["Suspension without pay", "Administrative"],
+    ["Termination of employment", "Administrative"],
+    ["Discharge from military service", "Personnel action"],
+    ["Criminal prosecution", "Criminal"]
+   ],
+   "note": "CDSE IF142 student guide (2024): sanctions may include, but are not limited to, these."
+  },
+  {
+   "type": "steps",
+   "title": "If CUI goes where it should not",
+   "icon": "shield",
+   "items": [
+    {"title": "Contain it", "text": "Stop further sharing and do not forward or copy the material again.", "icon": "alert"},
+    {"title": "Report it", "text": "Tell your security office; every agency must have a process for reporting CUI misuse (32 CFR 2002.54).", "icon": "info"},
+    {"title": "Inquiry", "text": "DoD needs no formal inquiry unless discipline is planned; then a preliminary inquiry is appropriate (DoDI 5200.48).", "icon": "eye"},
+    {"title": "Outcome", "text": "Agency discipline, plus any civil or criminal penalty the category's own law sets.", "icon": "law"}
+   ]
+  }
+ ],
+ "sources": [
+  "32 CFR 2002.4, 2002.54 and 2002.56",
+  "DoDI 5200.48, Controlled Unclassified Information (March 6, 2020)",
+  "CDSE IF142 student guide (2024)",
+  "5 U.S.C. 552a(i); 22 U.S.C. 2778(c); 50 U.S.C. 4819"
+ ]
+}

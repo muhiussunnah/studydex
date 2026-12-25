@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/under-california-law-what-happens-to-a-mandated-reporter-who/diagram-render.webp",
+ "slug": "study-guides/government-civics/under-california-law-what-happens-to-a-mandated-reporter-who",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "California CANRA",
+ "title": "Failing to report is a misdemeanor",
+ "subtitle": "Penalty tiers for mandated reporters under the California Penal Code",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Situation, statute and maximum penalty",
+   "columns": [
+    "Situation",
+    "Statute",
+    "Maximum penalty"
+   ],
+   "rows": [
+    [
+     "Fails to report known or suspected abuse",
+     "PC 11166(c)",
+     "Misdemeanor: 6 months jail, $1,000, or both"
+    ],
+    [
+     "Willful failure; abuse causes death or GBI",
+     "PC 11166.01(b)",
+     "1 year jail, $5,000, or both"
+    ],
+    [
+     "Supervisor impedes or inhibits a report",
+     "PC 11166.01(a)",
+     "6 months jail, $1,000, or both"
+    ],
+    [
+     "Intentionally conceals the failure",
+     "PC 11166(c)",
+     "Continuing offense until discovered"
+    ],
+    [
+     "Makes a required report",
+     "PC 11172(a)",
+     "No civil or criminal liability"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Deadlines:",
+   "text": "phone report immediately or as soon as practicably possible; written follow-up within 36 hours (PC 11166(a)).",
+   "tone": "warn"
+  }
+ ],
+ "source": "California Penal Code 11166, 11166.01, 11172 (official text, leginfo.legislature.ca.gov)"
+}

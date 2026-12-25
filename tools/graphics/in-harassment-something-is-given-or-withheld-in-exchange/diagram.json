@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-harassment-something-is-given-or-withheld-in-exchange/diagram-render.webp",
+  "slug": "study-guides/business-management/in-harassment-something-is-given-or-withheld-in-exchange",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Workplace law: harassment",
+  "title": "Quid pro quo: a job benefit traded for sexual conduct",
+  "subtitle": "29 CFR 1604.11(a)(1)-(2): submission made a job condition, or used for job decisions",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Power over the job",
+          "text": "A supervisor or decision-maker."
+        },
+        {
+          "title": "Unwelcome demand",
+          "text": "Sexual advances or requests for sexual favors."
+        },
+        {
+          "title": "The link",
+          "text": "Stated or implied: benefit if you submit, penalty if you refuse."
+        },
+        {
+          "title": "The job decision",
+          "text": "Hiring, firing, promotion, pay or assignments follow."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "Quid pro quo",
+        "tone": "warn",
+        "points": [
+          "An exchange tied to a job outcome",
+          "Usually a supervisor",
+          "1604.11(a)(1) and (2)",
+          "Illegal under Title VII"
+        ]
+      },
+      "right": {
+        "title": "Hostile work environment",
+        "tone": "warn",
+        "points": [
+          "Severe or pervasive conduct",
+          "Supervisor, coworker or customer",
+          "1604.11(a)(3)",
+          "Illegal under Title VII"
+        ]
+      }
+    }
+  ],
+  "source": "29 CFR 1604.11; Burlington Industries v. Ellerth (1998); EEOC"
+}

@@ -1,0 +1,122 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/cyber-awareness-challenge/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/cyber-awareness-challenge",
+ "kicker": "Cyber Awareness 2026",
+ "title": "Who takes it, how often, and the rules it tests",
+ "subtitle": "The schedule changed in 2026. The rules behind the questions did not.",
+ "hero": {
+  "value": "16",
+  "label": "lessons in the 2026 course, with an optional check of 25 multiple-choice questions",
+  "note": "DISA, Cyber Awareness Challenge 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How often you must take it",
+   "icon": "law",
+   "columns": [
+    "Group",
+    "Schedule found on December 23, 2026"
+   ],
+   "rows": [
+    [
+     "Civilians, contractors",
+     "Every year"
+    ],
+    [
+     "Service members",
+     "Every three years, under an April 2026 memo"
+    ],
+    [
+     "Navy military",
+     "At first network access, then every three years"
+    ],
+    [
+     "Army",
+     "Five years in a February 2026 memo; ask which rule applies now"
+    ],
+    [
+     "Other services",
+     "No public notice found; ask your training manager"
+    ]
+   ],
+   "note": "DefenseScoop, March 31 and May 6, 2026; NAVADMIN 204/26."
+  },
+  {
+   "type": "steps",
+   "title": "Five rules to learn first",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Right network, clear label",
+     "text": "Check the network for the level of the data, and mark everything.",
+     "icon": "layers"
+    },
+    {
+     "title": "Approved and organization-owned",
+     "text": "Personal thumb drives never go into Government systems.",
+     "icon": "shield"
+    },
+    {
+     "title": "Two different factors",
+     "text": "Something you have, know or are. Two passwords do not count.",
+     "icon": "check"
+    },
+    {
+     "title": "Do not click or reply",
+     "text": "Unexpected links, texts and calls get deleted or reported.",
+     "icon": "alert"
+    },
+    {
+     "title": "Report early",
+     "text": "Tell your security point of contact about spills and warning signs.",
+     "icon": "eye"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Your own gear with a Government laptop",
+   "icon": "info",
+   "left": {
+    "title": "You may connect",
+    "icon": "check",
+    "tone": "green",
+    "value": "Yes",
+    "caption": "during telework, per the course",
+    "points": [
+     "Wired USB keyboard or mouse",
+     "Monitor by VGA, DVI, HDMI or DisplayPort",
+     "USB headset, with or without a mic",
+     "USB hub"
+    ]
+   },
+   "right": {
+    "title": "Leave it unplugged",
+    "icon": "alert",
+    "tone": "red",
+    "value": "No",
+    "caption": "during telework, per the course",
+    "points": [
+     "USB-connected monitors",
+     "Bluetooth and other wireless gear",
+     "Devices that need their own driver",
+     "Products from prohibited sources"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Two minutes",
+   "text": "The course says a smart device can be compromised within two minutes of going online, and that default passwords are its biggest weakness. Change the password first."
+  }
+ ],
+ "sources": [
+  "DISA, Cyber Awareness Challenge 2026 and its resource PDFs",
+  "DefenseScoop, March 31 and May 6, 2026",
+  "NAVADMIN 204/26"
+ ]
+}

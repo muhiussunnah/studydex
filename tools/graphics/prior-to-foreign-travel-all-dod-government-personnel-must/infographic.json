@@ -1,0 +1,129 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/prior-to-foreign-travel-all-dod-government-personnel-must/infographic-render.webp",
+ "slug": "study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must",
+ "kicker": "Foreign travel",
+ "title": "Foreign travel rules for DoD people, by the numbers",
+ "subtitle": "When to report, what SCI travelers add, how often the training recurs, and how much travel the system handles.",
+ "hero": {
+  "value": "Before",
+  "label": "SEAD 3: approval before any unofficial foreign trip. CDSE: advance notice for official trips as well.",
+  "note": "SEAD 3 has applied since June 12, 2017."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Unofficial travel under SEAD 3",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Before: submit the itinerary",
+     "text": "Get agency approval first. Day trips to Canada and Mexico count.",
+     "icon": "check"
+    },
+    {
+     "title": "After: report changes",
+     "text": "Deviations from the approved itinerary go in within five business days of return.",
+     "icon": "clock"
+    },
+    {
+     "title": "After: unplanned border trips",
+     "text": "Report an unplanned day trip to Canada or Mexico within five business days.",
+     "icon": "alert"
+    }
+   ],
+   "note": "Guam and other U.S. territories are not foreign travel (ODNI SEAD 3 awareness briefing)."
+  },
+  {
+   "type": "table",
+   "title": "Extra steps for SCI-indoctrinated travelers",
+   "icon": "shield",
+   "columns": [
+    "When",
+    "What CDSE requires"
+   ],
+   "rows": [
+    [
+     "Before",
+     "Foreign travel questionnaire with full itinerary: flights, hotels, planned sites"
+    ],
+    [
+     "During",
+     "Know your nearest Consulate, Defense Attache, RSO and duty officer"
+    ],
+    [
+     "After",
+     "A secondary questionnaire on return"
+    ],
+    [
+     "If skipped",
+     "Eligibility for continued SCI access may be reevaluated"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "How often the related training recurs",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "1 year",
+     "label": "Defensive foreign travel briefing: before travel or at least once a year (CDSE)",
+     "icon": "eye",
+     "tone": "blue"
+    },
+    {
+     "value": "1, then 3",
+     "label": "AT Level 1 for DoD civilians: yearly for 3 years, then every 3 years (DCPAS)",
+     "icon": "shield",
+     "tone": "cyan"
+    },
+    {
+     "value": "90 days",
+     "label": "Army: review your ISOPREP within 90 days of OCONUS travel (AR 525-28)",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The travel behind the rules",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "126,131",
+     "label": "Travelers in APACS, calendar year 2019",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "113,214",
+     "label": "Travel requests they submitted that year",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "483,681",
+     "label": "Contractor foreign trips a year DoD estimated would need reports",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ],
+   "note": "Federal Register NISPOM rule (2020): 543,462 Secret-cleared contractor staff x 0.89 trips each."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "If you are detained abroad",
+   "text": "CDSE: contact the nearest U.S. Consulate, Defense Attache, Embassy Regional Security Officer or Post Duty Officer."
+  }
+ ],
+ "sources": [
+  "CDSE, DOD Annual Security Awareness Refresher (IF142) student guide, 2024",
+  "ODNI, SEAD 3 and SEAD 3 awareness briefing; DCSA self-reporting fact sheet",
+  "Federal Register, NISPOM final rule, Dec 21, 2020",
+  "DCPAS mandatory training list; AR 525-28 (2010)"
+ ]
+}

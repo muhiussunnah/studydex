@@ -1,0 +1,136 @@
+{
+ "file": "cross-contamination-infographic",
+ "kicker": "Food safety",
+ "title": "Cross-contamination explained",
+ "subtitle": "Three words that sound alike, what the outbreak data says, and when to clean the board.",
+ "hero": {
+  "value": "13.6%",
+  "label": "of outbreaks with a known contributing factor involved cross-contamination of ingredients",
+  "note": "68 of 500 restaurant and food service outbreaks, 2017 to 2019, CDC"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Which word fits?",
+   "icon": "info",
+   "columns": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Contamination",
+     "A hazard is in the food, however it got there",
+     "Glass in the ice"
+    ],
+    [
+     "Cross-contamination",
+     "Germs were carried there from another food, a surface or a person",
+     "Chicken juice on lettuce"
+    ],
+    [
+     "Allergen cross-contact",
+     "A trace of an allergen got into a food that should not have it",
+     "Shrimp fryer used for fries"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "How the food got contaminated",
+   "icon": "layers",
+   "unit": "%",
+   "max": 25,
+   "items": [
+    {
+     "label": "Raw product eaten raw or undercooked",
+     "value": 17.6,
+     "tone": "navy"
+    },
+    {
+     "label": "Ill worker, bare hands on ready-to-eat food",
+     "value": 14.4,
+     "tone": "red"
+    },
+    {
+     "label": "Cross-contamination of ingredients",
+     "value": 13.6,
+     "tone": "red"
+    },
+    {
+     "label": "Ill worker, gloved hands on ready-to-eat food",
+     "value": 10.6,
+     "tone": "red"
+    },
+    {
+     "label": "Stored in a contaminated place",
+     "value": 3.0,
+     "tone": "navy"
+    }
+   ],
+   "note": "Share of 500 outbreaks with a contributing factor found. One outbreak can have several, and this is a selection from the CDC table. Workers were suspected of being infectious."
+  },
+  {
+   "type": "steps",
+   "title": "Clean and sanitize the board and knife",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Before a different raw animal food",
+     "text": "For example fish after beef.",
+     "icon": "layers"
+    },
+    {
+     "title": "When you switch from raw to ready-to-eat",
+     "text": "Every time, with no exception.",
+     "icon": "shield"
+    },
+    {
+     "title": "Between raw produce and TCS food",
+     "text": "For example melon, then cooked rice.",
+     "icon": "drop"
+    },
+    {
+     "title": "Before you use or store a food thermometer",
+     "text": "A probe carries germs like a knife does.",
+     "icon": "thermo"
+    },
+    {
+     "title": "At least every 4 hours in constant use",
+     "text": "When the surface touches TCS food at room temperature.",
+     "icon": "clock"
+    }
+   ],
+   "note": "FDA Food Code 2026, 4-602.11. Raw meats may follow each other on one board if each needs a higher cooking temperature than the last."
+  },
+  {
+   "type": "stats",
+   "title": "What happened in the test kitchen",
+   "icon": "info",
+   "items": [
+    {
+     "value": "300",
+     "label": "home cooks filmed making chicken and a salad",
+     "tone": "navy",
+     "icon": "info"
+    },
+    {
+     "value": "Over 25%",
+     "label": "moved the test bacteria from raw chicken into the salad",
+     "tone": "red",
+     "icon": "drop"
+    }
+   ],
+   "note": "The researchers put harmless bacteria on the chicken and tested the salad. The result was similar whether or not people washed the chicken. The authors suspect hands and the sink. Journal of Food Protection, 2022."
+  }
+ ],
+ "sources": [
+  "FDA Food Code 2026",
+  "CDC MMWR Surveillance Summaries 72(6), 2023",
+  "Shumaker et al., Journal of Food Protection 85(4), 2022, via NC State",
+  "FARE"
+ ],
+ "brand": "studydex",
+ "slug": "study-guides/food-safety/cross-contamination"
+}

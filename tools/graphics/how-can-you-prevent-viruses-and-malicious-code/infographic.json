@@ -1,0 +1,86 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-prevent-viruses-and-malicious-code/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/how-can-you-prevent-viruses-and-malicious-code",
+ "kicker": "Viruses and malicious code",
+ "title": "How malicious code gets in, and how to keep it out",
+ "subtitle": "What it is, how it spreads, the e-mail habits the course teaches, the controls NIST adds, and the signs of an infection.",
+ "hero": {
+  "value": "5",
+  "label": "Kinds of malicious code the course names: viruses, Trojan horses, worms, macros and scripts",
+  "note": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "How it spreads and what it does",
+   "icon": "alert",
+   "left": {
+    "title": "Ways in",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "3",
+    "caption": "routes the course lists",
+    "points": [
+     "E-mail attachments",
+     "Downloading files",
+     "Visiting infected websites"
+    ]
+   },
+   "right": {
+    "title": "Damage",
+    "icon": "alert",
+    "tone": "red",
+    "value": "3",
+    "caption": "harms the course lists",
+    "points": [
+     "Corrupting files",
+     "Encrypting or erasing your hard drive",
+     "Allowing hackers access"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "E-mail habits from the course",
+   "icon": "check",
+   "items": [
+    {"title": "Plain text, no Preview Pane", "text": "View e-mail in plain text and don't view it in the Preview Pane.", "icon": "eye"},
+    {"title": "Look for digital signatures", "text": "If your organization uses them, signed e-mails are more secure.", "icon": "shield"},
+    {"title": "Scan all attachments", "text": "Every one, before you open it.", "icon": "check"},
+    {"title": "Delete what you cannot verify", "text": "From senders you do not know, if authenticity cannot be confirmed.", "icon": "alert"},
+    {"title": "Don't click inside the message", "text": "No links, buttons or graphics in an e-mail or a pop-up it generates.", "icon": "info"}
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Controls NIST SP 800-83 adds",
+   "icon": "layers",
+   "columns": ["Control", "Section"],
+   "rows": [
+    ["Scan outside media and e-mail attachments before use", "3.1 Policy"],
+    ["Don't open .bat, .com, .exe, .pif or .vbs files likely to be malware", "3.2 Awareness"],
+    ["Don't use administrator accounts for daily work", "3.2 Awareness"],
+    ["Apply patches and follow least privilege", "3.3 Vulnerability Mitigation"],
+    ["Disable AutoRun and change default passwords", "3.3 Vulnerability Mitigation"],
+    ["Run antivirus software", "3.4.1 Antivirus Software"]
+   ],
+   "note": "NIST SP 800-83 Rev. 1 (2013), Guide to Malware Incident Prevention and Handling for Desktops and Laptops."
+  },
+  {
+   "type": "steps",
+   "title": "Signs malicious code may be running",
+   "icon": "alert",
+   "items": [
+    {"title": "Sudden virus-warning pop-ups", "text": "Flashing messages that say your computer is infected.", "icon": "alert"},
+    {"title": "New apps, extensions or tabs", "text": "Programs or browser add-ons you did not install.", "icon": "layers"},
+    {"title": "Strange pop-ups or a slow device", "text": "At startup, during use or before shutdown.", "icon": "clock"},
+    {"title": "Loss of mouse or keyboard control", "text": "Report any of these to your security POC or help desk.", "icon": "info"}
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety",
+  "NIST SP 800-83 Rev. 1, Sections 3.1 to 3.4.1"
+ ]
+}

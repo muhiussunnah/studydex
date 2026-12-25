@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-brought-increased-public-attention/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-brought-increased-public-attention",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: history of the IRB system",
+ "title": "Volunteer deaths exposed problems with IRBs",
+ "subtitle": "Earlier scandals built the IRB system; deaths in the 1990s showed its gaps",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Built the system (before IRB rules)",
+    "tone": "gray",
+    "points": [
+     "1947: Nuremberg verdict and Code",
+     "1966: Beecher article in NEJM",
+     "1972: Tuskegee study reported in the press",
+     "1974: 45 CFR 46 requires IRB approval"
+    ]
+   },
+   "right": {
+    "title": "Exposed the system's problems (after)",
+    "tone": "bad",
+    "points": [
+     "June 1998: HHS OIG report, IRBs: A Time for Reform",
+     "1999: Jesse Gelsinger dies in a clinical trial",
+     "2000: HHS replaces OPRR with OHRP",
+     "Dec 2000: OHRP begins registering IRBs"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Exam answer:",
+   "text": "deaths of research volunteers drew public attention to problems with the IRB system.",
+   "tone": "teal"
+  }
+ ],
+ "source": "CRS RL32909 (2005); HHS OIG OEI-01-97-00193 (1998); ACHRE Final Report (1995)"
+}

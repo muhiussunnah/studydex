@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-86/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/sf-86",
+ "kicker": "SF 86",
+ "title": "SF 86 prep sheet: papers, forms and what comes next",
+ "subtitle": "What to gather, how the SF 86 differs from the SF 85 and SF 85P, and when the PVQ takes over.",
+ "hero": {
+  "value": "150",
+  "label": "minutes is OPM's estimate for completing the SF 86. Finding old addresses and dates comes on top of that",
+  "note": "OPM renewal notice, 91 FR 42565, July 9, 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Papers to gather, by section",
+   "icon": "layers",
+   "columns": [
+    "Document",
+    "Sections"
+   ],
+   "rows": [
+    [
+     "Passports, birth or naturalization certificate",
+     "1-4, 8-10, 20C"
+    ],
+    [
+     "Leases, mortgage papers, utility bills",
+     "11"
+    ],
+    [
+     "Diplomas and transcripts",
+     "12"
+    ],
+    [
+     "W-2s, pay stubs, old resumes",
+     "13"
+    ],
+    [
+     "DD 214",
+     "15"
+    ],
+    [
+     "Court and police paperwork",
+     "17, 22, 28"
+    ],
+    [
+     "Credit reports and tax transcripts",
+     "26"
+    ]
+   ],
+   "note": "List compiled by StudyDex from the form's sections."
+  },
+  {
+   "type": "table",
+   "title": "SF 85, SF 85P or SF 86?",
+   "icon": "info",
+   "columns": [
+    "Form",
+    "Position",
+    "PVQ parts that replace it"
+   ],
+   "rows": [
+    [
+     "SF 85",
+     "Non-sensitive, low risk",
+     "A"
+    ],
+    [
+     "SF 85P",
+     "Public trust, moderate or high risk",
+     "A and B"
+    ],
+    [
+     "SF 86",
+     "National security, including cleared jobs",
+     "A, B and C"
+    ]
+   ],
+   "note": "OPM notice, 87 FR 71700, November 23, 2022."
+  },
+  {
+   "type": "steps",
+   "title": "From SF 86 to PVQ",
+   "icon": "check",
+   "items": [
+    {
+     "title": "November 2023",
+     "text": "The PVQ is approved.",
+     "icon": "check"
+    },
+    {
+     "title": "April 2026",
+     "text": "DCSA starts using it internally for five-year updates.",
+     "icon": "check"
+    },
+    {
+     "title": "November 2026",
+     "text": "OPM moves to renew the SF 86 unchanged until the PVQ is ready.",
+     "icon": "info"
+    },
+    {
+     "title": "January 2027",
+     "text": "Air Force pilot planned, as reported by ClearanceJobs.",
+     "icon": "info"
+    },
+    {
+     "title": "September 2027",
+     "text": "Official target for using the PVQ in all vetting.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What a returned package costs you",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "2.9%",
+     "label": "of requests DCSA received were rejected",
+     "tone": "amber"
+    },
+    {
+     "value": "12.5 days",
+     "label": "on average to fix each one",
+     "tone": "red"
+    }
+   ],
+   "note": "April to June 2026. Named causes include incomplete packages and missing fingerprints."
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "red",
+   "title": "Tell the truth, even when it is awkward",
+   "text": "A knowing false statement on the form can bring up to five years in prison under 18 U.S.C. 1001."
+  }
+ ],
+ "sources": [
+  "OPM, Standard Form 86 (Revised November 2016)",
+  "91 FR 42565 (July 9, 2026) and 91 FR 72927 (November 12, 2026)",
+  "87 FR 71700 (November 23, 2022)",
+  "Trusted Workforce 2.0 Quarterly Progress Report, FY2026-Q3",
+  "ClearanceJobs Blog, December 7, 2026"
+ ]
+}

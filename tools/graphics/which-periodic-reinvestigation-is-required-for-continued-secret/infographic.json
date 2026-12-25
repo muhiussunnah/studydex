@@ -1,0 +1,63 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-periodic-reinvestigation-is-required-for-continued-secret/infographic-render.webp",
+ "slug": "study-guides/government-civics/which-periodic-reinvestigation-is-required-for-continued-secret",
+ "kicker": "Continued Secret eligibility",
+ "title": "Why the T3R gave way to continuous vetting",
+ "subtitle": "The old reinvestigation for Secret, what replaced it, and what you still have to do to keep your eligibility.",
+ "hero": {
+  "value": "7 years",
+  "label": "faster, on average, that DoD now collects potentially adverse information on Secret clearance holders than under the periodic reinvestigation model",
+  "note": "DoD figure reported in the Trusted Workforce 2.0 Transition Report (January 2025). For Top Secret holders: 3 years faster."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Periodic reinvestigation vs continuous vetting",
+   "icon": "layers",
+   "left": {"title": "Periodic reinvestigation (T3R)", "tone": "navy", "value": "10 yrs", "caption": "Latest point for a Secret reinvestigation under 32 CFR 147", "points": ["A new investigation after a set time", "Problems could go unseen for years", "Costly and burdensome per case"]},
+   "right": {"title": "Continuous vetting", "tone": "cyan", "value": "Ongoing", "caption": "Automated record checks throughout eligibility", "points": ["Criminal, terrorist and financial databases, plus public records", "Your own self-reporting", "Questionnaire re-validated on a set schedule"]}
+  },
+  {
+   "type": "bars",
+   "title": "How much sooner CV surfaces adverse information",
+   "icon": "clock",
+   "unit": " years",
+   "max": 8,
+   "items": [
+    {"label": "Secret clearance holders", "value": 7, "text": "7 years faster", "tone": "cyan"},
+    {"label": "Top Secret clearance holders", "value": 3, "text": "3 years faster", "tone": "blue"}
+   ],
+   "note": "Average, compared with the traditional model, as reported by DoD in the TW 2.0 Transition Report."
+  },
+  {
+   "type": "table",
+   "title": "Key dates in the switch",
+   "icon": "clock",
+   "columns": ["Date", "What happened"],
+   "rows": [
+    ["Feb 3, 2020", "Executive correspondence: enrollment in CV satisfies periodic reinvestigation requirements"],
+    ["Sep 30, 2021", "Deadline met for enrolling national security populations in CV (TW 1.25)"],
+    ["End of 2022", "Entire national security workforce transitioned to CV"],
+    ["Mar 17, 2026", "OPM tells agencies to eliminate periodic reinvestigations"],
+    ["April 2026", "DCSA begins internal rollout of 5-year form updates"],
+    ["End of June 2026", "DCSA sunsets legacy periodic reinvestigation products"]
+   ],
+   "note": "TW 2.0 Transition Report; PV Quarterly Progress Reports FY2022-Q1 and FY2026-Q3; OPM SuitEA Notice 2026-01."
+  },
+  {
+   "type": "fact",
+   "icon": "check",
+   "tone": "amber",
+   "title": "What you still do",
+   "text": "Report changes as SEAD 3 requires, such as foreign travel, foreign contacts and financial problems, and re-validate your questionnaire when asked. CDSE says the PR is gone, but you still re-validate at a set timeframe."
+  }
+ ],
+ "sources": [
+  "32 CFR Part 147",
+  "Trusted Workforce 2.0 Transition Report (January 2025)",
+  "Personnel Vetting Quarterly Progress Reports, FY2022-Q1 and FY2026-Q3",
+  "OPM SuitEA Notice 2026-01",
+  "CDSE IF142 (2024)"
+ ]
+}

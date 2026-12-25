@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-did-the-anti-federalists-fear-would-happen-if-the-constitution/diagram-render.webp",
+  "slug": "study-guides/government-civics/what-did-the-anti-federalists-fear-would-happen-if-the-constitution",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Ratification debate, 1787-1791",
+  "title": "Anti-Federalists feared a government too strong",
+  "subtitle": "Their main fears, who voiced them, and what came of each",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Fear", "Voiced by", "What came of it"],
+     "rows": [
+       ["No bill of rights to protect liberty", "George Mason, who refused to sign in 1787", "Bill of Rights ratified Dec. 15, 1791"],
+       ["The states merged into one national government", "Brutus, essay I, Oct. 18, 1787", "Tenth Amendment reserves undelegated powers"],
+       ["Loss of state sovereignty", "Centinel (Samuel Bryan)", "Same: powers not delegated stay with the states"],
+       ["A republic too large to represent the people", "Anti-Federalist essayists", "Answered in Federalist No. 10; no change made"],
+       ["A standing army used to usurp power", "Brutus", "Army Clause kept as written"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Turning point:", "tone": "gray", "text": "Massachusetts ratified 187 to 168 on Feb. 6, 1788 by recommending amendments; six more states attached similar lists."}
+  ],
+  "source": "National Archives (Constitution history, Bill of Rights); Library of Congress; Constitution Annotated"
+}

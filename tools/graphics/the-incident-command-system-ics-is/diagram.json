@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-incident-command-system-ics-is/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/the-incident-command-system-ics-is",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Incident Command System",
+ "title": "ICS has five functional areas under one command",
+ "subtitle": "What each area does and the units you find inside it",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Functional area",
+    "Its job in one line",
+    "Who is in it"
+   ],
+   "rows": [
+    [
+     "Command",
+     "Sets objectives, approves the plan, owns the whole incident",
+     "Incident Commander or Unified Command; PIO, Safety, Liaison"
+    ],
+    [
+     "Operations",
+     "Carries out the tactics",
+     "Branches, divisions, groups, staging areas"
+    ],
+    [
+     "Planning",
+     "Tracks resources and the situation, prepares the IAP",
+     "Resources, Situation, Documentation, Demobilization Units"
+    ],
+    [
+     "Logistics",
+     "Gets and supports what the responders need",
+     "Supply, Facilities, Ground Support, Communications, Food, Medical"
+    ],
+    [
+     "Finance and Admin",
+     "Pays for it and records it",
+     "Time, Procurement, Cost, Compensation and Claims Units"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Start here:",
+   "tone": "teal",
+   "text": "The Incident Commander is the only position that is always staffed. Any job not handed off stays one level up."
+  }
+ ],
+ "source": "NIMS, 3rd ed. (FEMA, October 2017), pp. 24-30 and 81-98; IS-100.C Lesson 3"
+}

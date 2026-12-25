@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/is-blood-the-only-fluid-that-carries-pathogens/diagram-render.webp",
+  "slug": "study-guides/osha-safety/is-blood-the-only-fluid-that-carries-pathogens",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Bloodborne Pathogens: 29 CFR 1910.1030",
+  "title": "False: blood is not the only infectious fluid",
+  "subtitle": "Other potentially infectious materials (OPIM) are handled like blood",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Blood or OPIM (treat as infectious)",
+        "tone": "bad",
+        "points": [
+          "Blood; semen; vaginal secretions",
+          "CSF, synovial, pleural fluid",
+          "Pericardial, peritoneal, amniotic fluid",
+          "Dental saliva; any visibly bloody fluid",
+          "Unfixed human tissue or organs"
+        ]
+      },
+      "right": {
+        "title": "Not covered unless visibly bloody",
+        "tone": "gray",
+        "points": [
+          "Urine, feces, vomit",
+          "Sweat, tears",
+          "Sputum, nasal secretions",
+          "Saliva outside dentistry",
+          "Breast milk (CDC 1988)"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "Can't tell?",
+      "tone": "warn",
+      "text": "When fluid types cannot be told apart, treat all as infectious, 1910.1030(d)(1)."
+    }
+  ],
+  "source": "29 CFR 1910.1030(b), (d)(1); CDC MMWR 1988, Universal Precautions update"
+}

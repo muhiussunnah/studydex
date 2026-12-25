@@ -1,0 +1,46 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-values/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/army-values",
+ "kicker": "Core values compared",
+ "title": "Army Values: the hard pairs",
+ "subtitle": "How to tell similar values apart, and how the Army's list compares with the other services.",
+ "hero": {"value": "7", "label": "Army Values, more than any other U.S. military service. The other lists have three or four."},
+ "sections": [
+  {"type": "compare", "title": "Duty or selfless service?", "icon": "shield",
+   "left": {"title": "Duty", "tone": "navy", "icon": "check", "value": "Obliged", "caption": "the task or order is yours", "points": ["Key words: your obligations", "Doing the full check you were given", "Meeting the purpose of an order"]},
+   "right": {"title": "Selfless Service", "tone": "blue", "icon": "check", "value": "Given up", "caption": "you put others first", "points": ["Key words: before your own", "Giving your day off to a Soldier", "Helping late, with no credit"]}},
+  {"type": "compare", "title": "Integrity or honor?", "icon": "law",
+   "left": {"title": "Integrity", "tone": "navy", "icon": "check", "value": "One choice", "caption": "right, legally and morally", "points": ["Key words: legally and morally", "Reporting your own mistake", "Fixing an error nobody saw"]},
+   "right": {"title": "Honor", "tone": "blue", "icon": "check", "value": "All seven", "caption": "a way of life", "points": ["Key words: live up to the values", "Same conduct on and off duty", "Points back to the other six"]}},
+  {"type": "table", "title": "Core values by service", "icon": "layers", "columns": ["Service", "Core values"], "rows": [
+    ["Army", "Loyalty, Duty, Respect, Selfless Service, Honor, Integrity, Personal Courage"],
+    ["Navy", "Honor, Courage, Commitment"],
+    ["Marine Corps", "Honor, Courage, Commitment"],
+    ["Air Force", "Integrity First, Service Before Self, Excellence in All We Do"],
+    ["Space Force", "Character, Connection, Commitment, Courage"],
+    ["Coast Guard", "Honor, Respect, Devotion to Duty"]
+  ]},
+  {"type": "bars", "title": "Which words repeat across the six lists", "icon": "info", "max": 6, "items": [
+    {"label": "Honor", "value": 4, "text": "4 of 6", "tone": "blue"},
+    {"label": "Courage", "value": 4, "text": "4 of 6", "tone": "blue"},
+    {"label": "Commitment", "value": 3, "text": "3 of 6", "tone": "cyan"},
+    {"label": "Duty", "value": 2, "text": "2 of 6", "tone": "cyan"},
+    {"label": "Respect", "value": 2, "text": "2 of 6", "tone": "cyan"},
+    {"label": "Integrity", "value": 2, "text": "2 of 6", "tone": "cyan"},
+    {"label": "Service", "value": 2, "text": "2 of 6", "tone": "cyan"},
+    {"label": "Loyalty", "value": 1, "text": "1 of 6", "tone": "cyan"}
+  ], "note": "Counted by StudyDex from the list names only, not from the longer explanations."},
+  {"type": "steps", "title": "How the Army texts fit together", "icon": "info", "items": [
+    {"title": "Oath", "text": "The legal promise to support and defend the Constitution.", "icon": "law"},
+    {"title": "Army Values", "text": "The standard of conduct: LDRSHIP.", "icon": "shield"},
+    {"title": "Soldier's Creed", "text": "Says the Soldier lives the Army Values.", "icon": "check"},
+    {"title": "Warrior Ethos", "text": "Four lines inside the Creed, starting with the mission.", "icon": "check"}
+  ]}
+ ],
+ "sources": [
+  "ADP 6-22 (July 31, 2019, including Change 2, Feb 6, 2025)",
+  "FM 1, The Army (May 1, 2025)",
+  "Core values pages of the Navy, Marine Corps, Air Force, Space Force and Coast Guard"
+ ]
+}

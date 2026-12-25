@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-jurisdiction-receiving-mutual-aid-can-resources-if-they-do-not/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/the-jurisdiction-receiving-mutual-aid-can-resources-if-they-do-not",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS mutual aid process",
+  "title": "The receiving jurisdiction can decline resources",
+  "subtitle": "Both sides get a decision point: the provider before sending, the receiver when resources arrive",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Request", "text": "Receiver states quantity, kind, type, time and location (p. 13)"},
+      {"title": "Evaluate", "text": "Provider weighs the request against its own capacity (pp. 17-18)"},
+      {"title": "Deploy", "text": "Provider sends resources under the agreement (p. 18)"},
+      {"title": "Accept or decline", "text": "Receiver can decline what does not meet its needs (p. 18)"}
+    ]},
+    {"row": [
+      {"type": "callout", "label": "Provider's check:", "tone": "gray", "text": "Could we still meet our own community's needs if we send these resources?"},
+      {"type": "callout", "label": "Receiver's check:", "tone": "teal", "text": "Do these resources meet our needs? If not, we can decline them."}
+    ], "widths": [1, 1]}
+  ],
+  "source": "FEMA, National Incident Management System, 3rd edition (2017), pp. 13-18"
+}

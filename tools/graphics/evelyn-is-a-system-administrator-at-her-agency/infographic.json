@@ -1,0 +1,134 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/evelyn-is-a-system-administrator-at-her-agency/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+ "kicker": "Cyber Awareness: removable media",
+ "title": "When a thumb drive may touch a Government system",
+ "subtitle": "The DoD Cyber Awareness Challenge rule, the risks behind it, and how to handle a drive you are allowed to use.",
+ "hero": {
+  "value": "3",
+  "label": "Conditions that must all be true: operationally necessary, organization-owned, approved under policy",
+  "note": "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices. Your organization may restrict it further or ban it."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two lines you never cross",
+   "icon": "alert",
+   "left": {
+    "title": "Personal media",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Never",
+    "caption": "on your organization's systems",
+    "points": [
+     "Home drives, giveaways, found media",
+     "Any unauthorized USB device"
+    ]
+   },
+   "right": {
+    "title": "Government media",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Never",
+    "caption": "on personal or non-organizational systems",
+    "points": [
+     "No testing it on a home computer",
+     "Stops malware riding back in"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "What the course says can go wrong",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "Malware",
+     "label": "Introduction of malicious code",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "C-I-A",
+     "label": "Confidentiality, availability or integrity",
+     "icon": "shield",
+     "tone": "amber"
+    },
+    {
+     "value": "Spillage",
+     "label": "Classified information moved to a lower level",
+     "icon": "layers",
+     "tone": "amber"
+    },
+    {
+     "value": "Mission",
+     "label": "Possible consequences run up to loss of mission and loss of life",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Handling a drive you are allowed to use",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Encrypt",
+     "text": "Encrypt data according to its classification or sensitivity level.",
+     "icon": "shield"
+    },
+    {
+     "title": "Label",
+     "text": "Label all removable media. PII, PHI and Privacy Act media is labeled everywhere.",
+     "icon": "tool"
+    },
+    {
+     "title": "No classified downloads",
+     "text": "Do not download data from classified networks onto removable storage media.",
+     "icon": "alert"
+    },
+    {
+     "title": "Store and destroy by level",
+     "text": "GSA-approved containers for classified media, and destruction by classification level.",
+     "icon": "layers"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Removable media in a SCIF",
+   "icon": "eye",
+   "columns": [
+    "Requirement",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Disclose it",
+     "To local configuration management (CM) control and property management"
+    ],
+    [
+     "Follow site rules",
+     "Comply with the site's CM policies and procedures"
+    ],
+    [
+     "Label it",
+     "Maximum classification, date of creation, point of contact, CM control number"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Same rules for phones and laptops",
+   "text": "The course says laptops, tablets, smartphones, fitness bands, e-readers and Bluetooth devices have similar features, so the same rules and protections apply to them."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Removable Media and Mobile Devices",
+  "DISA Cyber Awareness Challenge 2026: Government Facilities and Resources"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/who-can-decontrol-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/who-can-decontrol-cui",
+ "kicker": "CUI decontrol",
+ "title": "Decontrolling CUI: who, when and what comes after",
+ "subtitle": "Decontrol ends the CUI handling rules. It does not approve public release, and it does not permit disposal.",
+ "hero": {"value": "3", "label": "parties can decontrol DoD CUI: the originator, the OCA identified in a security classification guide, or a designated office", "note": "DoDI 5200.48, paragraph 3.3.a.(2)"},
+ "sections": [
+  {"type": "compare", "title": "Decontrol is not public release", "icon": "shield",
+   "left": {"title": "Decontrol does", "icon": "check", "tone": "green", "value": "End CUI rules", "caption": "for the information that was decontrolled", "points": ["No more CUI safeguarding or sharing limits", "Holders can remove or strike the CUI markings", "Can happen on a preset date or event"]},
+   "right": {"title": "Decontrol does not", "icon": "alert", "tone": "red", "value": "Approve release", "caption": "32 CFR 2002.18(e)", "points": ["Release needs its own review: DoDI 5230.09 and 5230.29", "A leak is never decontrol", "Records retention rules still apply"]}},
+  {"type": "steps", "title": "After the decision", "icon": "check", "items": [
+    {"title": "Holders are notified", "text": "All known holders hear by email or other means.", "icon": "info"},
+    {"title": "Markings come off", "text": "Remove or strike them on working copies. No need to pull filed records only for this.", "icon": "tool"},
+    {"title": "New documents start clean", "text": "Drop every CUI marking for the decontrolled information when you reuse it.", "icon": "layers"},
+    {"title": "Other CUI stays CUI", "text": "Mixed documents keep the markings for whatever is still controlled.", "icon": "shield"}],
+   "note": "DoD Mandatory CUI Training; 32 CFR 2002.18(f)"},
+  {"type": "table", "title": "When does it have to happen?", "icon": "clock",
+   "columns": ["Source", "What it says"],
+   "rows": [
+    ["DoD CUI course", "No specific timeline unless a law, regulation or Government-wide policy sets one"],
+    ["32 CFR 2002.18(a)", "As soon as practicable once controls are no longer needed"],
+    ["32 CFR 2002.20(e)", "Include a decontrol date or event where feasible. Once a date passes, holders need no further review"],
+    ["ISOO Notice 2026-07 (Sept. 2, 2026)", "All CUI needs a specific decontrol date or event"]]},
+  {"type": "table", "title": "Not on the list? Use the right route", "icon": "law",
+   "columns": ["Your situation", "Your route", "Rule"],
+   "rows": [
+    ["It no longer needs protection", "Request decontrol from the designating agency", "32 CFR 2002.18(h)"],
+    ["It never qualified as CUI", "Challenge the designation", "32 CFR 2002.50"],
+    ["Your contract is ending", "Ask the contracting activity for instructions", "ISOO 2026-07"]]},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "Never decontrol to hide a leak", "text": "32 CFR 2002.18(k) bars agencies from decontrolling CUI to conceal an unauthorized disclosure or avoid accountability for it."}
+ ],
+ "sources": ["32 CFR 2002.18, 2002.20(e) and 2002.50 (eCFR, checked December 2026)", "DoDI 5200.48, Controlled Unclassified Information (March 6, 2020), paras. 3.3.a and 4.4", "DoD Mandatory CUI Training, DCSA/CDSE", "ISOO Notice 2026-07 (September 2, 2026)"]
+}

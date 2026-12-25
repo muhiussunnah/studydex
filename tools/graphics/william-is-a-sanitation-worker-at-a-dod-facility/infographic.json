@@ -1,0 +1,132 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/william-is-a-sanitation-worker-at-a-dod-facility/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/william-is-a-sanitation-worker-at-a-dod-facility",
+ "kicker": "Insider threat awareness",
+ "title": "Access to the building is not access to secrets",
+ "subtitle": "Why an uncleared worker can still be an insider threat, and who must act when classified papers end up in a photo.",
+ "hero": {
+  "value": "3",
+  "label": "Conditions for seeing classified information: eligibility, a signed NDA and a need to know. William had none.",
+  "note": "E.O. 13526 Sec. 4.1(a)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two different kinds of access",
+   "icon": "layers",
+   "left": {
+    "title": "Facility access",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Yes",
+    "caption": "William's badge into the building",
+    "points": [
+     "Authorized access to a DoD resource",
+     "Enough to make him an insider"
+    ]
+   },
+   "right": {
+    "title": "Classified access",
+    "icon": "alert",
+    "tone": "red",
+    "value": "No",
+    "caption": "the SECRET papers in his photo",
+    "points": [
+     "No eligibility, NDA or need to know",
+     "Showing them to a class is a disclosure"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "How the rules define an insider threat",
+   "icon": "law",
+   "columns": [
+    "Source",
+    "Key words"
+   ],
+   "rows": [
+    [
+     "Cyber Awareness Challenge 2026",
+     "Uses authorized access, wittingly or unwittingly, to harm national security through disclosure"
+    ],
+    [
+     "32 CFR 117.3 (NISPOM)",
+     "Insider will use authorized access, wittingly or unwittingly, to harm national security"
+    ],
+    [
+     "DoDI 5205.16 (Dec 20, 2024)",
+     "A person who has, or once had, authorized access"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Who should have done what",
+   "icon": "check",
+   "items": [
+    {
+     "title": "The document holder",
+     "text": "Keep classified papers locked up or watched, with a cover sheet when out.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cleared staff",
+     "text": "Escort uncleared workers in a SCIF and warn others they are present.",
+     "icon": "eye"
+    },
+    {
+     "title": "William",
+     "text": "Follow the facility's policy on phones and cameras in secure spaces.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The reporting rule",
+   "text": "Anyone who knows classified information may have been disclosed must report it immediately, under 32 CFR 2001.48(a)."
+  },
+  {
+   "type": "stats",
+   "title": "Indicators the course asks you to notice",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "Stress",
+     "label": "Divorce, financial difficulties, substance misuse",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "Money",
+     "label": "Unexplained or sudden affluence",
+     "icon": "dollar",
+     "tone": "amber"
+    },
+    {
+     "value": "Travel",
+     "label": "Unreported foreign contact and travel",
+     "icon": "eye",
+     "tone": "blue"
+    },
+    {
+     "value": "Handling",
+     "label": "Mishandling of classified information",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "E.O. 13526 Secs. 4.1 and 6.1(rr)",
+  "32 CFR 117.3 and 2001.48",
+  "DoDM 5200.01 Vol. 3, Encl. 2 and 6",
+  "DoDI 5205.16 (Dec 20, 2024)",
+  "DISA Cyber Awareness Challenge 2026: Insider Threat; Government Facilities and Resources"
+ ]
+}

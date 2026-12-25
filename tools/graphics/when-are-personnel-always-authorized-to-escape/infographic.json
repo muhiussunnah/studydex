@@ -1,0 +1,130 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/when-are-personnel-always-authorized-to-escape/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/when-are-personnel-always-authorized-to-escape",
+ "kicker": "Code of Conduct / SERE 100.2",
+ "title": "Escape: the duty, the exception and the law",
+ "subtitle": "What the exam expects, what DoD guidance says for each kind of captivity, and what the Geneva Convention protects.",
+ "hero": {
+  "value": "Danger",
+  "label": "Physical or mortal danger always authorizes an escape attempt",
+  "note": "SERE 100.2 exam answer"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The exam options",
+   "icon": "check",
+   "columns": [
+    "Option",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "When in physical or mortal danger",
+     "Correct"
+    ],
+    [
+     "When facing harsh interrogations",
+     "Wrong: resist, per Art. V"
+    ],
+    [
+     "When the food isn't to U.S. standards",
+     "Wrong: a hardship"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What to weigh outside wartime captivity",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Detention conditions",
+     "text": "How you and others are being held and treated.",
+     "icon": "eye"
+    },
+    {
+     "title": "Chance of success",
+     "text": "Whether the attempt can realistically work.",
+     "icon": "check"
+    },
+    {
+     "title": "Risk of violence",
+     "text": "To you during the attempt and after recapture.",
+     "icon": "alert"
+    },
+    {
+     "title": "Possible reprisals",
+     "text": "Against you or the people held with you.",
+     "icon": "shield"
+    }
+   ],
+   "note": "Factors for terrorist detention in DoDI 1300.21 (2001)."
+  },
+  {
+   "type": "table",
+   "title": "Geneva Convention III on escape",
+   "icon": "law",
+   "columns": [
+    "Article",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Art. 42",
+     "Weapons against escapers: an extreme measure, after warnings"
+    ],
+    [
+     "Art. 91",
+     "A successful escape cannot be punished after recapture"
+    ],
+    [
+     "Art. 92",
+     "Failed attempt: disciplinary punishment only"
+    ],
+    [
+     "Art. 93",
+     "Civilian clothes or false papers to escape: disciplinary only"
+    ],
+    [
+     "Art. 21",
+     "No prisoner can be compelled to accept parole"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The Code of Conduct in dates",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1955",
+     "label": "E.O. 10631 establishes the Code of Conduct",
+     "icon": "law",
+     "tone": "blue"
+    },
+    {
+     "value": "2001",
+     "label": "Date of DoDI 1300.21, the public training instruction",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "2018",
+     "label": "Army ends Level A for all personnel; commanders decide",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "E.O. 10631 as amended (National Archives); DoDI 1300.21 (2001)",
+  "Geneva Convention III (1949), Arts. 21, 42, 91-93; 3 FAM 4140",
+  "AR 525-28 (2010); Army Directive 2018-07-5; SERE 100.2 study keys"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-about-risks-in-social-and-behavioral-sciences/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-statement-about-risks-in-social-and-behavioral-sciences",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI social and behavioral research",
+ "title": "SBR risks are specific to time, situation and culture",
+ "subtitle": "Every harm the Common Rule lists depends on the participant's context",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Harms named in 45 CFR 46.104(d)(2)(ii) and what changes them",
+   "columns": [
+    "Harm if responses are disclosed",
+    "What changes the risk"
+   ],
+   "rows": [
+    [
+     "Criminal or civil liability",
+     "The law where and when the participant lives"
+    ],
+    [
+     "Financial standing",
+     "The participant's economic situation"
+    ],
+    [
+     "Employability",
+     "The workplace and its rules"
+    ],
+    [
+     "Educational advancement",
+     "The school and the program"
+    ],
+    [
+     "Reputation",
+     "Community norms and culture"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Minimal risk, 46.102(j):",
+   "tone": "teal",
+   "text": "harm no greater than in daily life or routine physical or psychological exams or tests."
+  }
+ ],
+ "source": "45 CFR 46.104(d)(2), 46.102(j), 46.107(a), 46.111(a)(3)"
+}

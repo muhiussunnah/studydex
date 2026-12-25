@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-highest-temperature-allowed-for-cold-holding-tuna-salad/diagram-render.webp",
+  "slug": "study-guides/food-safety/what-is-the-highest-temperature-allowed-for-cold-holding-tuna-salad",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: cold holding",
+  "title": "Why tuna salad must stay at 41°F or below",
+  "subtitle": "Projected listeriosis cases by maximum refrigerator temperature, FDA risk model",
+  "blocks": [
+    {"type": "bars", "unit": " cases", "max": 2200, "items": [
+      {"label": "Baseline (1999 survey temps)", "value": 2105, "tone": "bad", "text": "2,105"},
+      {"label": "45°F (7°C) maximum", "value": 656, "tone": "warn", "text": "656"},
+      {"label": "41°F (5°C) maximum", "value": 28, "tone": "ok", "text": "28"}
+    ]},
+    {"type": "callout", "label": "The rule:", "tone": "teal",
+     "text": "Hold tuna salad at 41°F (5°C) or below (FDA Food Code 2026 §3-501.16(A)(2)); date-mark it for 7 days max (§3-501.17)."}
+  ],
+  "source": "FDA Food Code 2026, Annex 3, Table 1 (2003 FDA/FSIS/CDC Listeria risk assessment), median estimates"
+}

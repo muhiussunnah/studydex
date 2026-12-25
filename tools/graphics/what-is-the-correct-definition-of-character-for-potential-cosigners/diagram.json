@@ -1,0 +1,47 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-correct-definition-of-character-for-potential-cosigners/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-is-the-correct-definition-of-character-for-potential-cosigners",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Three Cs of credit",
+  "title": "Character means reliability in repaying debt",
+  "subtitle": "How a lender reads a potential cosigner, using the three Cs of credit",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "C of credit",
+        "Question",
+        "Factors lenders use"
+      ],
+      "rows": [
+        [
+          "Capacity",
+          "Ability to repay?",
+          "Income, years with employer, debt payments as % of income"
+        ],
+        [
+          "Character",
+          "Reliability to repay?",
+          "Credit score, length of credit history, years at same address"
+        ],
+        [
+          "Collateral",
+          "Assets that could be sold?",
+          "Savings, investments, home equity, other real assets"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "Five Cs version, 7 CFR 5001.202(b)",
+      "text": "Adds capital and conditions. Character there: the qualities that lead a borrower to meet its obligations, as shown by credit history."
+    }
+  ],
+  "source": "Federal Reserve Bank of St. Louis and MCEE, Lesson 9A (2023); 7 CFR 5001.202(b)"
+}

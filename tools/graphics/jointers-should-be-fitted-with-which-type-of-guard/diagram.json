@@ -1,0 +1,89 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/jointers-should-be-fitted-with-which-type-of-guard/diagram-render.webp",
+  "slug": "study-guides/osha-safety/jointers-should-be-fitted-with-which-type-of-guard",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Woodworking: 29 CFR 1910.213(j)",
+  "title": "Jointers need a self-adjusting guard",
+  "subtitle": "An automatic guard over the cutter head: the jointer's point-of-operation guard",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Jointer limits",
+          "type": "table",
+          "columns": [
+            "Item",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Working side of fence",
+              "Automatic guard, stays on stock"
+            ],
+            [
+              "Behind the fence",
+              "Separate guard over the head"
+            ],
+            [
+              "Knife projection",
+              "1/8 in or less"
+            ],
+            [
+              "Rear table clearance",
+              "1/8 in or less"
+            ],
+            [
+              "Throat at zero cut",
+              "2 1/2 in or less"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "title": "Guard types (OSHA eTool)",
+          "type": "table",
+          "columns": [
+            "Type",
+            "Jointer head?"
+          ],
+          "rows": [
+            [
+              "Self-adjusting",
+              "Yes"
+            ],
+            [
+              "Adjustable",
+              "No"
+            ],
+            [
+              "Fixed",
+              "No"
+            ],
+            [
+              "Interlocked",
+              "No"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Narrow stock:",
+      "tone": "ok",
+      "text": "Use hold-down push blocks under 3 inches wide (OSHA Woodworking eTool)."
+    }
+  ],
+  "source": "29 CFR 1910.213(j), 1910.212(a)(3); OSHA Woodworking eTool"
+}

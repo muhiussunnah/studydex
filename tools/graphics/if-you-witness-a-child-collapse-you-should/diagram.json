@@ -1,0 +1,60 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/if-you-witness-a-child-collapse-you-should/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/if-you-witness-a-child-collapse-you-should",
+  "kicker": "Child collapse: call or CPR first?",
+  "title": "Saw a child suddenly collapse? Call 911 and get the AED",
+  "subtitle": "The witnessed-collapse branch of the AHA 2025 single-rescuer pediatric BLS algorithm",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "You saw the sudden collapse",
+        "tone": "bad",
+        "points": [
+          "Activate EMS (call 911)",
+          "Get the AED and use it at once",
+          "Start CPR: 30:2 alone, 15:2 with 2"
+        ]
+      },
+      "right": {
+        "title": "Found down, and you are alone",
+        "tone": "warn",
+        "points": [
+          "Start CPR right away",
+          "After 2 minutes, call 911 and get the AED",
+          "Phone on speaker? Call as you start"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "100-120",
+          "label": "compressions per minute",
+          "tone": "teal"
+        },
+        {
+          "value": "About 2 in",
+          "label": "deep: at least 1/3 of the child's chest",
+          "tone": "teal"
+        },
+        {
+          "value": "Under 8",
+          "label": "years: AED with pediatric attenuator",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Either way:",
+      "tone": "gray",
+      "text": "lay rescuers do not check for a pulse. Unresponsive and not breathing normally means start CPR."
+    }
+  ],
+  "source": "AHA 2025 Pediatric BLS Algorithm, single rescuer (Part 6, Figure 9); Part 6, section 7.1; Red Cross Guidelines 2020"
+}

@@ -1,0 +1,43 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/all-of-the-following-are-components-of-scene-size-up-except/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/all-of-the-following-are-components-of-scene-size-up-except",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "EMS patient assessment",
+  "title": "Checking responsiveness is not part of scene size-up",
+  "subtitle": "Scene size-up is about the scene; the primary survey is about the patient",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Scene size-up: before patient contact",
+        "tone": "teal",
+        "points": [
+          "Determine that the scene is safe",
+          "Mechanism of injury or nature of illness",
+          "Number of patients",
+          "Request additional help if needed",
+          "Consider stabilization of the spine"
+        ]
+      },
+      "right": {
+        "title": "Primary survey: at the patient",
+        "tone": "bad",
+        "points": [
+          "General impression of the patient",
+          "Responsiveness and level of consciousness",
+          "Chief complaint and life threats",
+          "Airway, breathing, circulation"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "Where PPE fits",
+      "tone": "gray",
+      "text": "The NREMT sheet scores PPE first, just before scene size-up. The NHTSA standards list standard precautions under scene management."
+    }
+  ],
+  "source": "NREMT EMT Patient Assessment/Management, Trauma; NHTSA National EMS Education Standards, Assessment"
+}

@@ -1,0 +1,41 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-correct-defintion-of-a-cosigner-for-a-loan/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-is-the-correct-defintion-of-a-cosigner-for-a-loan",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cosigning a loan",
+  "title": "A cosigner owes the debt but gets nothing from it",
+  "subtitle": "Liable for another person's obligation without compensation: 16 CFR 444.1(k)",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Cosigner",
+        "tone": "warn",
+        "points": [
+          "Signs because the lender wants another liable party",
+          "Gets no money, goods or services from the loan",
+          "No title, ownership or rights to the property",
+          "Gets the Notice to Cosigner from lenders the FTC rule covers"
+        ]
+      },
+      "right": {
+        "title": "Joint applicant (co-borrower)",
+        "tone": "teal",
+        "points": [
+          "Applies at the same time for shared or joint credit",
+          "Shares in the credit applied for",
+          "Not someone whose signature is required as a condition of credit"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "bad",
+      "label": "Notice to Cosigner, 16 CFR 444.3",
+      "text": "You may have to pay up to the full amount, plus late fees or collection costs. The creditor can collect from you without first trying the borrower."
+    }
+  ],
+  "source": "16 CFR 444.1(k) and 444.3; FTC Cosigning a Loan FAQs; Regulation B comment 7(d)(1)-2"
+}

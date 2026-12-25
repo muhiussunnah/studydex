@@ -1,0 +1,42 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/what-is-not-a-physical-security-measure-for-your-home",
+ "kicker": "Home security",
+ "title": "Hiding a key outside is NOT a security measure",
+ "subtitle": "The Joint Staff antiterrorism guide lists it as something not to do",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Measures in CJCS Guide 5260",
+    "tone": "ok",
+    "points": [
+     "Restrict who holds house keys",
+     "Change locks if keys are lost or stolen, or when you move in",
+     "Lock all entrances at night, even when you are home",
+     "Verify the references of household help",
+     "Keep friendly relations with neighbors"
+    ]
+   },
+   "right": {
+    "title": "Not a measure: the answer",
+    "tone": "bad",
+    "points": [
+     "Hiding a key outside so family members can get in",
+     "The guide says: do not hide keys outside the house",
+     "Its checklist asks: do you know where all your house keys are?"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Rule of thumb:",
+   "tone": "teal",
+   "text": "if it limits or tracks who can get in, it is a measure. A hidden key gives access to whoever finds it."
+  }
+ ],
+ "source": "CJCS Guide 5260, A Self-Help Guide to Antiterrorism (10 June 2013)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-not-a-physical-security-measure-for-your-home/diagram-render.webp"
+}

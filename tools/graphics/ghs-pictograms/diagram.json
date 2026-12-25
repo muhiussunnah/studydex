@@ -1,0 +1,63 @@
+{
+ "kicker": "Chemical labels",
+ "title": "The nine GHS pictograms and what they mean",
+ "subtitle": "OSHA labels use eight of them. The environment symbol is optional in the U.S.",
+ "blocks": [
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "img": "flame",
+     "name": "Flame",
+     "text": "Catches fire: flammables, self-heating, pyrophorics"
+    },
+    {
+     "img": "flame-over-circle",
+     "name": "Flame over circle",
+     "text": "Oxidizer: makes other materials burn harder"
+    },
+    {
+     "img": "bomb",
+     "name": "Exploding bomb",
+     "text": "Explosives and the most unstable self-reactives"
+    },
+    {
+     "img": "cylinder",
+     "name": "Gas cylinder",
+     "text": "Gas or chemical stored under pressure"
+    },
+    {
+     "img": "corrosion",
+     "name": "Corrosion",
+     "text": "Burns skin, damages eyes or corrodes metal"
+    },
+    {
+     "img": "skull",
+     "name": "Skull and crossbones",
+     "text": "Acute toxicity: fatal or toxic, Categories 1 to 3"
+    },
+    {
+     "img": "exclamation",
+     "name": "Exclamation mark",
+     "text": "Irritant, skin allergy, harmful, drowsiness"
+    },
+    {
+     "img": "health",
+     "name": "Health hazard",
+     "text": "Cancer, asthma, organ or reproductive harm"
+    },
+    {
+     "img": "environment",
+     "name": "Environment",
+     "text": "Toxic to life in water",
+     "tag": "Not required by OSHA"
+    }
+   ]
+  }
+ ],
+ "source": "29 CFR 1910.1200 Appendix C; symbols from OSHA QuickCard 3491 (public domain, U.S. Department of Labor)",
+ "slug": "study-guides/osha-safety/ghs-pictograms",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

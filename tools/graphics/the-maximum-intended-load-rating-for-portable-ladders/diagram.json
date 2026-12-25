@@ -1,0 +1,77 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-maximum-intended-load-rating-for-portable-ladders/diagram-render.webp",
+  "slug": "study-guides/osha-safety/the-maximum-intended-load-rating-for-portable-ladders",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA: portable ladder loads",
+  "title": "Ladders must hold 4x the maximum intended load",
+  "subtitle": "Type 1A extra-heavy-duty metal or plastic ladders: 3.3x. In use, stay under the duty rating.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Apply the rule in three steps",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Add up the load",
+              "text": "Worker, tools, equipment and materials on the ladder at one time."
+            },
+            {
+              "title": "Pick the duty rating",
+              "text": "Its rated load must be above your total."
+            },
+            {
+              "title": "Built-in margin",
+              "text": "The ladder must hold 4x that load; Type 1A ladders 3.3x."
+            }
+          ]
+        },
+        {
+          "title": "Duty rating (working load, lb)",
+          "type": "bars",
+          "unit": " lb",
+          "max": 400,
+          "items": [
+            {
+              "label": "Type IAA",
+              "value": 375,
+              "tone": "teal",
+              "text": "375 lb"
+            },
+            {
+              "label": "Type IA",
+              "value": 300,
+              "tone": "teal",
+              "text": "300 lb"
+            },
+            {
+              "label": "Type I",
+              "value": 250,
+              "tone": "teal",
+              "text": "250 lb"
+            },
+            {
+              "label": "Type II",
+              "value": 225,
+              "tone": "gray",
+              "text": "225 lb"
+            },
+            {
+              "label": "Type III",
+              "value": 200,
+              "tone": "gray",
+              "text": "200 lb"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "29 CFR 1926.1053(a)(1), (b)(3); 1926.1050(b); Cal/OSHA ladder eTool; WAC 296-876-099"
+}

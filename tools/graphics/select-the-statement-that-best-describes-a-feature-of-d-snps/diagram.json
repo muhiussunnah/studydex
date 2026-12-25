@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/select-the-statement-that-best-describes-a-feature-of-d-snps/diagram-render.webp",
+  "slug": "study-guides/health-medicine/select-the-statement-that-best-describes-a-feature-of-d-snps",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Medicare Advantage: D-SNPs",
+  "title": "D-SNPs coordinate Medicare and Medicaid",
+  "subtitle": "Every D-SNP meets one of three integration levels in 42 CFR 422.2 and 422.107",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Integration level", "Medicaid role", "Key federal requirement"],
+     "rows": [
+       ["Coordination-only D-SNP", "Coordinates Medicaid benefits", "Notify the state of hospital and SNF admissions for a high-risk group"],
+       ["HIDE SNP", "Capitated contract covers LTSS or behavioral health", "From 2025 the contract covers the whole service area"],
+       ["FIDE SNP", "One entity holds the MA and Medicaid MCO contracts", "Exclusively aligned enrollment from 2025; 180+ nursing facility days"]
+     ]},
+    {"type": "callout", "label": "Every D-SNP:", "tone": "ok", "text": "enrolls people entitled to Medicaid, holds a contract with the state Medicaid agency, and gives all members Part D drug coverage."}
+  ],
+  "source": "42 CFR 422.2 (definitions), 422.107 (state contract), eCFR current to Dec. 2026; CMS SNP page"
+}

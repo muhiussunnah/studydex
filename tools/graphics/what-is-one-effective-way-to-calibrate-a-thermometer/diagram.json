@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-one-effective-way-to-calibrate-a-thermometer/diagram-render.webp",
+  "slug": "study-guides/food-safety/what-is-one-effective-way-to-calibrate-a-thermometer",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: thermometers",
+  "title": "Calibrate with ice water: it should read 32°F",
+  "subtitle": "The two USDA FSIS calibration methods side by side",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Ice-point method (best for most)", "tone": "ok", "points": [
+       "Large glass of ice plus drinking water, stirred well",
+       "Stem at least 2 inches in, not touching the glass",
+       "Wait at least 30 seconds, read it in place",
+       "Should read 32°F (0°C); adjust if not"
+     ]},
+     "right": {"title": "Boiling-point method (high temperatures)", "tone": "gray", "points": [
+       "Clean water at a boil; distilled for true accuracy",
+       "Stem at least 2 inches in, not touching the pot",
+       "Should read 212°F (100°C) at sea level",
+       "High altitude: at least 2°F, maybe 5°F lower"
+     ]}},
+    {"type": "callout", "label": "Accuracy rule:", "tone": "teal",
+     "text": "A Fahrenheit food thermometer must be accurate to within 2°F (FDA Food Code 2026 §4-203.11); calibrate per the maker's specifications (§4-502.11)."}
+  ],
+  "source": "USDA FSIS, Food Thermometers; FDA Food Code 2026 §§4-203.11, 4-502.11"
+}

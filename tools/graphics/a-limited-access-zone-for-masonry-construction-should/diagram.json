@@ -1,0 +1,85 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-limited-access-zone-for-masonry-construction-should/diagram-render.webp",
+  "slug": "study-guides/osha-safety/a-limited-access-zone-for-masonry-construction-should",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA masonry: 29 CFR 1926.706",
+  "title": "Limited access zone: wall height plus 4 feet",
+  "subtitle": "Set up before the wall starts, on the unscaffolded side, along the full wall length",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Zone width by planned wall height (our arithmetic)",
+          "type": "bars",
+          "unit": " ft",
+          "max": 24,
+          "items": [
+            {
+              "label": "6 ft wall",
+              "value": 10,
+              "tone": "teal",
+              "text": "10 ft zone"
+            },
+            {
+              "label": "8 ft wall",
+              "value": 12,
+              "tone": "teal",
+              "text": "12 ft zone"
+            },
+            {
+              "label": "12 ft wall",
+              "value": 16,
+              "tone": "teal",
+              "text": "16 ft zone"
+            },
+            {
+              "label": "20 ft wall",
+              "value": 24,
+              "tone": "teal",
+              "text": "24 ft zone"
+            }
+          ]
+        },
+        {
+          "title": "The five conditions",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Before the wall starts",
+              "text": "Established first, (a)(1)."
+            },
+            {
+              "title": "Height + 4 ft, full length",
+              "text": "Width and length, (a)(2)."
+            },
+            {
+              "title": "Unscaffolded side",
+              "text": "Opposite the scaffold, (a)(3)."
+            },
+            {
+              "title": "Wall builders only",
+              "text": "No other employees, (a)(4)."
+            },
+            {
+              "title": "Until supported or braced",
+              "text": "Then remove it, (a)(5)."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Over 8 ft:",
+      "tone": "warn",
+      "text": "Brace the wall; the zone stays until the bracing is in place, 1926.706(b)."
+    }
+  ],
+  "source": "29 CFR 1926.706(a), (b); 29 CFR 1926.700(b)(4)"
+}

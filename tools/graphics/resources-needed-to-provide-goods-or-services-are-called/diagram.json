@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/resources-needed-to-provide-goods-or-services-are-called/diagram-render.webp",
+ "slug": "study-guides/economics/resources-needed-to-provide-goods-or-services-are-called",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Economics: resources",
+ "title": "Factors of production, also called productive resources",
+ "subtitle": "The four kinds of resources used to make goods and services, and the income each earns its owner",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Resource",
+    "Textbook name",
+    "What it is",
+    "Income to owner"
+   ],
+   "rows": [
+    [
+     "Natural resources",
+     "Land",
+     "Things that occur naturally in and on the earth",
+     "Rent"
+    ],
+    [
+     "Human resources",
+     "Labor",
+     "People doing mental and physical work",
+     "Wages, salaries"
+    ],
+    [
+     "Capital resources",
+     "Capital",
+     "Produced goods used to make other goods",
+     "Rent, interest"
+    ],
+    [
+     "Entrepreneurs",
+     "Entrepreneurship",
+     "Combine the other three and take the risk",
+     "Profit"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Version note:",
+   "text": "Some business texts add knowledge as a fifth factor. Money is not a factor: it buys resources but produces nothing.",
+   "tone": "warn"
+  }
+ ],
+ "source": "CEE National Content Standards in K-12 Economics, 3rd ed. (1.E.4-1.E.8, 5.M.8, 8.M.7-8); OpenStax Introduction to Business 1.1"
+}

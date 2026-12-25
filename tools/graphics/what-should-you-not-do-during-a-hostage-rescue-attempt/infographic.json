@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-not-do-during-a-hostage-rescue-attempt/infographic-render.webp",
+ "slug": "study-guides/government-civics/what-should-you-not-do-during-a-hostage-rescue-attempt",
+ "kicker": "Antiterrorism Level 1",
+ "title": "Hostage rescue: the one thing not to do",
+ "subtitle": "The exam options, the official guidance behind them, and how often the course comes around.",
+ "hero": {
+  "value": "Floor",
+  "label": "Drop to it, keep still and wait for instructions. Never try to assist the rescue team.",
+  "note": "JS Guide 5260; JKO JS-US007 Level I Antiterrorism Awareness Training"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The four exam options",
+   "icon": "check",
+   "columns": [
+    "Option",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Remain still and low to the ground",
+     "Do"
+    ],
+    [
+     "Expect to be handcuffed and detained by the rescue team",
+     "Do: expect it"
+    ],
+    [
+     "Encourage others around you to remain calm",
+     "Do"
+    ],
+    [
+     "Try to assist hostage rescue team",
+     "Don't: the answer"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "When the rescue starts",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Drop to the floor",
+     "text": "Get down and stay down (JS Guide 5260, 3 FAM 4140).",
+     "icon": "alert"
+    },
+    {
+     "title": "Be still, hands visible",
+     "text": "No sudden moves. Keep your hands and face where the team can see them.",
+     "icon": "eye"
+    },
+    {
+     "title": "Wait for instructions",
+     "text": "Do what the rescuers tell you, when they tell you.",
+     "icon": "clock"
+    },
+    {
+     "title": "Expect restraint",
+     "text": "Everyone is treated as dangerous until identified (DTIC study).",
+     "icon": "law"
+    },
+    {
+     "title": "Identify yourself",
+     "text": "State Department personnel identify themselves as American citizens.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who publishes the guidance",
+   "icon": "layers",
+   "columns": [
+    "Source",
+    "What it adds"
+   ],
+   "rows": [
+    [
+     "JKO JS-US007 (AT Level 1)",
+     "The exam item; moving toward rescuers can look like a threat"
+    ],
+    [
+     "JS / CJCS Guide 5260",
+     "Rescuers cannot tell you from attackers; do not assist them"
+    ],
+    [
+     "3 FAM 4140 (State)",
+     "Get down, hands and face visible, identify yourself"
+    ],
+    [
+     "DTIC hostage rescue study",
+     "Everyone in the crisis site is dangerous until identified"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The course and the guide",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "1 year",
+     "label": "AT Level 1 for DoD civilians in their first 3 years (DCPAS)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3 years",
+     "label": "AT Level 1 interval after that (DoDI O-2000.16, Vol. 1)",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "2013",
+     "label": "Edition date of CJCS Guide 5260 on jcs.mil (June 10)",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Before a high-risk trip",
+   "text": "State Department advisories for countries such as Yemen, Mali and Somalia: agree a proof of life protocol with your family."
+  }
+ ],
+ "sources": [
+  "Joint Staff, JS-US007 Level I Antiterrorism Awareness Training 508 script (JKO)",
+  "JS Guide 5260 and CJCS Guide 5260 (2013); U.S. Department of State, 3 FAM 4140 and travel advisories",
+  "DTIC, Anatomy of a Hostage Rescue; DCPAS mandatory training list"
+ ]
+}

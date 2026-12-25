@@ -1,0 +1,62 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/during-cpr-chest-compression-fraction-should-be-at-least/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/during-cpr-chest-compression-fraction-should-be-at-least",
+  "kicker": "Chest compression fraction",
+  "title": "CCF: at least 60%, and above 80% for top teams",
+  "subtitle": "CCF = time spent compressing divided by total resuscitation time (AHA 2025 Part 7, 7.2)",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "AHA 2025 figures",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Minimum target",
+          "value": 60,
+          "text": "60%",
+          "tone": "warn"
+        },
+        {
+          "label": "High-performance teams",
+          "value": 80,
+          "text": "over 80%",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Worked example: a 10-minute resuscitation (our arithmetic)",
+      "columns": [
+        "Hands-off time",
+        "Compressing",
+        "CCF"
+      ],
+      "rows": [
+        [
+          "5 min",
+          "5 min",
+          "50%: below the minimum"
+        ],
+        [
+          "4 min",
+          "6 min",
+          "60%: meets the minimum"
+        ],
+        [
+          "1.5 min",
+          "8.5 min",
+          "85%: above the 80% mark"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7, section 7.2, recommendation 6 and supportive text"
+}

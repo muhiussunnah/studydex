@@ -1,0 +1,156 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/under-hipaa-a-disclosure-accounting-is-required/infographic-render.webp",
+ "slug": "study-guides/health-medicine/under-hipaa-a-disclosure-accounting-is-required",
+ "kicker": "HIPAA accounting of disclosures",
+ "title": "The HIPAA accounting of disclosures, start to finish",
+ "subtitle": "What is left out, what each entry shows, the deadlines and fees, and how VHA handles requests.",
+ "hero": {
+  "value": "6",
+  "label": "Years an accounting reaches back from the date of the request, unless the person asks for less",
+  "note": "45 CFR 164.528(a)(1) and (a)(3)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Nine kinds of disclosure that are never listed",
+   "icon": "alert",
+   "columns": [
+    "Exempt disclosure",
+    "164.528(a)(1)"
+   ],
+   "rows": [
+    [
+     "Treatment, payment, health care operations",
+     "(i)"
+    ],
+    [
+     "To the individual",
+     "(ii)"
+    ],
+    [
+     "Incidental to a permitted use or disclosure",
+     "(iii)"
+    ],
+    [
+     "Pursuant to an authorization",
+     "(iv)"
+    ],
+    [
+     "Facility directory; people involved in care",
+     "(v)"
+    ],
+    [
+     "National security or intelligence",
+     "(vi)"
+    ],
+    [
+     "Correctional institutions; law enforcement custody",
+     "(vii)"
+    ],
+    [
+     "Limited data set",
+     "(viii)"
+    ],
+    [
+     "Before the compliance date",
+     "(ix)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What each entry must show",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Date",
+     "text": "When the disclosure was made.",
+     "icon": "clock"
+    },
+    {
+     "title": "Recipient",
+     "text": "Name, and address if known.",
+     "icon": "check"
+    },
+    {
+     "title": "Description",
+     "text": "A brief description of the PHI disclosed.",
+     "icon": "check"
+    },
+    {
+     "title": "Purpose",
+     "text": "A brief statement of the purpose, or a copy of the written request.",
+     "icon": "check"
+    }
+   ],
+   "note": "45 CFR 164.528(b)(2)"
+  },
+  {
+   "type": "stats",
+   "title": "Deadlines and fees",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "60 days",
+     "label": "to provide the accounting after the request",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "+30 days",
+     "label": "one extension, with written reasons and a new date",
+     "icon": "alert",
+     "tone": "cyan"
+    },
+    {
+     "value": "1 free",
+     "label": "accounting per 12 months; later ones may carry a cost-based fee",
+     "icon": "dollar",
+     "tone": "navy"
+    }
+   ],
+   "note": "45 CFR 164.528(c)"
+  },
+  {
+   "type": "compare",
+   "title": "Federal rule versus VHA practice",
+   "icon": "layers",
+   "left": {
+    "title": "45 CFR 164.528",
+    "icon": "law",
+    "tone": "blue",
+    "value": "60 days",
+    "caption": "to respond; one 30-day extension",
+    "points": [
+     "Fee allowed after the first in 12 months",
+     "Documentation kept 6 years",
+     "Research shortcut at 50+ people"
+    ]
+   },
+   "right": {
+    "title": "VHA Directive 1605.01",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Free",
+    "caption": "signed written request to the Privacy Officer",
+    "points": [
+     "60 calendar days, one 30-day extension",
+     "Copy kept 6 years or life of record",
+     "Also follows 38 CFR 1.576"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The CITI answer in one line",
+   "text": "Research disclosures made without the subject's authorization, under 164.512(i), must be accounted for; those made with an authorization or as a limited data set are exempt."
+  }
+ ],
+ "sources": [
+  "45 CFR 164.512, 164.514 and 164.528 (eCFR, current to Dec 11, 2026)",
+  "VHA Directive 1605.01, Privacy and Release of Information (July 24, 2023)"
+ ]
+}

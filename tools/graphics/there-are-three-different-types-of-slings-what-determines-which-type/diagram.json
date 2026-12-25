@@ -1,0 +1,65 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/there-are-three-different-types-of-slings-what-determines-which-type/diagram.png",
+  "slug": "study-guides/osha-safety/there-are-three-different-types-of-slings-what-determines-which-type",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA rigging: slings",
+  "title": "The load and the lift conditions decide the sling type",
+  "subtitle": "Check size, weight, shape, temperature and sensitivity of the load, then the work environment",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Weight and angle",
+          "text": "Marked capacity must cover the load at your hitch and angle."
+        },
+        {
+          "title": "Temperature",
+          "text": "Hot loads point to chain or metal-core wire rope."
+        },
+        {
+          "title": "Chemicals",
+          "text": "Nylon web is barred where acids or phenolics are present."
+        },
+        {
+          "title": "Edges and surface",
+          "text": "Cuts force web slings out; web protects finished surfaces."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Sling type",
+        "OSHA guidance credits it with",
+        "Heat limit"
+      ],
+      "rows": [
+        [
+          "Alloy steel chain",
+          "Strength, abrasion resistance; lifts hot loads",
+          "Derated above 400°F; unusable once heated above 1,000°F"
+        ],
+        [
+          "Wire rope",
+          "Strength, abrasion resistance; lifts hot loads",
+          "Fiber core: out of service above 200°F"
+        ],
+        [
+          "Synthetic web (nylon, polyester)",
+          "Load protection, convenience, economy",
+          "Not above 180°F; nylon not near acids"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not enough on its own:",
+      "tone": "warn",
+      "text": "Weight sets the capacity you need, but it cannot tell you about heat, chemicals or sharp edges."
+    }
+  ],
+  "source": "OSHA 3072 Sling Safety; OSHA Guidance on Safe Sling Use; 29 CFR 1926.251(c)(14), (e)(6), (e)(7)"
+}

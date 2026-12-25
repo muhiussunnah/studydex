@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-ics-functional-area-establishes-tactics-and-directs-all/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-ics-functional-area-establishes-tactics-and-directs-all",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS functional areas",
+  "title": "Operations establishes tactics and directs resources",
+  "subtitle": "The five ICS functional areas and the job each one does",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Functional area", "What it does"],
+     "rows": [
+       ["Command", "Sets objectives and priorities; overall responsibility for the incident"],
+       ["Operations", "Establishes tactics and directs all operational resources"],
+       ["Planning", "Tracks resources and information, runs the IAP process, keeps documents"],
+       ["Logistics", "Orders resources; provides facilities, transport, supplies, food, comms"],
+       ["Finance/Administration", "Records time, manages contracts and claims, tracks costs"]
+     ], "highlight": [1]},
+    {"type": "callout", "label": "Rule of thumb:", "text": "Command decides what to achieve; Operations decides how and directs the people doing it.", "tone": "teal"}
+  ],
+  "source": "FEMA IS-100.b Student Manual (2010) p. 4.3; NIMS 3rd ed. (FEMA, October 2017) pp. 24-30"
+}

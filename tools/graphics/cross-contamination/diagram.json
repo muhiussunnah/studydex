@@ -1,0 +1,26 @@
+{
+ "file": "cross-contamination-diagram",
+ "kicker": "Food safety",
+ "title": "Three routes of cross-contamination",
+ "subtitle": "Germs travel from food, from equipment or from people. The fridge order blocks the first route.",
+ "blocks": [
+  {"row": [
+   {"type": "table", "title": "How it travels, and what stops it", "columns": ["Route", "Example", "Stop it"], "rows": [
+     ["Food to food", "Raw chicken drips on salad", "Separate and cover"],
+     ["Equipment to food", "Same board, chicken then lettuce", "Clean, then sanitize"],
+     ["People to food", "Same gloves, raw then ready-to-eat", "Wash hands, new gloves"]
+   ]},
+   {"type": "table", "title": "Fridge order, top to bottom", "columns": ["Shelf", "Food", "Cook to"], "highlight": [5], "rows": [
+     ["1", "Cooked and ready-to-eat", "Ready"],
+     ["2", "Unwashed produce", "Wash first"],
+     ["3", "Fish, whole beef, eggs", "145°F"],
+     ["4", "Ground beef", "155°F"],
+     ["5", "Chicken and turkey", "165°F"]
+   ]}
+  ], "widths": [1.35, 1]},
+  {"type": "callout", "tone": "warn", "label": "Allergens are a separate problem", "text": "An allergen that gets into the wrong food is called cross-contact. Cooking does not make that food safe for the person with the allergy."}
+ ],
+ "source": "FDA Food Code 2026, 3-302.11, 3-304.15, 3-401.11 and Annex 3; FARE. Shelf order follows the cooking temperatures.",
+ "slug": "study-guides/food-safety/cross-contamination",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io"
+}

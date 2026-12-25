@@ -1,0 +1,56 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-a-patient-is-unconscious-and-non-responsive-should-cpr/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/when-a-patient-is-unconscious-and-non-responsive-should-cpr",
+  "kicker": "Unresponsive patient: CPR or not?",
+  "title": "Unresponsive and not breathing normally: start CPR",
+  "subtitle": "Unresponsiveness alone is not the trigger. Breathing, and for providers the pulse, decides.",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Start CPR now",
+        "tone": "bad",
+        "points": [
+          "Unresponsive",
+          "No breathing, or only gasping",
+          "Provider: no definite pulse within 10 s",
+          "Call 911, get an AED, start compressions"
+        ]
+      },
+      "right": {
+        "title": "Do not start compressions",
+        "tone": "ok",
+        "points": [
+          "Unresponsive but breathing normally",
+          "Provider: pulse definitely felt",
+          "Call 911 and monitor",
+          "Reassess if breathing changes"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "10 s",
+          "label": "longest pulse check for providers",
+          "tone": "warn"
+        },
+        {
+          "value": "Up to 60%",
+          "label": "of out-of-hospital arrests include gasping",
+          "tone": "bad"
+        },
+        {
+          "value": "Low",
+          "label": "risk of harm from CPR if not in arrest",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7, section 6.1; AHA 2025 BLS algorithms; Red Cross Adult Cardiac Arrest FAQs"
+}

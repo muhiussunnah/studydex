@@ -1,0 +1,27 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-best-describes-the-operational-period",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C: incident briefings and meetings",
+  "title": "Operational Period Briefing: IAP goes to supervisors",
+  "subtitle": "Held at the start of every operational period; the Planning Section Chief facilitates from a set agenda",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Each planning cycle (NIMS Planning P)", "items": [
+        {"title": "Objectives update", "text": "IC or Unified Command sets or revises them."},
+        {"title": "C&GS Meeting", "text": "Command directs the Command and General Staff."},
+        {"title": "Tactics Meeting", "text": "Operations Section Chief leads; ICS 215, 215A."},
+        {"title": "Planning Meeting", "text": "Final review; staff confirm support."},
+        {"title": "IAP approval", "text": "IC or UC approves; Planning assembles it."},
+        {"title": "Operational Period Briefing", "text": "Supervisors get the IAP, then brief crews."}
+      ]},
+      {"type": "table", "title": "IS-200.C briefing levels", "columns": ["Level", "Delivered to"], "rows": [
+        ["Staff", "Support staff at the ICP or Base"],
+        ["Field", "Crews working at or near the site"],
+        ["Section", "A whole Section: includes the Operational Period Briefing"]
+      ], "highlight": [2]}
+    ], "widths": [1, 1]}
+  ],
+  "source": "NIMS 3rd ed. (2017), Appendix A, pp. 106-110; FEMA IS-200.C, Lesson 5"
+}

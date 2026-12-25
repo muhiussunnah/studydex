@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-new-astm-standards-for-footwear-specify-that-it-should/diagram-render.webp",
+  "slug": "study-guides/osha-safety/the-new-astm-standards-for-footwear-specify-that-it-should",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA PPE: foot protection",
+  "title": "ASTM F2413 footwear must resist impact and compression",
+  "subtitle": "Every rated safety shoe has a protective toe cap; other protections are added only for specific hazards",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "In every F2413 shoe", "points": ["Protective toe cap", "Impact resistance for the toe area", "Compression resistance for the toe area"], "tone": "ok"},
+       "right": {"title": "Added for a specific hazard", "points": ["Metatarsal protection", "Puncture-resistant sole", "Static dissipative or conductive", "Electrical hazard, dielectric, chain saw cut"], "tone": "teal"}}
+    ]},
+    {"type": "table",
+     "columns": ["Standard edition", "Where it appears"],
+     "rows": [
+       ["ASTM F2412-05 and F2413-05", "29 CFR 1910.136(b)(1)(i), general industry"],
+       ["ANSI Z41-1999 or Z41-1991", "1910.136(b)(1)(ii) and (iii)"],
+       ["ANSI Z41.1-1967", "29 CFR 1926.96, construction"],
+       ["ASTM F2413-24", "Current ASTM edition, updated July 2024"]
+     ], "highlight": [0]}
+  ],
+  "source": "29 CFR 1910.136; 29 CFR 1926.96; OSHA 3151-02R (2023); ASTM F2413-24 listing"
+}

@@ -1,0 +1,59 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-are-the-goals-of-using-a-disguise/infographic-render.webp",
+ "slug": "study-guides/government-civics/what-are-the-goals-of-using-a-disguise",
+ "kicker": "Code of Conduct / SERE",
+ "title": "Disguise, escape and the law of war",
+ "subtitle": "The exam answer, and what the Code of Conduct, Geneva, Hague and U.S. law say about disguise.",
+ "hero": {
+  "value": "Two",
+  "label": "goals of a disguise on the SERE question: pass initial scrutiny and prevent recognition",
+  "note": "Wrong options: keep warm; pass as a Red Cross member"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The Code of Conduct on evasion and escape",
+   "icon": "shield",
+   "items": [
+    {"title": "Article II", "text": "I will never surrender of my own free will.", "icon": "shield"},
+    {"title": "Article III", "text": "If captured, resist by all means available and make every effort to escape.", "icon": "alert"},
+    {"title": "Article VI", "text": "I am responsible for my actions.", "icon": "check"}
+   ],
+   "note": "E.O. 10631 (1955), as amended."
+  },
+  {
+   "type": "table",
+   "title": "Geneva Convention III on escape",
+   "icon": "law",
+   "columns": ["Article", "Rule"],
+   "rows": [
+    ["Art. 91", "Escape succeeds on rejoining friendly forces or leaving captor territory"],
+    ["Art. 92", "Failed escape: disciplinary punishment only, even if repeated"],
+    ["Art. 93", "Civilian clothing or false papers used only to escape: disciplinary only"]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Hague Regulations (1907)",
+   "icon": "eye",
+   "left": {"title": "Article 23", "tone": "red", "icon": "alert", "points": ["Forbids improper use of a flag of truce", "Forbids misuse of the enemy's uniform", "Forbids misuse of Geneva badges"]},
+   "right": {"title": "Article 29", "tone": "blue", "icon": "info", "points": ["A spy gathers information clandestinely or on false pretences", "Soldiers not in disguise who gather information are not spies"]}
+  },
+  {
+   "type": "stats",
+   "title": "The U.S. Red Cross emblem law",
+   "icon": "law",
+   "items": [
+    {"value": "706", "label": "Section of Title 18, U.S. Code, protecting the emblem", "icon": "law", "tone": "blue"},
+    {"value": "6 months", "label": "Maximum prison term, with or instead of a fine", "icon": "clock", "tone": "red"},
+    {"value": "2", "label": "Exempt users: the American Red Cross and U.S. military medical services", "icon": "check", "tone": "green"}
+   ]
+  }
+ ],
+ "sources": [
+  "E.O. 10631 as amended (National Archives); Geneva Convention III (1949), Arts. 91-93",
+  "Hague Convention IV Regulations (1907), Arts. 23 and 29; 18 U.S.C. 706",
+  "SERE 100.2 study keys; AR 525-28 (2010)"
+ ]
+}

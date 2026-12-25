@@ -1,0 +1,70 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-is-not-true-about-receipts/infographic-render.webp",
+ "slug": "study-guides/government-civics/which-statement-is-not-true-about-receipts",
+ "kicker": "DoD travel receipts",
+ "title": "The receipt rules behind every DTS voucher",
+ "subtitle": "What needs a receipt, what DFAS reviewers reject, and what to do when a receipt is lost.",
+ "hero": {
+  "value": "$75",
+  "label": "Any single expense at or above this amount needs a receipt. Lodging needs one at any amount.",
+  "note": "Joint Travel Regulations par. 010301A, citing DoD FMR Vol. 9"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Receipt or no receipt",
+   "icon": "dollar",
+   "items": [
+    {"value": "Lodging", "label": "Itemized receipt for every lodging charge, whatever it costs", "icon": "check", "tone": "blue"},
+    {"value": "$75+", "label": "Receipt for any individual expense of $75.00 or more", "icon": "check", "tone": "blue"},
+    {"value": "M&IE", "label": "No receipts for the meals and incidentals per diem, unless an actual expense allowance applies", "icon": "info", "tone": "cyan"},
+    {"value": "Under $75", "label": "No receipt needed, unless the AO asks to back up a doubtful claim", "icon": "info", "tone": "cyan"}
+   ],
+   "note": "JTR pars. 010301 and 020304. The threshold is per expense, not per day."
+  },
+  {
+   "type": "table",
+   "title": "Receipt problems DFAS post-payment reviewers flag",
+   "icon": "alert",
+   "columns": ["Problem", "Attach instead"],
+   "rows": [
+    ["Receipt shows a balance due", "The final receipt or folio showing payment"],
+    ["DTS booking screenshot", "The travel management company's ticket receipt"],
+    ["Blank or wrong side copied", "A legible copy of the side with the charges"],
+    ["Statement written instead of a vendor receipt", "The vendor's receipt or a duplicate from the merchant"]
+   ],
+   "note": "DFAS post-payment review findings, reported by Joint Base San Antonio."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Hotels booked online",
+   "text": "The receipt must itemize the daily room cost, daily taxes and any daily fees. If taxes and fees are lumped together, only the room cost is paid, and a lost receipt statement can never replace this receipt."
+  },
+  {
+   "type": "steps",
+   "title": "Lost a receipt?",
+   "icon": "tool",
+   "items": [
+    {"title": "Ask the merchant", "text": "Request a duplicate receipt first.", "icon": "check"},
+    {"title": "Write a statement", "text": "If the merchant cannot help, submit a lost receipt statement that explains what happened and repeats the receipt's details.", "icon": "check"},
+    {"title": "Check the exception", "text": "Online-booking hotel receipts must be the real itemized receipt.", "icon": "alert"}
+   ],
+   "note": "JTR par. 010301B; travel.dod.mil receipts FAQ."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Keep them all",
+   "text": "The JTR advises travelers to keep ALL receipts, including the ones they did not have to attach, for tax or other purposes."
+  }
+ ],
+ "sources": [
+  "Joint Travel Regulations, Oct 1, 2024: pars. 010301, 020303, 020304",
+  "DTMO travel.dod.mil FAQ: Receipts",
+  "DFAS post-payment review, via Joint Base San Antonio news"
+ ]
+}

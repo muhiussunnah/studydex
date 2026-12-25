@@ -1,0 +1,68 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-a-strong-password",
+ "kicker": "Strong passwords",
+ "title": "Strong = a random mix with no names, words or dates",
+ "subtitle": "The strong option in each version of the Cyber Awareness Challenge question, and why the others fail",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Mix characters",
+     "text": "Combine letters, numbers and special characters."
+    },
+    {
+     "title": "Nothing personal",
+     "text": "No names, pets, birthdays or other personal information."
+    },
+    {
+     "title": "No words or phrases",
+     "text": "No dictionary words or common phrases, in any language."
+    },
+    {
+     "title": "One per system",
+     "text": "Do not reuse the same password between systems."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Version",
+    "Strong (correct)",
+    "Weak options and the reason"
+   ],
+   "rows": [
+    [
+     "2026",
+     "x-Pa_EwR7X&c",
+     "Viv&Pete (names), Yell0wBrickR0ad (phrase), 1972April01 (date)"
+    ],
+    [
+     "2025",
+     "bRobr@79l*P",
+     "Password12345 (word), Fluffy&Spot (pet names), 1965May31! (date)"
+    ],
+    [
+     "2024",
+     "d+Uf_4RimUz",
+     "123Maple (word), P@55w0rd (word), 1970June30! (date)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Length rule (NIST SP 800-63B-4):",
+   "tone": "warn",
+   "text": "at least 15 characters for a password used on its own, at least 8 when it is one factor of MFA"
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2024, 2025 and 2026 knowledge checks; NIST SP 800-63B-4 (July 2025)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-example-of-a-strong-password/diagram-render.webp"
+}

@@ -1,0 +1,72 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-to-get-a-security-clearance/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/how-to-get-a-security-clearance",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Security clearance",
+ "title": "The five steps to a security clearance",
+ "subtitle": "You act in steps 1 and 2. Nothing starts until an employer needs you to have access.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Job offer",
+     "text": "An agency, service or cleared contractor sponsors you."
+    },
+    {
+     "title": "SF 86 in eApp",
+     "text": "You give answers, fingerprints and proof of citizenship."
+    },
+    {
+     "title": "Investigation",
+     "text": "Usually DCSA: record checks and interviews."
+    },
+    {
+     "title": "Adjudication",
+     "text": "An adjudicator weighs the 13 guidelines in SEAD 4."
+    },
+    {
+     "title": "Access",
+     "text": "SF 312 signed, then continuous vetting."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Average days, by level",
+   "columns": [
+    "What was measured",
+    "Secret level",
+    "Top Secret level"
+   ],
+   "rows": [
+    [
+     "Preliminary decision to start work (FY2026-Q3)",
+     "11",
+     "24"
+    ],
+    [
+     "DCSA investigation only, all initial cases (FY2026-Q3)",
+     "57",
+     "82"
+    ],
+    [
+     "Start to final decision, fastest 90% (FY2026-Q1)",
+     "92",
+     "205"
+    ],
+    [
+     "Start to final decision, fastest 90% (FY2026-Q3, projected)",
+     "82",
+     "146"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  }
+ ],
+ "source": "E.O. 12968; 32 CFR 117.10; SEAD 4; Trusted Workforce 2.0 Quarterly Progress Report FY2026-Q3"
+}

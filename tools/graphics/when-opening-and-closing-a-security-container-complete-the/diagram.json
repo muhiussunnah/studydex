@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-opening-and-closing-a-security-container-complete-the/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Safeguarding classified information",
+  "title": "Opening and closing a container: SF 702",
+  "subtitle": "The Security Container Check Sheet logs who opened, closed or checked it, and when",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Open", "text": "Record your name and the time on the container's SF 702."},
+      {"title": "Close", "text": "Whoever locks the container records the closing."},
+      {"title": "Check", "text": "The end-of-day check of the container is recorded."},
+      {"title": "Area", "text": "The whole work area's check goes on the SF 701."}
+    ]},
+    {"type": "table", "title": "The four answer choices",
+     "columns": ["Form", "What it records"],
+     "rows": [
+       ["SF 700 Security Container Information", "Combination and who to call if found open"],
+       ["SF 701 Activity Security Checklist", "End-of-day inspection of a work area"],
+       ["SF 702 Security Container Check Sheet", "Names and times: opened, closed, checked"],
+       ["SF 703 TOP SECRET Cover Sheet", "Shield for a Top Secret document"]
+     ], "highlight": [2]}
+  ],
+  "source": "32 CFR 2001.80(d)(3)-(6); DoDM 5200.01 Vol. 3, Enclosure 2 para 9; CDSE IF142"
+}

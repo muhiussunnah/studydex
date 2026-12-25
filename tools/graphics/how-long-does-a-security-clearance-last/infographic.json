@@ -1,0 +1,138 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-long-does-a-security-clearance-last/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/how-long-does-a-security-clearance-last",
+ "kicker": "Security clearance",
+ "title": "Active, current or expired: where your clearance stands",
+ "subtitle": "What the three words mean, the limits that still apply, and what to write down before you leave.",
+ "hero": {
+  "value": "24",
+  "label": "months is the gap to plan on. After that, the rules now in force call for new vetting",
+  "note": "E.O. 12968 section 3.3(d); 32 CFR 156.5"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Three words recruiters use",
+   "icon": "eye",
+   "columns": [
+    "Word",
+    "Meaning",
+    "Next move"
+   ],
+   "rows": [
+    [
+     "Active",
+     "In a job that uses it",
+     "Transfer by reciprocity"
+    ],
+    [
+     "Current",
+     "You left, but it can be reinstated",
+     "Find a sponsor in time"
+    ],
+    [
+     "Expired",
+     "Too long ago to reinstate",
+     "Go through vetting again"
+    ]
+   ],
+   "note": "Job-market terms as ClearanceJobs defines them, not official categories."
+  },
+  {
+   "type": "stats",
+   "title": "Limits that still apply",
+   "icon": "info",
+   "items": [
+    {
+     "value": "5 years",
+     "label": "between questionnaire updates, at every level",
+     "tone": "blue"
+    },
+    {
+     "value": "7 years",
+     "label": "investigation age after which a new agency may say no",
+     "tone": "navy"
+    },
+    {
+     "value": "1 year",
+     "label": "normal maximum for an interim clearance",
+     "tone": "amber"
+    },
+    {
+     "value": "1 year",
+     "label": "minimum wait after a denial or revocation",
+     "tone": "red"
+    }
+   ],
+   "note": "DCSA industry guidance (April 2026); SEAD 7; SEAD 8."
+  },
+  {
+   "type": "compare",
+   "title": "Eligibility and access are different",
+   "icon": "shield",
+   "left": {
+    "title": "Eligibility",
+    "icon": "check",
+    "tone": "blue",
+    "value": "The decision",
+    "caption": "that you can be trusted",
+    "points": [
+     "Stays on record after you leave",
+     "Can be used again by a new sponsor"
+    ]
+   },
+   "right": {
+    "title": "Access",
+    "icon": "eye",
+    "tone": "navy",
+    "value": "The permission",
+    "caption": "to see classified information",
+    "points": [
+     "Ends when the need ends",
+     "Needs a signed SF 312 and a need to know"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Write these down before your last day",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Level",
+     "text": "Include any SCI or special program access.",
+     "icon": "shield"
+    },
+    {
+     "title": "Agency",
+     "text": "Who granted it.",
+     "icon": "law"
+    },
+    {
+     "title": "Two dates",
+     "text": "Last investigation completed, and last questionnaire signed.",
+     "icon": "info"
+    },
+    {
+     "title": "Contact",
+     "text": "Your security office's name and phone number.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "One part never ends",
+   "text": "The SF 312 you signed binds you to protect classified information for life, with or without a clearance."
+  }
+ ],
+ "sources": [
+  "E.O. 12968; 32 CFR 156.5; SEAD 7 (2018); SEAD 8 (2020)",
+  "DCSA, Industry Continuous Vetting Guidance (April 2026)",
+  "SF 312, Classified Information Nondisclosure Agreement",
+  "ClearanceJobs, Security Clearance FAQs"
+ ]
+}

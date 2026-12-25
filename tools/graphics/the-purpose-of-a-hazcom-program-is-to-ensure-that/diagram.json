@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-purpose-of-a-hazcom-program-is-to-ensure-that/diagram-render.webp",
+  "slug": "study-guides/osha-safety/the-purpose-of-a-hazcom-program-is-to-ensure-that",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA HazCom: purpose",
+  "title": "Classify hazards, then tell employers and workers",
+  "subtitle": "29 CFR 1910.1200(a)(1): the purpose has kept the same idea since 1994",
+  "blocks": [
+    {"type": "table", "title": "The purpose paragraph across three versions",
+     "columns": ["Version", "Hazards are...", "Reference", "Document"],
+     "rows": [
+       ["1994 (59 FR 6170)", "Evaluated, then transmitted", "No GHS reference", "Material safety data sheet"],
+       ["2012 (77 FR 17785)", "Classified, then transmitted", "GHS Revision 3", "Safety data sheet, 16 sections"],
+       ["2024 (89 FR 44144)", "Classified, then transmitted", "GHS, primarily Revision 7", "Safety data sheet, 16 sections"]
+     ], "highlight": [2]},
+    {"row": [
+      {"type": "stats", "items": [
+        {"value": "4", "label": "Parts: program, labels, SDSs, training", "tone": "teal"},
+        {"value": "Nov 20, 2026", "label": "Employers: substances (2024 update)", "tone": "gray"},
+        {"value": "May 19, 2028", "label": "Employers: mixtures (2024 update)", "tone": "warn"}
+      ]}
+    ]}
+  ],
+  "source": "29 CFR 1910.1200(a)(1), (j); 2011 CFR edition; 91 FR 1695 (Jan. 15, 2026)"
+}

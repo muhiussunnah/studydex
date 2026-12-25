@@ -1,0 +1,148 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/fema-is-100/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/fema-is-100",
+ "kicker": "FEMA IS-100.c",
+ "title": "IS-100 from sign-up to certificate",
+ "subtitle": "Where the lesson time goes, how the exam works, and what to do about a missing certificate.",
+ "hero": {
+  "value": "75%",
+  "label": "is the pass mark for the IS-100 final exam, and FEMA does not limit your attempts",
+  "note": "FEMA exam help guide, September 2, 2026"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Where the lesson time goes",
+   "icon": "clock",
+   "unit": " min",
+   "items": [
+    {
+     "label": "1. ICS overview",
+     "value": 30,
+     "tone": "blue"
+    },
+    {
+     "label": "2. Management characteristics",
+     "value": 60,
+     "tone": "green"
+    },
+    {
+     "label": "3. Functional areas",
+     "value": 60,
+     "tone": "green"
+    },
+    {
+     "label": "4. General Staff",
+     "value": 60,
+     "tone": "green"
+    },
+    {
+     "label": "5. How ICS applies to you",
+     "value": 30,
+     "tone": "blue"
+    }
+   ],
+   "note": "Times from a 4-hour classroom version (Illinois Fire Service Institute). The online course takes about 2 hours."
+  },
+  {
+   "type": "steps",
+   "title": "Five steps to the certificate",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Get a FEMA Student ID",
+     "text": "Look up your old number if you took a course before.",
+     "icon": "info"
+    },
+    {
+     "title": "Set up Login.gov",
+     "text": "Name and one verified email must match your FEMA ID.",
+     "icon": "shield"
+    },
+    {
+     "title": "Work through five lessons",
+     "text": "No account is needed for this part.",
+     "icon": "layers"
+    },
+    {
+     "title": "Take the exam on a computer",
+     "text": "Edge or Firefox, pop-up blocker off, one exam open.",
+     "icon": "tool"
+    },
+    {
+     "title": "Download the PDF",
+     "text": "It is in the NDEMU Student Portal as soon as you pass.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "What FEMA tells you after the exam",
+   "icon": "info",
+   "left": {
+    "title": "You get",
+    "icon": "check",
+    "tone": "green",
+    "value": "Pass or fail",
+    "points": [
+     "A certificate if you pass",
+     "An email for your records",
+     "0.2 continuing education units"
+    ]
+   },
+   "right": {
+    "title": "You do not get",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "A score",
+    "points": [
+     "A list of missed questions",
+     "College credit",
+     "Records for someone else"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Certificate trouble",
+   "columns": [
+    "Problem",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Lost the file",
+     "Download it again from the portal"
+    ],
+    [
+     "Proof of several courses",
+     "Unofficial transcript in the portal"
+    ],
+    [
+     "Old record under a Social Security number",
+     "Call 301-447-1200"
+    ],
+    [
+     "Cannot sign in to Login.gov",
+     "Call 844-875-6446"
+    ]
+   ],
+   "icon": "tool"
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Older certificate?",
+   "text": "FEMA treats IS-100, IS-100.a and IS-100.b as equivalent to IS-100.c for credentialing. Your employer can still ask for a newer date."
+  }
+ ],
+ "sources": [
+  "NDEMU IS-100.c course page",
+  "Independent Study FAQ",
+  "How to Access IS Exams (September 2, 2026)",
+  "Illinois Fire Service Institute syllabus (September 2020)"
+ ]
+}

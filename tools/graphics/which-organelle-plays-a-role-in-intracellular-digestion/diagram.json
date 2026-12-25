@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-organelle-plays-a-role-in-intracellular-digestion/diagram-render.webp",
+  "slug": "study-guides/biology/which-organelle-plays-a-role-in-intracellular-digestion",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: organelles",
+  "title": "Intracellular digestion happens in the lysosome",
+  "subtitle": "About 50 acid hydrolases work at pH 5 inside the lysosome; the cytoplasm around it is about pH 7.2",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Take it in",
+          "text": "A particle or bacterium is engulfed in a vesicle (phagocytosis)."
+        },
+        {
+          "title": "Fuse",
+          "text": "The vesicle fuses with a lysosome."
+        },
+        {
+          "title": "Digest",
+          "text": "Enzymes break down proteins, DNA, RNA, polysaccharides and lipids."
+        },
+        {
+          "title": "Recycle",
+          "text": "Autophagy digests the cell's own worn parts the same way."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common wrong choices and what they do instead",
+      "columns": [
+        "Organelle",
+        "Main job"
+      ],
+      "rows": [
+        [
+          "Golgi apparatus",
+          "Sorts, packages and ships proteins; its vesicles form new lysosomes"
+        ],
+        [
+          "Peroxisome",
+          "Oxidizes fatty acids and amino acids; breaks down hydrogen peroxide"
+        ],
+        [
+          "Mitochondrion",
+          "Makes ATP by cellular respiration"
+        ],
+        [
+          "Ribosome",
+          "Protein synthesis"
+        ]
+      ]
+    }
+  ],
+  "source": "OpenStax Biology 2e 4.3 and 4.4; Anatomy & Physiology 2e 3.2; Cooper, The Cell, 2nd ed. (NCBI Bookshelf)"
+}

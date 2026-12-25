@@ -1,0 +1,68 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/rn-alterations-in-kidney-function-and-elimination-assessment/diagram-render.webp",
+ "slug": "study-guides/anatomy-nursing/rn-alterations-in-kidney-function-and-elimination-assessment",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "RN kidney function",
+ "title": "Sort AKI by where the problem starts",
+ "subtitle": "Prerenal, intrarenal and postrenal causes, plus the GFR cutoffs used for chronic kidney disease",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The three AKI categories",
+   "columns": [
+    "Category",
+    "What goes wrong",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Prerenal",
+     "Less blood flow reaches the kidneys",
+     "Hemorrhage, burns, hypovolemic shock"
+    ],
+    [
+     "Intrarenal",
+     "Kidney tissue itself is damaged",
+     "Aminoglycosides, contrast, long ischemia"
+    ],
+    [
+     "Postrenal",
+     "Urine outflow is blocked",
+     "BPH, stones, tumors, blood clots"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "items": [
+    {
+     "value": "<30 mL/h",
+     "label": "Urine output that signals oliguria",
+     "tone": "warn"
+    },
+    {
+     "value": "<60",
+     "label": "GFR that may mean kidney disease",
+     "tone": "warn"
+    },
+    {
+     "value": "15 or less",
+     "label": "GFR called kidney failure",
+     "tone": "bad"
+    },
+    {
+     "value": ">3 mo",
+     "label": "Dysfunction that defines CKD",
+     "tone": "gray"
+    }
+   ]
+  }
+ ],
+ "source": "OpenStax Medical-Surgical Nursing 20.7 and 35.6; NIDDK CKD tests and diagnosis; MedlinePlus acute kidney failure"
+}

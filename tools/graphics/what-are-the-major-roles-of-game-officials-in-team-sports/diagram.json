@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-the-major-roles-of-game-officials-in-team-sports/diagram-render.webp",
+  "slug": "study-guides/fitness-pe/what-are-the-major-roles-of-game-officials-in-team-sports",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "PE: officiating",
+  "title": "What a game official does, start to finish",
+  "subtitle": "Duties from BLS and O*NET, plus CDC's safety rule for sports officials",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Before the game",
+          "text": "Inspect the site and equipment; verify participants; brief coaches."
+        },
+        {
+          "title": "During the game",
+          "text": "Enforce rules, assess penalties, keep time, settle disputes."
+        },
+        {
+          "title": "When safety is in doubt",
+          "text": "Stop play; remove any athlete with concussion signs or symptoms."
+        },
+        {
+          "title": "After the game",
+          "text": "Verify scores before results are announced; file reports."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "CDC rule for officials:",
+      "text": "When in doubt, get them out. Officials do not diagnose; return to play needs a healthcare provider's clearance under most policies.",
+      "tone": "warn"
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "$40,710",
+          "label": "Median annual wage, May 2025 (BLS)",
+          "tone": "teal"
+        },
+        {
+          "value": "18,200",
+          "label": "Jobs held in 2025 (BLS)",
+          "tone": "teal"
+        },
+        {
+          "value": "5%",
+          "label": "Projected job growth, 2025-2035 (BLS)",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "BLS Occupational Outlook Handbook; O*NET 27-2023.00; CDC HEADS UP fact sheet for sports officials (2022)"
+}

@@ -1,0 +1,137 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/a-hipaa-authorization-has-which-of-the-following-characteristics/infographic-render.webp",
+ "slug": "study-guides/health-medicine/a-hipaa-authorization-has-which-of-the-following-characteristics",
+ "kicker": "HIPAA authorization",
+ "title": "When you need a HIPAA authorization, and what voids one",
+ "subtitle": "The required uses, the combining and conditioning rules, and the VA form, from 45 CFR 164.508 and VHA Directive 1605.01.",
+ "hero": {
+  "value": "6",
+  "label": "Core elements on every authorization, plus three required statements, all in plain language",
+  "note": "45 CFR 164.508(c)(1)-(3)"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Always needs an authorization",
+   "icon": "law",
+   "items": [
+    {
+     "value": "Notes",
+     "label": "psychotherapy notes, with narrow exceptions (164.508(a)(2))",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "Marketing",
+     "label": "unless face-to-face or a gift of nominal value (164.508(a)(3))",
+     "icon": "spark",
+     "tone": "cyan"
+    },
+    {
+     "value": "Sale",
+     "label": "any sale of PHI, stating that remuneration is involved (164.508(a)(4))",
+     "icon": "dollar",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Conditioning care on signing: banned, with 3 exceptions",
+   "icon": "alert",
+   "columns": [
+    "Exception",
+    "Limit"
+   ],
+   "rows": [
+    [
+     "(i) Research-related treatment",
+     "Authorization covers that research"
+    ],
+    [
+     "(ii) Health plan enrollment",
+     "Eligibility, underwriting or risk rating; never psychotherapy notes"
+    ],
+    [
+     "(iii) Care just to create PHI for a third party",
+     "Disclosure to that third party"
+    ]
+   ],
+   "note": "45 CFR 164.508(b)(4)"
+  },
+  {
+   "type": "steps",
+   "title": "Five defects that make it invalid",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Expired",
+     "text": "The date has passed or the expiration event has occurred.",
+     "icon": "clock"
+    },
+    {
+     "title": "Incomplete",
+     "text": "A core element or required statement is missing.",
+     "icon": "alert"
+    },
+    {
+     "title": "Revoked",
+     "text": "The covered entity knows it was revoked.",
+     "icon": "alert"
+    },
+    {
+     "title": "Improperly combined or conditioned",
+     "text": "It breaks the rules in 164.508(b)(3) or (b)(4).",
+     "icon": "alert"
+    },
+    {
+     "title": "False",
+     "text": "The entity knows material information in it is false.",
+     "icon": "alert"
+    }
+   ],
+   "note": "45 CFR 164.508(b)(2)"
+  },
+  {
+   "type": "compare",
+   "title": "Consent versus authorization",
+   "icon": "layers",
+   "left": {
+    "title": "Consent",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Optional",
+    "caption": "164.506(b)",
+    "points": [
+     "Entity may ask for it, but need not",
+     "Covers treatment, payment, operations",
+     "Cannot replace a required authorization"
+    ]
+   },
+   "right": {
+    "title": "Authorization",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Required",
+    "caption": "164.508",
+    "points": [
+     "Uses not otherwise permitted",
+     "All core elements and statements",
+     "Revocable in writing; copy to you"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "cyan",
+   "title": "At the VA",
+   "text": "VHA uses VA Form 10-5345, Request for and Authorization to Release Health Information. VHA Directive 1605.01 lists three expiration choices: after a one-time disclosure, on a date the patient gives, or under conditions the patient specifies."
+  }
+ ],
+ "sources": [
+  "45 CFR 164.506 and 164.508 (eCFR, current to Dec 11, 2026)",
+  "VHA Directive 1605.01, Privacy and Release of Information (July 24, 2023)"
+ ]
+}

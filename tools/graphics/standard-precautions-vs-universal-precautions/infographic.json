@@ -1,0 +1,135 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/standard-precautions-vs-universal-precautions/infographic-render.webp",
+ "slug": "study-guides/osha-safety/standard-precautions-vs-universal-precautions",
+ "kicker": "Infection control",
+ "title": "From universal to standard precautions",
+ "subtitle": "How the rules grew, what was added in 2007, and what goes on top.",
+ "hero": {
+  "value": "1996",
+  "label": "is the year CDC merged universal precautions and body substance isolation into standard precautions",
+  "note": "CDC, 2007 Guideline for Isolation Precautions, Table 1"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The timeline",
+   "icon": "clock",
+   "columns": [
+    "Year",
+    "What changed"
+   ],
+   "rows": [
+    [
+     "1983",
+     "Blood precautions widened to body fluids"
+    ],
+    [
+     "1985 to 1988",
+     "Universal precautions: every patient, blood and certain fluids"
+    ],
+    [
+     "1987",
+     "Body substance isolation: all moist substances except sweat"
+    ],
+    [
+     "1991",
+     "OSHA's bloodborne pathogens rule requires universal precautions"
+    ],
+    [
+     "1996",
+     "Standard precautions, plus three added categories"
+    ],
+    [
+     "2007",
+     "Three more practices join standard precautions"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Added to standard precautions in 2007",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Respiratory hygiene",
+     "text": "Cover coughs, use tissues, offer masks and keep distance in waiting areas.",
+     "icon": "check"
+    },
+    {
+     "title": "Safe injection practices",
+     "text": "One sterile, single-use needle and syringe for each injection.",
+     "icon": "check"
+    },
+    {
+     "title": "Masks for spinal procedures",
+     "text": "Worn when placing a catheter or injecting into the spinal canal or subdural space.",
+     "icon": "check"
+    }
+   ],
+   "note": "CDC 2007 guideline, section III.A.1."
+  },
+  {
+   "type": "table",
+   "title": "What goes on top: transmission-based precautions",
+   "icon": "layers",
+   "columns": [
+    "Category",
+    "Staff add",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Contact",
+     "Gown and gloves",
+     "C. difficile, scabies"
+    ],
+    [
+     "Droplet",
+     "Mask for close contact",
+     "Flu, whooping cough"
+    ],
+    [
+     "Airborne",
+     "Mask or respirator before entry",
+     "Lung tuberculosis, measles"
+    ]
+   ],
+   "note": "Always used in addition to standard precautions. CDC 2007 guideline, section III.B and Appendix A."
+  },
+  {
+   "type": "compare",
+   "title": "Which term will you hear?",
+   "icon": "info",
+   "left": {
+    "title": "Most workplaces",
+    "icon": "shield",
+    "value": "Universal",
+    "points": [
+     "The word in OSHA's rule",
+     "Focus on blood and certain fluids"
+    ]
+   },
+   "right": {
+    "title": "Patient care",
+    "icon": "check",
+    "value": "Standard",
+    "points": [
+     "The word in CDC guidance",
+     "All fluids except sweat"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "HIV and hepatitis B need no isolation category",
+   "text": "CDC assigns both to standard precautions alone, because blood is already covered for every patient."
+  }
+ ],
+ "sources": [
+  "CDC, 2007 Guideline for Isolation Precautions (Tables 1 and 4, Part III, Appendix A)",
+  "29 CFR 1910.1030(d)(1), eCFR current to December 21, 2026; OSHA directive CPL 02-02-069"
+ ]
+}

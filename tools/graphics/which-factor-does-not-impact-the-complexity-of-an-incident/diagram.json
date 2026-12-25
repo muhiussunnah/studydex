@@ -1,0 +1,40 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-factor-does-not-impact-the-complexity-of-an-incident",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C: incident complexity",
+  "title": "Response cost is not a complexity factor",
+  "subtitle": "FEMA's nine factors describe the incident and its setting, not the responding agencies' budgets",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Complexity factors (IS-200.C)",
+        "tone": "ok",
+        "points": [
+          "Impacts to life, property, economy",
+          "Community and responder safety",
+          "Potential hazardous materials",
+          "Weather and environmental influences",
+          "Likelihood of cascading events",
+          "Potential crime scene (incl. terrorism)",
+          "Political sensitivity, media relations",
+          "Area involved, jurisdictional boundaries",
+          "Availability of resources"
+        ]
+      },
+      "right": {
+        "title": "Cost: not a factor (the answer)",
+        "tone": "bad",
+        "points": [
+          "Cost considerations of responding agencies",
+          "Not in FEMA's general definition list either",
+          "Finance/Admin tracks cost; it does not rate the incident",
+          "Scale: Type 5 least complex, Type 1 most complex"
+        ]
+      }
+    }
+  ],
+  "source": "FEMA EMI, Incident Complexity and Type (extracted from IS-0200.C, March 2018); NIMS 3rd ed., pp. 29-30"
+}

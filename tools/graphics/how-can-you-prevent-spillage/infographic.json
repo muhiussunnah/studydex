@@ -1,0 +1,137 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-prevent-spillage/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/how-can-you-prevent-spillage",
+ "kicker": "Preventing spillage",
+ "title": "Where the label goes, and how often it is missing",
+ "subtitle": "Labels are the first defense against a spill. Here is where each one belongs and what an audit found.",
+ "hero": {
+  "value": "87%",
+  "label": "of CUI e-mails in a 2023 audit sample (27 of 31) had no CUI header or footer",
+  "note": "DoD Inspector General, DODIG-2023-078. Nonstatistical sample."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Missing CUI headers and footers in the audit",
+   "icon": "eye",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "E-mails (27 of 31)",
+     "value": 87,
+     "text": "87%",
+     "tone": "red"
+    },
+    {
+     "label": "Documents (139 of 300)",
+     "value": 46,
+     "text": "46%",
+     "tone": "amber"
+    }
+   ],
+   "note": "The audit covered CUI only, not classified files. A missing label does not prove a file is safe."
+  },
+  {
+   "type": "compare",
+   "title": "Marking an e-mail",
+   "icon": "layers",
+   "left": {
+    "title": "Classified e-mail",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Every part",
+    "caption": "only on a network approved for that level",
+    "points": [
+     "Overall marking in the first line and at the end",
+     "Paragraphs and other portions marked too",
+     "Subject marked for its own words only",
+     "A reply is marked for the whole thread"
+    ]
+   },
+   "right": {
+    "title": "CUI e-mail",
+    "icon": "info",
+    "tone": "blue",
+    "value": "Banner",
+    "caption": "encrypted, never on personal e-mail",
+    "points": [
+     "Banner at the top; DoD adds one at the bottom",
+     "Designation indicator, required by DoD",
+     "Subject may say \"Contains CUI\"",
+     "A reply carries the markings forward"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Labels for drives, disks and USB sticks",
+   "icon": "check",
+   "columns": [
+    "Form",
+    "Goes on media that hold"
+   ],
+   "rows": [
+    [
+     "SF 706",
+     "Top Secret information"
+    ],
+    [
+     "SF 707",
+     "Secret information"
+    ],
+    [
+     "SF 708",
+     "Confidential information"
+    ],
+    [
+     "SF 710",
+     "Unclassified information, near classified systems"
+    ],
+    [
+     "SF 902",
+     "CUI, on larger media such as hard drives"
+    ],
+    [
+     "SF 903",
+     "CUI, on USB-size media"
+    ]
+   ],
+   "note": "32 CFR 2001.80 and NARA's CUI tools page."
+  },
+  {
+   "type": "steps",
+   "title": "Shortcuts that do not work",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Wiping the drive first",
+     "text": "Equipment may not cross classification boundaries, even after purging.",
+     "icon": "alert"
+    },
+    {
+     "title": "Trimming the file yourself",
+     "text": "Transfers to another network follow set procedures, not personal judgment.",
+     "icon": "alert"
+    },
+    {
+     "title": "Asking a public chatbot",
+     "text": "Classified information and CUI may not go into unaccredited or internet-enabled AI systems.",
+     "icon": "alert"
+    },
+    {
+     "title": "Doing it all on the classified side",
+     "text": "Moving unclassified work off later is what creates the danger.",
+     "icon": "alert"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "DISA, Cyber Awareness Challenge 2026: Information Security",
+  "32 CFR 2001.23 and 2001.80; NARA CUI e-mail marking tip",
+  "DoD Inspector General, DODIG-2023-078 (June 1, 2023)",
+  "ISOO Notice 2026-01 (March 30, 2026)"
+ ]
+}

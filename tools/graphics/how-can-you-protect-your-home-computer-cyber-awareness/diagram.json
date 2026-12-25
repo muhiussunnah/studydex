@@ -1,0 +1,44 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-protect-your-home-computer-cyber-awareness/diagram-render.webp",
+ "slug": "study-guides/it-cybersecurity/how-can-you-protect-your-home-computer-cyber-awareness",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness: home computer security",
+ "title": "The course's 10 home computer practices",
+ "subtitle": "The keyed answers come from this list, which the course takes from an NSA datasheet",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Software defenses (6)",
+    "tone": "ok",
+    "points": [
+     "Install all system security updates and patches",
+     "Use legitimate, known antivirus software",
+     "Keep antivirus software up to date",
+     "Regularly scan files for viruses",
+     "Install spyware protection software",
+     "Turn on firewall protection"
+    ]
+   },
+   "right": {
+    "title": "Settings and habits (4)",
+    "tone": "teal",
+    "points": [
+     "Separate accounts, each with its own strong password",
+     "Require confirmation before installing mobile code",
+     "Change default logon IDs and passwords",
+     "Regularly back up and securely store your files"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Added in 2025:",
+   "text": "\"Use legitimate, known antivirus software\" joined the list; the 2024 course had nine items."
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2024, 2025 and 2026, Telework and Home Computer Security; NSA datasheet cited by the course"
+}

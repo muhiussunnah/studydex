@@ -1,0 +1,59 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-was-the-result-of-the-beecher-article/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-was-the-result-of-the-beecher-article",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: the Beecher article",
+ "title": "Result: abuses were not just a Nazi problem",
+ "subtitle": "Henry Beecher, Ethics and Clinical Research, New England Journal of Medicine, June 1966",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "The common view before Beecher",
+    "tone": "gray",
+    "points": [
+     "Nuremberg Code seen as a code for barbarians",
+     "Nazi doctors treated as a case apart",
+     "Code thought unnecessary for ordinary physicians"
+    ]
+   },
+   "right": {
+    "title": "What the 1966 article showed",
+    "tone": "bad",
+    "points": [
+     "22 examples from recent medical journals",
+     "From leading schools, hospitals and agencies",
+     "Drew professional, government and public attention"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "Aug 1947",
+     "label": "Nuremberg verdicts",
+     "tone": "gray"
+    },
+    {
+     "value": "Feb 1966",
+     "label": "PHS prior-review policy",
+     "tone": "gray"
+    },
+    {
+     "value": "June 1966",
+     "label": "Beecher article",
+     "tone": "teal"
+    },
+    {
+     "value": "May 1974",
+     "label": "45 CFR 46 issued",
+     "tone": "gray"
+    }
+   ]
+  }
+ ],
+ "source": "ACHRE Final Report (1995), ch. 2 and ch. 3; Beecher HK, NEJM 1966;274:1354-1360"
+}

@@ -1,0 +1,62 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-accounts-cannot-be-linked-to-most-p2p-apps/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/which-of-the-following-accounts-cannot-be-linked-to-most-p2p-apps",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "P2P payment apps",
+  "title": "A certificate of deposit cannot fund a P2P app",
+  "subtitle": "Apps draw on accounts and cards you can tap at any moment; a time deposit is locked",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Account or card",
+        "Link to most P2P apps?",
+        "Why"
+      ],
+      "rows": [
+        [
+          "Checking account",
+          "Yes",
+          "The standard bank account funding source"
+        ],
+        [
+          "Debit card",
+          "Yes",
+          "Draws on your checking account"
+        ],
+        [
+          "Credit card",
+          "Often",
+          "Fee of at least 3% per transaction on many apps"
+        ],
+        [
+          "Prepaid card",
+          "Some apps",
+          "Listed by the CFPB as a payment method"
+        ],
+        [
+          "Savings account",
+          "Varies",
+          "Depends on the app's terms and your bank"
+        ],
+        [
+          "Certificate of deposit",
+          "No",
+          "Time deposit with an early withdrawal penalty"
+        ]
+      ],
+      "highlight": [
+        5
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "bad",
+      "label": "Regulation D, 12 CFR 204.2(c)(1)",
+      "text": "A time deposit cannot be withdrawn within six days of deposit unless an early withdrawal penalty of at least seven days' simple interest applies."
+    }
+  ],
+  "source": "CFPB payment app issue spotlight (2023); FTC; St. Louis Fed (2020); 12 CFR 204.2"
+}

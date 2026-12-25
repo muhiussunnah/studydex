@@ -1,0 +1,117 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-example-of-a-strong-password/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-a-strong-password",
+ "kicker": "Strong passwords",
+ "title": "What makes the exam password strong, and what NIST now says",
+ "subtitle": "The Cyber Awareness Challenge rules, checked against the federal password standard.",
+ "hero": {
+  "value": "15",
+  "label": "Minimum characters NIST SP 800-63B-4 sets for a password used as the only factor",
+  "note": "A password used only as part of multi-factor authentication may be 8 characters or more."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The exam's strong options, character by character",
+   "icon": "layers",
+   "columns": [
+    "Version",
+    "Strong option",
+    "Length",
+    "Character types"
+   ],
+   "rows": [
+    [
+     "2026",
+     "x-Pa_EwR7X&c",
+     "12",
+     "upper, lower, number, symbol"
+    ],
+    [
+     "2025",
+     "bRobr@79l*P",
+     "11",
+     "upper, lower, number, symbol"
+    ],
+    [
+     "2024",
+     "d+Uf_4RimUz",
+     "11",
+     "upper, lower, number, symbol"
+    ]
+   ],
+   "note": "Lengths counted by StudyDex from the exam options."
+  },
+  {
+   "type": "compare",
+   "title": "Course rule vs federal standard",
+   "icon": "law",
+   "left": {
+    "title": "Cyber Awareness Challenge",
+    "icon": "shield",
+    "tone": "navy",
+    "points": [
+     "Combine letters, numbers and special characters",
+     "No personal information, common phrases or dictionary words",
+     "Memorize it; do not write it down",
+     "Follow your organization's length and change policy"
+    ]
+   },
+   "right": {
+    "title": "NIST SP 800-63B-4",
+    "icon": "law",
+    "tone": "blue",
+    "points": [
+     "Verifiers shall not impose composition rules",
+     "Should accept passwords of 64 characters or more",
+     "No periodic changes, but force a change after compromise",
+     "Block common, expected and compromised values"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Why each weak option fails",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "Names",
+     "label": "Viv&Pete, Fluffy&Spot: people and pet names are personal information",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "Dates",
+     "label": "1972April01, 1965May31!, 1970June30!: dates are easy to guess",
+     "icon": "clock",
+     "tone": "red"
+    },
+    {
+     "value": "Words",
+     "label": "Password12345, 123Maple, P@55w0rd: dictionary words, even with swaps",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "Phrases",
+     "label": "Yell0wBrickR0ad: a common phrase with letters swapped for numbers",
+     "icon": "alert",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Which rule do you follow at work?",
+   "text": "Your organization's policy. The course itself says to follow your organization's policy on password length and change frequency, so local rules win over any general advice."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Identity Authentication lesson",
+  "DISA Cyber Awareness Challenge 2024, 2025 and 2026 knowledge checks",
+  "NIST SP 800-63B-4, Sec. 3.1.1.2 (July 2025)"
+ ]
+}

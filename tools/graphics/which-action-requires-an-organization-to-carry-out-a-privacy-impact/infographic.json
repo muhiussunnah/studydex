@@ -1,0 +1,130 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-action-requires-an-organization-to-carry-out-a-privacy-impact/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-action-requires-an-organization-to-carry-out-a-privacy-impact",
+ "kicker": "Privacy impact assessment",
+ "title": "Privacy impact assessments: the law, the DoD rules, the form",
+ "subtitle": "When a PIA is required, when it is not, and what it has to answer.",
+ "hero": {
+  "value": "10+",
+  "label": "People asked identical questions in a new electronic collection of identifiable information: at that point the law requires a PIA",
+  "note": "E-Government Act of 2002, Sec. 208(b)(1)(A)(ii), for collections from the public."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Seven things every PIA must address",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "What",
+     "text": "What information is collected",
+     "icon": "info"
+    },
+    {
+     "title": "Why",
+     "text": "Why it is being collected",
+     "icon": "eye"
+    },
+    {
+     "title": "Use",
+     "text": "The agency's intended use of it",
+     "icon": "tool"
+    },
+    {
+     "title": "Sharing",
+     "text": "With whom it will be shared",
+     "icon": "layers"
+    },
+    {
+     "title": "Notice and consent",
+     "text": "What notice or opportunities for consent people get about what is collected and how it is shared",
+     "icon": "check"
+    },
+    {
+     "title": "Security",
+     "text": "How it will be secured",
+     "icon": "shield"
+    },
+    {
+     "title": "Privacy Act",
+     "text": "Whether a system of records is created",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "DoD triggers in DoDI 5400.16",
+   "icon": "alert",
+   "columns": [
+    "Change",
+    "PIA needed?"
+   ],
+   "rows": [
+    [
+     "New IT or electronic collection with PII",
+     "Yes, before you build, buy or contract"
+    ],
+    [
+     "Paper records converted to electronic",
+     "Yes"
+    ],
+    [
+     "Anonymous data changed into PII",
+     "Yes"
+    ],
+    [
+     "New public access or new interagency use",
+     "Yes"
+    ],
+    [
+     "Commercial data added systematically",
+     "Yes (ad hoc queries do not trigger)"
+    ],
+    [
+     "Health or financial data added",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Federal law vs DoD policy",
+   "icon": "law",
+   "left": {
+    "title": "E-Government Act Sec. 208",
+    "icon": "law",
+    "tone": "navy",
+    "points": [
+     "Information in identifiable form",
+     "OMB guidance applies it to information from or about members of the public",
+     "Publish the PIA if practicable"
+    ]
+   },
+   "right": {
+    "title": "DoDI 5400.16",
+    "icon": "shield",
+    "tone": "blue",
+    "points": [
+     "PII about the public, DoD personnel and contractors",
+     "Uses DD Form 2930",
+     "Component CIO gives final approval",
+     "Only section 1 is published"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "No PIA needed",
+   "text": "Systems that collect no PII, national security systems, internal government operations, systems already assessed with no change in privacy issues, and public websites whose only contact data is feedback."
+  }
+ ],
+ "sources": [
+  "E-Government Act of 2002, Pub. L. 107-347, Sec. 208",
+  "OMB M-03-22 (Sept 26, 2003)",
+  "DoDI 5400.16 (July 14, 2015, Change 1 Aug 11, 2017)"
+ ]
+}

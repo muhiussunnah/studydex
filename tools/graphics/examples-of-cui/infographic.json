@@ -1,0 +1,175 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/examples-of-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/examples-of-cui",
+ "kicker": "Examples of CUI",
+ "title": "Where real CUI examples come from",
+ "subtitle": "The CUI Registry decides, not the title on the document.",
+ "hero": {
+  "value": "126",
+  "label": "entries in 20 groups make up the NARA CUI Registry",
+  "note": "StudyDex tally, December 25, 2026: 115 regular categories, 9 provisional, 2 NATO"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "The eight biggest regular groups",
+   "icon": "layers",
+   "unit": "",
+   "max": 18,
+   "items": [
+    {
+     "label": "Law Enforcement",
+     "value": 18,
+     "text": "18",
+     "tone": "blue"
+    },
+    {
+     "label": "Financial",
+     "value": 12,
+     "text": "12",
+     "tone": "blue"
+    },
+    {
+     "label": "Legal",
+     "value": 12,
+     "text": "12",
+     "tone": "blue"
+    },
+    {
+     "label": "Critical Infrastructure",
+     "value": 11,
+     "text": "11",
+     "tone": "cyan"
+    },
+    {
+     "label": "Privacy",
+     "value": 9,
+     "text": "9",
+     "tone": "cyan"
+    },
+    {
+     "label": "Intelligence",
+     "value": 8,
+     "text": "8",
+     "tone": "cyan"
+    },
+    {
+     "label": "Immigration",
+     "value": 7,
+     "text": "7",
+     "tone": "navy"
+    },
+    {
+     "label": "Proprietary Business Information",
+     "value": 6,
+     "text": "6",
+     "tone": "navy"
+    }
+   ],
+   "note": "Number of listed categories. The separate Provisional group has 9."
+  },
+  {
+   "type": "table",
+   "title": "One inspection report, four outcomes",
+   "icon": "eye",
+   "columns": [
+    "What the findings show",
+    "Category to check"
+   ],
+   "rows": [
+    [
+     "Gaps in locks, guards or cameras",
+     "PHYS, or DCRIT for DoD critical infrastructure"
+    ],
+    [
+     "Risks to a public water system",
+     "WATER"
+    ],
+    [
+     "Names with medical or identity details",
+     "PRVCY, HLTH or PERS"
+    ],
+    [
+     "Nothing the Registry covers",
+     "None: it is not CUI"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five things that only look like CUI",
+   "icon": "alert",
+   "columns": [
+    "Look-alike",
+    "Why not",
+    "32 CFR"
+   ],
+   "rows": [
+    [
+     "Secret or Confidential memo",
+     "Classified is excluded",
+     "2002.4(h)"
+    ],
+    [
+     "A contractor's own payroll",
+     "Not made or held for the Government",
+     "2002.4(h)"
+    ],
+    [
+     "Published budget",
+     "Officially released",
+     "2002.18(b)(2)"
+    ],
+    [
+     "Old FOUO stamp",
+     "Legacy marking is void",
+     "2002.20(a)(2)"
+    ],
+    [
+     "Embarrassing email",
+     "CUI may not hide mistakes",
+     "2002.20(a)(6)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Four checks for your own document",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Whose information is it?",
+     "text": "Made or held by an agency, or made for one.",
+     "icon": "info"
+    },
+    {
+     "title": "Classified or public?",
+     "text": "Either answer rules out CUI.",
+     "icon": "alert"
+    },
+    {
+     "title": "Is the topic in the Registry?",
+     "text": "Search the topic, not the file type.",
+     "icon": "eye"
+    },
+    {
+     "title": "Which law, which level?",
+     "text": "Read the authority table for Basic or Specified.",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Pre-decisional is not a CUI marking",
+   "text": "32 CFR 2002.20(l) lets agencies add words such as Draft or Pre-decisional, but those words cannot make a document CUI."
+  }
+ ],
+ "sources": [
+  "NARA CUI Registry, category list and category pages (checked December 25, 2026)",
+  "32 CFR 2002.4(h), 2002.18(b)(2), 2002.20(a) and (l) (eCFR)"
+ ]
+}

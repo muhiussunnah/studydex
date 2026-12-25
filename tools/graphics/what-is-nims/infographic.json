@@ -1,0 +1,171 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-nims/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/what-is-nims",
+ "kicker": "National Incident Management System",
+ "title": "NIMS: who must adopt it, and how it got here",
+ "subtitle": "The rule behind the grants, the editions, and the difference between NIMS, ICS and the NRF.",
+ "hero": {
+  "value": "2003",
+  "label": "A presidential directive, HSPD-5, ordered one national system and told federal agencies to adopt it",
+  "note": "Signed February 28, 2003"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Is NIMS required for you?",
+   "columns": [
+    "Organization",
+    "Required?"
+   ],
+   "rows": [
+    [
+     "Federal agency",
+     "Yes, by HSPD-5"
+    ],
+    [
+     "State, local or tribal government with a FEMA preparedness grant",
+     "Yes, by the grant"
+    ],
+    [
+     "Nonprofit with a Nonprofit Security Grant",
+     "Yes, by the grant"
+    ],
+    [
+     "Hospital with federal preparedness money",
+     "Yes, by the funding"
+    ],
+    [
+     "Government without such a grant",
+     "State or local rule decides"
+    ],
+    [
+     "Private company without such a grant",
+     "No"
+    ]
+   ],
+   "icon": "law",
+   "note": "HSPD-5; FEMA Preparedness Grants Manual (July 2026); HHS guidance (May 2011)."
+  },
+  {
+   "type": "stats",
+   "title": "Older notes list more components",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "6",
+     "label": "components in the 2004 edition",
+     "tone": "amber"
+    },
+    {
+     "value": "5",
+     "label": "components in the 2008 edition",
+     "tone": "amber"
+    },
+    {
+     "value": "3",
+     "label": "components in the 2017 edition, the current one",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "From wildfires to a national system",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "1970s: FIRESCOPE",
+     "text": "Local, state and federal agencies in California build a system that includes ICS.",
+     "icon": "info"
+    },
+    {
+     "title": "1982: NIIMS",
+     "text": "The idea is widened to all types of incidents and hazards.",
+     "icon": "layers"
+    },
+    {
+     "title": "2004: first NIMS",
+     "text": "One system for the whole country after the 2001 attacks.",
+     "icon": "shield"
+    },
+    {
+     "title": "2017: third edition",
+     "text": "Adds guidance for emergency operations centers.",
+     "icon": "check"
+    }
+   ],
+   "note": "NIMS, third edition, pp. 3-5."
+  },
+  {
+   "type": "table",
+   "title": "NIMS, ICS and NRF",
+   "columns": [
+    "Name",
+    "Question it answers",
+    "FEMA course"
+   ],
+   "rows": [
+    [
+     "NIMS",
+     "How do we all manage incidents the same way?",
+     "IS-700.b"
+    ],
+    [
+     "ICS",
+     "Who is in charge at the scene?",
+     "IS-100.c"
+    ],
+    [
+     "NRF",
+     "How does the nation respond?",
+     "IS-800.d"
+    ]
+   ],
+   "icon": "info"
+  },
+  {
+   "type": "bars",
+   "title": "Four online courses, in hours",
+   "icon": "clock",
+   "unit": " h",
+   "items": [
+    {
+     "label": "IS-100.c, ICS",
+     "value": 2,
+     "tone": "blue"
+    },
+    {
+     "label": "IS-800.d, NRF",
+     "value": 3,
+     "tone": "blue"
+    },
+    {
+     "label": "IS-700.b, NIMS",
+     "value": 3.5,
+     "tone": "green"
+    },
+    {
+     "label": "IS-200.c, ICS",
+     "value": 4,
+     "tone": "blue"
+    }
+   ],
+   "note": "Course lengths from FEMA's course pages, December 2026."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Disaster aid is separate",
+   "text": "FEMA's training university says NIMS has no effect on the public assistance a community gets after a disaster. It matters for preparedness grants."
+  }
+ ],
+ "sources": [
+  "HSPD-5 (2003)",
+  "NIMS, third edition (2017)",
+  "FEMA Preparedness Grants Manual (July 2026)",
+  "HHS healthcare guidance (2011)",
+  "NDEMU course pages and FAQ"
+ ]
+}

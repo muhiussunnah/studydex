@@ -1,0 +1,21 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/correct-banner-marking-for-unclassified-documents-with-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/correct-banner-marking-for-unclassified-documents-with-cui",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "CUI banner markings",
+ "title": "In DoD the banner is just CUI",
+ "subtitle": "The same document under the DoD rule and under the federal (NARA) format other agencies use",
+ "blocks": [
+  {"type": "table", "columns": ["Document", "DoD banner", "Federal format", "Where the detail goes in DoD"],
+   "rows": [
+    ["Memo with CUI", "CUI", "CUI or CONTROLLED", "Designation indicator, first page or cover"],
+    ["CUI Specified (tax data)", "CUI", "CUI//SP-TAX", "CUI Category line"],
+    ["Export data, no foreign release", "CUI", "CUI//SP-EXPT//NOFORN", "Category and dissemination lines"],
+    ["Email with CUI in the text", "CUI, first and last line", "Banner at the top", "Designation indicator in the email"],
+    ["Email carrying a CUI attachment", "CUI, first and last line", "CUI marking on its face", "Block sits on the attachment"],
+    ["Secret document with CUI", "SECRET", "SECRET//CUI", "(CUI) portion marks and first-page notice"]
+   ], "highlight": [0]},
+  {"type": "callout", "label": "Exam answer:", "tone": "ok", "text": "CUI. Not Unclassified//CUI, not Controlled, not the words spelled out."}
+ ],
+ "source": "DoDI 5200.48; DoD CUI Marking Guide (Dec 2024); 32 CFR 2002.20; NARA CUI Marking Handbook v1.1"
+}

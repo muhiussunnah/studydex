@@ -1,0 +1,149 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/sere-training/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/sere-training",
+ "kicker": "SERE training",
+ "title": "SERE training: times, windows and rules",
+ "subtitle": "How long each course takes, how long a certificate counts, and how the Army's yearly rule changed.",
+ "hero": {
+  "value": "3 hours",
+  "label": "is about how long SERE 100.2 takes. It has to be done in one sitting.",
+  "note": "Naval Postgraduate School country clearance guide, June 2017"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How long a SERE 100.2 certificate counts",
+   "icon": "clock",
+   "columns": [
+    "Destination",
+    "SERE certificate",
+    "ISOPREP renewal"
+   ],
+   "rows": [
+    [
+     "AFRICOM",
+     "24 or 36 months",
+     "6 or 12 months"
+    ],
+    [
+     "CENTCOM",
+     "24 months",
+     "6 months"
+    ],
+    [
+     "EUCOM",
+     "36 months",
+     "12 months"
+    ],
+    [
+     "PACOM",
+     "36 months",
+     "12 months"
+    ],
+    [
+     "SOUTHCOM",
+     "36 months",
+     "6 months"
+    ]
+   ],
+   "note": "U.S. citizens, 2017 table. The Foreign Clearance Guide has the current rule for each country."
+  },
+  {
+   "type": "bars",
+   "title": "Published length of resident courses, in days",
+   "icon": "layers",
+   "unit": " days",
+   "max": 26,
+   "items": [
+    {
+     "label": "Air Force, before 2020",
+     "value": 26
+    },
+    {
+     "label": "Army, Fort Rucker (2019)",
+     "value": 21
+    },
+    {
+     "label": "Air Force, long track (2020)",
+     "value": 19
+    },
+    {
+     "label": "Army special ops (FY 2019)",
+     "value": 15
+    },
+    {
+     "label": "Air Force, middle track (2020)",
+     "value": 12
+    },
+    {
+     "label": "Air Force, short track (2020)",
+     "value": 5
+    }
+   ],
+   "note": "Air Force tracks and the Army special operations course count training days; Fort Rucker counts consecutive days. The article on the Air Force tracks does not say which ones count as Level C."
+  },
+  {
+   "type": "steps",
+   "title": "Is Level A yearly in the Army?",
+   "icon": "law",
+   "items": [
+    {
+     "title": "2010: yes",
+     "text": "AR 525-28 asks for it in initial training and every year after.",
+     "icon": "law"
+    },
+    {
+     "title": "2018: not for everyone",
+     "text": "Army Directive 2018-07-5 leaves it to commanders.",
+     "icon": "info"
+    },
+    {
+     "title": "2025: commander or deployment",
+     "text": "AR 350-1 codes it as commander's responsibility or pre-deployment.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "From no account to certificate",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Get into JKO",
+     "text": "CAC, .mil or .gov email, or a government sponsor.",
+     "icon": "shield"
+    },
+    {
+     "title": "Find SERE 100.2",
+     "text": "Search the course catalog and enroll.",
+     "icon": "eye"
+    },
+    {
+     "title": "Finish in one session",
+     "text": "Block about three hours.",
+     "icon": "clock"
+    },
+    {
+     "title": "Send the certificate",
+     "text": "It goes with your ISOPREP and antiterrorism dates.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Completed ISOPREP?",
+   "text": "Handle it as classified. AR 525-28 says a completed ISOPREP is Confidential, so keep it off ordinary email."
+  }
+ ],
+ "sources": [
+  "Naval Postgraduate School travel guide (June 2017)",
+  "AR 525-28 (2010); AR 350-1 (June 2025); U.S. Army (October 2018, March 2019)",
+  "USAJFKSWCS Course Catalog FY 2019",
+  "Air & Space Forces Magazine (August 5, 2020)"
+ ]
+}

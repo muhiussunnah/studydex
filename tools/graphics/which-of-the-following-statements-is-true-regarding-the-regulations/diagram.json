@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-statements-is-true-regarding-the-regulations/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-statements-is-true-regarding-the-regulations",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI collaborative research",
+ "title": "U.S. rules follow U.S. funding, wherever the work happens",
+ "subtitle": "Host-country protections still apply on top of the federal rules",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Rule",
+    "What it covers",
+    "Citation"
+   ],
+   "rows": [
+    [
+     "Common Rule",
+     "Federally supported research, including outside the U.S.",
+     "45 CFR 46.101(a)"
+    ],
+    [
+     "Foreign laws",
+     "Added protections still apply",
+     "45 CFR 46.101(g)"
+    ],
+    [
+     "Equivalent procedures",
+     "Agency head may approve them instead",
+     "45 CFR 46.101(h)"
+    ],
+    [
+     "Who is a child",
+     "Legal age where the research is conducted",
+     "45 CFR 46.402(a)"
+    ],
+    [
+     "FDA rules",
+     "FDA-regulated clinical investigations",
+     "21 CFR 50.1; Part 56"
+    ],
+    [
+     "Research misconduct",
+     "Institutions with PHS support",
+     "42 CFR 93.102"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "45 CFR 46 (2018 Common Rule); 21 CFR 50; 42 CFR 93"
+}

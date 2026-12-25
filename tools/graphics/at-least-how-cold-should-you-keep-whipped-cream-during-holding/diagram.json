@@ -1,0 +1,51 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/at-least-how-cold-should-you-keep-whipped-cream-during-holding/diagram-render.webp",
+  "slug": "study-guides/food-safety/at-least-how-cold-should-you-keep-whipped-cream-during-holding",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: cold holding",
+  "title": "Hold whipped cream at 41°F (5°C) or colder",
+  "subtitle": "Key temperatures from FDA Food Code 2026 (same in 2022) and FDA home-fridge advice",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Temperatures in °F",
+      "unit": "°F",
+      "max": 140,
+      "items": [
+        {
+          "label": "FDA advice for a home refrigerator",
+          "value": 40,
+          "tone": "gray",
+          "text": "40°F or below"
+        },
+        {
+          "label": "Cold holding limit for TCS food (§3-501.16(A)(2))",
+          "value": 41,
+          "tone": "teal",
+          "text": "41°F or below"
+        },
+        {
+          "label": "6-hour time control: food may not exceed (§3-501.19(C))",
+          "value": 70,
+          "tone": "warn",
+          "text": "70°F"
+        },
+        {
+          "label": "Hot holding minimum (§3-501.16(A)(1))",
+          "value": 135,
+          "tone": "bad",
+          "text": "135°F or above"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Danger zone:",
+      "tone": "bad",
+      "text": "41°F to 135°F (Food Code Annex 3). Whipped cream above 41°F is out of compliance unless written time-control rules are in use."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§3-501.16, 3-501.19 and Annex 3; FDA, Refrigerator Thermometers (2024)"
+}

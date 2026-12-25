@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/at-the-time-of-creation-of-cui-material/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/at-the-time-of-creation-of-cui-material",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Creating CUI",
+ "title": "Three things are decided at creation",
+ "subtitle": "What the authorized holder determines when a CUI document is made",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "CUI category",
+     "text": "Does the content fit a category in the CUI Registry?"
+    },
+    {
+     "title": "CUI markings",
+     "text": "CUI top and bottom, designation block on page 1"
+    },
+    {
+     "title": "Dissemination instructions",
+     "text": "One LDC or one distribution statement"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "If the option says",
+    "Why it is wrong"
+   ],
+   "rows": [
+    [
+     "CUI Registry designations",
+     "The National Archives decides what the Registry contains"
+    ],
+    [
+     "Downgrading instructions",
+     "Downgrading applies to classified information, not CUI"
+    ],
+    [
+     "Destruction instructions",
+     "Destruction comes at the end of the document's life"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "Exam answer:",
+   "text": "CUI category, CUI markings and dissemination instructions"
+  }
+ ],
+ "source": "DoDI 5200.48, para 3.6.a; DoD Mandatory CUI Training; 32 CFR Part 2002"
+}

@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/ati-pharmacology-made-easy-5-0-the-reproductive-and-genitourinary/diagram-render.webp",
+ "slug": "study-guides/anatomy-nursing/ati-pharmacology-made-easy-5-0-the-reproductive-and-genitourinary",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Reproductive and GU drugs",
+ "title": "One safety rule per drug class",
+ "subtitle": "The teaching point most likely to be tested for each reproductive and genitourinary drug group",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Drug class, example, and the key safety teaching",
+   "columns": [
+    "Drug class (example)",
+    "Key safety teaching"
+   ],
+   "rows": [
+    [
+     "PDE5 inhibitor (sildenafil)",
+     "No nitrates within 48 hours; report an erection over 4 hours"
+    ],
+    [
+     "Topical androgen (testosterone gel)",
+     "Wash hands, cover the site; keep off women and children"
+    ],
+    [
+     "Estrogen, combined pill",
+     "Clot and stroke risk; contraindicated after a clot; no smoking"
+    ],
+    [
+     "Antimuscarinic (oxybutynin)",
+     "Dry mouth, constipation; avoid in retention and narrow-angle glaucoma"
+    ],
+    [
+     "Cholinergic (bethanechol)",
+     "Only for nonobstructive urinary retention"
+    ],
+    [
+     "Alpha blocker (tamsulosin)",
+     "Dizziness and low blood pressure"
+    ],
+    [
+     "Oxytocic (oxytocin IV)",
+     "Titrate slowly; watch uterine hypertonicity, water intoxication"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "OpenStax Pharmacology for Nurses 35.2, 35.4, 36.2, 36.3, 36.7, 36.8; MedlinePlus sildenafil and topical testosterone"
+}

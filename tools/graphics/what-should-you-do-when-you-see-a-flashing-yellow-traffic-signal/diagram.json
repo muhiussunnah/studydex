@@ -1,0 +1,76 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-do-when-you-see-a-flashing-yellow-traffic-signal/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/what-should-you-do-when-you-see-a-flashing-yellow-traffic-signal",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Traffic signals",
+  "title": "Flashing yellow: slow down and proceed with caution",
+  "subtitle": "You do not need to stop, but pedestrians and traffic already in the lanes you enter still go first",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "What each signal asks of you",
+          "columns": [
+            "Signal",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Flashing yellow",
+              "Slow down and be alert; no stop needed"
+            ],
+            [
+              "Solid yellow",
+              "Stop if you can do so safely"
+            ],
+            [
+              "Flashing yellow arrow",
+              "Turn after yielding to oncoming traffic"
+            ],
+            [
+              "Flashing red",
+              "Stop, then go when it is safe"
+            ],
+            [
+              "Signal not working",
+              "Stop as at an all-way STOP"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "At a flashing yellow",
+          "items": [
+            {
+              "title": "Ease off the gas",
+              "text": "Reduce speed before the intersection."
+            },
+            {
+              "title": "Scan both ways",
+              "text": "Watch for cross traffic and people."
+            },
+            {
+              "title": "Yield if needed",
+              "text": "Pedestrians always have the right-of-way."
+            },
+            {
+              "title": "Proceed with care",
+              "text": "Keep going once the way is clear."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "California Driver's Handbook, Section 7: Laws and Rules of the Road (Traffic Signals; Right-of-Way)"
+}

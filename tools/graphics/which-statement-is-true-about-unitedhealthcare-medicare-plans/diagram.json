@@ -1,0 +1,61 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-is-true-about-unitedhealthcare-medicare-plans/diagram-render.webp",
+ "slug": "study-guides/health-medicine/which-statement-is-true-about-unitedhealthcare-medicare-plans",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "AARP-branded Medicare plans",
+ "title": "UnitedHealthcare insures them; AARP lends its name",
+ "subtitle": "What UnitedHealthcare's own plan disclosures say about the AARP relationship",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "AARP",
+    "tone": "gray",
+    "points": [
+     "Receives royalty fees for its intellectual property",
+     "Is not an insurer",
+     "Does not employ or endorse agents",
+     "Does not recommend products to individuals"
+    ]
+   },
+   "right": {
+    "title": "UnitedHealthcare",
+    "tone": "ok",
+    "points": [
+     "Insures the plans (UnitedHealthcare Insurance Co. or an affiliate)",
+     "Holds the Medicare contract for MA and Part D",
+     "Pays the royalty fees to AARP",
+     "Has sole financial responsibility for its products"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Is AARP membership needed to enroll?",
+   "columns": [
+    "Plan type",
+    "AARP membership"
+   ],
+   "rows": [
+    [
+     "Medicare Advantage",
+     "Not required"
+    ],
+    [
+     "Medicare Prescription Drug (Part D)",
+     "Not required"
+    ],
+    [
+     "AARP Medicare Supplement",
+     "Required"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  }
+ ],
+ "source": "UnitedHealthcare Medicare Supplement plans page, disclosures (checked Dec 2026); Medicare.gov coverage options"
+}

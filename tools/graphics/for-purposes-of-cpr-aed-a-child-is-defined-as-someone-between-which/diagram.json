@@ -1,0 +1,77 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/for-purposes-of-cpr-aed-a-child-is-defined-as-someone-between-which/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/for-purposes-of-cpr-aed-a-child-is-defined-as-someone-between-which",
+  "kicker": "CPR/AED age groups",
+  "title": "A child is 1 year to puberty (about 12)",
+  "subtitle": "AHA 2025 and Red Cross age bands, and the separate age-8 cutoff for AED pads",
+  "blocks": [
+    {
+      "type": "ranges",
+      "title": "Age bands in years (the adult band continues past 16)",
+      "unit": " yr",
+      "min": 0,
+      "max": 16,
+      "items": [
+        {
+          "label": "Infant",
+          "lo": 0,
+          "hi": 1,
+          "tone": "teal",
+          "text": "under 1 yr"
+        },
+        {
+          "label": "Child (Red Cross: 1 to 12)",
+          "lo": 1,
+          "hi": 12,
+          "tone": "ok"
+        },
+        {
+          "label": "Adult: signs of puberty on",
+          "lo": 12,
+          "hi": 16,
+          "tone": "gray",
+          "text": "about 12 and up"
+        },
+        {
+          "label": "AED pediatric attenuator",
+          "lo": 0,
+          "hi": 8,
+          "tone": "warn",
+          "text": "under 8 yr (AHA)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Group",
+        "Compressions",
+        "Depth"
+      ],
+      "rows": [
+        [
+          "Infant",
+          "Heel of 1 hand or 2 thumbs encircling",
+          "About 1.5 in (4 cm)"
+        ],
+        [
+          "Child",
+          "1 or 2 hands",
+          "About 2 in (5 cm)"
+        ],
+        [
+          "Adult",
+          "2 hands, one on top of the other",
+          "2 to 2.4 in (5 to 6 cm)"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 6 (sections 4, 7.2, 7.3, 8.2) and Part 7 (7.3); Red Cross Child Cardiac Arrest FAQs"
+}

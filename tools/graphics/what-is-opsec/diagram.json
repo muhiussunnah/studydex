@@ -1,0 +1,62 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-opsec/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/what-is-opsec",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Operations security",
+  "title": "The 5-step OPSEC process, in order",
+  "subtitle": "How DoD and national OPSEC guidance protect critical information, then repeat the cycle",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Identify critical information",
+          "text": "What would an adversary need about your capabilities, activities, limitations and intentions?"
+        },
+        {
+          "title": "Analyze threats",
+          "text": "Who has the intent and capability to collect it, and by what method?"
+        },
+        {
+          "title": "Analyze vulnerabilities",
+          "text": "Which indicators and weak spots could let them piece it together?"
+        },
+        {
+          "title": "Assess risk",
+          "text": "Threat x vulnerability x impact. Decide which risks are unacceptable."
+        },
+        {
+          "title": "Apply countermeasures",
+          "text": "Remove the risk or cut it to an acceptable level, then reassess."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which step comes first depends on the source",
+      "columns": [
+        "Source",
+        "Starts with",
+        "Ends with"
+      ],
+      "rows": [
+        [
+          "ICS 700-1, DoDD 5205.02E, NCSC cycle (2023)",
+          "Identify critical information",
+          "Apply countermeasures, then periodic assessment (NCSC)"
+        ],
+        [
+          "IOSS OPSEC for All briefing (2021)",
+          "Analyze threat",
+          "Assess effectiveness"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "ICS 700-1 and DoDD 5205.02E via CNSSI 4009-2022; NCSC OPSEC Cycle bulletin (Jan 2023); IOSS OPSEC for All (2021); U.S. Army (Feb 2026)"
+}

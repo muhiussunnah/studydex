@@ -1,0 +1,72 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/9-line-medevac/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/9-line-medevac",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "9-line MEDEVAC request",
+ "title": "Lines 1 to 5 launch the mission. Lines 6 to 9 follow.",
+ "subtitle": "Send the first five within 25 seconds of contact; the rest can go while the crew is en route",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Location",
+     "text": "Grid of the pickup site, with grid zone letters."
+    },
+    {
+     "title": "Radio",
+     "text": "Frequency, call sign and suffix at the site."
+    },
+    {
+     "title": "Precedence",
+     "text": "Patients by urgency, codes A to E."
+    },
+    {
+     "title": "Equipment",
+     "text": "None, hoist, extraction or ventilator."
+    },
+    {
+     "title": "Patient type",
+     "text": "L plus number on litters, A plus number ambulatory."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Line",
+    "Wartime",
+    "Peacetime"
+   ],
+   "rows": [
+    [
+     "6",
+     "Security of the site: N, P, E or X",
+     "Number and type of wound, injury or illness"
+    ],
+    [
+     "7",
+     "Marking method, codes A to E",
+     "Same"
+    ],
+    [
+     "8",
+     "Patient nationality and status, codes A to E",
+     "Same"
+    ],
+    [
+     "9",
+     "CBRN contamination, only if it applies",
+     "Description of the terrain"
+    ]
+   ],
+   "highlight": [
+    0,
+    3
+   ]
+  }
+ ],
+ "source": "ATP 4-02.2, Table C-1 (July 2019); ATP 4-02.11, paras 3-62 and 15-20 (March 2026)"
+}

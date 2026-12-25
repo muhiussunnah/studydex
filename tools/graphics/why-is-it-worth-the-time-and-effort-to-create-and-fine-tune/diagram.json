@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-is-it-worth-the-time-and-effort-to-create-and-fine-tune/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/why-is-it-worth-the-time-and-effort-to-create-and-fine-tune",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Budgeting habit",
+  "title": "A budget habit is a monthly loop, not a one-time form",
+  "subtitle": "Build the plan once, then compare it with real spending every month and adjust",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Track a month",
+          "text": "Keep every receipt and total each spending category."
+        },
+        {
+          "title": "List bills and expenses",
+          "text": "Bills: rent, power, water, phone. Expenses: food, gas, clothes, fun."
+        },
+        {
+          "title": "Subtract from income",
+          "text": "Monthly income minus bills and expenses should be above zero."
+        },
+        {
+          "title": "Compare plan vs actual",
+          "text": "At month end, set the budget next to what you really spent."
+        },
+        {
+          "title": "Adjust and repeat",
+          "text": "Fix figures that keep missing; update when your job or habits change."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "label": "Result below zero?",
+      "text": "Then you are spending more than you make. Look for things in your budget you can change, starting with wants you can cut back."
+    }
+  ],
+  "source": "consumer.gov Making a Budget; CFPB budgeting guide and Spending Tracker; FCAC Making a budget"
+}

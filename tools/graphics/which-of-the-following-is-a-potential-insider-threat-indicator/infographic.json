@@ -1,0 +1,143 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-potential-insider-threat-indicator/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/which-of-the-following-is-a-potential-insider-threat-indicator",
+ "kicker": "Insider threat indicators",
+ "title": "What counts as an insider threat indicator",
+ "subtitle": "The answer in each course version, the seven families of signs, and the ways an insider does harm.",
+ "hero": {
+  "value": "Untreated",
+  "label": "is the word that decides the 2026 question. Untreated alcohol use disorder is an indicator. Psychological treatment is not.",
+  "note": "DISA Cyber Awareness Challenge 2026, Insider Threat"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The course question changes every year",
+   "icon": "clock",
+   "columns": [
+    "Edition",
+    "Question",
+    "Matching option"
+   ],
+   "rows": [
+    [
+     "2026",
+     "Which is a potential indicator?",
+     "Untreated alcohol use disorder"
+    ],
+    [
+     "2025",
+     "Which is a potential indicator?",
+     "Death of a spouse"
+    ],
+    [
+     "2026",
+     "Which behavior should you report?",
+     "Changing workplace behavior abruptly"
+    ],
+    [
+     "2025",
+     "Which behavior should you report?",
+     "Bringing a phone into a prohibited area"
+    ],
+    [
+     "2024",
+     "Which behavior should you report?",
+     "Taking sensitive information home for telework without authorization"
+    ]
+   ],
+   "note": "Matched by StudyDex to the indicator list in each edition's own handout."
+  },
+  {
+   "type": "table",
+   "title": "Seven families of signs",
+   "icon": "layers",
+   "columns": [
+    "Family",
+    "One sign from the lists"
+   ],
+   "rows": [
+    [
+     "Unexplained affluence",
+     "Living beyond one's means"
+    ],
+    [
+     "Security and compliance",
+     "Removing sensitive files without permission"
+    ],
+    [
+     "Judgment and character",
+     "Alcohol or drug misuse"
+    ],
+    [
+     "Criminal or violent conduct",
+     "Hostile or vindictive behavior"
+    ],
+    [
+     "Work performance",
+     "Abrupt change in work habits"
+    ],
+    [
+     "Technical activity",
+     "Copying large numbers of files to a local drive"
+    ],
+    [
+     "Foreign ties",
+     "Contacts or trips that were not reported"
+    ]
+   ],
+   "note": "First six family names from CDSE's 2024 briefing, shortened. Foreign ties from a separate CDSE job aid title."
+  },
+  {
+   "type": "table",
+   "title": "How an insider harms national security",
+   "icon": "shield",
+   "columns": [
+    "Form",
+    "On purpose?",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "Spill",
+     "No",
+     "Information lands on the wrong system"
+    ],
+    [
+     "Leak",
+     "Yes",
+     "Given to someone with no need-to-know"
+    ],
+    [
+     "Espionage",
+     "Yes",
+     "Passed to a foreign nation or competitor"
+    ],
+    [
+     "Sabotage",
+     "Yes",
+     "Systems or property destroyed or blocked"
+    ],
+    [
+     "Targeted violence",
+     "Yes",
+     "A person or group attacked for a reason"
+    ]
+   ],
+   "note": "Five categories from CDSE Insider Threat Awareness. Spills are the most common form."
+  },
+  {
+   "type": "fact",
+   "icon": "check",
+   "tone": "green",
+   "title": "Never an insider threat action",
+   "text": "Lawful First Amendment activity, and whistleblowing through legitimate channels. Disliking a president's decision was a wrong option in 2024 and 2025."
+  }
+ ],
+ "sources": [
+  "DISA, Cyber Awareness Challenge 2024, 2025 and 2026: Insider Threat",
+  "CDSE, Insider Threat Awareness student guide; Insider Threat Awareness Brief (2024)",
+  "CISA, Insider Threat Mitigation Guide (November 2020)"
+ ]
+}

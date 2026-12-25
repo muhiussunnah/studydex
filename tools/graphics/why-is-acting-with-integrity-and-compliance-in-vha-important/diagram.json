@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-is-acting-with-integrity-and-compliance-in-vha-important/diagram-render.webp",
+  "slug": "study-guides/health-medicine/why-is-acting-with-integrity-and-compliance-in-vha-important",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "VHA integrity and compliance",
+  "title": "The answer is trust: Veterans' trust in VHA staff",
+  "subtitle": "OIC's core mission is to enhance and preserve Veterans' trust (VHA Directive 1030, para 2.d)",
+  "blocks": [
+    {"type": "steps", "title": "Five duties of every VHA employee (para 5.q)", "items": [
+      {"title": "Act with integrity", "text": "Under the I CARE core values"},
+      {"title": "Know the rules", "text": "Laws, regulations and standards for your work"},
+      {"title": "Train on time", "text": "All integrity and compliance training for your job"},
+      {"title": "Report promptly", "text": "Raise compliance concerns through any channel"},
+      {"title": "Cooperate", "text": "With compliance investigations and inquiries"}]},
+    {"type": "table", "columns": ["Exam option", "Verdict"], "rows": [
+      ["Builds trust between VHA employees and the Veterans we serve", "Correct: OIC core mission"],
+      ["Prevents senior leaders' wrongdoing; prevents whistleblower retaliation", "Wrong: too narrow, or a separate legal protection"]], "highlight": [0]}
+  ],
+  "source": "VHA Directive 1030(2), VHA Integrity and Compliance Program (Dec. 29, 2020, amended 2022); VA TMS option set"
+}

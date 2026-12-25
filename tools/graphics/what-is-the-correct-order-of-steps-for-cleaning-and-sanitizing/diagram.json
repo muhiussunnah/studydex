@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-correct-order-of-steps-for-cleaning-and-sanitizing/diagram-render.webp",
+  "slug": "study-guides/food-safety/what-is-the-correct-order-of-steps-for-cleaning-and-sanitizing",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: warewashing",
+  "title": "Scrape, wash, rinse, sanitize, air-dry",
+  "subtitle": "Manual cleaning and sanitizing in a three-compartment sink, FDA Food Code 2026",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Scrape", "text": "Food debris into the garbage. §4-603.12"},
+      {"title": "Wash", "text": "Detergent at 110°F or warmer. §4-501.19"},
+      {"title": "Rinse", "text": "Clear water removes detergent. §4-603.16"},
+      {"title": "Sanitize", "text": "171°F water for 30 s, or chemical. §4-703.11"},
+      {"title": "Air-dry", "text": "No cloth towels. §4-901.11"}
+    ]},
+    {"type": "table", "title": "Sanitize step: minimum numbers",
+     "columns": ["Sanitizer", "Concentration", "Water temperature", "Contact time"],
+     "rows": [
+       ["Hot water", "Not applicable", "171°F", "30 seconds"],
+       ["Chlorine", "50 to 99 mg/L", "75°F at pH 8 or less", "7 seconds at 50 mg/L; otherwise 10"],
+       ["Iodine", "12.5 to 25 mg/L", "68°F", "30 seconds"],
+       ["Quaternary ammonium", "Per EPA label", "75°F", "30 seconds"]
+     ], "highlight": [0]}
+  ],
+  "source": "FDA Food Code 2026 §§4-501.19, 4-501.111, 4-501.114, 4-603.12, 4-603.16, 4-703.11, 4-901.11"
+}

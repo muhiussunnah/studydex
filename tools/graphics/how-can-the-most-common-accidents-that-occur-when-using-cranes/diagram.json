@@ -1,0 +1,67 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-can-the-most-common-accidents-that-occur-when-using-cranes/diagram-render.webp",
+  "slug": "study-guides/osha-safety/how-can-the-most-common-accidents-that-occur-when-using-cranes",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Crane safety: 29 CFR 1926 Subpart CC",
+  "title": "Most crane deaths: struck-by and power lines",
+  "subtitle": "Fatality data cited by NIOSH, and the OSHA control for each hazard",
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "50%+",
+          "label": "Crane deaths 2011-2017: struck by object or equipment (BLS)",
+          "tone": "bad"
+        },
+        {
+          "value": "32%",
+          "label": "Crane deaths 1992-2006: power line electrocution (CPWR)",
+          "tone": "warn"
+        },
+        {
+          "value": "24 of 40",
+          "label": "Struck-by-load deaths caused by rigging failure",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Hazard and control",
+      "columns": [
+        "Hazard",
+        "Control",
+        "29 CFR"
+      ],
+      "rows": [
+        [
+          "Swing radius",
+          "Train workers; barricade the hazard area",
+          "1926.1424"
+        ],
+        [
+          "Under the load",
+          "Keep the fall zone clear",
+          "1926.1425"
+        ],
+        [
+          "Power lines",
+          "20-ft check; deenergize, 20 ft or Table A",
+          "1926.1408"
+        ],
+        [
+          "Overturn",
+          "Rated capacity; firm, drained, graded ground",
+          "1926.1417, .1402"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "NIOSH, Lift Zone Safety (2021); 29 CFR 1926.1402, 1408, 1417, 1424, 1425"
+}

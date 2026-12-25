@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-cleaning-up-blood-use-cloth-towels-instead-of-paper-towels/diagram-render.webp",
+  "slug": "study-guides/food-safety/when-cleaning-up-blood-use-cloth-towels-instead-of-paper-towels",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: blood spills",
+  "title": "False: soak up blood with disposable towels, not cloth",
+  "subtitle": "OSHA's bloodborne pathogens rule and CDC spill guidance keep blood on single-use material",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Disposable paper towels",
+        "tone": "ok",
+        "points": [
+          "Used once, then bagged with the gloves",
+          "The blood leaves the area in one step",
+          "Nothing goes to the laundry"
+        ]
+      },
+      "right": {
+        "title": "Reusable cloth towels",
+        "tone": "bad",
+        "points": [
+          "Hold blood that someone must handle again",
+          "OSHA: handle soiled laundry as little as possible",
+          "Can spread blood to hands, bins and surfaces"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Gloves on",
+          "text": "Stop food work nearby"
+        },
+        {
+          "title": "Absorb",
+          "text": "Disposable towels"
+        },
+        {
+          "title": "Clean",
+          "text": "Remove what is left"
+        },
+        {
+          "title": "Disinfect",
+          "text": "EPA List S or fresh bleach"
+        },
+        {
+          "title": "Bag and wash",
+          "text": "Waste out, wash hands"
+        }
+      ]
+    }
+  ],
+  "source": "29 CFR 1910.1030(d)(4); CDC Environmental Infection Control Guidelines E.II; OSHA letter 2010-03-09"
+}

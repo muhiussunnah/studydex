@@ -1,0 +1,56 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/where-should-sanitizing-chemicals-be-stored-in-a-food-establishment/diagram-render.webp",
+  "slug": "study-guides/food-safety/where-should-sanitizing-chemicals-be-stored-in-a-food-establishment",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: chemicals",
+  "title": "Store chemicals apart from food and never above it",
+  "subtitle": "FDA Food Code 2022 §7-201.11: separate them by spacing or partitioning, in an area not above food",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Rule",
+        "Food Code 2022"
+      ],
+      "rows": [
+        [
+          "Separate chemicals from food by spacing or partitioning",
+          "§7-201.11(A)"
+        ],
+        [
+          "Never store them above food, equipment, utensils, linens or single-use items",
+          "§7-201.11(B)"
+        ],
+        [
+          "Sanitizers may stay at the dish area if they cannot contaminate anything",
+          "§7-201.11(B) exception"
+        ],
+        [
+          "Label spray bottles and buckets with the chemical's common name",
+          "§7-102.11"
+        ],
+        [
+          "Never put food in a container that held a chemical",
+          "§7-203.11"
+        ],
+        [
+          "Keep only the chemicals the operation needs",
+          "§7-202.11"
+        ]
+      ],
+      "highlight": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Workplace rule:",
+      "tone": "gray",
+      "text": "Safety data sheets must be readily accessible to workers on every shift (29 CFR 1910.1200(g)(8))."
+    }
+  ],
+  "source": "FDA Food Code 2022 Chapter 7 (same rules in 2017 and 2026); OSHA 29 CFR 1910.1200"
+}

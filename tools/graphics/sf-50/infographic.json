@@ -1,0 +1,56 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-50/infographic-render.webp",
+ "slug": "study-guides/government-civics/sf-50",
+ "kicker": "Federal job records",
+ "title": "The SF 50 on one page",
+ "subtitle": "The new tenure codes, the action codes you will meet, and where to get a copy.",
+ "hero": {
+  "value": "50",
+  "label": "blocks on one form record every change in a federal civilian job",
+  "note": "Standard Form 50, Notification of Personnel Action. Blocks 4, 5-B, 24, 31 and 34 answer most questions."
+ },
+ "sections": [
+  {"type": "table", "title": "Block 24 changed on September 2, 2026", "icon": "alert",
+   "columns": ["Code", "Before", "Now", "Typical employee"],
+   "rows": [
+    ["0", "None", "No Tenure", "On probation, or hired for a year or less"],
+    ["1", "Permanent", "Subgroup 1", "Career, probation finished"],
+    ["2", "Conditional", "Subgroup 2", "Career-conditional, probation finished"],
+    ["3", "Indefinite", "Retired", "Not used on new actions"]
+   ],
+   "note": "OPM bulletin of September 2, 2026. Older forms stay correct for their date."},
+  {"type": "table", "title": "Codes in block 5-A", "icon": "layers",
+   "columns": ["Code", "Meaning"],
+   "rows": [
+    ["100, 101", "Career or career-conditional appointment"],
+    ["170", "Excepted appointment"],
+    ["702, 721", "Promotion, reassignment"],
+    ["893, 894", "Step increase, general raise"],
+    ["317, 352", "Resignation, move to another agency"],
+    ["001, 002", "Cancellation, correction"]
+   ]},
+  {"type": "compare", "title": "Two blocks people mix up", "icon": "eye",
+   "left": {"title": "Block 31", "icon": "sun", "tone": "blue", "points": ["Service date for annual leave", "Sets 4, 6 or 8 hours a pay period", "Not your retirement date"]},
+   "right": {"title": "Block 34", "icon": "shield", "tone": "amber", "points": ["1 competitive, 2 excepted", "3 and 4 are for the SES", "Describes the job, not your status"]}},
+  {"type": "table", "title": "Where to get a copy", "icon": "info",
+   "columns": ["You are", "Ask"],
+   "rows": [
+    ["Working for an agency", "eOPF or your HR office"],
+    ["Separated, records in eOPF", "OPM Documents Request Service, after 30 days"],
+    ["Separated under 120 days, no eOPF", "Your last agency"],
+    ["Separated longer", "National Personnel Records Center, in writing"]
+   ],
+   "note": "Standard Form 180 is for military records and will not bring you an SF 50."},
+  {"type": "steps", "title": "When a new form arrives", "icon": "check", "items": [
+   {"title": "Read it that week", "text": "Check name, date, grade, step, tenure and leave date.", "icon": "eye"},
+   {"title": "Report an error in writing", "text": "Name the block. The fix comes as a new form coded 002.", "icon": "alert"},
+   {"title": "Save your own copy", "text": "Your eOPF access ends when you leave.", "icon": "shield"}
+  ]}
+ ],
+ "sources": [
+  "OPM Guide to Processing Personnel Actions (December 2026)",
+  "OPM tenure group bulletin (September 2, 2026); SF 50 (Rev. 7/91)",
+  "National Archives; eOPF help desk; OPM Documents Request Service"
+ ]
+}

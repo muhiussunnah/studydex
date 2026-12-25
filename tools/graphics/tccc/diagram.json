@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/tccc/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/tccc",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Tactical Combat Casualty Care",
+  "title": "TCCC: the danger decides what you treat",
+  "subtitle": "Three phases of care, and where each MARCH PAWS letter sits in the May 1, 2026 guidelines",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Care Under Fire/Threat", "text": "Return fire and take cover. The only treatment: a hasty tourniquet for heavy bleeding."},
+      {"title": "Tactical Field Care", "text": "Security first, then triage. Work through every MARCH letter and fill in the card."},
+      {"title": "Tactical Evacuation Care", "text": "Hand over, reassess every injury and treatment, and keep the card updated."}
+    ]},
+    {"type": "table", "title": "MARCH PAWS and the matching guideline section (Tactical Field Care)",
+     "columns": ["MARCH", "Section", "PAWS", "Section"],
+     "rows": [
+       ["Massive bleeding", "3", "Pain", "11"],
+       ["Airway", "4", "Antibiotics", "12"],
+       ["Respiration", "5", "Wounds", "13 and 14"],
+       ["Circulation", "6", "Splints", "16"],
+       ["Hypothermia, head injury", "7 and 8", "Card (DD Form 1380)", "19"]
+     ], "highlight": [0]}
+  ],
+  "source": "TCCC Guidelines (May 1, 2026); JTS course plans for ASM (2019) and CMC (2022). Letter matching by StudyDex."
+}

@@ -1,0 +1,63 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/if-the-patient-s-chest-is-not-inflating-during-the-breathing-task/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/if-the-patient-s-chest-is-not-inflating-during-the-breathing-task",
+  "kicker": "Rescue breaths: chest not rising",
+  "title": "No chest rise? Check the airway, then the seal",
+  "subtitle": "What to do between the first and second rescue breath, per AHA 2025 and Red Cross guidance",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Breath 1: no rise",
+          "text": "Air is not reaching the lungs"
+        },
+        {
+          "title": "Retilt the head",
+          "text": "Head tilt-chin lift; jaw thrust if neck injury"
+        },
+        {
+          "title": "Reseal, breath 2",
+          "text": "Tight mask or mouth seal, over 1 second"
+        },
+        {
+          "title": "Still no rise",
+          "text": "Start chest compressions right away"
+        },
+        {
+          "title": "Look in the mouth",
+          "text": "Before breaths: remove a visible object only"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Likely cause and the fix",
+      "columns": [
+        "Likely cause",
+        "Fix"
+      ],
+      "rows": [
+        [
+          "Head not tilted back far enough",
+          "Reopen the airway with a head tilt-chin lift"
+        ],
+        [
+          "Air leaking around the mask or lips",
+          "Reseal; with a bag-mask, one rescuer seals with 2 hands"
+        ],
+        [
+          "Object blocking the airway",
+          "Compressions, then look before each set of breaths"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7, sections 6.3, 8.1, 10.2; Red Cross Adult and Child Cardiac Arrest FAQs"
+}

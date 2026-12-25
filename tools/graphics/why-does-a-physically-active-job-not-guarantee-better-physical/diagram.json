@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-does-a-physically-active-job-not-guarantee-better-physical/diagram-render.webp",
+  "slug": "study-guides/fitness-pe/why-does-a-physically-active-job-not-guarantee-better-physical",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "PE: activity vs exercise",
+  "title": "Busy at work is not the same as training",
+  "subtitle": "How leisure exercise and work activity differ, and six proposed reasons work activity lacks the heart benefits",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Leisure-time exercise", "tone": "ok", "points": ["Dynamic movement at conditioning intensity", "Short sessions with enough recovery", "Done voluntarily, under your control"]},
+     "right": {"title": "Work activity", "tone": "warn", "points": ["Static loading, heavy lifting, awkward postures", "7-12 hours a day, little recovery", "Low control over pace, heat and rest"]}},
+    {"type": "table", "title": "Six proposed reasons (Holtermann et al., 2018)",
+     "columns": ["Reasons 1-3", "Reasons 4-6"],
+     "rows": [
+       ["1. Intensity too low, duration too long", "4. Not enough recovery time"],
+       ["2. Raises 24-hour heart rate", "5. Low worker control"],
+       ["3. Raises 24-hour blood pressure", "6. Raises inflammation"]
+     ]}
+  ],
+  "source": "Holtermann A, Krause N, van der Beek AJ, Straker L. Br J Sports Med 2018;52:149-150"
+}

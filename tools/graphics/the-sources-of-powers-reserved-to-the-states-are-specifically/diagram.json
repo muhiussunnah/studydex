@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-sources-of-powers-reserved-to-the-states-are-specifically/diagram-render.webp",
+  "slug": "study-guides/government-civics/the-sources-of-powers-reserved-to-the-states-are-specifically",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Federalism: reserved powers",
+  "title": "The Tenth Amendment reserves what is left over",
+  "subtitle": "It lists no powers. It works by subtraction from the rest of the Constitution.",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Start with all power", "text": "Everything a government could do."},
+      {"title": "Minus delegated powers", "text": "Given to the United States, e.g. Art. I, Sec. 8."},
+      {"title": "Minus state prohibitions", "text": "Denied to the states, e.g. Art. I, Sec. 10."},
+      {"title": "Remainder is reserved", "text": "To the states or the people: Amendment X."}
+    ]},
+    {"type": "table", "title": "Clauses students confuse with the answer",
+     "columns": ["Provision", "What it does"],
+     "rows": [
+       ["Tenth Amendment", "Reserves undelegated powers to the states or the people"],
+       ["Ninth Amendment", "Protects unlisted rights retained by the people"],
+       ["Art. VI, cl. 2 (Supremacy Clause)", "Makes federal law the supreme law of the land"],
+       ["Art. I, Sec. 8, cl. 18 (Necessary and Proper)", "Gives Congress implied powers to carry out its own"]
+     ], "highlight": [0]}
+  ],
+  "source": "U.S. Constitution and Bill of Rights (National Archives); Constitution Annotated, Amdt10.1-10.2"
+}

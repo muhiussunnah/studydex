@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-correctly-organizes-these-genetic-terms/diagram-render.webp",
+  "slug": "study-guides/biology/which-of-the-following-correctly-organizes-these-genetic-terms",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Genetic terms, smallest to largest",
+  "title": "Nucleotide, gene, DNA molecule, chromosome",
+  "subtitle": "Each level is built from the one before it, so the part always comes before the whole",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Nucleotide",
+          "text": "A sugar, a phosphate group and one base: A, C, G or T."
+        },
+        {
+          "title": "Gene",
+          "text": "A DNA segment that encodes an RNA molecule."
+        },
+        {
+          "title": "DNA molecule",
+          "text": "One long double helix that carries many genes."
+        },
+        {
+          "title": "Chromosome",
+          "text": "A single DNA molecule packaged with proteins."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "The same ladder in one human body cell",
+      "items": [
+        {
+          "value": "~3 billion",
+          "label": "nucleotides, human genome",
+          "tone": "teal"
+        },
+        {
+          "value": "~20,000",
+          "label": "protein-coding genes",
+          "tone": "teal"
+        },
+        {
+          "value": "46",
+          "label": "chromosomes (23 pairs)",
+          "tone": "teal"
+        },
+        {
+          "value": "~2 m",
+          "label": "DNA length per nucleus",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "genome.gov Talking Glossary (Nucleotide, Gene, Chromosome, Genome); OpenStax Biology 2e, section 10.1"
+}

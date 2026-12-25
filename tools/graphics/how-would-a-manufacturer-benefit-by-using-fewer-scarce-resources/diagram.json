@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-would-a-manufacturer-benefit-by-using-fewer-scarce-resources/diagram-render.webp",
+  "slug": "study-guides/economics/how-would-a-manufacturer-benefit-by-using-fewer-scarce-resources",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: scarcity and cost",
+  "title": "Answer: the product is less expensive to produce",
+  "subtitle": "How cutting scarce inputs turns into lower cost and higher profit",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Use fewer scarce inputs",
+          "text": "Less scarce material, energy or machine time per unit."
+        },
+        {
+          "title": "Pay less for inputs",
+          "text": "Each input has a cost to the firm."
+        },
+        {
+          "title": "Lower total cost",
+          "text": "Total cost is what the firm pays to produce and sell."
+        },
+        {
+          "title": "Higher profit",
+          "text": "Profit = total revenue minus total cost, or room to cut the price."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Bonus effect:",
+      "text": "Lower costs mean higher profits, so firms supply more at any given price: supply shifts right.",
+      "tone": "ok"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Wrong choice",
+        "Problem"
+      ],
+      "rows": [
+        [
+          "It would be more expensive to produce",
+          "Reverses the logic: fewer costly inputs lower cost"
+        ],
+        [
+          "Demand for the product would rise",
+          "Input use changes cost, not what buyers want"
+        ]
+      ]
+    }
+  ],
+  "source": "OpenStax Principles of Economics 3e, 1.1, 3.2 and 7.1"
+}

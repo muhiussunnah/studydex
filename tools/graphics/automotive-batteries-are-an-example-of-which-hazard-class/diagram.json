@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/automotive-batteries-are-an-example-of-which-hazard-class/diagram-render.webp",
+  "slug": "study-guides/osha-safety/automotive-batteries-are-an-example-of-which-hazard-class",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "DOT hazard classes: batteries",
+  "title": "Car batteries are Class 8: corrosive",
+  "subtitle": "Acid or alkali electrolyte puts wet batteries in Class 8; lithium-ion batteries are Class 9",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "Class 8: corrosive material", "tone": "bad", "points": ["UN2794: wet, filled with acid (car battery)", "UN2795: wet, filled with alkali", "UN2800: wet, non-spillable", "Packaging: 49 CFR 173.159 and 173.159a"]},
+       "right": {"title": "Class 9: miscellaneous", "tone": "warn", "points": ["UN3480: lithium ion batteries", "UN3481: lithium ion in equipment", "UN3171: battery-powered vehicle", "Packaging: 49 CFR 173.185 and 173.220"]}}
+    ]},
+    {"type": "callout", "label": "Why Class 8:", "tone": "gray", "text": "49 CFR 173.136: material that causes irreversible skin damage or severely corrodes steel or aluminum."}
+  ],
+  "source": "49 CFR 172.101 Hazardous Materials Table; 49 CFR 173.2, 173.136, 173.140"
+}

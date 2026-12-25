@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/it-is-acceptable-to-mix-used-absorbents-true-false/diagram-render.webp",
+  "slug": "study-guides/osha-safety/it-is-acceptable-to-mix-used-absorbents-true-false",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Spill cleanup: true or false",
+  "title": "False: keep used absorbents apart",
+  "subtitle": "A used absorbent carries the hazard of what it soaked up. Mixing creates two risks.",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "Reaction risk (40 CFR 265 App. V)", "tone": "bad", "points": ["Caustics + acids: heat, violent reaction", "Reactive metals + acids: fire, hydrogen gas", "Cyanide or sulfide + acids: toxic gas", "Strong oxidizers + flammables: fire"]},
+       "right": {"title": "Waste risk (EPA RCRA rules)", "tone": "warn", "points": ["Waste determination comes before mixing (262.11)", "Listed waste in the mix: all of it hazardous (261.3)", "Dilution is no substitute for treatment (268.3)", "Incompatibles kept out of one container (262.17)"]}}
+    ]},
+    {"type": "callout", "label": "Safe default:", "tone": "ok", "text": "One container per absorbed material, marked with what it holds; check SDS Sections 6, 7, 8 and 10."}
+  ],
+  "source": "40 CFR 265 Appendix V; 40 CFR 261.3, 262.11, 262.17, 268.3; 29 CFR 1910.1200 App. D"
+}

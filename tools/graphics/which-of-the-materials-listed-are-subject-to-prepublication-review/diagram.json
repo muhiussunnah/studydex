@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-materials-listed-are-subject-to-prepublication-review/diagram-render.webp",
+  "slug": "study-guides/government-civics/which-of-the-materials-listed-are-subject-to-prepublication-review",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Prepublication review",
+  "title": "All of them, whatever the format",
+  "subtitle": "How to tell whether DoD prepublication review applies, and the four categories CDSE lists",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Will the public see it?", "text": "Book, article, speech, briefing, post, thesis, or a release through Congress or the courts."},
+      {"title": "Is DoD behind it?", "text": "It draws on DoD information, your DoD role, or access you held. Hobby topics are exempt only with no link."},
+      {"title": "Submit the final draft", "text": "Send the complete version, with your publication plan, to DOPSR or where your security office directs."},
+      {"title": "Publish after clearance", "text": "Allow several months for long works. The duty is lifelong, so former staff submit too."}
+    ]},
+    {"type": "table", "title": "Subject to prepublication review (CDSE IF142)",
+     "columns": ["Category", "Examples"],
+     "rows": [
+       ["Sent to a publisher or producer", "Books, manuscripts, articles for an editor, movie producer or game purveyor"],
+       ["Publicly disseminated", "Any speech, briefing, article or other content"],
+       ["Released to the public", "Including through Congress or the courts"],
+       ["Official or cleared-author material", "Government and defense industry products; work by cleared or formerly cleared people"]
+     ]}
+  ],
+  "source": "CDSE IF142 student guide (2024); DoDI 5230.09; DoDI 5230.29; DTM 24-005; DOPSR FAQ"
+}

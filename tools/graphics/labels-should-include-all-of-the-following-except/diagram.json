@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/labels-should-include-all-of-the-following-except/diagram-render.webp",
+  "slug": "study-guides/food-safety/labels-should-include-all-of-the-following-except",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: food labels",
+  "title": "The except answer: possible contaminants",
+  "subtitle": "The four usual choices, whether a label carries them, and the US rule behind each",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Choice", "On the label?", "Rule"],
+     "rows": [
+       ["Product and nutrition information", "Required (Nutrition Facts unless exempt)", "Food Code §3-602.11; 21 CFR 101"],
+       ["How to store it", "Required on perishable packaged meat", "9 CFR 317.2(k): \"Keep Refrigerated\""],
+       ["When to consume it by", "Common; federally required only on infant formula", "USDA FSIS, Food Product Dating"],
+       ["Possible contaminants", "Not required; \"may contain\" is voluntary", "FDA, Food Allergies"]
+     ], "highlight": [3]},
+    {"type": "callout", "label": "In a restaurant kitchen:", "tone": "teal",
+     "text": "Ready-to-eat TCS food held over 24 hours gets a discard date, at most 7 days at 41°F (Food Code §3-501.17)."}
+  ],
+  "source": "FDA Food Code 2026 §§3-501.17, 3-602.11; 9 CFR 317.2(k); USDA FSIS; FDA Food Allergies"
+}

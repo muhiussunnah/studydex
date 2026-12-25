@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-transmitting-sensitive/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: SCI",
+  "title": "True: you must be courier-briefed to transport SCI",
+  "subtitle": "How SCI may move: by an accredited system, an approved SCI fax, a prompt print run or a briefed courier",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Electronic", "text": "Only on a system accredited for SCI, such as JWICS. Never SIPRNet."},
+      {"title": "Fax", "text": "Only on an approved SCI fax machine, with the document marked."},
+      {"title": "Printing", "text": "Allowed. Retrieve it promptly and add the right cover sheet."},
+      {"title": "Hand-carry", "text": "Only if you are courier-briefed for SCI and follow agency policy."}
+    ]},
+    {"type": "table", "title": "The keyed answer by exam version",
+     "columns": ["Version (wrong options seen)", "True statement"],
+     "rows": [
+       ["Current sets: never print SCI; no coversheet in open storage; certified mail only", "You must be courier-briefed for SCI to transport it"],
+       ["FY24 sets: no coversheet in open storage; collateral fax; anyone with access may carry", "Printed SCI must be retrieved promptly from the printer"]
+     ], "highlight": [0]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Information Security; DoDM 5200.01 Vol. 3, Encl. 4 and 7"
+}

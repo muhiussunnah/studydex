@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-is-true-of-mobile-ladder-locking-mechanisms/diagram.png",
+  "slug": "study-guides/osha-safety/which-is-true-of-mobile-ladder-locking-mechanisms",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA mobile ladder stands",
+  "title": "Locked: the stand must not move while anyone is on it",
+  "subtitle": "29 CFR 1910.23(e)(1): the movement rules plus the numbers that keep a stand from tipping",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "True", "tone": "ok", "points": ["Casters need a system to impede horizontal movement, (e)(1)(vii)", "The stand does not move with an employee on it, (e)(1)(viii)", "Engage the locks before the first step"]},
+     "right": {"title": "False", "tone": "bad", "points": ["Locks are only for tall stands", "You can set them after you climb", "Rolling a short way with a worker aboard is fine"]}},
+    {"type": "stats", "items": [
+      {"value": "16 in", "label": "Minimum step width", "tone": "teal"},
+      {"value": "4x", "label": "Maximum intended load the stand must hold", "tone": "warn"},
+      {"value": "4:1", "label": "Max height to shortest base without extra support", "tone": "bad"},
+      {"value": "29.5-37 in", "label": "Handrail height when the top step is 4 ft or higher", "tone": "gray"}
+    ]}
+  ],
+  "source": "29 CFR 1910.23(e)(1)(i)-(viii)"
+}

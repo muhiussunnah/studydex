@@ -1,0 +1,60 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-responsible-for-most-of-the-recent-pii",
+ "kicker": "PII breaches",
+ "title": "Phishing, and True on the true-or-false version",
+ "subtitle": "The signs of a phishing message, as the Cyber Awareness Challenge lists them",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Plausible sender",
+     "text": "Claims to be your service, agency, Internet provider or bank."
+    },
+    {
+     "title": "Real-looking site",
+     "text": "Directs you to a website that looks genuine."
+    },
+    {
+     "title": "Update or validate",
+     "text": "Claims you must update or validate your information."
+    },
+    {
+     "title": "Dire consequences",
+     "text": "Threatens what happens if you do not act."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three questions people mix up",
+   "columns": [
+    "Question or statement",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Which is responsible for most of the recent PII data breaches?",
+     "Phishing"
+    ],
+    [
+     "Phishing is responsible for most of the recent PII breaches. True or false?",
+     "True"
+    ],
+    [
+     "Cyber Awareness: most commonly reported cause of PII breaches",
+     "Failure to encrypt e-mail containing PII"
+    ]
+   ],
+   "highlight": [
+    0,
+    1
+   ]
+  }
+ ],
+ "source": "DoD PII awareness training; DISA Cyber Awareness Challenge 2026; OMB M-17-12",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-responsible-for-most-of-the-recent-pii/diagram-render.webp"
+}

@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-nims-management-characteristic-includes-developing-and-issuing/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-nims-management-characteristic-includes-developing-and-issuing",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS management characteristics",
+  "title": "Management by Objectives includes issuing assignments",
+  "subtitle": "The four parts NIMS 2017 lists under Management by Objectives (p. 21)",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Establish objectives", "text": "Specific, measurable objectives, set by the IC or Unified Command."},
+      {"title": "Identify how", "text": "Strategies, tactics, tasks and activities to achieve them."},
+      {"title": "Develop and issue", "text": "Assignments, plans, procedures and protocols. The exam phrase."},
+      {"title": "Document results", "text": "Measure against objectives and inform the next period."}
+    ]},
+    {"type": "table", "title": "Same phrase in both editions of NIMS",
+     "columns": ["Edition", "How Management by Objectives is listed"],
+     "rows": [
+       ["NIMS 3rd edition, October 2017, p. 21", "Four parts; developing and issuing assignments is the third"],
+       ["NIMS, December 2008, p. 47", "Five parts; developing and issuing assignments is the third"]
+     ], "highlight": [0]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017) p. 21; NIMS (FEMA, December 2008) Component IV, p. 47"
+}

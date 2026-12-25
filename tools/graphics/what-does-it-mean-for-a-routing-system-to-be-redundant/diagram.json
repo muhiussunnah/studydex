@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-does-it-mean-for-a-routing-system-to-be-redundant/diagram-render.webp",
+  "slug": "study-guides/computer-technology/what-does-it-mean-for-a-routing-system-to-be-redundant",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Networks: fault tolerance",
+  "title": "Redundant routing means more than one path",
+  "subtitle": "If a router or link fails, data takes another route, so the network keeps working",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "One path: not redundant", "tone": "bad", "points": [
+       "One failed router or link cuts devices off",
+       "That part is a single point of failure"]},
+     "right": {"title": "Two or more paths: redundant", "tone": "ok", "points": [
+       "Data is sent via a different route",
+       "The system is fault-tolerant",
+       "Costs extra routers, links and setup"]}},
+    {"type": "table", "title": "How routers notice a failure (values from the standards)",
+     "columns": ["Protocol", "What happens", "Timing"],
+     "rows": [
+       ["OSPF, RFC 2328", "Neighbors stop hearing Hello packets, then routes are recomputed", "Hello every 10 s on a LAN; dead interval a multiple, say 4x"],
+       ["VRRP v3, RFC 5798", "A backup router takes over the failed default gateway", "Around 3 s with default settings"]
+     ], "highlight": []}
+  ],
+  "source": "AP CSP Course and Exam Description (2023), CSN-1.E; IETF RFC 2328 App. C.3; RFC 5798 sec. 1.3"
+}

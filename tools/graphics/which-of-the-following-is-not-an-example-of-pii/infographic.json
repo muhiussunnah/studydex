@@ -1,0 +1,115 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-not-an-example-of-pii/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii",
+ "kicker": "Personally identifiable information",
+ "title": "PII on one page: what counts, what does not, how to protect it",
+ "subtitle": "The federal definition, the NIST examples and the Cyber Awareness Challenge handling rules.",
+ "hero": {
+  "value": "PII",
+  "label": "Information that can distinguish or trace a person's identity, alone or combined with linked or linkable information",
+  "note": "OMB M-17-12 (January 3, 2017)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "PII examples from NIST SP 800-122",
+   "icon": "layers",
+   "columns": [
+    "Group",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Names",
+     "Full name, maiden name, mother's maiden name, alias"
+    ],
+    [
+     "ID numbers",
+     "SSN, passport, driver's license, taxpayer ID, patient ID, account numbers"
+    ],
+    [
+     "Address",
+     "Street address or e-mail address"
+    ],
+    [
+     "Asset information",
+     "IP or MAC address that consistently links to a person"
+    ],
+    [
+     "Personal characteristics",
+     "Photos, x-rays, fingerprints, other biometrics"
+    ],
+    [
+     "Property",
+     "Vehicle registration number or title number"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Linked vs linkable",
+   "icon": "eye",
+   "left": {
+    "title": "Linked",
+    "icon": "layers",
+    "tone": "navy",
+    "points": [
+     "Information about a person that is logically associated with other information about that person"
+    ]
+   },
+   "right": {
+    "title": "Linkable",
+    "icon": "spark",
+    "tone": "blue",
+    "points": [
+     "Information that could be logically associated with other information about the person, so it can become PII when combined"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Cyber Awareness: PII and PHI",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "PHI",
+     "label": "A subset of PII: health, provision of healthcare, or payment for healthcare",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "Encrypt",
+     "label": "Use encryption when e-mailing PII",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "Gov only",
+     "label": "Send PII only between Government e-mail accounts, never personal e-mail",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "GFE",
+     "label": "Use only Government-furnished or Government-approved equipment to process PII",
+     "icon": "tool",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Why make and model are not PII",
+   "text": "Many people own the same car or phone model, so the model alone cannot distinguish or trace one person. A vehicle registration or title number can, which is why NIST lists those as PII."
+  }
+ ],
+ "sources": [
+  "OMB M-17-12 (Jan 3, 2017)",
+  "NIST SP 800-122 (April 2010), Sec. 2.1",
+  "DISA Cyber Awareness Challenge 2026, Information Security",
+  "DISA Cyber Awareness Challenge 2024, 2025 and 2026 knowledge checks"
+ ]
+}

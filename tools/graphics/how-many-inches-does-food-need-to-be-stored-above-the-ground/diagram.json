@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-many-inches-does-food-need-to-be-stored-above-the-ground/diagram-render.webp",
+  "slug": "study-guides/food-safety/how-many-inches-does-food-need-to-be-stored-above-the-ground",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: storage",
+  "title": "Store food at least 6 inches above the floor",
+  "subtitle": "Floor clearances in FDA Food Code 2022 (the same numbers in the 2017 and 2026 editions)",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Minimum clearance in inches",
+      "unit": " in",
+      "max": 6,
+      "items": [
+        {
+          "label": "Food in storage (§3-305.11)",
+          "value": 6,
+          "tone": "teal",
+          "text": "6 in"
+        },
+        {
+          "label": "Clean utensils, linens, single-use items (§4-903.11)",
+          "value": 6,
+          "tone": "teal",
+          "text": "6 in"
+        },
+        {
+          "label": "Fixed floor equipment on legs (§4-402.12(A))",
+          "value": 6,
+          "tone": "gray",
+          "text": "6 in"
+        },
+        {
+          "label": "Same, if all floor under it is within 6 in of access",
+          "value": 4,
+          "tone": "gray",
+          "text": "4 in"
+        },
+        {
+          "label": "Fixed counter equipment, above the table (§4-402.12(D))",
+          "value": 4,
+          "tone": "gray",
+          "text": "4 in"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Allowed lower:",
+      "tone": "warn",
+      "text": "Packaged food on dollies, pallets or racks, and cased cans, bottles or milk crates on a clean, dry floor (§3-305.11(B), (C))."
+    }
+  ],
+  "source": "FDA Food Code 2022 §§3-305.11, 4-903.11, 4-402.12"
+}

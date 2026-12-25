@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-would-be-considered-permissible-under-section/diagram-render.webp",
+  "slug": "study-guides/health-medicine/which-of-the-following-would-be-considered-permissible-under-section",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Section 1557 nondiscrimination",
+  "title": "Permissible: a diverse broker team prospecting locally",
+  "subtitle": "Training scenarios sorted by the 45 CFR Part 92 rule that decides them",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Permissible", "tone": "ok", "points": [
+       "Diverse workforce; agents prospect through community-based marketing and their community of influence",
+       "Declining an MA-PD sale to a 55-year-old who is not Medicare eligible",
+       "ACA premiums that vary by age within 3:1 for adults (45 CFR 147.102)"]},
+     "right": {"title": "Prohibited", "tone": "bad", "points": [
+       "Refusing an application from someone of a different race (92.101; 92.207(b)(1))",
+       "Requiring agents to work only where their own ethnic group lives (92.207(b)(2))",
+       "An extra wellness-visit copay for female members (92.207(b)(1))"]}},
+    {"type": "callout", "tone": "warn", "label": "The trap:", "text": "both brokers hired diverse staff. One lets agents reach their communities; the other confines agents to them by ethnicity."}
+  ],
+  "source": "45 CFR 92.101, 92.207, 91.13 and 147.102 (eCFR, Dec 2026); agent and broker Section 1557 training scenarios"
+}

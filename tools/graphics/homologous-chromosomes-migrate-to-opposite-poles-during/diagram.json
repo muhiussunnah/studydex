@@ -1,0 +1,63 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/homologous-chromosomes-migrate-to-opposite-poles-during/diagram-render.webp",
+  "slug": "study-guides/biology/homologous-chromosomes-migrate-to-opposite-poles-during",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Meiosis: homologous chromosomes",
+  "title": "Homologs go to opposite poles in anaphase I",
+  "subtitle": "Sister chromatids stay joined at the centromere until anaphase II",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Prophase I",
+          "text": "Homologs pair up (synapsis) and can cross over."
+        },
+        {
+          "title": "Metaphase I",
+          "text": "Pairs line up at the equator in random orientation."
+        },
+        {
+          "title": "Anaphase I",
+          "text": "Homologs are pulled apart; sister chromatids stay joined."
+        },
+        {
+          "title": "Telophase I",
+          "text": "Two haploid cells result from one diploid cell."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What separates in each anaphase",
+      "columns": [
+        "Anaphase",
+        "What moves to opposite poles",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Mitosis",
+          "Sister chromatids",
+          "Two identical nuclei, same chromosome number"
+        ],
+        [
+          "Meiosis I (anaphase I)",
+          "Homologous chromosomes",
+          "Chromosome number halved (reductional)"
+        ],
+        [
+          "Meiosis II (anaphase II)",
+          "Sister chromatids",
+          "Four haploid nuclei in total"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    }
+  ],
+  "source": "OpenStax Biology 2e, sections 10.2 and 11.1"
+}

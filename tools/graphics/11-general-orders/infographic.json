@@ -1,0 +1,159 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/11-general-orders/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/11-general-orders",
+ "kicker": "General orders",
+ "title": "The 11 general orders, word for word",
+ "subtitle": "The Marine Corps wording, the lines the Navy changes, and the shorter Army and Air Force sets.",
+ "hero": {
+  "value": "11",
+  "label": "general orders in the Navy and Marine Corps. The Army and Air Force Security Forces use three.",
+  "note": "Same job: hold the post, stay alert, report, and leave only when properly relieved."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Marine Corps: all 11 orders",
+   "icon": "shield",
+   "columns": [
+    "No.",
+    "Exact wording"
+   ],
+   "rows": [
+    [
+     "1",
+     "To take charge of this post and all government property in view."
+    ],
+    [
+     "2",
+     "To walk my post in a military manner, keeping always on the alert and observing everything that takes place within sight or hearing."
+    ],
+    [
+     "3",
+     "To report all violations of orders I am instructed to enforce."
+    ],
+    [
+     "4",
+     "To repeat all calls from posts more distant from the guardhouse than my own."
+    ],
+    [
+     "5",
+     "To quit my post only when properly relieved."
+    ],
+    [
+     "6",
+     "To receive, obey, and pass on to the sentry who relieves me, all orders from the commanding officer, officer of the day, and officers, and noncommissioned officers of the guard only."
+    ],
+    [
+     "7",
+     "To talk to no one except in the line of duty."
+    ],
+    [
+     "8",
+     "To give the alarm in case of fire or disorder."
+    ],
+    [
+     "9",
+     "To call the corporal of the guard in any case not covered by instructions."
+    ],
+    [
+     "10",
+     "To salute all officers and all colors and standards not cased."
+    ],
+    [
+     "11",
+     "To be especially watchful at night and during the time for challenging, to challenge all persons on or near my post and to allow no one to pass without proper authority."
+    ]
+   ],
+   "note": "Poster by Marine Corps Installations East, based on MCO 5530.15."
+  },
+  {
+   "type": "table",
+   "title": "What the Navy changes",
+   "icon": "layers",
+   "columns": [
+    "Order",
+    "Marine Corps",
+    "Navy"
+   ],
+   "rows": [
+    [
+     "4",
+     "posts more distant from the guardhouse",
+     "any post more distant from the guardhouse (quarterdeck)"
+    ],
+    [
+     "6",
+     "officer of the day, and officers, and noncommissioned officers of the guard",
+     "command duty officer, officer of the deck, and officers and petty officers of the watch"
+    ],
+    [
+     "9",
+     "corporal of the guard",
+     "officer of the deck"
+    ]
+   ],
+   "note": "Navy wording: NJROTC Cadet Reference Manual, 2024."
+  },
+  {
+   "type": "steps",
+   "title": "Army: three general orders",
+   "icon": "law",
+   "items": [
+    {
+     "title": "Guard and stay",
+     "text": "I will guard everything within the limits of my post and quit my post only when properly relieved.",
+     "icon": "shield"
+    },
+    {
+     "title": "Obey and perform",
+     "text": "I will obey my special orders and perform all my duties in a military manner.",
+     "icon": "check"
+    },
+    {
+     "title": "Report",
+     "text": "I will report violations of my special orders, emergencies, and anything not covered in my instructions to the Commander of the Relief.",
+     "icon": "alert"
+    }
+   ],
+   "note": "TC 3-22.6, Guard Duty. The short titles are study aids."
+  },
+  {
+   "type": "steps",
+   "title": "Air Force Security Forces: three",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Protect and stay",
+     "text": "I will take charge of my post and protect personnel and property for which I am responsible until properly relieved.",
+     "icon": "shield"
+    },
+    {
+     "title": "Report and ask",
+     "text": "I will report all violations of orders I am entrusted to enforce and will call my superior in any case not covered by instructions.",
+     "icon": "info"
+    },
+    {
+     "title": "Alarm",
+     "text": "I will sound the alarm in case of disorder or emergency.",
+     "icon": "alert"
+    }
+   ],
+   "note": "From a 2003 copy of AFMAN 31-201, Volume 1. Confirm the current wording with your unit."
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "amber",
+   "title": "Why order 5 matters most",
+   "text": "Leaving a post before being relieved, or sleeping on it, is a crime under Article 95 of the UCMJ (10 U.S.C. 895)."
+  }
+ ],
+ "sources": [
+  "MCIEAST General Orders poster, MCO 5530.15 (2019)",
+  "NJROTC Cadet Reference Manual, 4th ed. (2024)",
+  "Army TC 3-22.6 (2017, Change 1 2019)",
+  "AFMAN 31-201 Vol. 1 (2003 copy)",
+  "10 U.S.C. 895"
+ ]
+}

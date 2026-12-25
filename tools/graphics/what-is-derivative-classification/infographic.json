@@ -1,0 +1,148 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-derivative-classification/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-derivative-classification",
+ "kicker": "Derivative classification",
+ "title": "Derivative classification: true, false and what to do",
+ "subtitle": "The statements that trip people up, the training clocks and what to do when sources clash.",
+ "hero": {
+  "value": "2",
+  "label": "authorized sources: a security classification guide and a properly marked source document",
+  "note": "CDSE IF103 student guide, September 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "True or false?",
+   "icon": "check",
+   "columns": [
+    "Statement",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "New material is marked to match its authorized sources",
+     "True"
+    ],
+    [
+     "You analyze information to find what needs classification",
+     "True"
+    ],
+    [
+     "Photocopying a Secret document is derivative classification",
+     "False"
+    ],
+    [
+     "You need original classification authority",
+     "False"
+    ],
+    [
+     "You can classify from memory",
+     "False"
+    ],
+    [
+     "A fact in the news is no longer classified",
+     "False"
+    ]
+   ],
+   "note": "E.O. 13526, sections 2.1 and 6.1; 32 CFR 117.13; DoDM 5200.01 Volume 1; CDSE IF103."
+  },
+  {
+   "type": "stats",
+   "title": "The clocks",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 year",
+     "label": "DoD refresher training",
+     "tone": "navy"
+    },
+    {
+     "value": "2 years",
+     "label": "national minimum, and the contractor rule",
+     "tone": "blue"
+    },
+    {
+     "value": "30 days",
+     "label": "for an agency to decide on information you send up",
+     "tone": "blue"
+    },
+    {
+     "value": "180 days",
+     "label": "longest DoD tentative classification",
+     "tone": "amber"
+    }
+   ],
+   "note": "CDSE IF103; 32 CFR 2001.70(d) and 117.12(h); E.O. 13526, 1.3(e); DoDM 5200.01 Volume 1, Enclosure 4."
+  },
+  {
+   "type": "table",
+   "title": "Sources you may not use",
+   "icon": "alert",
+   "columns": [
+    "Not a source",
+    "Why it fails"
+   ],
+   "rows": [
+    [
+     "Your memory",
+     "Guidance changes, and you cannot cite it"
+    ],
+    [
+     "Something a colleague said",
+     "It is unconfirmed"
+    ],
+    [
+     "Your own opinion",
+     "Only an OCA makes the first decision"
+    ],
+    [
+     "News, social media, the internet",
+     "Publication does not declassify"
+    ]
+   ],
+   "note": "Source types from CDSE IF103. Reasons summarized by StudyDex."
+  },
+  {
+   "type": "steps",
+   "title": "When something does not add up",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Guide against document",
+     "text": "Follow the guide on that item.",
+     "icon": "check"
+    },
+    {
+     "title": "Guidance against guidance",
+     "text": "Contact the OCAs. Protect at the highest level until they answer.",
+     "icon": "alert"
+    },
+    {
+     "title": "Markings missing",
+     "text": "Look in the guide, or ask the OCA.",
+     "icon": "info"
+    },
+    {
+     "title": "Part of a compiled document",
+     "text": "Read its explanation, then ask the originator if it is still unclear.",
+     "icon": "layers"
+    }
+   ],
+   "note": "DoDM 5200.01 Volume 1, Enclosure 4."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "An email that only carries an attachment",
+   "text": "On a classified system, an email with no classified text of its own is a transmittal document. It is marked at the level of the attachment, but nobody classified it derivatively."
+  }
+ ],
+ "sources": [
+  "Executive Order 13526, sections 1.3, 1.4, 2.1 and 6.1",
+  "32 CFR 2001.22 and 2001.70; 32 CFR 117.12 and 117.13",
+  "DoDM 5200.01 Volume 1, Change 3 (January 17, 2025)",
+  "CDSE IF103 student guide (September 2026)"
+ ]
+}

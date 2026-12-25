@@ -1,0 +1,31 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/scalable-flexible-and-adaptable-operational-capabilities/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/scalable-flexible-and-adaptable-operational-capabilities",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "National Response Framework",
+  "title": "It is principle 3 of NRF response doctrine",
+  "subtitle": "The five principles establish fundamental doctrine for the response mission area",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Response doctrine: five principles", "items": [
+        {"title": "Engaged partnership", "text": "Shared goals with the whole community"},
+        {"title": "Tiered response", "text": "Most incidents begin and end locally"},
+        {"title": "Scalable, flexible, and adaptable operational capabilities", "text": "Resources expand as incidents change"},
+        {"title": "Unity of effort through unified command", "text": "Joint objectives, one action plan"},
+        {"title": "Readiness to act", "text": "Decisive, forward-leaning posture"}
+      ]},
+      {"type": "table", "title": "Not the answer",
+       "columns": ["Option", "What it is"],
+       "rows": [
+         ["Core capabilities", "32 in the Preparedness Goal"],
+         ["ESFs", "Structures that deliver capabilities"],
+         ["NIMS characteristics", "14, e.g. Modular Organization"],
+         ["NIMS principles", "Flexibility, standardization, unity of effort"],
+         ["Community lifelines", "Seven basic services"]
+       ]}
+    ], "widths": [1, 1]}
+  ],
+  "source": "FEMA, National Response Framework (2008), pp. 8-10; NRF 4th ed. (2019), pp. 5-7; NIMS 3rd ed. (2017), pp. 3, 20"
+}

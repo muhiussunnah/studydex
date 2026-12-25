@@ -1,0 +1,76 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/raw-shell-eggs-must-be-received-at-what-temperature/diagram-render.webp",
+  "slug": "study-guides/food-safety/raw-shell-eggs-must-be-received-at-what-temperature",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: receiving",
+  "title": "Raw shell eggs: received at 45°F air or colder",
+  "subtitle": "Eggs are judged by the air in the truck or cooler; other cold TCS food by its own temperature",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Receiving rules, FDA Food Code 2022 §3-202.11",
+          "columns": [
+            "Delivery",
+            "Accept when"
+          ],
+          "rows": [
+            [
+              "Raw shell eggs",
+              "Air in the truck or unit is 45°F or below"
+            ],
+            [
+              "Cold TCS food",
+              "The food is 41°F or below"
+            ],
+            [
+              "Milk, molluscan shellfish",
+              "At the temperature their own law sets"
+            ],
+            [
+              "Hot TCS food",
+              "The food is 135°F or above"
+            ],
+            [
+              "Food labeled frozen",
+              "It arrives frozen"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The 45°F egg cold chain",
+          "items": [
+            {
+              "title": "Farm",
+              "text": "45°F air from 36 hours after laying (21 CFR 118.4)"
+            },
+            {
+              "title": "Packer and truck",
+              "text": "45°F air or below (9 CFR 590.50)"
+            },
+            {
+              "title": "Your receiving dock",
+              "text": "45°F air or below (§3-202.11(C))"
+            },
+            {
+              "title": "Your cooler",
+              "text": "45°F air or below (§3-501.16(B))"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2022 §§3-202.11, 3-501.16 (same in 2017 and 2026); 21 CFR 118.4(e); 9 CFR 590.50"
+}

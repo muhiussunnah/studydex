@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-the-goals-of-using-a-disguise/diagram-render.webp",
+  "slug": "study-guides/government-civics/what-are-the-goals-of-using-a-disguise",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Code of Conduct / SERE",
+  "title": "Two goals: pass initial scrutiny, prevent recognition",
+  "subtitle": "The four options on the select-all question, and why two of them fail",
+  "blocks": [
+    {"type": "table", "columns": ["Option", "Correct?", "Why"], "rows": [
+      ["Pass initial scrutiny", "Yes", "A casual observer sees nothing unusual and moves on"],
+      ["Prevent recognition", "Yes", "A closer look still does not tell anyone who you are"],
+      ["Keep warm", "No", "Any clothing does that; it is not the purpose of a disguise"],
+      ["Pass as a Red Cross member", "No", "Misuse of a protected emblem, forbidden in war and under U.S. law"]
+    ], "highlight": [0, 1]},
+    {"type": "callout", "label": "Red Cross emblem:", "tone": "bad", "text": "Hague Regulations (1907), Art. 23 forbid improper use of Geneva Convention badges; 18 U.S.C. 706 allows a fine, up to 6 months, or both."}
+  ],
+  "source": "SERE 100.2 study keys; Hague Convention IV Regulations (1907); 18 U.S.C. 706"
+}

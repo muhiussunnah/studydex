@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-one-of-the-following-activities-is-not-an-example-of-incident/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-one-of-the-following-activities-is-not-an-example-of-incident",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS: command vs coordination",
+  "title": "Directing, ordering or controlling is command",
+  "subtitle": "So it is the one activity that is not an example of incident coordination",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Command (NOT coordination)", "tone": "bad", "points": [
+       "Directing, ordering or controlling by statutory, regulatory or delegated authority",
+       "Held by the IC, Unified Command or Area Command",
+       "Applies resources to tactical activities on scene"
+     ]},
+     "right": {"title": "Coordination", "tone": "ok", "points": [
+       "EOCs: share information, support resource requests",
+       "MAC Groups: prioritize and allocate scarce resources, set policy",
+       "Joint Information System: coordinated interagency messages",
+       "Does not perform incident command functions"
+     ]}},
+    {"type": "callout", "label": "Exam rule:", "tone": "teal", "text": "If the option gives orders to responders, it is command. If it informs, supports, prioritizes or aligns messages, it is coordination."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 19, 35, 40, 42; glossary p. 62"
+}

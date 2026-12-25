@@ -1,0 +1,41 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/at-a-minimum-an-effective-compliance-program-includes-four-core/infographic-render.webp",
+ "slug": "study-guides/health-medicine/at-a-minimum-an-effective-compliance-program-includes-four-core",
+ "kicker": "Medicare compliance training",
+ "title": "Seven core requirements, not four",
+ "subtitle": "How the seven-element model appears in CMS rules, HHS OIG guidance and VHA policy, plus the training deadlines and record rules.",
+ "hero": {"value": "7", "label": "Core requirements every Medicare Parts C and D compliance program must include, at a minimum", "note": "42 CFR 422.503(b)(4)(vi); 423.504(b)(4)(vi)"},
+ "sections": [
+  {"type": "bars", "title": "Elements in each compliance model", "icon": "layers", "unit": "",
+   "items": [
+    {"label": "CMS rule (Medicare Advantage and Part D sponsors)", "value": 7, "tone": "blue"},
+    {"label": "HHS OIG General Compliance Program Guidance", "value": 7, "tone": "cyan"},
+    {"label": "VHA Directive 1030 integrity and compliance framework", "value": 10, "tone": "navy"}
+   ],
+   "note": "No official model uses four"},
+  {"type": "stats", "title": "Training and record timelines", "icon": "clock",
+   "items": [
+    {"value": "90", "label": "days after hire to finish general compliance training", "icon": "clock", "tone": "blue"},
+    {"value": "1x", "label": "a year after that, at a minimum", "icon": "check", "tone": "green"},
+    {"value": "10", "label": "years sponsors keep FWA training records (50.3.2)", "icon": "layers", "tone": "amber"}
+   ],
+   "note": "CMS Medicare Managed Care Manual Ch. 21, sections 50.3.1 (training) and 50.3.2 (records)"},
+  {"type": "table", "title": "VHA's ten elements", "icon": "shield",
+   "columns": ["Element", "Element"],
+   "rows": [
+    ["Policies and procedures", "Compliance auditing and monitoring"],
+    ["Resources, officer and committee", "Investigation and response"],
+    ["Risk assessment and management", "Resolution, enforcement and discipline"],
+    ["Training and education", "Compliance program review"],
+    ["Communications", "Culture of integrity"]
+   ],
+   "note": "VHA Directive 1030(2), Dec 29, 2020, paragraph 6"},
+  {"type": "compare", "title": "Consequences of non-compliance", "icon": "alert",
+   "left": {"title": "For the organization", "icon": "law", "tone": "red", "value": "Exclusion", "caption": "from all federal health care programs",
+    "points": ["Contract termination", "Criminal penalties", "Civil monetary penalties"]},
+   "right": {"title": "For individuals", "icon": "alert", "tone": "amber", "value": "Discipline", "caption": "under well-publicized standards",
+    "points": ["Mandatory training or retraining", "Disciplinary action", "Termination"]}}
+ ],
+ "sources": ["42 CFR 422.503 and 423.504 (eCFR)", "CMS Medicare Managed Care Manual Ch. 21", "HHS OIG GCPG; VHA Directive 1030(2)"]
+}

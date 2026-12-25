@@ -1,0 +1,138 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/isoprep/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/isoprep",
+ "kicker": "ISOPREP",
+ "title": "ISOPREP before you travel",
+ "subtitle": "Who needs one, how often it is reviewed, and where it fits in the weeks before a trip.",
+ "hero": {
+  "value": "15 min",
+  "label": "is DoD's own estimate of the time it takes to complete an ISOPREP. The first one goes through the PRMS web application.",
+  "note": "Federal Register, May 28, 2025"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Who the 2025 notice covers",
+   "icon": "shield",
+   "columns": [
+    "Group",
+    "What it says"
+   ],
+   "rows": [
+    [
+     "DoD military",
+     "Force requirement when serving overseas"
+    ],
+    [
+     "DoD civilians",
+     "Force requirement when serving overseas"
+    ],
+    [
+     "Contractors",
+     "When authorized to accompany the force"
+    ],
+    [
+     "Coalition members",
+     "When supporting DoD in specified countries"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Review windows in public sources",
+   "icon": "clock",
+   "columns": [
+    "Source",
+    "Window"
+   ],
+   "rows": [
+    [
+     "Army, AR 525-28",
+     "Within 90 days of travel"
+    ],
+    [
+     "Naval Academy, 2025",
+     "Every year for most travel abroad"
+    ],
+    [
+     "NPS table, 2017: CENTCOM, SOUTHCOM",
+     "6 months"
+    ],
+    [
+     "NPS table, 2017: EUCOM, PACOM",
+     "12 months"
+    ],
+    [
+     "NPS table, 2017: AFRICOM",
+     "6 or 12 months"
+    ]
+   ],
+   "note": "NPS is the Naval Postgraduate School. The DoD Foreign Clearance Guide has the current rule for each country."
+  },
+  {
+   "type": "steps",
+   "title": "Where it fits before a trip",
+   "icon": "check",
+   "items": [
+    {
+     "title": "About 60 days before",
+     "text": "Official passport or visa, if you need one.",
+     "icon": "info"
+    },
+    {
+     "title": "30 to 45 days before",
+     "text": "Travel Tracker and APACS clearance requests.",
+     "icon": "clock"
+    },
+    {
+     "title": "Before you submit",
+     "text": "ISOPREP validated. SERE 100.2 and Antiterrorism Level I current.",
+     "icon": "shield"
+    },
+    {
+     "title": "Before you leave",
+     "text": "Clearance approved. Itinerary left with your office.",
+     "icon": "check"
+    }
+   ],
+   "note": "Lead times from the U.S. Naval Academy travel guide (April 2025)."
+  },
+  {
+   "type": "table",
+   "title": "Three items people mix up",
+   "icon": "layers",
+   "columns": [
+    "Item",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "ISOPREP",
+     "A record that lets others confirm who you are"
+    ],
+    [
+     "SERE 100.2",
+     "A course on what to do if you are isolated"
+    ],
+    [
+     "Theater clearance",
+     "Permission to enter, requested in APACS"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Already have one? Do not start again",
+   "text": "Two Navy schools tell travelers with an existing record to have it validated. A new form is not needed."
+  }
+ ],
+ "sources": [
+  "Federal Register, OMB 0701-0166 (May 28, 2025)",
+  "U.S. Naval Academy travel guide (April 2025) and checklist (April 2026)",
+  "Naval Postgraduate School travel table (2017)",
+  "Army Regulation 525-28"
+ ]
+}

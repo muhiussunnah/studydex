@@ -1,0 +1,56 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-these-best-describes-the-purpose-for-hands-only-cpr/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/which-of-these-best-describes-the-purpose-for-hands-only-cpr",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Hands-Only CPR",
+  "title": "Purpose: get more bystanders to act when an adult collapses",
+  "subtitle": "Two steps for a teen or adult: call 911, then push hard and fast in the center of the chest",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Hands-Only CPR",
+        "tone": "teal",
+        "points": [
+          "Teen or adult who suddenly collapses",
+          "Call 911",
+          "Push hard and fast in the center of the chest",
+          "Not a job certification"
+        ]
+      },
+      "right": {
+        "title": "CPR with breaths",
+        "tone": "warn",
+        "points": [
+          "Infants and children",
+          "Drowning, drug overdose, breathing problems",
+          "Prolonged cardiac arrest",
+          "Trained rescuers may add breaths for adults"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "100-120",
+          "label": "compressions per minute",
+          "tone": "teal"
+        },
+        {
+          "value": "2 in",
+          "label": "minimum adult depth (5 cm), not over 2.4 in",
+          "tone": "teal"
+        },
+        {
+          "value": "2",
+          "label": "steps in Hands-Only CPR",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "AHA Hands-Only CPR fact sheet; AHA 2025 Guidelines Parts 6 and 7"
+}

@@ -1,0 +1,726 @@
+[
+ {
+  "id": "fema-ics-nims-1",
+  "bucket": "fema-ics-nims",
+  "products": [
+   "ics-field-guide",
+   "weather-radio",
+   "crank-radio",
+   "go-bag",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "fema-ics-nims/establishment-of-the-ics-modular-organization-is-the-responsibility",
+   "fema-ics-nims/which-nims-management-characteristic-includes-developing-and-issuing",
+   "fema-ics-nims/which-ics-functional-area-establishes-tactics-and-directs-all",
+   "fema-ics-nims/expansion-of-the-ics-modular-organization-is-the-responsibility",
+   "fema-ics-nims/which-ics-function-is-responsible-for-documentation-of-mutual-aid",
+   "fema-ics-nims/incident-objectives-that-drive-incident-operations-are-established",
+   "fema-ics-nims/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic",
+   "fema-ics-nims/when-command-is-transferred-then-all-personnel-involved",
+   "fema-ics-nims/who-has-overall-responsibility-for-managing-the-on-scene-incident",
+   "fema-ics-nims/who-designates-the-process-for-transferring-command",
+   "fema-ics-nims/which-statement-below-correctly-describes-how-to-manage-span"
+  ],
+  "impr": 11948
+ },
+ {
+  "id": "health-gov-1",
+  "bucket": "health-gov",
+  "products": [
+   "stethoscope",
+   "pulse-oximeter",
+   "nclex-book",
+   "anatomy-coloring",
+   "civics-flashcards",
+   "pocket-constitution"
+  ],
+  "pages": [
+   "health-medicine/which-stress-level-is-limit-setting-the-correct-staff-response",
+   "anatomy-nursing/rn-alterations-in-cardiovascular-function-and-perfusion-assessment",
+   "health-medicine/which-statement-is-true-about-unitedhealthcare-medicare-plans",
+   "anatomy-nursing/ati-pharmacology-made-easy-5-0-the-reproductive-and-genitourinary",
+   "government-civics/under-california-law-what-happens-to-a-mandated-reporter-who",
+   "anatomy-nursing/rn-alterations-in-kidney-function-and-elimination-assessment",
+   "government-civics/which-of-the-following-are-undocumented-children-entitled-to"
+  ],
+  "impr": 11389
+ },
+ {
+  "id": "first-aid-cpr-1",
+  "bucket": "first-aid-cpr",
+  "products": [
+   "first-aid-kit",
+   "cpr-face-shield",
+   "bls-manual",
+   "tourniquet",
+   "pulse-oximeter"
+  ],
+  "pages": [
+   "first-aid-cpr/if-the-patient-s-chest-is-not-inflating-during-the-breathing-task",
+   "first-aid-cpr/when-a-patient-is-unconscious-and-non-responsive-should-cpr",
+   "first-aid-cpr/what-is-the-maximum-interval-for-pausing-chest-compressions",
+   "first-aid-cpr/for-purposes-of-cpr-aed-a-child-is-defined-as-someone-between-which",
+   "first-aid-cpr/which-of-the-following-are-components-of-high-quality-cpr",
+   "first-aid-cpr/during-cpr-chest-compression-fraction-should-be-at-least",
+   "first-aid-cpr/if-you-witness-a-child-collapse-you-should",
+   "first-aid-cpr/how-is-cpr-performed-differently-when-an-advanced-airway-is-in-place",
+   "first-aid-cpr/what-is-a-sign-of-severe-airway-obstruction",
+   "first-aid-cpr/what-is-the-best-approach-to-lowering-the-risk-for-infection-when"
+  ],
+  "impr": 10696
+ },
+ {
+  "id": "finance-business-1",
+  "bucket": "finance-business",
+  "products": [
+   "ba-ii-plus",
+   "total-money-makeover",
+   "cash-envelopes"
+  ],
+  "pages": [
+   "accounting-finance/what-percentage-of-your-gross-salary-does-the-consumer-financial",
+   "accounting-finance/what-should-you-do-if-there-are-incorrect-transactions",
+   "business-management/to-be-considered-an-official-record-the-document-must-be",
+   "business-management/in-harassment-something-is-given-or-withheld-in-exchange",
+   "accounting-finance/what-is-equal-billing-and-how-can-it-help-you-when-creating",
+   "business-management/quid-pro-quo-sexual-harassment-is-illegal-but-hostile-environment",
+   "accounting-finance/dave-mentions-that-insurance-is-the-defense-for-managing-your-money",
+   "accounting-finance/what-are-two-reasons-someone-might-purposely-choose-a-higher-monthly"
+  ],
+  "impr": 6963
+ },
+ {
+  "id": "research-ethics-citi-1",
+  "bucket": "research-ethics-citi",
+  "products": [
+   "henrietta-lacks",
+   "lab-notebook"
+  ],
+  "pages": [
+   "research-ethics-citi/issued-in-1974-45-cfr-46-raised-to-regulatory-status",
+   "research-ethics-citi/which-of-the-following-brought-increased-public-attention",
+   "research-ethics-citi/which-is-an-example-of-a-situation-where-deferential-vulnerability",
+   "research-ethics-citi/as-specified-by-ferpa-noncustodial-parents",
+   "research-ethics-citi/informed-consent-is-considered-an-application-of-which-belmont",
+   "research-ethics-citi/which-of-the-following-was-the-result-of-the-beecher-article",
+   "research-ethics-citi/which-of-the-following-are-the-three-principles-discussed",
+   "research-ethics-citi/which-of-the-following-is-true-regarding-the-u-s-federal-research",
+   "research-ethics-citi/amendments-involving-changes-to-irb-approved-protocols-do-not-need",
+   "research-ethics-citi/ohrp-is-an-oversight-body-primarily-concerned-with"
+  ],
+  "impr": 6018
+ },
+ {
+  "id": "fema-ics-nims-2",
+  "bucket": "fema-ics-nims",
+  "products": [
+   "ics-field-guide",
+   "weather-radio",
+   "crank-radio",
+   "go-bag",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "fema-ics-nims/selection-of-incident-commanders-is-done-by-the",
+   "fema-ics-nims/which-section-organizes-assigns-and-supervises-tactical-response",
+   "fema-ics-nims/which-one-of-the-following-activities-is-not-an-example-of-incident",
+   "fema-ics-nims/which-general-staff-member-prepares-incident-action-plans",
+   "fema-ics-nims/which-item-is-included-in-the-nims-management-characteristic",
+   "fema-ics-nims/acquiring-storing-and-inventorying-resources-are-part-of-which-nims",
+   "fema-ics-nims/at-the-incident-scene-who-handles-media-inquiries",
+   "fema-ics-nims/which-incident-type-requires-one-or-two-single-resources-with-up",
+   "fema-ics-nims/which-of-the-following-is-an-eoc-function",
+   "fema-ics-nims/which-organizations-should-be-involved-in-communications-planning",
+   "fema-ics-nims/major-activities-of-the-planning-section-include"
+  ],
+  "impr": 5384
+ },
+ {
+  "id": "food-safety-1",
+  "bucket": "food-safety",
+  "products": [
+   "fridge-thermometer"
+  ],
+  "pages": [
+   "food-safety/raw-shell-eggs-must-be-received-at-what-temperature",
+   "food-safety/when-cleaning-up-blood-use-cloth-towels-instead-of-paper-towels",
+   "food-safety/how-many-inches-does-food-need-to-be-stored-above-the-ground",
+   "food-safety/if-heated-water-is-used-to-sanitize-it-must-be-at",
+   "food-safety/minor-violations-may-be-granted-upwards-of-days-for-correction",
+   "food-safety/which-of-the-following-contaminants-is-a-physical-contaminant",
+   "food-safety/if-all-proper-hand-washing-steps-are-followed",
+   "food-safety/removing-an-apron-before-using-the-restroom-is-an-example-of",
+   "food-safety/where-should-sanitizing-chemicals-be-stored-in-a-food-establishment",
+   "food-safety/at-minimum-how-often-must-a-meat-slicer-be-cleaned-and-sanitized",
+   "food-safety/eating-soup-that-has-been-time-temperature-abused-can-result-in"
+  ],
+  "impr": 4117
+ },
+ {
+  "id": "osha-safety-1",
+  "bucket": "osha-safety",
+  "products": [
+   "hard-hat",
+   "safety-glasses",
+   "ear-plugs",
+   "hi-vis-vest",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "osha-safety/oxygen-concentration-in-the-air-is-considered-deficient",
+   "osha-safety/the-maximum-intended-load-rating-for-portable-ladders",
+   "osha-safety/automotive-batteries-are-an-example-of-which-hazard-class",
+   "osha-safety/when-reading-a-chemical-label-what-two-kinds-of-hazards",
+   "osha-safety/the-maximum-height-at-which-a-scaffold-should-be-placed",
+   "osha-safety/which-of-the-following-are-safety-and-health-resources-workers-can",
+   "osha-safety/the-purpose-of-a-hazcom-program-is-to-ensure-that",
+   "osha-safety/what-do-safeguarding-devices-do-to-protect-the-worker",
+   "osha-safety/it-is-acceptable-to-mix-used-absorbents-true-false",
+   "osha-safety/which-of-the-following-statements-are-true-regarding-sdss-and-labels",
+   "osha-safety/refers-to-the-soil-removed-from-an-excavation"
+  ],
+  "impr": 3966
+ },
+ {
+  "id": "science-math-1",
+  "bucket": "science-math",
+  "products": [
+   "microscope",
+   "ti84",
+   "ti36",
+   "molecular-model"
+  ],
+  "pages": [
+   "biology/what-is-the-end-result-of-mitosis",
+   "biology/which-of-the-following-correctly-organizes-these-genetic-terms",
+   "biology/which-organelle-plays-a-role-in-intracellular-digestion",
+   "physics/force-acting-over-a-distance-is-the-definition-of",
+   "biology/in-muscle-cells-fermentation-produces",
+   "biology/what-is-the-role-of-a-pioneer-species-in-primary-succession",
+   "biology/homologous-chromosomes-migrate-to-opposite-poles-during"
+  ],
+  "impr": 2944
+ },
+ {
+  "id": "tech-transport-1",
+  "bucket": "tech-transport",
+  "products": [
+   "comptia-a-plus",
+   "raspberry-pi",
+   "dash-cam",
+   "tire-gauge",
+   "roadside-kit",
+   "life-jacket",
+   "safety-whistle"
+  ],
+  "pages": [
+   "computer-technology/any-computer-parts-that-you-can-actually-touch-are-considered-to-be",
+   "computer-technology/what-does-it-mean-for-a-routing-system-to-be-redundant",
+   "driving-dmv/when-approaching-a-curve-it-is-best-to",
+   "computer-technology/desktop-is-a-computer-term-that-refers-to",
+   "driving-dmv/when-parking-parallel-it-is-best-to-leave-the-curbside-wheels",
+   "computer-technology/how-do-you-open-a-program-when-there-are-no-icons-on-the-desktop",
+   "driving-dmv/true-or-false-the-national-safety-council-reports-that-distracted"
+  ],
+  "impr": 2546
+ },
+ {
+  "id": "fema-ics-nims-3",
+  "bucket": "fema-ics-nims",
+  "products": [
+   "ics-field-guide",
+   "weather-radio",
+   "crank-radio",
+   "go-bag",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "fema-ics-nims/which-of-the-following-best-describes-the-operational-period",
+   "fema-ics-nims/which-general-staff-member-negotiates-and-monitors-contracts",
+   "fema-ics-nims/when-a-more-qualified-person-arrives-on-scene-which-statement-best",
+   "fema-ics-nims/which-of-the-following-is-not-part-of-the-nims-management",
+   "fema-ics-nims/which-nims-guiding-principle-supports-interoperability-among",
+   "fema-ics-nims/which-of-the-following-are-part-of-the-dhs-fema-federal-operations",
+   "fema-ics-nims/which-eoc-configuration-aligns-with-the-on-scene-incident",
+   "fema-ics-nims/which-nims-structure-makes-cooperative-multi-agency-decisions",
+   "fema-ics-nims/which-factor-does-not-impact-the-complexity-of-an-incident",
+   "fema-ics-nims/which-of-the-following-demonstrates-a-leader-s-commitment-to-duty",
+   "fema-ics-nims/which-statement-accurately-describes-one-reason-a-delegation"
+  ],
+  "impr": 1973
+ },
+ {
+  "id": "humanities-1",
+  "bucket": "humanities",
+  "products": [
+   "elements-of-style",
+   "dictionary",
+   "sat-vocab",
+   "index-cards"
+  ],
+  "pages": [
+   "language-vocab/the-word-belligerent-contains-the-root-bel-what-does-the-root-bel",
+   "literature-writing/what-is-the-central-idea-of-a-text",
+   "language-vocab/a-phrase-expressing-the-aim-of-a-group-or-party",
+   "literature-writing/in-the-odyssey-what-motivates-odysseus-to-dress-as-a-beggar",
+   "history/how-was-brazil-s-road-to-independence-different",
+   "literature-writing/irony-is-a-between-what-is-expected-to-happen-and-what-actually",
+   "language-vocab/what-does-the-structure-of-the-word-altruistic-tell-the-reader-about"
+  ],
+  "impr": 1943
+ },
+ {
+  "id": "research-ethics-citi-2",
+  "bucket": "research-ethics-citi",
+  "products": [
+   "henrietta-lacks",
+   "lab-notebook"
+  ],
+  "pages": [
+   "research-ethics-citi/a-primary-purpose-of-the-ich-is-to",
+   "research-ethics-citi/which-of-the-following-is-true-about-the-management-of-conflicts",
+   "research-ethics-citi/the-primary-purpose-of-a-certificate-of-confidentiality-is-to",
+   "research-ethics-citi/which-of-the-following-is-an-important-component-of-drug",
+   "research-ethics-citi/the-fda-regulations-governing-disclosure-of-individual-cois-require",
+   "research-ethics-citi/form-fda-1572-statement-of-investigator-is-legally-binding-between",
+   "research-ethics-citi/according-to-subpart-d-research-with-children-may-be-eligible",
+   "research-ethics-citi/which-of-the-following-activities-constitutes-engagement-in-research",
+   "research-ethics-citi/which-of-the-following-most-accurately-describes-a-conflict",
+   "research-ethics-citi/which-author-is-normally-responsible-for-sharing-reprints"
+  ],
+  "impr": 1714
+ },
+ {
+  "id": "econ-marketing-1",
+  "bucket": "econ-marketing",
+  "products": [
+   "naked-economics",
+   "ba-ii-plus"
+  ],
+  "pages": [
+   "marketing/what-are-some-common-marketing-tactics-credit-card-companies-use",
+   "economics/what-is-the-voluntary-exchange-of-goods-and-services",
+   "economics/the-point-where-supply-and-demand-meet-and-prices-are-set-is-called",
+   "economics/resources-needed-to-provide-goods-or-services-are-called",
+   "marketing/explain-three-of-the-seven-phases-of-the-impulse-purchase-cycle",
+   "economics/what-term-describes-a-ban-or-restriction-on-trade-with-another"
+  ],
+  "impr": 1348
+ },
+ {
+  "id": "first-aid-cpr-2",
+  "bucket": "first-aid-cpr",
+  "products": [
+   "first-aid-kit",
+   "cpr-face-shield",
+   "bls-manual",
+   "tourniquet",
+   "pulse-oximeter"
+  ],
+  "pages": [
+   "first-aid-cpr/which-of-the-following-may-be-signs-of-choking-select-3-answers",
+   "first-aid-cpr/what-is-the-preferred-method-for-pulse-check-in-an-infant",
+   "first-aid-cpr/how-can-you-increase-chest-compression-fraction-during-a-code",
+   "first-aid-cpr/when-using-a-pocket-mask-where-should-the-rescuer-be-positioned",
+   "first-aid-cpr/which-of-the-following-are-consumable-sources-of-water",
+   "first-aid-cpr/life-threatening-bleeding-is-characterized-by-which-of-the-following",
+   "first-aid-cpr/what-is-recommended-to-minimize-interruptions-in-compressions-when",
+   "first-aid-cpr/which-of-the-following-would-indicate-cardiac-arrest-select-2",
+   "first-aid-cpr/when-should-the-rescuer-operating-the-aed-clear-the-victim",
+   "first-aid-cpr/what-are-the-steps-you-should-follow-for-any-injury-or-environmental"
+  ],
+  "impr": 1122
+ },
+ {
+  "id": "social-fitness-1",
+  "bucket": "social-fitness",
+  "products": [
+   "thinking-fast-slow",
+   "resistance-bands",
+   "jump-rope",
+   "fitbit"
+  ],
+  "pages": [
+   "fitness-pe/explain-why-the-wall-test-is-best-considered-a-coordination-test",
+   "psychology/the-four-categories-of-support-are",
+   "fitness-pe/why-does-a-physically-active-job-not-guarantee-better-physical",
+   "psychology/which-of-these-is-true-about-intense-emotions",
+   "fitness-pe/explain-what-distinguishes-agility-from-balance-and-coordination",
+   "sociology/which-of-these-is-true-about-social-identity-groups",
+   "sociology/the-term-secondary-deviance-can-be-defined-as",
+   "psychology/which-of-the-following-is-not-part-of-the-predictable-pattern",
+   "fitness-pe/what-are-the-major-roles-of-game-officials-in-team-sports",
+   "fitness-pe/why-is-it-important-to-create-a-consistent-schedule"
+  ],
+  "impr": 868
+ },
+ {
+  "id": "finance-business-2",
+  "bucket": "finance-business",
+  "products": [
+   "ba-ii-plus",
+   "total-money-makeover",
+   "cash-envelopes"
+  ],
+  "pages": [
+   "accounting-finance/why-is-it-worth-the-time-and-effort-to-create-and-fine-tune",
+   "accounting-finance/the-direct-write-off-method-of-accounting-for-uncollectible-accounts",
+   "accounting-finance/the-envelope-system-is-especially-helpful-for-expenses-like",
+   "accounting-finance/which-of-the-following-accounts-cannot-be-linked-to-most-p2p-apps",
+   "accounting-finance/what-is-the-correct-definition-of-character-for-potential-cosigners",
+   "business-management/what-best-describes-the-relationship-between-short-term-and-long",
+   "accounting-finance/what-is-the-correct-defintion-of-a-cosigner-for-a-loan",
+   "accounting-finance/goods-in-transit-are-included-in-a-purchaser-s-inventory"
+  ],
+  "impr": 852
+ },
+ {
+  "id": "tech-transport-2",
+  "bucket": "tech-transport",
+  "products": [
+   "comptia-a-plus",
+   "raspberry-pi",
+   "dash-cam",
+   "tire-gauge",
+   "roadside-kit",
+   "life-jacket",
+   "safety-whistle"
+  ],
+  "pages": [
+   "driving-dmv/what-should-you-do-when-you-see-a-flashing-yellow-traffic-signal",
+   "driving-dmv/vehicle-skids-are-most-likely-to-be-caused-by",
+   "computer-technology/what-program-command-saves-a-copy-of-a-file-under-a-different-name",
+   "driving-dmv/mariah-was-in-an-accident-and-lost-her-life-because",
+   "driving-dmv/there-is-only-one-phase-for-gdl-restrictions",
+   "driving-dmv/the-minimum-recommended-following-distance-in-ideal-riding",
+   "boating-license/which-of-the-following-should-you-do-when-anchoring"
+  ],
+  "impr": 640
+ },
+ {
+  "id": "fema-ics-nims-4",
+  "bucket": "fema-ics-nims",
+  "products": [
+   "ics-field-guide",
+   "weather-radio",
+   "crank-radio",
+   "go-bag",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "fema-ics-nims/in-nims-when-do-managers-plan-and-prepare-for-the-demobilization",
+   "fema-ics-nims/is-nims-applicable-to-all-stakeholders-with-incident-related",
+   "fema-ics-nims/which-of-the-following-is-not-a-recommended-characteristic",
+   "fema-ics-nims/the-jurisdiction-receiving-mutual-aid-can-resources-if-they-do-not",
+   "fema-ics-nims/which-of-the-following-correctly-describes-nims",
+   "fema-ics-nims/which-group-of-core-capabilities-spans-all-seven-community-lifelines",
+   "fema-ics-nims/which-resource-management-task-includes-activating-local-resource",
+   "fema-ics-nims/which-ics-structure-enables-different-jurisdictions-to-jointly",
+   "fema-ics-nims/which-of-the-following-would-not-typically-be-included",
+   "fema-ics-nims/why-is-it-important-to-engage-communities-in-preparedness-efforts",
+   "fema-ics-nims/critical-infrastructure-such-as-utilities-and-banking-are-which"
+  ],
+  "impr": 511
+ },
+ {
+  "id": "health-gov-2",
+  "bucket": "health-gov",
+  "products": [
+   "stethoscope",
+   "pulse-oximeter",
+   "nclex-book",
+   "anatomy-coloring",
+   "civics-flashcards",
+   "pocket-constitution"
+  ],
+  "pages": [
+   "government-civics/the-sources-of-powers-reserved-to-the-states-are-specifically",
+   "government-civics/what-did-the-anti-federalists-fear-would-happen-if-the-constitution",
+   "health-medicine/select-the-statement-that-best-describes-a-feature-of-d-snps",
+   "health-medicine/define-the-terms-adequate-intake-and-tolerable-upper-intake-level",
+   "health-medicine/which-choice-best-describes-the-purpose-of-most-pharmacogenomic",
+   "government-civics/what-did-the-final-rule-under-title-ix-formally-add-to-the-title-ix",
+   "health-medicine/all-information-recorded-on-the-pcr-must-be"
+  ],
+  "impr": 446
+ },
+ {
+  "id": "research-ethics-citi-3",
+  "bucket": "research-ethics-citi",
+  "products": [
+   "henrietta-lacks",
+   "lab-notebook"
+  ],
+  "pages": [
+   "research-ethics-citi/additional-safeguards-that-may-be-included-in-a-social",
+   "research-ethics-citi/when-required-what-information-must-be-provided-to-the-data-subject",
+   "research-ethics-citi/which-statement-about-risks-in-social-and-behavioral-sciences",
+   "research-ethics-citi/the-age-of-majority-in-international-research-is-determined-by-the",
+   "research-ethics-citi/which-of-the-following-statements-is-true-regarding-the-regulations",
+   "research-ethics-citi/which-of-the-following-statements-is-true-regarding",
+   "research-ethics-citi/which-of-the-following-most-accurately-describes-the-risks",
+   "research-ethics-citi/which-of-the-following-most-accurately-describes-the-research-data",
+   "research-ethics-citi/an-example-of-an-institutional-coi-is",
+   "research-ethics-citi/what-is-the-typical-first-main-phase-in-response-to-a-research"
+  ],
+  "impr": 357
+ },
+ {
+  "id": "osha-safety-2",
+  "bucket": "osha-safety",
+  "products": [
+   "hard-hat",
+   "safety-glasses",
+   "ear-plugs",
+   "hi-vis-vest",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "osha-safety/there-are-three-different-types-of-slings-what-determines-which-type",
+   "osha-safety/which-of-the-following-tactics-can-reduce-the-likelihood-of-injury",
+   "osha-safety/a-stairway-has-6-steps-is-a-handrail-required",
+   "osha-safety/what-are-the-main-causes-of-injuries-when-using-forklifts",
+   "osha-safety/which-method-of-trench-protection-involves-vertical-sidewalls",
+   "osha-safety/which-of-these-is-known-as-the-greatest-danger-associated",
+   "osha-safety/which-is-true-of-mobile-ladder-locking-mechanisms",
+   "osha-safety/heaving-or-squeezing-would-be-indicated-by-which-of-the-following",
+   "osha-safety/you-must-have-a-safe-way-to-access-a-scaffold-over-feet",
+   "osha-safety/conveyors-should-be-equipped-with-which-of-the-following",
+   "osha-safety/cranes-and-derricks-installed-on-floating-surfaces-must-have-a"
+  ],
+  "impr": 307
+ },
+ {
+  "id": "science-math-2",
+  "bucket": "science-math",
+  "products": [
+   "microscope",
+   "ti84",
+   "ti36",
+   "molecular-model"
+  ],
+  "pages": [
+   "biology/short-segments-of-newly-synthesized-dna-are-joined-into-a-continuous",
+   "biology/homologous-pairs-of-chromosomes-are-lined-up-independently-of-other",
+   "biology/how-might-environmental-manipulation-of-a-crop-have-unexpected",
+   "biology/human-eggs-and-sperm-each-contain-23-which-are-composed-of-long",
+   "math/which-is-the-endpoint-of-a-ray",
+   "physics/is-swinging-a-tennis-racket-against-a-ball-an-example-of-a-third"
+  ],
+  "impr": 234
+ },
+ {
+  "id": "humanities-2",
+  "bucket": "humanities",
+  "products": [
+   "elements-of-style",
+   "dictionary",
+   "sat-vocab",
+   "index-cards"
+  ],
+  "pages": [
+   "history/why-was-china-so-easily-defeated-by-the-british-in-the-first-opium",
+   "literature-writing/a-provides-contrast-with-the-main-character",
+   "history/how-did-the-international-community-respond-to-south-africa-s",
+   "history/during-world-war-ii-why-did-germany-try-to-capture-the-russian-city",
+   "literature-writing/which-two-factors-combine-to-form-an-author-s-purpose-for-writing",
+   "history/joseph-stalin-placed-a-high-value-on-motherhood-because-he"
+  ],
+  "impr": 129
+ },
+ {
+  "id": "fema-ics-nims-5",
+  "bucket": "fema-ics-nims",
+  "products": [
+   "ics-field-guide",
+   "weather-radio",
+   "crank-radio",
+   "go-bag",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "fema-ics-nims/which-of-the-following-statements-most-accurately-describes",
+   "fema-ics-nims/which-of-the-following-is-a-mission-area",
+   "fema-ics-nims/which-statement-best-describes-ics-form-201",
+   "fema-ics-nims/scalable-flexible-and-adaptable-operational-capabilities",
+   "fema-ics-nims/are-nims-components-adaptable-to-planned-events-such-as-sporting",
+   "fema-ics-nims/the-need-for-can-complicate-information-sharing-among-emergency",
+   "fema-ics-nims/which-of-these-is-not-a-tool-that-you-would-need-at-the-incident",
+   "fema-ics-nims/stabilizing-community-lifelines-is-the-primary-effort-during",
+   "fema-ics-nims/what-is-defined-as-enabling-the-continuous-operation-of-critical",
+   "fema-ics-nims/select-the-correct-statement-below-the-national-response-framework",
+   "fema-ics-nims/which-partner-is-often-the-first-to-arrive-and-last-to-leave"
+  ],
+  "impr": 125
+ },
+ {
+  "id": "econ-marketing-2",
+  "bucket": "econ-marketing",
+  "products": [
+   "naked-economics",
+   "ba-ii-plus"
+  ],
+  "pages": [
+   "economics/the-goal-of-a-market-economy-is-to",
+   "marketing/what-is-the-main-reason-politicians-spend-millions-of-dollars",
+   "economics/which-of-the-following-is-an-example-of-a-capital-resource",
+   "economics/economics-is-best-defined-as-the-study-of",
+   "economics/how-would-a-manufacturer-benefit-by-using-fewer-scarce-resources",
+   "economics/which-of-the-following-is-a-normative-statement"
+  ],
+  "impr": 84
+ },
+ {
+  "id": "first-aid-cpr-3",
+  "bucket": "first-aid-cpr",
+  "products": [
+   "first-aid-kit",
+   "cpr-face-shield",
+   "bls-manual",
+   "tourniquet",
+   "pulse-oximeter"
+  ],
+  "pages": [
+   "first-aid-cpr/which-team-role-makes-treatment-decisions-and-assigns-roles",
+   "first-aid-cpr/a-person-who-responds-but-is-not-fully-awake-should-be-placed",
+   "first-aid-cpr/you-arrive-on-the-scene-with-the-code-team",
+   "first-aid-cpr/how-do-you-open-the-airway-for-breaths-when-a-single-rescuer",
+   "first-aid-cpr/all-of-the-following-are-components-of-scene-size-up-except",
+   "first-aid-cpr/what-are-you-legally-required-to-do-before-you-touch-a-person-when",
+   "first-aid-cpr/what-is-your-risk-of-getting-infected-with-a-disease-while-giving",
+   "first-aid-cpr/which-of-these-best-describes-the-purpose-for-hands-only-cpr"
+  ],
+  "impr": 51
+ },
+ {
+  "id": "research-ethics-citi-4",
+  "bucket": "research-ethics-citi",
+  "products": [
+   "henrietta-lacks",
+   "lab-notebook"
+  ],
+  "pages": [
+   "research-ethics-citi/which-of-the-following-is-a-key-reason-why-international",
+   "research-ethics-citi/as-part-of-the-consent-process-what-do-federal-regulations-require",
+   "research-ethics-citi/in-any-collaboration-data-ownership-is-typically-determined-by",
+   "research-ethics-citi/the-investigator-must-report-adverse-events-to-the",
+   "research-ethics-citi/to-minimize-potential-risks-of-harm-a-researcher-conducting",
+   "research-ethics-citi/which-of-the-following-statements-most-clearly-illustrates",
+   "research-ethics-citi/which-of-the-following-is-the-most-effective-strategy-for-preventing",
+   "research-ethics-citi/which-of-the-following-most-accurately-describes-the-practice",
+   "research-ethics-citi/according-to-federal-regulations-children-are-defined-as",
+   "research-ethics-citi/an-example-of-an-individual-financial-coi-is"
+  ],
+  "impr": 35
+ },
+ {
+  "id": "food-safety-2",
+  "bucket": "food-safety",
+  "products": [
+   "fridge-thermometer"
+  ],
+  "pages": [
+   "food-safety/food-surfaces-and-equipment-are-not-fully-sanitized-until",
+   "food-safety/how-frequently-should-a-thermometer-be-calibrated-for-accuracy",
+   "food-safety/your-latest-shipment-of-chicken-has-some-items-with-usda",
+   "food-safety/garbage-containers-used-by-an-operation-should-be",
+   "food-safety/in-order-to-prevent-pest-infestations-it-is-important-to",
+   "food-safety/a-chemical-sanitizing-solution-s-effectiveness-depends-on-the",
+   "food-safety/a-food-handler-must-wear-single-use-gloves-when",
+   "food-safety/a-food-worker-prepares-a-raw-fish-fillet-for-cooking",
+   "food-safety/a-person-in-charge-pic-must-be-an",
+   "food-safety/all-of-the-following-bacteria-can-cause-foodborne-illness-except",
+   "food-safety/at-least-how-cold-should-you-keep-whipped-cream-during-holding"
+  ],
+  "impr": 20
+ },
+ {
+  "id": "food-safety-3",
+  "bucket": "food-safety",
+  "products": [
+   "fridge-thermometer"
+  ],
+  "pages": [
+   "food-safety/checking-the-dining-areas-of-an-eating-establishment",
+   "food-safety/contamination-of-food-items-by-other-living-organisms-is-known-as",
+   "food-safety/how-should-food-workers-keep-garbage-cans-clean-and-free-of-buildup",
+   "food-safety/in-order-to-prevent-food-contamination-a-food-handler-must",
+   "food-safety/labels-should-include-all-of-the-following-except",
+   "food-safety/the-first-step-in-cooling-a-large-roast",
+   "food-safety/what-is-one-effective-way-to-calibrate-a-thermometer",
+   "food-safety/what-is-the-correct-order-of-steps-for-cleaning-and-sanitizing",
+   "food-safety/what-is-the-highest-temperature-allowed-for-cold-holding-tuna-salad",
+   "food-safety/when-must-a-knife-be-cleaned-and-sanitized",
+   "food-safety/which-food-item-is-ideal-for-bacterial-growth"
+  ],
+  "impr": 0
+ },
+ {
+  "id": "osha-safety-3",
+  "bucket": "osha-safety",
+  "products": [
+   "hard-hat",
+   "safety-glasses",
+   "ear-plugs",
+   "hi-vis-vest",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "osha-safety/a-limited-access-zone-for-masonry-construction-should",
+   "osha-safety/an-interior-hung-scaffold-is-an-example-of-which-type-of-scaffolding",
+   "osha-safety/guardrails-or-personal-fall-arrest-systems-are-required-on-scaffolds",
+   "osha-safety/how-can-the-most-common-accidents-that-occur-when-using-cranes",
+   "osha-safety/how-does-a-well-implemented-safety-and-health-program-affect",
+   "osha-safety/is-blood-the-only-fluid-that-carries-pathogens",
+   "osha-safety/jointers-should-be-fitted-with-which-type-of-guard",
+   "osha-safety/one-responsibility-of-the-employer-is-to-consider",
+   "osha-safety/ppe-for-power-tools-and-equipment-should-include",
+   "osha-safety/scaffold-blank-are-the-workers-qualified-to-design-scaffolds",
+   "osha-safety/the-maximum-height-at-which-a-blank-scaffold"
+  ],
+  "impr": 0
+ },
+ {
+  "id": "osha-safety-4",
+  "bucket": "osha-safety",
+  "products": [
+   "hard-hat",
+   "safety-glasses",
+   "ear-plugs",
+   "hi-vis-vest",
+   "first-aid-kit"
+  ],
+  "pages": [
+   "osha-safety/the-new-astm-standards-for-footwear-specify-that-it-should",
+   "osha-safety/what-is-one-of-the-most-common-ways-in-which-workers-get-hurt-around",
+   "osha-safety/what-is-the-criteria-for-a-guard-having-to-be-used-on-a-machine",
+   "osha-safety/what-should-you-consider-when-choosing-the-type-of-foot-protection",
+   "osha-safety/what-should-you-consider-when-choosing-the-type-of-full-body",
+   "osha-safety/when-can-you-use-damaged-or-defective-slings",
+   "osha-safety/which-of-the-following-is-true-of-an-arc-flash",
+   "osha-safety/who-is-responsible-for-training-workers-on-the-use-of-ppe",
+   "osha-safety/why-must-you-be-cautious-of-chemical-exposure-in-the-workplace"
+  ],
+  "impr": 0
+ },
+ {
+  "id": "research-ethics-citi-5",
+  "bucket": "research-ethics-citi",
+  "products": [
+   "henrietta-lacks",
+   "lab-notebook"
+  ],
+  "pages": [
+   "research-ethics-citi/does-hipaa-exclude-information-considered-education-records-under",
+   "research-ethics-citi/ppra-gives-parents-some-level-of-control-over-their-child-s",
+   "research-ethics-citi/reviewers-have-a-responsibility-to-promote-ethical-peer-review-by",
+   "research-ethics-citi/which-of-the-following-is-true-regarding-an-acknowledgments-section",
+   "research-ethics-citi/which-of-the-following-is-true-regarding-industry-sponsored-research",
+   "research-ethics-citi/which-of-the-following-is-true-regarding-research-misconduct",
+   "research-ethics-citi/which-of-the-following-most-accurately-describes-an-institutional",
+   "research-ethics-citi/which-statement-is-true-regarding-the-responsibilities-of-reviewers"
+  ],
+  "impr": 0
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-a-security-classification-guide/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-a-security-classification-guide",
+ "kicker": "Derivative classification",
+ "title": "Security classification guides at a glance",
+ "subtitle": "What every guide must contain, who signs it, and the deadlines around it.",
+ "hero": {"value": "9", "label": "things every security classification guide must contain", "note": "32 CFR 2001.15(b)"},
+ "sections": [
+  {"type": "table", "title": "The nine minimum contents", "icon": "layers", "columns": ["Item", "What it tells you"], "rows": [
+    ["1. Subject", "What the guide covers"],
+    ["2. OCA", "Who made the decisions, by name and position or identifier"],
+    ["3. Point of contact", "Who answers questions"],
+    ["4. Date", "When it was issued or last reviewed"],
+    ["5. Elements", "The exact information to protect"],
+    ["6. Level", "Classification for each element"],
+    ["7. Caveats", "Special handling, when it applies"],
+    ["8. Reason", "The section 1.4 category behind the decision"],
+    ["9. Declassification", "A date, an event or an approved exemption"]]},
+  {"type": "compare", "title": "Guide or DD Form 254?", "icon": "info",
+   "left": {"title": "The guide", "icon": "check", "tone": "navy", "value": "What", "caption": "is classified", "points": ["Lists elements and levels", "Signed by an OCA", "Goes on the Derived From line"]},
+   "right": {"title": "DD Form 254", "icon": "law", "tone": "blue", "value": "Which", "caption": "rules apply to the contract", "points": ["Points to the guidance", "Issued by the contracting activity", "Not a derivative source, says CDSE"]}},
+  {"type": "table", "title": "The clocks to remember", "icon": "alert", "columns": ["Time limit", "What it applies to"], "rows": [
+    ["30 days", "Agency decides on information a guide does not cover"],
+    ["60 days", "First written answer to a classification challenge"],
+    ["120 days", "No answer? The challenge can go to the appeals panel"],
+    ["1 year", "DoD memo guidance must be folded into a guide"],
+    ["2 years", "Longest gap between derivative classification trainings"],
+    ["5 years", "Longest gap between guide reviews"],
+    ["25 years", "Usual ceiling on how long a guide keeps a document classified"]],
+   "note": "E.O. 13526 secs. 1.3, 2.1 and 2.2; 32 CFR 2001.14 and 2001.16; DoDM 5200.45 for the one-year rule."},
+  {"type": "fact", "icon": "shield", "tone": "green", "title": "Who may sign it", "text": "An official who can classify originally at the highest level in the guide. The approval must be personal and in writing."},
+  {"type": "steps", "title": "Three quick exam checks", "icon": "check", "items": [
+    {"title": "It is a document, not a person", "text": "The person who decides is the original classification authority.", "icon": "info"},
+    {"title": "It beats a source document", "text": "If the two disagree on the same item, CDSE says to follow the guide.", "icon": "check"},
+    {"title": "Silence is not permission", "text": "No entry means ask. It does not mean unclassified.", "icon": "alert"}]}
+ ],
+ "sources": ["E.O. 13526; 32 CFR 2001.14, 2001.15 and 2001.16; 32 CFR 117.13", "DoDM 5200.45 (January 17, 2025); CDSE IF103 Student Guide"]
+}

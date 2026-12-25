@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-term-secondary-deviance-can-be-defined-as/diagram-render.webp",
+  "slug": "study-guides/sociology/the-term-secondary-deviance-can-be-defined-as",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Sociology: labeling theory",
+  "title": "How primary deviance becomes secondary deviance",
+  "subtitle": "Edwin Lemert (1951): the label, not the first act, drives lasting deviance",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Primary deviance", "text": "Self-image is unchanged."},
+      {"title": "Repeated reactions", "text": "Reprimands grow harsher."},
+      {"title": "A label sticks", "text": "Others say troublemaker."},
+      {"title": "Secondary deviance", "text": "The role is acted out."}
+    ]},
+    {"type": "compare",
+     "left": {"title": "Primary deviance", "tone": "gray", "points": ["No long-term effect on self-image", "Mild or no reaction from others", "Still feels part of society"]},
+     "right": {"title": "Secondary deviance", "tone": "warn", "points": ["Label becomes part of self-concept", "Strong, stigmatizing reaction", "Often more severe; can become a master status"]}}
+  ],
+  "source": "OpenStax Introduction to Sociology 3e, 7.2; Rosenberg, Encyclopedia of Criminological Theory (SAGE, 2010), summarizing Lemert (1951)"
+}

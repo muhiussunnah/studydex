@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/foreign-intelligence-entity-threats/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/foreign-intelligence-entity-threats",
+ "kicker": "Counterintelligence awareness",
+ "title": "Foreign intelligence threats: the numbers, the replies, the report",
+ "subtitle": "How often cleared companies are targeted, what to say when someone fishes for information, and who gets your report.",
+ "hero": {
+  "value": "22,000+",
+  "label": "suspicious contact reports filed by cleared U.S. companies in fiscal 2025",
+  "note": "DCSA data reported by Government Executive and Federal News Network, October 2026"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What DCSA found in them",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "2,900",
+     "label": "incidents of foreign entities seeking sensitive information (approximate)",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "About 8",
+     "label": "reports for every incident DCSA identified",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "30%",
+     "label": "of contacts came by email, the most common channel",
+     "icon": "eye",
+     "tone": "blue"
+    }
+   ],
+   "note": "About 8 is our arithmetic: 22,000 reports divided by 2,900 incidents is 7.6."
+  },
+  {
+   "type": "bars",
+   "title": "The top method changed in one year",
+   "icon": "eye",
+   "unit": "%",
+   "max": 40,
+   "items": [
+    {
+     "label": "Experts, previous report",
+     "value": 21,
+     "text": "21%",
+     "tone": "cyan"
+    },
+    {
+     "label": "Experts, latest report",
+     "value": 28,
+     "text": "28%",
+     "tone": "blue"
+    },
+    {
+     "label": "Resumes, previous report",
+     "value": 28,
+     "text": "28%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Share of incidents by method. The article gives no comparable resume figure for the latest report."
+  },
+  {
+   "type": "steps",
+   "title": "Five replies when someone fishes for information",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Change the topic",
+     "text": "You do not owe a stranger an answer.",
+     "icon": "check"
+    },
+    {
+     "title": "Point to public websites",
+     "text": "Send them to what is already released.",
+     "icon": "check"
+    },
+    {
+     "title": "Deflect the question",
+     "text": "Ask why they want to know.",
+     "icon": "check"
+    },
+    {
+     "title": "Stay vague",
+     "text": "Give an answer with no detail in it.",
+     "icon": "check"
+    },
+    {
+     "title": "Feign ignorance",
+     "text": "Ask them to explain what they know, then report the talk.",
+     "icon": "check"
+    }
+   ],
+   "note": "The five replies are from CDSE's job aid. The short explanations are ours."
+  },
+  {
+   "type": "table",
+   "title": "Who gets your report",
+   "icon": "law",
+   "columns": [
+    "You are",
+    "Report to",
+    "Timing"
+   ],
+   "rows": [
+    [
+     "Army military, civilian or contractor",
+     "Army Counterintelligence, or 1-800-CALL-SPY in the U.S.",
+     "Within 24 hours"
+    ],
+    [
+     "Cleared contractor",
+     "Your facility security officer; the company tells the FBI and its security agency",
+     "Promptly"
+    ],
+    [
+     "Other DoD personnel",
+     "Your counterintelligence or security office",
+     "Per component rules"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "What does not count as suspicious",
+   "text": "Race, ethnicity, national origin and religion are not grounds for a report. Neither is lawful speech. Report what a person did."
+  }
+ ],
+ "sources": [
+  "AR 381-12 (June 13, 2025); 32 CFR 117.8",
+  "CDSE, Foreign Collection Methods (December 2024)",
+  "Government Executive (Oct 15, 2026); Federal News Network (Oct 21, 2026)"
+ ]
+}

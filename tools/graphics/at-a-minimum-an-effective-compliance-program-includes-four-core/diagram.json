@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/at-a-minimum-an-effective-compliance-program-includes-four-core/diagram-render.webp",
+  "slug": "study-guides/health-medicine/at-a-minimum-an-effective-compliance-program-includes-four-core",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Medicare Parts C and D compliance",
+  "title": "Four core requirements? False. The rule lists seven",
+  "subtitle": "42 CFR 422.503(b)(4)(vi)(A)-(G) and 423.504(b)(4)(vi)",
+  "blocks": [
+    {"type": "table", "title": "The seven core requirements", "columns": ["", "Requirement", "Key point"],
+     "rows": [
+      ["A", "Written policies, procedures, standards of conduct", "Includes non-retaliation policy"],
+      ["B", "Compliance officer, committee, high-level oversight", "Reports to CEO or senior management"],
+      ["C", "Effective training and education", "Annually and at orientation"],
+      ["D", "Effective lines of communication", "Confidential; anonymous reporting"],
+      ["E", "Well-publicized disciplinary standards", "Timely, consistent enforcement"],
+      ["F", "Routine monitoring, auditing, risk identification", "Internal and external audits"],
+      ["G", "Prompt response to compliance issues", "Investigate, correct, self-report"]
+     ], "highlight": []}
+  ],
+  "source": "42 CFR 422.503 and 423.504 (eCFR, Dec 2026); CMS Medicare Managed Care Manual Ch. 21"
+}

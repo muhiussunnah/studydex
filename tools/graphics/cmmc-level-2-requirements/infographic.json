@@ -1,0 +1,40 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/cmmc-level-2-requirements/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/cmmc-level-2-requirements",
+ "kicker": "CMMC Level 2",
+ "title": "CMMC Level 2: score, gaps and current status",
+ "subtitle": "What it takes to reach Final or Conditional status, and which assessments DoD may ask for now.",
+ "hero": {"value": "88", "label": "is the lowest score that can earn Conditional Level 2. Final status takes all 110.", "note": "32 CFR 170.21: score divided by 110 must be at least 0.8"},
+ "sections": [
+  {"type": "compare", "title": "A higher score can still fail", "icon": "alert",
+   "left": {"title": "One 5-point gap", "icon": "alert", "tone": "red", "value": "105", "caption": "no CMMC status", "points": ["5-point items cannot wait", "Fix it, then assess again"]},
+   "right": {"title": "22 permitted small gaps", "icon": "check", "tone": "green", "value": "88", "caption": "Conditional for 180 days", "points": ["Only allowed 1-point items", "Expires if not closed out"]},
+   "note": "Our worked examples under 32 CFR 170.21 and 170.24."},
+  {"type": "table", "title": "Never allowed on an action plan", "icon": "shield", "columns": ["Requirement", "What it covers"], "rows": [
+    ["3.1.20", "Connections to external systems"],
+    ["3.1.22", "CUI on public systems"],
+    ["3.10.3", "Escorting visitors"],
+    ["3.10.4", "Physical access logs"],
+    ["3.10.5", "Physical access devices"],
+    ["3.12.4", "System security plan"]],
+   "note": "Items worth 3 or 5 points are also barred, except encryption that is not FIPS-validated."},
+  {"type": "table", "title": "The four phases", "icon": "info", "columns": ["Planned start", "Adds", "Status"], "rows": [
+    ["Nov 10, 2025", "Level 1 and Level 2 self-assessments", "In effect"],
+    ["Nov 10, 2026", "Level 2 by a C3PAO", "Suspended July 13, 2026"],
+    ["Nov 10, 2027", "Level 3 by DIBCAC", "On hold"],
+    ["Nov 10, 2028", "All applicable contracts", "Date still in the rule"]],
+   "note": "Status as of December 23, 2026. 32 CFR 170.3(e) and the July 2026 suspension."},
+  {"type": "bars", "title": "What DoD estimated it costs a small company", "icon": "law", "items": [
+    {"label": "Level 2 self-assessment, 3 years", "value": 37196, "text": "$37,196", "tone": "blue"},
+    {"label": "Level 2 by a C3PAO, 3 years", "value": 104670, "text": "$104,670", "tone": "navy"}],
+   "note": "DoD estimates of October 2024, assessments plus affirmations. The cost of the controls is not included."},
+  {"type": "steps", "title": "From start to status", "icon": "check", "items": [
+    {"title": "Scope", "text": "List every system, person and place that touches CUI.", "icon": "eye"},
+    {"title": "Plan", "text": "Write the system security plan. No plan, no assessment.", "icon": "layers"},
+    {"title": "Score", "text": "Start at 110 and subtract 5, 3 or 1 for each gap.", "icon": "info"},
+    {"title": "Report", "text": "Post the result in SPRS with a senior official's affirmation.", "icon": "check"},
+    {"title": "Repeat", "text": "Affirm every year and reassess every three years.", "icon": "shield"}]}
+ ],
+ "sources": ["32 CFR Part 170; NIST SP 800-171 Revision 2; 89 FR 83092 (October 15, 2024)", "Department of War release, July 13, 2026; Class Deviation 2026-O0025, Revision 3"]
+}

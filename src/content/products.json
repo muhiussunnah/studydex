@@ -1,0 +1,569 @@
+{
+ "cac-reader": {
+  "key": "cac-reader",
+  "name": "SCR3310v2 USB Smart Card Reader (CAC/PIV)",
+  "short": "SCR3310v2 USB CAC Reader",
+  "asin": "B002N3MM6W",
+  "img": "/products/cac-reader.webp",
+  "best_for": "CAC login from a home computer",
+  "blurb": "A plug-in USB-A smart card reader for CAC and PIV cards, a common pick for doing DoD training and webmail from home."
+ },
+ "cac-reader-usbc": {
+  "key": "cac-reader-usbc",
+  "name": "ZOWEETEK USB-C CAC Card Reader",
+  "short": "ZOWEETEK USB-C CAC Reader",
+  "asin": "B09JK8LQ4P",
+  "img": "/products/cac-reader-usbc.webp",
+  "best_for": "laptops with USB-C ports only",
+  "blurb": "A USB-C smart card reader for CAC cards, for MacBooks and laptops that have no USB-A port."
+ },
+ "cross-cut-shredder": {
+  "key": "cross-cut-shredder",
+  "name": "Amazon Basics 8-Sheet High Security Cross-Cut Shredder (P-4)",
+  "short": "Amazon Basics 8-Sheet Cross-Cut Shredder",
+  "asin": "B0C6LZ8S34",
+  "img": "/products/cross-cut-shredder.webp",
+  "best_for": "shredding paper at home",
+  "blurb": "An 8-sheet cross-cut shredder that the maker rates P-4 and that also takes credit cards. For CUI, use the destruction method your agency approves."
+ },
+ "micro-cut-shredder": {
+  "key": "micro-cut-shredder",
+  "name": "Aurora AU1210MA 12-Sheet Micro-Cut Shredder",
+  "short": "Aurora AU1210MA Micro-Cut Shredder",
+  "asin": "B07CX4DZ4Z",
+  "img": "/products/micro-cut-shredder.webp",
+  "best_for": "smaller particles than cross-cut",
+  "blurb": "A 12-sheet micro-cut shredder that also takes CDs and credit cards. Micro-cut leaves smaller particles than cross-cut models."
+ },
+ "privacy-screen": {
+  "key": "privacy-screen",
+  "name": "Privacy Filter for 14-inch 16:9 Laptops (PF140W9B)",
+  "short": "14-inch Laptop Privacy Filter",
+  "asin": "B002GI6LXO",
+  "img": "/products/privacy-screen.webp",
+  "best_for": "working in public places",
+  "blurb": "A screen filter that narrows the viewing angle of a 14-inch 16:9 laptop, so the person next to you can't read your screen. Check your screen size first."
+ },
+ "webcam-cover": {
+  "key": "webcam-cover",
+  "name": "CloudValley Laptop Webcam Cover Slide (2 Pack)",
+  "short": "CloudValley Webcam Cover (2 Pack)",
+  "asin": "B079MCPJGH",
+  "img": "/products/webcam-cover.webp",
+  "best_for": "blocking a laptop camera",
+  "blurb": "Thin metal slide covers that stick over a laptop webcam, a simple physical block for when you are not on a call."
+ },
+ "fireproof-box": {
+  "key": "fireproof-box",
+  "name": "SentrySafe Fireproof and Waterproof File Box with Key Lock",
+  "short": "SentrySafe Fireproof File Box",
+  "asin": "B00GE57DFK",
+  "img": "/products/fireproof-box.webp",
+  "best_for": "locking personal records at home",
+  "blurb": "A lockable fire- and water-resistant file box for personal papers such as passports, tax records and certificates."
+ },
+ "yubikey": {
+  "key": "yubikey",
+  "name": "Yubico YubiKey 5 NFC Security Key",
+  "short": "YubiKey 5 NFC",
+  "asin": "B07HBD71HL",
+  "img": "/products/yubikey.webp",
+  "best_for": "phishing-resistant sign-in",
+  "blurb": "A hardware security key for multi-factor sign-in over USB-A or NFC, on personal accounts that support security keys."
+ },
+ "security-plus-book": {
+  "key": "security-plus-book",
+  "name": "CompTIA Security+ Get Certified Get Ahead: SY0-701 Study Guide",
+  "short": "Security+ Get Certified Get Ahead",
+  "asin": "B0CM13W88J",
+  "img": "/products/security-plus-book.webp",
+  "best_for": "CompTIA Security+ SY0-701 prep",
+  "blurb": "A study guide for the CompTIA Security+ SY0-701 exam, the certification many DoD cyber roles ask for."
+ },
+ "rfid-sleeves": {
+  "key": "rfid-sleeves",
+  "name": "Boxiki Travel RFID Blocking Sleeves Set",
+  "short": "Boxiki RFID Blocking Sleeves",
+  "asin": "B07BN3ZD6C",
+  "img": "/products/rfid-sleeves.webp",
+  "best_for": "carrying a travel charge card",
+  "blurb": "Card and passport sleeves that block RFID reads, handy when you carry a government travel charge card on trips."
+ },
+ "ics-field-guide": {
+  "key": "ics-field-guide",
+  "name": "Informed's NIMS Incident Command System Field Guide",
+  "short": "Informed's NIMS ICS Field Guide",
+  "asin": "1284038408",
+  "img": "/products/ics-field-guide.webp",
+  "best_for": "quick ICS reference in the field",
+  "blurb": "A pocket field guide to NIMS and the Incident Command System: positions, forms and checklists in one reference."
+ },
+ "weather-radio": {
+  "key": "weather-radio",
+  "name": "Midland WR400 Deluxe NOAA Weather Alert Radio",
+  "short": "Midland WR400 Weather Radio",
+  "asin": "B071HFV836",
+  "img": "/products/weather-radio.webp",
+  "best_for": "official NOAA alerts at home",
+  "blurb": "A desktop NOAA weather alert radio with SAME localized alerts and battery backup."
+ },
+ "crank-radio": {
+  "key": "crank-radio",
+  "name": "KA500 Solar, Hand-Crank Emergency AM/FM/NOAA Radio",
+  "short": "KA500 Solar & Crank Radio",
+  "asin": "B003A21DQA",
+  "img": "/products/crank-radio.webp",
+  "best_for": "power outages without batteries",
+  "blurb": "An emergency radio you can power by solar panel, hand crank or batteries, with NOAA weather bands."
+ },
+ "go-bag": {
+  "key": "go-bag",
+  "name": "72-Hour Two-Person Survival Kit (45L Go Bag)",
+  "short": "72-Hour Two-Person Survival Kit",
+  "asin": "B0GL3C75LX",
+  "img": "/products/go-bag.webp",
+  "best_for": "a ready-made 72-hour kit",
+  "blurb": "A two-person emergency go bag with 291 pieces of gear, a starting point for a household emergency kit."
+ },
+ "first-aid-kit": {
+  "key": "first-aid-kit",
+  "name": "300-Piece First Aid Kit for Car, Home and Camping",
+  "short": "300-Piece First Aid Kit",
+  "asin": "B0C5J8MVDD",
+  "img": "/products/first-aid-kit.webp",
+  "best_for": "home, car and camping",
+  "blurb": "A 300-piece general first aid kit for cuts, scrapes and minor injuries, sized to keep in a car or at home."
+ },
+ "cpr-face-shield": {
+  "key": "cpr-face-shield",
+  "name": "CPR Face Shield with Keyring (50 Pack)",
+  "short": "CPR Face Shield Keychains (50 Pack)",
+  "asin": "B09SHQ6B8Z",
+  "img": "/products/cpr-face-shield.webp",
+  "best_for": "a barrier for rescue breaths",
+  "blurb": "Disposable one-way CPR face shields on keyrings, so a barrier is on hand if you need to give rescue breaths."
+ },
+ "bls-manual": {
+  "key": "bls-manual",
+  "name": "BLS Provider Manual (Student), American Heart Association, 2025",
+  "short": "AHA BLS Provider Manual (2025)",
+  "asin": "1684723108",
+  "img": "/products/bls-manual.webp",
+  "best_for": "AHA BLS course prep",
+  "blurb": "The American Heart Association student manual for the Basic Life Support provider course, 2025 edition."
+ },
+ "tourniquet": {
+  "key": "tourniquet",
+  "name": "C-A-T Combat Application Tourniquet Gen 7",
+  "short": "C-A-T Tourniquet Gen 7",
+  "asin": "B01ITAKG6A",
+  "img": "/products/tourniquet.webp",
+  "best_for": "Stop the Bleed kits",
+  "blurb": "The Gen 7 Combat Application Tourniquet, a windlass tourniquet used in military and Stop the Bleed training. Get trained before you rely on one."
+ },
+ "life-jacket": {
+  "key": "life-jacket",
+  "name": "Airhead General Purpose Life Jacket (USCG Approved)",
+  "short": "Airhead General Purpose Life Jacket",
+  "asin": "B004QJLJKG",
+  "img": "/products/life-jacket.webp",
+  "best_for": "the wearable PFD rule",
+  "blurb": "A Coast Guard-approved general purpose life jacket. Check the label for size and approval before you count it for each person aboard."
+ },
+ "throwable-cushion": {
+  "key": "throwable-cushion",
+  "name": "Seachoice Emergency Foam Flotation Cushion, 15 x 15 in",
+  "short": "Seachoice Foam Flotation Cushion",
+  "asin": "B07888PQ18",
+  "img": "/products/throwable-cushion.webp",
+  "best_for": "a throwable on boats 16 ft and up",
+  "blurb": "A 15-inch square foam throwable cushion. Check the label for U.S. Coast Guard approval before counting it toward your boat's throwable."
+ },
+ "marine-extinguisher": {
+  "key": "marine-extinguisher",
+  "name": "Kidde Mariner 5 Fire Extinguisher, 2 lb, 5-B:C",
+  "short": "Kidde Mariner 5-B:C Extinguisher",
+  "asin": "B07DMH8F2R",
+  "img": "/products/marine-extinguisher.webp",
+  "best_for": "small boats needing a 5-B unit",
+  "blurb": "A 2 lb 5-B:C marine fire extinguisher with a mounting bracket, a common size for small recreational boats."
+ },
+ "e-flare-kit": {
+  "key": "e-flare-kit",
+  "name": "ACR ResQFlare E-Flare Safety Kit with Distress Flag",
+  "short": "ACR ResQFlare E-Flare Kit",
+  "asin": "B08N2SSYFN",
+  "img": "/products/e-flare-kit.webp",
+  "best_for": "visual distress signals",
+  "blurb": "An electronic distress flare with a distress flag, sold as a USCG-approved visual distress signal kit."
+ },
+ "safety-whistle": {
+  "key": "safety-whistle",
+  "name": "LuxoGear Emergency Whistles with Lanyard",
+  "short": "LuxoGear Emergency Whistles",
+  "asin": "B07RNNMZW3",
+  "img": "/products/safety-whistle.webp",
+  "best_for": "a sound signal on small boats",
+  "blurb": "Loud plastic safety whistles on lanyards, an easy sound-producing device to clip to a life jacket."
+ },
+ "fridge-thermometer": {
+  "key": "fridge-thermometer",
+  "name": "Refrigerator Freezer Thermometer, Large Dial (4 Pack)",
+  "short": "Fridge & Freezer Thermometers (4 Pack)",
+  "asin": "B07VVHZLLZ",
+  "img": "/products/fridge-thermometer.webp",
+  "best_for": "checking cold holding at 41°F",
+  "blurb": "Large-dial fridge and freezer thermometers, so you can check that cold food stays at 41°F or below."
+ },
+ "hard-hat": {
+  "key": "hard-hat",
+  "name": "3M SecureFit H-700 Series Hard Hat with Uvicator",
+  "short": "3M SecureFit H-700 Hard Hat",
+  "asin": "B09P4C4YN5",
+  "img": "/products/hard-hat.webp",
+  "best_for": "general job-site head protection",
+  "blurb": "A cap-style hard hat with 4-point suspension and a UV indicator that shows when the shell should be replaced."
+ },
+ "safety-glasses": {
+  "key": "safety-glasses",
+  "name": "NOCRY Clear Safety Glasses, Anti-Fog",
+  "short": "NOCRY Anti-Fog Safety Glasses",
+  "asin": "B07GB8Y11G",
+  "img": "/products/safety-glasses.webp",
+  "best_for": "everyday eye protection",
+  "blurb": "Clear wrap-around safety glasses with anti-fog and scratch-resistant lenses."
+ },
+ "ear-plugs": {
+  "key": "ear-plugs",
+  "name": "Mack's Ultra Soft Foam Earplugs, 50 Pair (NRR 33)",
+  "short": "Mack's Ultra Soft Foam Earplugs",
+  "asin": "B0051U7W32",
+  "img": "/products/ear-plugs.webp",
+  "best_for": "noisy job sites",
+  "blurb": "Soft foam earplugs with a 33 dB noise reduction rating listed by the maker."
+ },
+ "hi-vis-vest": {
+  "key": "hi-vis-vest",
+  "name": "JKSafety Reflective High-Visibility Safety Vest",
+  "short": "JKSafety Hi-Vis Safety Vest",
+  "asin": "B01LRVX4AS",
+  "img": "/products/hi-vis-vest.webp",
+  "best_for": "work near traffic or equipment",
+  "blurb": "A reflective high-visibility vest with pockets. Check the ANSI class on the label against your site's rule."
+ },
+ "dash-cam": {
+  "key": "dash-cam",
+  "name": "REDTIGER F7NP 4K Front and Rear Dash Cam",
+  "short": "REDTIGER F7NP Dash Cam",
+  "asin": "B098WVKF19",
+  "img": "/products/dash-cam.webp",
+  "best_for": "recording front and rear",
+  "blurb": "A 4K front and rear dash cam that records both views while you drive."
+ },
+ "tire-gauge": {
+  "key": "tire-gauge",
+  "name": "AstroAI Digital Tire Pressure Gauge, 150 PSI",
+  "short": "AstroAI Digital Tire Gauge",
+  "asin": "B01J8DLGU2",
+  "img": "/products/tire-gauge.webp",
+  "best_for": "monthly tire checks",
+  "blurb": "A digital tire pressure gauge with a backlit display for checking tires against the pressure on your door sticker."
+ },
+ "roadside-kit": {
+  "key": "roadside-kit",
+  "name": "Car Roadside Emergency Kit with Jumper Cables",
+  "short": "Car Roadside Emergency Kit",
+  "asin": "B07M8LS7MP",
+  "img": "/products/roadside-kit.webp",
+  "best_for": "breakdowns and dead batteries",
+  "blurb": "A roadside kit with jumper cables and basic emergency gear to keep in the trunk."
+ },
+ "pulse-oximeter": {
+  "key": "pulse-oximeter",
+  "name": "Braun Fingertip Pulse Oximeter",
+  "short": "Braun Fingertip Pulse Oximeter",
+  "asin": "B0GVVWTRMZ",
+  "img": "/products/pulse-oximeter.webp",
+  "best_for": "checking SpO2 at home",
+  "blurb": "A fingertip pulse oximeter that shows oxygen saturation (SpO2) and pulse rate."
+ },
+ "stethoscope": {
+  "key": "stethoscope",
+  "name": "3M Littmann Cardiology IV Stethoscope",
+  "short": "Littmann Cardiology IV Stethoscope",
+  "asin": "B01M0B1YOE",
+  "img": "/products/stethoscope.webp",
+  "best_for": "nursing and clinical students",
+  "blurb": "A dual-head cardiology stethoscope widely used by nurses and clinicians."
+ },
+ "nclex-book": {
+  "key": "nclex-book",
+  "name": "Saunders Comprehensive Review for the NCLEX-RN Examination",
+  "short": "Saunders NCLEX-RN Review",
+  "asin": "0443128219",
+  "img": "/products/nclex-book.webp",
+  "best_for": "NCLEX-RN review",
+  "blurb": "A full content review with practice questions for the NCLEX-RN licensing exam."
+ },
+ "anatomy-coloring": {
+  "key": "anatomy-coloring",
+  "name": "Netter's Anatomy Coloring Book",
+  "short": "Netter's Anatomy Coloring Book",
+  "asin": "0443287783",
+  "img": "/products/anatomy-coloring.webp",
+  "best_for": "learning anatomy by labeling",
+  "blurb": "An anatomy coloring workbook built on Netter's illustrations, for learning structures by coloring and labeling them."
+ },
+ "henrietta-lacks": {
+  "key": "henrietta-lacks",
+  "name": "The Immortal Life of Henrietta Lacks (Rebecca Skloot)",
+  "short": "The Immortal Life of Henrietta Lacks",
+  "asin": "1400052181",
+  "img": "/products/henrietta-lacks.webp",
+  "best_for": "the story behind consent rules",
+  "blurb": "Rebecca Skloot's account of the HeLa cells and Henrietta Lacks, often assigned alongside research ethics training."
+ },
+ "lab-notebook": {
+  "key": "lab-notebook",
+  "name": "BookFactory Lab Notebook, Grid, 96 Pages",
+  "short": "BookFactory Lab Notebook",
+  "asin": "B00AZYEP7A",
+  "img": "/products/lab-notebook.webp",
+  "best_for": "recording research data",
+  "blurb": "A hardbound grid lab notebook with numbered pages for recording experiments and data."
+ },
+ "ba-ii-plus": {
+  "key": "ba-ii-plus",
+  "name": "Texas Instruments BA II Plus Financial Calculator",
+  "short": "TI BA II Plus Financial Calculator",
+  "asin": "B00000JZKB",
+  "img": "/products/ba-ii-plus.webp",
+  "best_for": "finance and accounting exams",
+  "blurb": "A financial calculator for time value of money, cash flows and amortization problems."
+ },
+ "total-money-makeover": {
+  "key": "total-money-makeover",
+  "name": "The Total Money Makeover (Dave Ramsey), Updated",
+  "short": "The Total Money Makeover",
+  "asin": "140034252X",
+  "img": "/products/total-money-makeover.webp",
+  "best_for": "the plan behind Ramsey quizzes",
+  "blurb": "Dave Ramsey's step-by-step plan for paying off debt and saving, the basis of many personal finance course questions."
+ },
+ "cash-envelopes": {
+  "key": "cash-envelopes",
+  "name": "Cash Envelope Wallet Budget System with 12 Envelopes",
+  "short": "Cash Envelope Budget Wallet",
+  "asin": "B0833G372F",
+  "img": "/products/cash-envelopes.webp",
+  "best_for": "trying the envelope method",
+  "blurb": "A wallet with 12 tabbed cash envelopes and budget sheets for trying the envelope budgeting system."
+ },
+ "naked-economics": {
+  "key": "naked-economics",
+  "name": "Naked Economics: Undressing the Dismal Science (Charles Wheelan)",
+  "short": "Naked Economics",
+  "asin": "0393356493",
+  "img": "/products/naked-economics.webp",
+  "best_for": "economics in plain English",
+  "blurb": "Charles Wheelan's plain-English tour of economic ideas, popular with intro economics students."
+ },
+ "ti84": {
+  "key": "ti84",
+  "name": "Texas Instruments TI-84 Plus CE Graphing Calculator",
+  "short": "TI-84 Plus CE Graphing Calculator",
+  "asin": "B00XOLOOPY",
+  "img": "/products/ti84.webp",
+  "best_for": "algebra through calculus",
+  "blurb": "A rechargeable color graphing calculator used from algebra through calculus and statistics."
+ },
+ "ti36": {
+  "key": "ti36",
+  "name": "Texas Instruments TI-36X Pro Scientific Calculator",
+  "short": "TI-36X Pro Scientific Calculator",
+  "asin": "B00QR2H76A",
+  "img": "/products/ti36.webp",
+  "best_for": "chemistry and physics classes",
+  "blurb": "A non-graphing scientific calculator with a multi-line display, good for science and engineering classes."
+ },
+ "molecular-model": {
+  "key": "molecular-model",
+  "name": "LINKTOR Chemistry Molecular Model Kit (444 Pieces)",
+  "short": "LINKTOR Molecular Model Kit",
+  "asin": "B07DP6LCTR",
+  "img": "/products/molecular-model.webp",
+  "best_for": "organic chemistry",
+  "blurb": "A 444-piece molecular model kit for building organic and inorganic molecules."
+ },
+ "microscope": {
+  "key": "microscope",
+  "name": "SWIFT SW200DL Compound Microscope, 40X-1000X",
+  "short": "SWIFT SW200DL Microscope",
+  "asin": "B07PCHV4NY",
+  "img": "/products/microscope.webp",
+  "best_for": "biology at home",
+  "blurb": "A compound microscope with 40X to 1000X magnification and upper and lower lights."
+ },
+ "telescope": {
+  "key": "telescope",
+  "name": "Celestron Travel Scope 70mm Portable Telescope",
+  "short": "Celestron Travel Scope 70",
+  "asin": "B001TI9Y2M",
+  "img": "/products/telescope.webp",
+  "best_for": "a first telescope",
+  "blurb": "A 70 mm refractor telescope that packs into a backpack, a common first telescope."
+ },
+ "rock-kit": {
+  "key": "rock-kit",
+  "name": "National Geographic Rock Collection (200 Gemstones and Minerals)",
+  "short": "National Geographic Rock Collection",
+  "asin": "B07TNNCSJD",
+  "img": "/products/rock-kit.webp",
+  "best_for": "hands-on earth science",
+  "blurb": "A box of 200 rocks, gemstones and minerals with an identification guide."
+ },
+ "resistance-bands": {
+  "key": "resistance-bands",
+  "name": "Resistance Bands Set with Handles",
+  "short": "Resistance Bands Set",
+  "asin": "B07DWSPQQY",
+  "img": "/products/resistance-bands.webp",
+  "best_for": "strength training at home",
+  "blurb": "A set of stackable resistance bands with handles and a door anchor for home workouts."
+ },
+ "jump-rope": {
+  "key": "jump-rope",
+  "name": "Tangle-Free Speed Jump Rope with Ball Bearings",
+  "short": "Tangle-Free Speed Jump Rope",
+  "asin": "B09DF9NWC7",
+  "img": "/products/jump-rope.webp",
+  "best_for": "cardio intervals",
+  "blurb": "An adjustable ball-bearing jump rope for cardio and interval training."
+ },
+ "fitbit": {
+  "key": "fitbit",
+  "name": "Google Fitbit Inspire 3 Fitness Tracker",
+  "short": "Fitbit Inspire 3",
+  "asin": "B0B5F9SZW7",
+  "img": "/products/fitbit.webp",
+  "best_for": "tracking heart-rate zones",
+  "blurb": "A slim fitness tracker that shows heart rate, active zone minutes and sleep."
+ },
+ "civics-flashcards": {
+  "key": "civics-flashcards",
+  "name": "US Citizenship Flash Cards 2026 (128 Civics Questions)",
+  "short": "US Citizenship Flash Cards",
+  "asin": "B004T4WQP0",
+  "img": "/products/civics-flashcards.webp",
+  "best_for": "the USCIS civics test",
+  "blurb": "Flash cards with the USCIS civics questions and English literacy cards for the naturalization test."
+ },
+ "pocket-constitution": {
+  "key": "pocket-constitution",
+  "name": "Pocket Constitution with Declaration of Independence (25 Pack)",
+  "short": "Pocket Constitution (25 Pack)",
+  "asin": "1636253946",
+  "img": "/products/pocket-constitution.webp",
+  "best_for": "civics classes",
+  "blurb": "Pocket-size copies of the U.S. Constitution and Declaration of Independence, in a 25-pack for a class."
+ },
+ "elements-of-style": {
+  "key": "elements-of-style",
+  "name": "The Elements of Style, Fourth Edition (Strunk & White)",
+  "short": "The Elements of Style",
+  "asin": "020530902X",
+  "img": "/products/elements-of-style.webp",
+  "best_for": "clear writing rules",
+  "blurb": "Strunk and White's short classic on grammar, usage and clear writing."
+ },
+ "dictionary": {
+  "key": "dictionary",
+  "name": "The Merriam-Webster Dictionary (Mass Market Paperback)",
+  "short": "Merriam-Webster Dictionary",
+  "asin": "0877790957",
+  "img": "/products/dictionary.webp",
+  "best_for": "a desk dictionary",
+  "blurb": "A compact paperback dictionary for spelling, meanings and usage."
+ },
+ "sat-vocab": {
+  "key": "sat-vocab",
+  "name": "SAT Vocabulary Study Cards 2026-2027",
+  "short": "SAT Vocabulary Study Cards",
+  "asin": "1637752415",
+  "img": "/products/sat-vocab.webp",
+  "best_for": "SAT and PSAT vocabulary",
+  "blurb": "Study cards with 700+ vocabulary terms for SAT and PSAT verbal prep."
+ },
+ "thinking-fast-slow": {
+  "key": "thinking-fast-slow",
+  "name": "Thinking, Fast and Slow (Daniel Kahneman)",
+  "short": "Thinking, Fast and Slow",
+  "asin": "0374533555",
+  "img": "/products/thinking-fast-slow.webp",
+  "best_for": "psychology of decisions",
+  "blurb": "Daniel Kahneman's book on the two systems of thinking, a staple of psychology and behavioral economics reading."
+ },
+ "comptia-a-plus": {
+  "key": "comptia-a-plus",
+  "name": "CompTIA A+ Certification All-in-One Exam Guide, 11th Edition",
+  "short": "CompTIA A+ All-in-One Guide",
+  "asin": "1264609906",
+  "img": "/products/comptia-a-plus.webp",
+  "best_for": "CompTIA A+ prep",
+  "blurb": "A full study guide for the CompTIA A+ Core 1 and Core 2 exams."
+ },
+ "raspberry-pi": {
+  "key": "raspberry-pi",
+  "name": "Raspberry Pi 5 4GB Starter Kit",
+  "short": "Raspberry Pi 5 Starter Kit",
+  "asin": "B0CTT4PWYG",
+  "img": "/products/raspberry-pi.webp",
+  "best_for": "learning hardware and Linux",
+  "blurb": "A Raspberry Pi 5 starter kit with case, cooling and storage for learning Linux, coding and electronics."
+ },
+ "index-cards": {
+  "key": "index-cards",
+  "name": "Amazon Basics Ruled Index Cards, 3 x 5 in (300 Count)",
+  "short": "Amazon Basics Index Cards (300)",
+  "asin": "B077K8JVW4",
+  "img": "/products/index-cards.webp",
+  "best_for": "making flashcards by hand",
+  "blurb": "Heavyweight ruled 3x5 index cards for handwritten flashcards and notes."
+ },
+ "highlighters": {
+  "key": "highlighters",
+  "name": "Zebra Mildliner Dual-Tip Highlighters (15 Pack)",
+  "short": "Zebra Mildliner Highlighters",
+  "asin": "B0752WWCTN",
+  "img": "/products/highlighters.webp",
+  "best_for": "color-coding notes",
+  "blurb": "Soft-color dual-tip highlighters that don't bleed through most paper."
+ },
+ "cube-timer": {
+  "key": "cube-timer",
+  "name": "mooas Flip Cube Timer",
+  "short": "mooas Flip Cube Timer",
+  "asin": "B07VPCBRK7",
+  "img": "/products/cube-timer.webp",
+  "best_for": "Pomodoro study sessions",
+  "blurb": "A cube timer you flip to start a preset countdown, handy for focused study blocks."
+ },
+ "nc-headphones": {
+  "key": "nc-headphones",
+  "name": "Soundcore by Anker Space Q45 Noise Cancelling Headphones",
+  "short": "Soundcore Space Q45 Headphones",
+  "asin": "B0BHCLZGTW",
+  "img": "/products/nc-headphones.webp",
+  "best_for": "studying in noisy places",
+  "blurb": "Over-ear wireless headphones with adaptive active noise cancelling and long battery life."
+ },
+ "desk-lamp": {
+  "key": "desk-lamp",
+  "name": "LED Desk Lamp with Clamp, Dimmable",
+  "short": "LED Clamp Desk Lamp",
+  "asin": "B0C4JTPPYY",
+  "img": "/products/desk-lamp.webp",
+  "best_for": "late-night study",
+  "blurb": "A clamp-on LED desk lamp with stepless dimming."
+ }
+}

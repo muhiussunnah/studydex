@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/fema-is-100/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/fema-is-100",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "FEMA course paths",
+ "title": "Where IS-100 leads",
+ "subtitle": "Three of the four tracks begin with IS-100 and IS-700",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Courses by track and level",
+   "columns": [
+    "Track",
+    "Everyone",
+    "Some leadership",
+    "Leaders and supervisors"
+   ],
+   "rows": [
+    [
+     "On scene (ICS)",
+     "IS-100, IS-700",
+     "IS-200, IS-800",
+     "G0191, ICS-300, ICS-400"
+    ],
+    [
+     "Operations center (EOC)",
+     "IS-100, IS-700",
+     "IS-800, IS-2200, G0191",
+     "2300, EOC functions"
+    ],
+    [
+     "Public information",
+     "IS-100, IS-700, IS-29",
+     "IS-800, IS-200 or IS-2200, G0290",
+     "2300 or ICS-300, G0191 or ICS-400"
+    ],
+    [
+     "Senior officials",
+     "G0402 or a briefing",
+     "No extra course",
+     "No extra course"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Online or classroom",
+   "text": "Course numbers that start with IS are online. G0191, G0290, 2300, ICS-300 and ICS-400 are classroom courses, booked through your state or agency."
+  }
+ ],
+ "source": "FEMA 2020 NIMS training matrix, reprinted by Palm Beach County; NDEMU course pages (December 2026)"
+}

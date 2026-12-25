@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-regarding-an-acknowledgments-section/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-is-true-regarding-an-acknowledgments-section",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: authorship",
+  "title": "Fewer than all 4 criteria? Acknowledge, don't list",
+  "subtitle": "Technicians and other researchers who are not authors are often listed in the acknowledgments section",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Author: meets all 4 ICMJE criteria",
+        "tone": "ok",
+        "points": [
+          "Substantial contribution to design, or to data and its analysis",
+          "Drafted the work or reviewed it critically",
+          "Approved the final version",
+          "Accountable for all aspects of the work"
+        ]
+      },
+      "right": {
+        "title": "Acknowledgments: meets fewer than 4",
+        "tone": "teal",
+        "points": [
+          "Technicians and other researchers",
+          "Funding acquisition or general supervision alone",
+          "Writing help, editing or proofreading",
+          "Ask each person's written permission first"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "AI tools:",
+      "text": "describe AI writing help in the acknowledgments; a chatbot is never listed as an author (ICMJE).",
+      "tone": "warn"
+    }
+  ],
+  "source": "ICMJE Recommendations, Defining the Role of Authors and Contributors"
+}

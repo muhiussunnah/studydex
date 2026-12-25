@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-do-you-open-the-airway-for-breaths-when-a-single-rescuer/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/how-do-you-open-the-airway-for-breaths-when-a-single-rescuer",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Opening the airway",
+  "title": "One rescuer: head tilt–chin lift from the side",
+  "subtitle": "How the airway is opened depends on the device and where the rescuer kneels",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "One rescuer, pocket mask",
+        "tone": "teal",
+        "points": [
+          "Kneel at the person's side",
+          "Seal the mask using the nose bridge as a guide",
+          "Head tilt–chin lift while pressing the mask edge down",
+          "Each breath over 1 s, chest visibly rises"
+        ]
+      },
+      "right": {
+        "title": "Two rescuers, bag-mask",
+        "tone": "gray",
+        "points": [
+          "Rescuer 2 kneels above the head",
+          "Seals the mask, best with both hands",
+          "Head tilt–chin lift or jaw thrust",
+          "Breaths in compression pauses, 30:2"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "Head or neck trauma (AHA 2025)",
+      "tone": "warn",
+      "text": "Trained rescuers use a jaw thrust without head extension. If a jaw thrust plus an airway adjunct fails, use the head tilt–chin lift. Lay rescuers hold the head still and do not use rigid collars."
+    }
+  ],
+  "source": "AHA BLS Instructor Manual, Part 5 lesson plans; AHA 2025 Guidelines Part 7, sections 6.3 and 8.1"
+}

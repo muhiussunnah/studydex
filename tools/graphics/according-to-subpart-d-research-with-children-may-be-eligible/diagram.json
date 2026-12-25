@@ -1,0 +1,51 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/according-to-subpart-d-research-with-children-may-be-eligible/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/according-to-subpart-d-research-with-children-may-be-eligible",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "45 CFR 46 Subpart D: children",
+  "title": "Exemption 2 for children: educational tests",
+  "subtitle": "Or observing public behavior when the investigator does not participate (46.104(b)(3))",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Exemption 2 procedure",
+        "Exempt with children?"
+      ],
+      "rows": [
+        [
+          "Educational tests",
+          "Yes"
+        ],
+        [
+          "Observing public behavior, investigator does not participate",
+          "Yes"
+        ],
+        [
+          "Observing public behavior, investigator participates",
+          "No"
+        ],
+        [
+          "Survey or interview procedures",
+          "No"
+        ],
+        [
+          "Identifiable data with limited IRB review, (d)(2)(iii)",
+          "No"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "Other exemptions:",
+      "text": "(d)(1), (4), (5), (6), (7) and (8) apply if their conditions are met. (d)(3), benign behavioral interventions, is for adults only."
+    }
+  ],
+  "source": "45 CFR 46.104(b)(3) and (d); 45 CFR 46.401(c) (2018 Requirements)"
+}

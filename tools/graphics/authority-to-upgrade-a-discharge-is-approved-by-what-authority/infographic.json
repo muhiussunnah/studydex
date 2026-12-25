@@ -1,0 +1,71 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/authority-to-upgrade-a-discharge-is-approved-by-what-authority/infographic-render.webp",
+ "slug": "study-guides/government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority",
+ "kicker": "Military discharge review",
+ "title": "The power to upgrade a discharge",
+ "subtitle": "Which board hears which case, what each can change and who has the last word.",
+ "hero": {
+  "value": "15",
+  "label": "years after discharge: the cutoff for a Discharge Review Board. After that, apply to the correction board.",
+  "note": "10 U.S.C. 1553(a); 32 CFR 724.205(b)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The three boards",
+   "icon": "law",
+   "columns": ["Board", "Form and deadline"],
+   "rows": [
+    ["Discharge Review Board (NDRB for the Navy)", "DD Form 293, within 15 years of discharge"],
+    ["Board for Correction of Naval Records", "DD Form 149, within 3 years of discovering the error (waivable)"],
+    ["DoD Discharge Appeal Review Board", "Email or letter, within 365 days of the correction board decision"]
+   ],
+   "note": "32 CFR Parts 70, 73, 723 and 724."
+  },
+  {
+   "type": "compare",
+   "title": "Review board or correction board",
+   "icon": "layers",
+   "left": {
+    "title": "Discharge Review Board",
+    "icon": "clock",
+    "tone": "navy",
+    "value": "DRB",
+    "caption": "10 U.S.C. 1553",
+    "points": ["Changes characterization or reason for discharge", "No general court-martial cases", "Cannot change a reenlistment code or reinstate", "Liberal consideration for PTSD and TBI claims"]
+   },
+   "right": {
+    "title": "Correction board",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "BCNR",
+    "caption": "10 U.S.C. 1552",
+    "points": ["Civilian panels of three", "Corrects any naval record for an error or injustice", "No 15-year cutoff", "Corrections are final and conclusive"]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "The DoD appeal: Discharge Appeal Review Board",
+   "icon": "tool",
+   "items": [
+    {"title": "Discharged on or after 20 December 2019", "text": "With a less than honorable characterization.", "icon": "check"},
+    {"title": "Denied by both boards", "text": "The DRB and the correction board, fully or in part.", "icon": "check"},
+    {"title": "Request within 365 days", "text": "Of the correction board decision; record review only, no new evidence.", "icon": "clock"},
+    {"title": "Secretary decides within 90 days", "text": "Approves, partially approves or disapproves. The decision is final.", "icon": "law"}
+   ],
+   "note": "10 U.S.C. 1553a; 32 CFR 73.5 to 73.7."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Who cannot upgrade a discharge",
+   "text": "A commanding officer or the Chief of Naval Personnel may separate a Sailor, but once the discharge is issued only the Secretary's boards can change it."
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 1552, 1553 and 1553a",
+  "32 CFR Parts 70, 73, 723 and 724"
+ ]
+}

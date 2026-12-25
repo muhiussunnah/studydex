@@ -1,0 +1,64 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-most-accurately-describes-the-practice/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-most-accurately-describes-the-practice",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI RCR: authorship",
+ "title": "Ghost authors hide real contributors",
+ "subtitle": "Share of articles, reported by corresponding authors in surveys of six journals each",
+ "blocks": [
+  {
+   "type": "bars",
+   "title": "Articles with ghost or honorary authors",
+   "unit": "%",
+   "max": 20,
+   "items": [
+    {
+     "label": "Ghost authors, 1996 articles",
+     "value": 11.5,
+     "tone": "bad",
+     "text": "11.5%"
+    },
+    {
+     "label": "Ghost authors, 2008 articles",
+     "value": 7.9,
+     "tone": "bad",
+     "text": "7.9%"
+    },
+    {
+     "label": "Honorary authors, 1996 articles",
+     "value": 19.3,
+     "tone": "warn",
+     "text": "19.3%"
+    },
+    {
+     "label": "Honorary authors, 2008 articles",
+     "value": 17.6,
+     "tone": "warn",
+     "text": "17.6%"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Ghost authorship",
+    "tone": "bad",
+    "points": [
+     "Substantial contributor left off",
+     "Often not acknowledged either"
+    ]
+   },
+   "right": {
+    "title": "Honorary authorship",
+    "tone": "warn",
+    "points": [
+     "Non-qualifying person listed",
+     "Chair, funder or mentor added"
+    ]
+   }
+  }
+ ],
+ "source": "Flanagin et al., JAMA 1998;280:222-224; Wislar et al., BMJ 2011;343:d6128; ICMJE recommendations"
+}

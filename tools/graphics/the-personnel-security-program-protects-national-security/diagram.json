@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-personnel-security-program-protects-national-security/diagram-render.webp",
+  "slug": "study-guides/government-civics/the-personnel-security-program-protects-national-security",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Personnel Security Program",
+  "title": "Only loyal, trustworthy and reliable people get access",
+  "subtitle": "How the PSP checks people before access and keeps checking while they hold it",
+  "blocks": [
+    {"type": "steps", "title": "The PSP life cycle",
+     "items": [
+       {"title": "Designate", "text": "Rate the position's sensitivity under 5 CFR 1400."},
+       {"title": "Investigate", "text": "SF 86 and a background investigation matched to that level."},
+       {"title": "Adjudicate", "text": "13 SEAD 4 guidelines, whole person; doubt favors security."},
+       {"title": "Keep vetting", "text": "Continuous vetting plus self-reporting under SEAD 3."}
+     ]},
+    {"type": "table", "title": "Which program protects what",
+     "columns": ["Program", "What it protects", "DoD issuance"],
+     "rows": [
+       ["Personnel security", "Who gets access: loyal, trustworthy, reliable people", "DoDM 5200.02"],
+       ["Information security", "The information: classifying, marking, safeguarding", "DoDM 5200.01"]
+     ], "highlight": [0]}
+  ],
+  "source": "CDSE IF142 (2024); E.O. 12968 Sec. 3.1(b); SEAD 4; 5 CFR 1400; 32 CFR 156.5"
+}

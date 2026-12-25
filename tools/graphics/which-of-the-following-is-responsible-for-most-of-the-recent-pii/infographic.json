@@ -1,0 +1,113 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-responsible-for-most-of-the-recent-pii/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-responsible-for-most-of-the-recent-pii",
+ "kicker": "PII breaches",
+ "title": "Phishing, PII breaches and what to do next",
+ "subtitle": "What counts as a breach under federal policy, how to block phishing, and when to report.",
+ "hero": {
+  "value": "True",
+  "label": "\"Phishing is responsible for most of the recent PII breaches\" is marked true in DoD PII training answer keys",
+  "note": "The Cyber Awareness Challenge separately names failure to encrypt e-mail containing PII as the most commonly reported cause."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Protect against phishing",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Do not click",
+     "text": "Type the address or use a bookmark instead of e-mail or pop-up links.",
+     "icon": "alert"
+    },
+    {
+     "title": "Verify",
+     "text": "Call the organization at a number you know is real.",
+     "icon": "check"
+    },
+    {
+     "title": "Look for signatures",
+     "text": "Check for a digital signature; never give out personal or financial data by e-mail.",
+     "icon": "eye"
+    },
+    {
+     "title": "Report",
+     "text": "Send e-mails asking for personal information to your security POC or help desk.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Phishing by channel",
+   "icon": "layers",
+   "columns": [
+    "Type",
+    "Target or channel",
+    "Course advice"
+   ],
+   "rows": [
+    [
+     "Spear phishing",
+     "Particular people, groups or organizations",
+     "Be wary of messages that use your name; report it"
+    ],
+    [
+     "Whaling",
+     "Senior officials",
+     "Report it to your security POC"
+    ],
+    [
+     "Smishing",
+     "Text messages",
+     "Do not reply or click; delete it"
+    ],
+    [
+     "Vishing",
+     "Voice calls",
+     "Let unknown calls go to voicemail"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "A breach is more than a hack",
+   "icon": "law",
+   "left": {
+    "title": "Electronic",
+    "icon": "spark",
+    "tone": "blue",
+    "points": [
+     "Network intrusion",
+     "Attack on website vulnerabilities",
+     "Attack through an e-mail message or attachment",
+     "PII posted on a public website by mistake"
+    ]
+   },
+   "right": {
+    "title": "Physical and human",
+    "icon": "layers",
+    "tone": "navy",
+    "points": [
+     "Lost or stolen paper documents",
+     "Lost portable media",
+     "Oral disclosure",
+     "An authorized user using PII for an unauthorized purpose"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "clock",
+   "tone": "amber",
+   "title": "Report suspected breaches right away",
+   "text": "OMB M-17-12 says to report a suspected or confirmed breach as soon as possible and without unreasonable delay. Do not wait for confirmation, and follow your agency's breach response plan."
+  }
+ ],
+ "sources": [
+  "OMB M-17-12 (Jan 3, 2017), Secs. I and VI",
+  "DISA Cyber Awareness Challenge 2026, Online Behavior and Information Security",
+  "DoD PII awareness training (true/false statement)"
+ ]
+}

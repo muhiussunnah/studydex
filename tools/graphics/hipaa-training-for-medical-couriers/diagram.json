@@ -1,0 +1,64 @@
+{
+ "kicker": "Medical couriers",
+ "title": "Conduit or business associate? It decides who trains you",
+ "subtitle": "How HHS separates couriers that only move items from companies that keep records",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Conduit: only transports",
+    "points": [
+     "Moves sealed items from A to B",
+     "Sees patient details rarely, by chance",
+     "No HIPAA contract or training duty"
+    ],
+    "tone": "ok"
+   },
+   "right": {
+    "title": "Business associate: keeps or handles records",
+    "points": [
+     "Stores, scans, sorts or shreds patient records",
+     "Counts even if nobody looks inside",
+     "Contract, Security Rule and staff training"
+    ],
+    "tone": "warn"
+   }
+  },
+  {
+   "type": "table",
+   "title": "Three federal rules, three different triggers",
+   "columns": [
+    "Rule",
+    "What triggers it",
+    "Who must train you",
+    "Repeat"
+   ],
+   "rows": [
+    [
+     "HIPAA",
+     "You work for a covered entity or business associate",
+     "That organization",
+     "When policies change"
+    ],
+    [
+     "OSHA bloodborne",
+     "Contact with blood is reasonably anticipated",
+     "Your employer, free of charge",
+     "Every year"
+    ],
+    [
+     "DOT hazmat",
+     "Category A or medical waste",
+     "Your employer, or you if self-employed",
+     "Every 3 years"
+    ]
+   ]
+  }
+ ],
+ "source": "78 FR 5566; 45 CFR 164.530, 164.308; 29 CFR 1910.1030; 49 CFR 171.8, 172.704",
+ "file": "F:/ubersuggest/studydex/tools/graphics/hipaa-training-for-medical-couriers/diagram-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-training-for-medical-couriers",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

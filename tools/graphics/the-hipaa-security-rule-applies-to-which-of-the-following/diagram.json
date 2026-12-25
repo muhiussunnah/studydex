@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-hipaa-security-rule-applies-to-which-of-the-following/diagram-render.webp",
+  "slug": "study-guides/health-medicine/the-hipaa-security-rule-applies-to-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "HIPAA Security Rule",
+  "title": "PHI transmitted electronically: ePHI only",
+  "subtitle": "Spoken and paper PHI stay under the Privacy Rule; the Security Rule adds safeguards for ePHI",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "Oral", "label": "Privacy Rule only", "tone": "gray"},
+      {"value": "Paper", "label": "Privacy Rule only", "tone": "gray"},
+      {"value": "Electronic", "label": "Privacy Rule + Security Rule", "tone": "ok"}]},
+    {"type": "table", "title": "Three safeguard types for ePHI", "columns": ["Safeguard", "Section", "Examples of standards"], "rows": [
+      ["Administrative", "164.308", "Risk analysis, security official, training, incident procedures, contingency plan"],
+      ["Physical", "164.310", "Facility access, workstation use and security, device and media controls"],
+      ["Technical", "164.312", "Access control, audit controls, integrity, authentication, transmission security"]]}
+  ],
+  "source": "45 CFR 160.103 and 164.302-164.312 (eCFR, current Dec 2026); DHA-US001 option set"
+}

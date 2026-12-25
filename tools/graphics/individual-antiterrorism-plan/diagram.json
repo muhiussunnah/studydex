@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/individual-antiterrorism-plan/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/individual-antiterrorism-plan",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Antiterrorism travel planning",
+ "title": "When to submit an individual antiterrorism plan",
+ "subtitle": "The Naval Academy's lead times, and what each of the three systems does",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "60 days before",
+     "text": "Apply for an official passport or visa if the country needs one."
+    },
+    {
+     "title": "30 to 45 days before",
+     "text": "Submit the Travel Tracker plan and the APACS request together."
+    },
+    {
+     "title": "1 to 29 days later",
+     "text": "APACS decision. It waits until the plan is approved."
+    },
+    {
+     "title": "After the trip",
+     "text": "Report changes and odd contacts, and attend any debriefing."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three systems, one trip",
+   "columns": [
+    "System",
+    "What it does",
+    "What you get"
+   ],
+   "rows": [
+    [
+     "Foreign Clearance Guide",
+     "Lists what the country and theater require",
+     "Training list and lead time"
+    ],
+    [
+     "Travel Tracker (TT/IATP)",
+     "Records where, when, who and which training is done",
+     "A plan number"
+    ],
+    [
+     "APACS",
+     "Requests country and theater clearance",
+     "An approval, with your plan number in it"
+    ]
+   ]
+  }
+ ],
+ "source": "U.S. Naval Academy International Programs Office, OCONUS Travel Guide (April 2025). Your command or country entry may differ."
+}

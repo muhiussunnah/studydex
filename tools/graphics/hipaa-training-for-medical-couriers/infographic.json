@@ -1,0 +1,130 @@
+{
+ "kicker": "Medical couriers",
+ "title": "Marks, boxes and records: a courier's one-page guide",
+ "subtitle": "What the UN numbers mean, how a Category B box is built, and why no official HIPAA certificate exists.",
+ "hero": {
+  "value": "0",
+  "label": "certificates or licenses that the HIPAA Rules create for couriers",
+  "note": "HHS dropped a signed training certification from the final rule in December 2000"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Read the mark before you load",
+   "icon": "eye",
+   "columns": [
+    "Mark on the box",
+    "What it means",
+    "Your training"
+   ],
+   "rows": [
+    [
+     "UN3373",
+     "Biological substance, Category B",
+     "Know 49 CFR 173.199"
+    ],
+    [
+     "UN2814 or UN2900",
+     "Category A infectious substance",
+     "Full hazmat course"
+    ],
+    [
+     "UN3291",
+     "Regulated medical waste",
+     "Full hazmat course"
+    ],
+    [
+     "No UN mark",
+     "May be routine or non-infectious samples",
+     "Ask the sender to confirm"
+    ]
+   ],
+   "note": "Exceptions exist in 49 CFR 173.134(b), for example a vehicle used only for patient samples."
+  },
+  {
+   "type": "steps",
+   "title": "How a liquid Category B box is built",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Inner tube or jar",
+     "text": "Leakproof, with absorbent material around it.",
+     "icon": "check"
+    },
+    {
+     "title": "Second container",
+     "text": "Also leakproof, so one failure does not reach the box.",
+     "icon": "shield"
+    },
+    {
+     "title": "Rigid outer box",
+     "text": "UN3373 diamond with sides of at least 50 mm, and the name and phone number of someone who knows the shipment.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "How long the employer keeps your training record",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "6 years",
+     "label": "HIPAA privacy training",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "3 years",
+     "label": "OSHA bloodborne training",
+     "icon": "shield",
+     "tone": "blue"
+    },
+    {
+     "value": "+90 days",
+     "label": "DOT hazmat, counted after you leave the job",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Why there is no official HIPAA certificate",
+   "icon": "info",
+   "items": [
+    {
+     "title": "1999: proposed",
+     "text": "Staff would sign a training statement and renew it at least every three years.",
+     "icon": "info"
+    },
+    {
+     "title": "2000: dropped",
+     "text": "The final rule removed both and asks the organization to document training.",
+     "icon": "alert"
+    },
+    {
+     "title": "2003: not revived",
+     "text": "In the Security Rule, HHS said it did not plan to set certification criteria.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Before you buy a course",
+   "text": "A certificate shows that you finished one company's course. Ask your client whether it accepts that course before you pay for it.",
+   "icon": "info",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "49 CFR 173.134, 173.199, 172.704",
+  "45 CFR 164.530(j)",
+  "29 CFR 1910.1030(h)(2)",
+  "65 FR 82462; 68 FR 8334"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/hipaa-training-for-medical-couriers/infographic-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-training-for-medical-couriers"
+}

@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/a-covered-entity-must-have-an-established-complaint-process/infographic-render.webp",
+ "slug": "study-guides/health-medicine/a-covered-entity-must-have-an-established-complaint-process",
+ "kicker": "HIPAA complaints",
+ "title": "The HIPAA complaint rules on one page",
+ "subtitle": "What a covered entity must do with a complaint, how to file with HHS, and where VA patients and staff go.",
+ "hero": {
+  "value": "6 years",
+  "label": "Every complaint and its disposition stays on record this long, from creation or the date last in effect",
+  "note": "45 CFR 164.530(d)(2) and (j)(2)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "What the Notice of Privacy Practices must say",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Two places to complain",
+     "text": "You may complain to the covered entity and to the Secretary of HHS.",
+     "icon": "check"
+    },
+    {
+     "title": "How to file",
+     "text": "A brief description of how to file a complaint with the covered entity.",
+     "icon": "check"
+    },
+    {
+     "title": "No retaliation",
+     "text": "A statement that you will not be retaliated against for filing.",
+     "icon": "shield"
+    },
+    {
+     "title": "Who to contact",
+     "text": "The name or title and the telephone number of the contact person or office.",
+     "icon": "check"
+    }
+   ],
+   "note": "45 CFR 164.520(b)(1)(vi) and (vii)"
+  },
+  {
+   "type": "table",
+   "title": "Filing a complaint with HHS OCR",
+   "icon": "law",
+   "columns": [
+    "Rule",
+    "Requirement",
+    "160.306"
+   ],
+   "rows": [
+    [
+     "Who may file",
+     "Any person who believes a covered entity or business associate is not complying",
+     "(a)"
+    ],
+    [
+     "Form",
+     "In writing, on paper or electronically",
+     "(b)(1)"
+    ],
+    [
+     "Content",
+     "Name the entity and describe the acts or omissions",
+     "(b)(2)"
+    ],
+    [
+     "Deadline",
+     "180 days from when you knew or should have known; HHS may waive for good cause",
+     "(b)(3)"
+    ],
+    [
+     "Investigation",
+     "Required when a preliminary review points to possible willful neglect",
+     "(c)(1)"
+    ]
+   ],
+   "note": "45 CFR 160.306, Complaints to the Secretary"
+  },
+  {
+   "type": "stats",
+   "title": "Retaliation is barred for all three",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "Filing",
+     "label": "a complaint with HHS",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "Helping",
+     "label": "testifying, assisting or taking part in an investigation",
+     "icon": "check",
+     "tone": "cyan"
+    },
+    {
+     "value": "Opposing",
+     "label": "a practice you believe in good faith is unlawful",
+     "icon": "check",
+     "tone": "navy"
+    }
+   ],
+   "note": "45 CFR 160.316 (covered entities and business associates) and 164.530(g)"
+  },
+  {
+   "type": "compare",
+   "title": "Privacy complaints in VHA",
+   "icon": "layers",
+   "left": {
+    "title": "Veterans",
+    "icon": "eye",
+    "tone": "blue",
+    "value": "3 channels",
+    "caption": "under VHA Directive 1605.01",
+    "points": [
+     "VHA, through the facility Privacy Officer",
+     "VA Office of Inspector General",
+     "HHS OCR under 45 CFR 160.306"
+    ]
+   },
+   "right": {
+    "title": "VHA staff",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Report",
+    "caption": "every complaint, upon discovery",
+    "points": [
+     "Know who your Privacy Officer is",
+     "Report complaints, incidents and suspected breaches to that officer",
+     "Privacy training yearly; new hires within 30 days"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The one exception",
+   "text": "A group health plan that pays benefits only through an insurance contract, and receives no PHI beyond summary health information and enrollment data, is exempt from 164.530(a) through (f) and (i), which include the complaint standard (164.530(k))."
+  }
+ ],
+ "sources": [
+  "45 CFR 164.520, 164.530, 160.306 and 160.316 (eCFR, current to Dec 11, 2026)",
+  "VHA Directive 1605.01, Privacy and Release of Information (July 24, 2023)"
+ ]
+}

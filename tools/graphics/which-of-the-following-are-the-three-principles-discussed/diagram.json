@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-the-three-principles-discussed/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-are-the-three-principles-discussed",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: Belmont Report",
+  "title": "Respect for persons, beneficence, justice",
+  "subtitle": "The three basic ethical principles of the Belmont Report (April 18, 1979)",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Respect for persons", "text": "Treat people as autonomous; protect those with diminished autonomy."},
+      {"title": "Beneficence", "text": "Do not harm; maximize benefits and minimize harms."},
+      {"title": "Justice", "text": "Share the benefits and burdens of research fairly."}
+    ]},
+    {"type": "table", "title": "Principle, application and the IRB approval criterion",
+     "columns": ["Principle", "Application (Part C)", "45 CFR 46.111"],
+     "rows": [
+       ["Respect for persons", "Informed consent", "(a)(4) consent sought, (a)(5) documented"],
+       ["Beneficence", "Assessment of risks and benefits", "(a)(1) risks minimized, (a)(2) reasonable"],
+       ["Justice", "Selection of subjects", "(a)(3) selection is equitable"]
+     ], "highlight": [0, 1, 2]}
+  ],
+  "source": "Belmont Report (1979), Parts B and C; 45 CFR 46.111 (2018 Requirements)"
+}

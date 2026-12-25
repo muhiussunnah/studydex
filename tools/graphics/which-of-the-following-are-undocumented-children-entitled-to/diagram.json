@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-undocumented-children-entitled-to/diagram-render.webp",
+ "slug": "study-guides/government-civics/which-of-the-following-are-undocumented-children-entitled-to",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Plyler v. Doe (1982)",
+ "title": "Entitled: a free public K-12 education",
+ "subtitle": "What federal law guarantees children regardless of immigration status, and what it restricts",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Benefit, undocumented child, and the governing law",
+   "columns": [
+    "Benefit",
+    "Undocumented child?",
+    "Law"
+   ],
+   "rows": [
+    [
+     "Free public K-12 education",
+     "Yes",
+     "Plyler v. Doe, 457 U.S. 202"
+    ],
+    [
+     "School lunch and breakfast",
+     "Yes; status cannot bar it",
+     "8 U.S.C. 1615(a)"
+    ],
+    [
+     "Emergency screening and stabilization",
+     "Yes",
+     "EMTALA, 42 U.S.C. 1395dd"
+    ],
+    [
+     "Emergency Medicaid",
+     "Yes, if otherwise eligible",
+     "8 U.S.C. 1611(b)(1)(A)"
+    ],
+    [
+     "Immunizations, communicable disease care",
+     "Yes",
+     "8 U.S.C. 1611(b)(1)(C)"
+    ],
+    [
+     "Non-emergency Medicaid, SNAP",
+     "No",
+     "8 U.S.C. 1611(a)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "Plyler v. Doe, 457 U.S. 202 (1982); 8 U.S.C. 1611, 1615, 1643; 42 U.S.C. 1395dd"
+}

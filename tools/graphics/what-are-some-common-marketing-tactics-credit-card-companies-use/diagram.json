@@ -1,0 +1,61 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-are-some-common-marketing-tactics-credit-card-companies-use/diagram-render.webp",
+ "slug": "study-guides/marketing/what-are-some-common-marketing-tactics-credit-card-companies-use",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Marketing: credit cards",
+ "title": "Six tactics aimed at young adults, and the rule behind each",
+ "subtitle": "How card issuers reach students and first-time cardholders, and what federal rules say",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "22.36%",
+     "label": "Average APR on card accounts charged interest, Q3 2026",
+     "tone": "bad"
+    },
+    {
+     "value": "1,000 ft",
+     "label": "No free gifts for applying this close to a campus",
+     "tone": "teal"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Tactic",
+    "What the rule or regulator says"
+   ],
+   "rows": [
+    [
+     "Rewards and sign-up bonuses",
+     "CFPB: rewards dominate many issuers' marketing"
+    ],
+    [
+     "0% introductory APR",
+     "A promo rate must last at least 6 months: 12 CFR 1026.55(b)(1)"
+    ],
+    [
+     "Student and starter cards",
+     "Under 21: own ability to pay or a cosigner aged 21+: 1026.51(b)"
+    ],
+    [
+     "Free gifts for applying",
+     "Banned on campus, within 1,000 ft of it, or at college events: 1026.57(c)"
+    ],
+    [
+     "School and alumni cards",
+     "Deals must be disclosed and reported to the CFPB each year: 1026.57"
+    ],
+    [
+     "Influencer posts",
+     "A paid or gifted endorser must disclose the connection: 16 CFR 255.5"
+    ]
+   ]
+  }
+ ],
+ "source": "Regulation Z (12 CFR 1026.51, .55, .57); FTC 16 CFR 255.5; CFPB Credit Card Rewards (2024); Federal Reserve G.19"
+}

@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/during-world-war-ii-why-did-germany-try-to-capture-the-russian-city/diagram-render.webp",
+  "slug": "study-guides/history/during-world-war-ii-why-did-germany-try-to-capture-the-russian-city",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "World War II, Eastern Front",
+  "title": "Stalingrad: factories, the Volga and the road to oil",
+  "subtitle": "Why Hitler made the city the end objective of the 1942 summer offensive",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Reason", "What the city offered Germany"],
+     "rows": [
+       ["Industry", "Tractor plants turned to tank production, a gun factory, metal and chemical works"],
+       ["Transport", "Rail lines and a 12-mile band of riverfront on the Volga"],
+       ["Oil", "The Volga was the main route for shipping Caucasus oil; oil tank farms"],
+       ["Symbol", "Stalin's name: a personal contest between the two dictators"]
+     ]},
+    {"type": "steps", "items": [
+      {"title": "Summer 1942", "text": "Army Group A heads for Caucasus oil; B for Stalingrad."},
+      {"title": "23 July 1942", "text": "Directive 45 gives Paulus a definite order to take the city."},
+      {"title": "19-23 Nov 1942", "text": "Soviet offensive breaks through and closes the ring."},
+      {"title": "31 Jan-2 Feb 1943", "text": "Paulus captured; over 91,000 Germans taken prisoner."}
+    ]}
+  ],
+  "source": "Ziemke, Stalingrad to Berlin (U.S. Army Center of Military History, 1987), pp. 37-80; National WWII Museum"
+}

@@ -1,0 +1,168 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-many-nims-management-characteristics-are-there/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/how-many-nims-management-characteristics-are-there",
+ "kicker": "NIMS management characteristics",
+ "title": "14 NIMS management characteristics: how to remember them",
+ "subtitle": "Six groups to memorize, the pairs people mix up, and why older material can give a different count.",
+ "hero": {
+  "value": "14",
+  "label": "NIMS management characteristics in FEMA's 2017 doctrine, IS-100.C and IS-700.B",
+  "note": "NIMS, 3rd edition (October 2017), pp. 20-23"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Six groups that add up to 14",
+   "icon": "layers",
+   "columns": [
+    "Group",
+    "How many",
+    "Characteristics"
+   ],
+   "rows": [
+    [
+     "Standardization",
+     "1",
+     "Common Terminology"
+    ],
+    [
+     "Command",
+     "3",
+     "Establishment and Transfer of Command; Chain of Command and Unity of Command; Unified Command"
+    ],
+    [
+     "Planning and structure",
+     "4",
+     "Management by Objectives; Incident Action Planning; Modular Organization; Manageable Span of Control"
+    ],
+    [
+     "Facilities and resources",
+     "2",
+     "Incident Facilities and Locations; Comprehensive Resource Management"
+    ],
+    [
+     "Communications and information",
+     "2",
+     "Integrated Communications; Information and Intelligence Management"
+    ],
+    [
+     "Professionalism",
+     "2",
+     "Accountability; Dispatch/Deployment"
+    ]
+   ],
+   "note": "Group names from FEMA's older IS-100.B manual (August 2010); StudyDex added Unified Command to the Command group."
+  },
+  {
+   "type": "bars",
+   "title": "Other NIMS numbers that get mixed up with 14",
+   "icon": "info",
+   "unit": "",
+   "max": 14,
+   "items": [
+    {
+     "label": "Management characteristics",
+     "value": 14,
+     "text": "14",
+     "tone": "blue"
+    },
+    {
+     "label": "Accountability principles",
+     "value": 6,
+     "text": "6",
+     "tone": "cyan"
+    },
+    {
+     "label": "ICS functional areas",
+     "value": 5,
+     "text": "5",
+     "tone": "cyan"
+    },
+    {
+     "label": "Command and coordination structures",
+     "value": 4,
+     "text": "4",
+     "tone": "cyan"
+    },
+    {
+     "label": "NIMS components",
+     "value": 3,
+     "text": "3",
+     "tone": "cyan"
+    },
+    {
+     "label": "NIMS guiding principles",
+     "value": 3,
+     "text": "3",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Counts from NIMS (2017), pp. 1-3, 19, 23 and 24."
+  },
+  {
+   "type": "compare",
+   "title": "Unified Command is not Unity of Command",
+   "icon": "alert",
+   "left": {
+    "title": "Unified Command",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "Shared",
+    "caption": "several agencies lead one incident together",
+    "points": [
+     "No single agency has all the authority or resources",
+     "One set of jointly approved objectives",
+     "Each agency keeps its own authority"
+    ]
+   },
+   "right": {
+    "title": "Unity of Command",
+    "icon": "check",
+    "tone": "blue",
+    "value": "One boss",
+    "caption": "each person reports to one supervisor",
+    "points": [
+     "Applies to every individual",
+     "Stops conflicting orders",
+     "Still applies under Unified Command"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Why older material can differ",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "2008: 14, called ICS characteristics",
+     "text": "The December 2008 NIMS document based ICS on 14 characteristics and gave a span of control of 3 to 7.",
+     "icon": "info"
+    },
+    {
+     "title": "2010: 13 on one course page",
+     "text": "The IS-100.B student manual listed 13 essential ICS features and taught Unified Command in its own unit.",
+     "icon": "alert"
+    },
+    {
+     "title": "2017: 14, called NIMS characteristics",
+     "text": "The third edition keeps 14, makes 1 to 5 a guideline for span of control and applies them to EOCs too.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Paired names count once",
+   "text": "Chain of Command and Unity of Command is one characteristic. So is Establishment and Transfer of Command."
+  }
+ ],
+ "sources": [
+  "FEMA, National Incident Management System, 3rd edition (October 2017), pp. 1-3, 19-24",
+  "DHS, National Incident Management System (December 2008), pp. 46-49",
+  "FEMA IS-100.B Student Manual (August 2010), pp. 3.6-3.7",
+  "FEMA IS-100.C Lesson 2; IS-700.B Lesson 3"
+ ]
+}

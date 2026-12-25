@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-prevent-viruses-and-malicious-code/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/how-can-you-prevent-viruses-and-malicious-code",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: malicious code",
+  "title": "Scan first, install only what is approved",
+  "subtitle": "The course's four rules for stopping viruses and malicious code, and how to judge each option in the select-all version",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Scan external files", "text": "Scan every external file before uploading it to your computer."},
+      {"title": "Research personal apps", "text": "On personally owned devices, check an app and its vulnerabilities first."},
+      {"title": "Approved apps only", "text": "On Government-owned devices, use approved and authorized apps."},
+      {"title": "Trusted mobile code", "text": "Let mobile code run only from your organization or its trusted sites."}
+    ]},
+    {"type": "table", "title": "Which of these help prevent malicious code?",
+     "columns": ["Option", "Verdict and reason"],
+     "rows": [
+       ["Scan all external files before uploading to your computer", "YES: a course rule"],
+       ["Research apps and their vulnerabilities before downloading them", "YES: for personally owned devices"],
+       ["View e-mail in the Preview Pane", "NO: view e-mail in plain text instead"],
+       ["Turn off automatic security updates", "NO: patching is a core malware control"]
+     ], "highlight": [0, 1]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety; NIST SP 800-83 Rev. 1, Section 3.3"
+}

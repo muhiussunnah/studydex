@@ -1,0 +1,64 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/isoprep/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/isoprep",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "ISOPREP",
+ "title": "An ISOPREP proves who you are",
+ "subtitle": "DD Form 1833, the Isolated Personnel Report, from form to recovery",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Complete",
+     "text": "Online in PRMS, before travel."
+    },
+    {
+     "title": "Review",
+     "text": "Validated before a trip."
+    },
+    {
+     "title": "Store",
+     "text": "Kept in a protected DoD system."
+    },
+    {
+     "title": "Retrieve",
+     "text": "A recovery center pulls it if you go missing."
+    },
+    {
+     "title": "Confirm",
+     "text": "Recovery forces check that it is you."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Part of the record",
+    "What it holds",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Identity",
+     "Name, description, photos, fingerprints",
+     "Helps others recognize you"
+    ],
+    [
+     "Authentication",
+     "Statements and a number only you know",
+     "Proves it is you when looks are not enough"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "A completed ISOPREP is Confidential",
+   "text": "Never email, text or photograph it."
+  }
+ ],
+ "source": "Federal Register (Aug 3, 2021; May 28, 2025); National Archives schedule DAA-0330-2022-0008; AR 525-28"
+}

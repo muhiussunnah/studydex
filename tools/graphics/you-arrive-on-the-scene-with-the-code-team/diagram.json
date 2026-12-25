@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/you-arrive-on-the-scene-with-the-code-team/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/you-arrive-on-the-scene-with-the-code-team",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ACLS: asystole",
+  "title": "Asystole after CPR resumes: establish IV or IO access",
+  "subtitle": "The nonshockable branch of the AHA 2025 Adult Cardiac Arrest Algorithm",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Resume CPR",
+          "text": "Compressions restart right after the rhythm check."
+        },
+        {
+          "title": "IV or IO access",
+          "text": "Try IV first; IO if IV fails or is not feasible."
+        },
+        {
+          "title": "Epinephrine 1 mg",
+          "text": "As soon as possible, then every 3 to 5 min."
+        },
+        {
+          "title": "Airway and causes",
+          "text": "Consider an advanced airway; treat the Hs and Ts."
+        },
+        {
+          "title": "Rhythm check",
+          "text": "Every 2 min. Shockable: shock. If not: back to CPR."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not on the asystole branch",
+      "tone": "bad",
+      "text": "No shock for asystole. Atropine is not in the 2025 cardiac arrest algorithm, and routine pacing in established arrest is not recommended."
+    }
+  ],
+  "source": "AHA 2025 Adult Cardiac Arrest Algorithm; AHA 2025 Guidelines Part 9, sections 8 to 10"
+}

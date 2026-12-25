@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/mariah-was-in-an-accident-and-lost-her-life-because/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/mariah-was-in-an-accident-and-lost-her-life-because",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Distracted driving",
+  "title": "Mariah lost her life while trying to answer a text",
+  "subtitle": "The reported chain of events, and what distraction costs nationally",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "What the reports describe",
+          "items": [
+            {
+              "title": "A text arrives",
+              "text": "On her way to a ball game, getting directions."
+            },
+            {
+              "title": "She reads and replies",
+              "text": "Eyes, hands and mind leave the road."
+            },
+            {
+              "title": "She loses control",
+              "text": "The car crosses the median and clips a bridge."
+            },
+            {
+              "title": "The car flips",
+              "text": "Across two more lanes, the day before graduation."
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Distracted-driving crashes, 2023",
+          "items": [
+            {
+              "value": "3,275",
+              "label": "people killed",
+              "tone": "bad"
+            },
+            {
+              "value": "324,819",
+              "label": "people injured (estimate)",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "VOA, Jan. 24, 2011; AT&T It Can Wait release via ABC7, May 21, 2013; NHTSA, 2023 distracted-driving data"
+}

@@ -1,0 +1,72 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-protect-your-home-computer-cyber-awareness/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/how-can-you-protect-your-home-computer-cyber-awareness",
+ "kicker": "Home network and telework",
+ "title": "Beyond the computer: your home network",
+ "subtitle": "Wi-Fi settings, smart devices, the end of the DoD antivirus Home Use Program, and where your CAC fits at home.",
+ "hero": {
+  "value": "WPA2",
+  "label": "The minimum Wi-Fi encryption the course asks for on a home network you telework from (WPA2 Personal, also called WPA2 Pre-Shared Key)",
+  "note": "DISA Cyber Awareness Challenge 2026, Telework and Home Computer Security."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Home Wi-Fi rules for telework",
+   "icon": "shield",
+   "items": [
+    {"title": "WPA2 Personal at a minimum", "text": "Set it on your wireless router.", "icon": "shield"},
+    {"title": "Reboot the router now and then", "text": "Periodically unplug it to let it reboot; new in the 2026 course.", "icon": "clock"},
+    {"title": "Limit who can join", "text": "Allow access only to specific devices.", "icon": "check"},
+    {"title": "Change the defaults", "text": "Change the network name (SSID) and the router's preset password to a strong one.", "icon": "tool"},
+    {"title": "VPN right away", "text": "Establish the VPN immediately after connecting.", "icon": "layers"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Smart devices are the weak spot",
+   "text": "The course says IoT devices can be compromised within two minutes of connecting to the Internet, that default passwords are their biggest weakness, and that an unsecured device could become an attack vector to any attached GFE."
+  },
+  {
+   "type": "steps",
+   "title": "Securing smart devices",
+   "icon": "check",
+   "items": [
+    {"title": "Turn on the security features", "text": "Examine the default security options and enable what is available.", "icon": "check"},
+    {"title": "Silence listening devices", "text": "Remove or turn off voice-enabled listening and recording devices where you work.", "icon": "alert"},
+    {"title": "Use a robust password", "text": "At the device's maximum length, if possible.", "icon": "shield"},
+    {"title": "Check Bluetooth and firmware", "text": "Look for unknown connections and install firmware updates when available.", "icon": "tool"}
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The DoD antivirus Home Use Program in the course",
+   "icon": "clock",
+   "columns": ["Course year", "What the course said"],
+   "rows": [
+    ["2022", "Active DoD military and civilians may use it; contractors excluded"],
+    ["2024", "Active DoD military and civilians may install it on personal devices"],
+    ["2025", "No mention; the list adds legitimate, known antivirus"],
+    ["2026", "The program ended on March 20, 2024"]
+   ],
+   "note": "In 2026 the course adds that some agencies may offer discounted or free antivirus software to employees."
+  },
+  {
+   "type": "steps",
+   "title": "Your CAC on a home computer",
+   "icon": "shield",
+   "items": [
+    {"title": "Only on a protected system", "text": "Not on systems without updated security protections and antivirus.", "icon": "shield"},
+    {"title": "Only while you need it", "text": "Leave it in the reader only while doing a PKI-required task.", "icon": "clock"},
+    {"title": "Take it with you", "text": "Remove it whenever you leave your workstation.", "icon": "check"}
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Telework and Home Computer Security; Government Facilities and Resources",
+  "DISA Cyber Awareness Challenge 2022 (Malicious Code), 2024 and 2025 (Telework and Home Computer Security)"
+ ]
+}

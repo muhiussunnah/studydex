@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-four-categories-of-support-are/diagram-render.webp",
+  "slug": "study-guides/psychology/the-four-categories-of-support-are",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Psychology: social support",
+  "title": "The four categories of social support",
+  "subtitle": "James House's 1981 definition; Langford et al. (1997) found these four the most used",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Category", "House (1981) definition", "Example"],
+     "rows": [
+       ["Emotional", "Emotional concern: liking, love, empathy", "A friend listens after bad news"],
+       ["Instrumental", "Instrumental aid: goods or services", "A ride, a meal, a loan"],
+       ["Informational", "Information about the environment", "Advice on deadlines and options"],
+       ["Appraisal", "Information relevant to self-evaluation", "Feedback on how you are doing"]
+     ]},
+    {"type": "callout", "label": "Watch the word appraisal:", "text": "Cohen and Wills (1985) use it for advice on coping with a problem. Their scales are appraisal, tangible, belonging and self-esteem.", "tone": "warn"}
+  ],
+  "source": "Dunkel-Schetter, Folkman and Lazarus (1987), quoting House (1981), p. 39; Langford et al. (1997); Schonfeld (1991)"
+}

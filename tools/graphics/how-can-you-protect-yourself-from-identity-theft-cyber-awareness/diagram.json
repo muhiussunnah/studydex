@@ -1,0 +1,64 @@
+{
+ "slug": "study-guides/it-cybersecurity/how-can-you-protect-yourself-from-identity-theft-cyber-awareness",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Identity theft",
+ "title": "Review your credit report annually",
+ "subtitle": "The correct option in each version of the Cyber Awareness Challenge identity questions",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The correct option, by course version",
+   "columns": [
+    "Version and question",
+    "Correct option"
+   ],
+   "rows": [
+    [
+     "2025: How can you protect yourself from identity theft?",
+     "Review your credit report annually"
+    ],
+    [
+     "2026: Which is a best practice to protect your identity?",
+     "Monitor your financial statements and credit reports"
+    ],
+    [
+     "2025: Which is a best practice to protect your identity?",
+     "Ask how information will be used before giving it out"
+    ],
+    [
+     "2024: Which is a best practice to protect your identity?",
+     "Order a credit report annually"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "If your identity is stolen (Cyber Awareness 2026)",
+   "items": [
+    {
+     "title": "Credit bureaus",
+     "text": "Contact the credit reporting agencies."
+    },
+    {
+     "title": "Your banks",
+     "text": "Contact financial institutions to cancel accounts."
+    },
+    {
+     "title": "Statements",
+     "text": "Monitor card statements for unauthorized purchases."
+    },
+    {
+     "title": "Police",
+     "text": "Report the crime to local law enforcement."
+    }
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2024, 2025 and 2026 knowledge checks; CAC 2026 Web Use and Your Safety",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-protect-yourself-from-identity-theft-cyber-awareness/diagram-render.webp"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/explain-what-distinguishes-agility-from-balance-and-coordination/diagram-render.webp",
+  "slug": "study-guides/fitness-pe/explain-what-distinguishes-agility-from-balance-and-coordination",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "PE: skill-related fitness",
+  "title": "Agility vs balance vs coordination",
+  "subtitle": "Three skill-related components, three different questions, three different tests",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Component",
+        "Defining feature",
+        "Classic test"
+      ],
+      "rows": [
+        [
+          "Agility",
+          "Change body position quickly, with control",
+          "Shuttle run: two lines 30 feet apart, two blocks"
+        ],
+        [
+          "Balance",
+          "Keep an upright posture, still or moving",
+          "Romberg test (still, eyes closed); tandem walk"
+        ],
+        [
+          "Coordination",
+          "Senses and body parts working together",
+          "Alternate-hand wall toss, catches in 30 s"
+        ],
+        [
+          "Speed (often confused)",
+          "Move or cover a distance in a short time",
+          "Time to cover a set distance"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Exam key:",
+      "text": "Agility is the one defined by fast, controlled change of position. A quick cut also needs dynamic balance and coordination.",
+      "tone": "teal"
+    }
+  ],
+  "source": "Washington OSPI PE Glossary; President's Council GET FIT! handbook; OpenStax Anatomy and Physiology 2e, 16.5"
+}

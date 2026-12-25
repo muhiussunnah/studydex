@@ -1,0 +1,169 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-incident-command-system-ics-is/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/the-incident-command-system-ics-is",
+ "kicker": "Incident Command System (ICS)",
+ "title": "ICS in practice: how it grows, who fills in which form",
+ "subtitle": "From one Incident Commander to a full organization, with the ICS form numbers people look for.",
+ "hero": {
+  "value": "1",
+  "label": "position is always staffed in ICS: the Incident Commander, who keeps every job not handed off",
+  "note": "FEMA IS-100.C, Lesson 3"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How an ICS organization grows",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "One person can run it all",
+     "text": "On a small incident the Incident Commander handles every function.",
+     "icon": "check"
+    },
+    {
+     "title": "Command Staff joins",
+     "text": "Public Information, Safety and Liaison Officers take over those three jobs when needed.",
+     "icon": "info"
+    },
+    {
+     "title": "Sections open as needed",
+     "text": "Operations, Planning, Logistics and Finance/Administration each get a chief when the work calls for it.",
+     "icon": "layers"
+    },
+    {
+     "title": "Layers keep the span workable",
+     "text": "Divisions are places, groups are jobs, branches sit above them. The guideline is five people per supervisor.",
+     "icon": "tool"
+    }
+   ],
+   "note": "NIMS (2017), pp. 22, 28 and 81-88; IS-100.C, Lesson 3."
+  },
+  {
+   "type": "table",
+   "title": "Which ICS form, and who prepares it",
+   "icon": "tool",
+   "columns": [
+    "ICS form",
+    "Name",
+    "Typically prepared by"
+   ],
+   "rows": [
+    [
+     "201",
+     "Incident Briefing",
+     "Initial Incident Commander"
+    ],
+    [
+     "202",
+     "Incident Objectives",
+     "Planning Section Chief"
+    ],
+    [
+     "203",
+     "Organization Assignment List",
+     "Resources Unit Leader"
+    ],
+    [
+     "204",
+     "Assignment List",
+     "Resources Unit Leader and Operations Section Chief"
+    ],
+    [
+     "205",
+     "Incident Radio Communications Plan",
+     "Communications Unit Leader"
+    ],
+    [
+     "206",
+     "Medical Plan",
+     "Medical Unit Leader; Safety Officer reviews"
+    ],
+    [
+     "211",
+     "Incident Check-In List",
+     "Resources Unit or check-in recorder"
+    ],
+    [
+     "215A",
+     "IAP Safety Analysis",
+     "Safety Officer"
+    ],
+    [
+     "221",
+     "Demobilization Check-Out",
+     "Demobilization Unit Leader"
+    ]
+   ],
+   "note": "FEMA 502-2, ICS Forms Booklet (September 2010)."
+  },
+  {
+   "type": "compare",
+   "title": "Two sections, two groups of people",
+   "icon": "alert",
+   "left": {
+    "title": "Logistics",
+    "icon": "tool",
+    "tone": "navy",
+    "value": "Responders",
+    "caption": "food, medical care and facilities for incident personnel",
+    "points": [
+     "Food Unit feeds the crews",
+     "Medical Unit treats the crews",
+     "Facilities Unit sets up the base and camps"
+    ]
+   },
+   "right": {
+    "title": "Operations",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "The public",
+    "caption": "the same services for people the incident affects",
+    "points": [
+     "Meals for evacuees and shelters",
+     "Medical care for survivors",
+     "Emergency shelter for survivors"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "ICS numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1970s",
+     "label": "ICS was developed after catastrophic fires in California",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1:5",
+     "label": "optimal supervisor to subordinate ratio, a guideline",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "12-24 h",
+     "label": "usual length of an operational period",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "IS-100.C, Lesson 1; NIMS (2017), pp. 22 and 54."
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "amber",
+   "title": "Hazmat is the legal case",
+   "text": "OSHA's rule 29 CFR 1910.120(q)(3) puts the senior emergency response official in charge of a site-specific ICS at a hazardous substance emergency."
+  }
+ ],
+ "sources": [
+  "FEMA, National Incident Management System, 3rd edition (October 2017), pp. 22-30, 54, 81-98",
+  "FEMA 502-2, NIMS ICS Forms Booklet (September 2010)",
+  "FEMA IS-100.C, Lessons 1 and 3",
+  "29 CFR 1910.120(q)(3), eCFR"
+ ]
+}

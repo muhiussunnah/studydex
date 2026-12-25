@@ -1,0 +1,67 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-is-cpr-performed-differently-when-an-advanced-airway-is-in-place/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/how-is-cpr-performed-differently-when-an-advanced-airway-is-in-place",
+  "kicker": "CPR with an advanced airway",
+  "title": "Continuous compressions, breaths on a timer",
+  "subtitle": "What changes once an endotracheal tube or supraglottic airway is in place",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "",
+        "No advanced airway",
+        "Advanced airway in place"
+      ],
+      "rows": [
+        [
+          "Compressions",
+          "Pause for breaths",
+          "Continuous, 100 to 120 per min"
+        ],
+        [
+          "Adult breaths",
+          "30:2, each breath over 1 s",
+          "1 every 6 s (10 per min)"
+        ],
+        [
+          "Infant or child breaths",
+          "30:2 alone, 15:2 with 2 rescuers",
+          "1 every 2 to 3 s (20 to 30 per min)"
+        ],
+        [
+          "Compressor swap",
+          "About every 2 min",
+          "About every 2 min"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "ranges",
+      "title": "Breaths per minute with an advanced airway",
+      "unit": "/min",
+      "min": 0,
+      "max": 30,
+      "items": [
+        {
+          "label": "Adult",
+          "lo": 10,
+          "hi": 10,
+          "tone": "teal"
+        },
+        {
+          "label": "Infant or child",
+          "lo": 20,
+          "hi": 30,
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7 (7.2, 8.4), Part 8, Part 9; AHA 2025 adult and pediatric cardiac arrest algorithms"
+}

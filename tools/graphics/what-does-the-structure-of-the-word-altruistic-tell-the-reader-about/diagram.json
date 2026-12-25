@@ -1,0 +1,63 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-does-the-structure-of-the-word-altruistic-tell-the-reader-about/diagram-render.webp",
+  "slug": "study-guides/language-vocab/what-does-the-structure-of-the-word-altruistic-tell-the-reader-about",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Vocabulary: word parts",
+  "title": "altru + ist + ic: an adjective about caring for others",
+  "subtitle": "What each part of altruistic tells the reader, using Merriam-Webster's entries",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "altru-",
+          "text": "From French autrui, other people; Latin alter, other"
+        },
+        {
+          "title": "-ist",
+          "text": "Noun suffix: one that performs an action or holds a doctrine"
+        },
+        {
+          "title": "-ic / -istic",
+          "text": "Adjective suffix: of, relating to, or characteristic of"
+        },
+        {
+          "title": "altruistic",
+          "text": "Adjective: showing unselfish concern for the welfare of others"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "One root, three word forms",
+      "columns": [
+        "Word",
+        "Part of speech",
+        "What it names"
+      ],
+      "rows": [
+        [
+          "altruism",
+          "Noun (English since 1853)",
+          "The quality: unselfish regard for the welfare of others"
+        ],
+        [
+          "altruist",
+          "Noun (English since 1868)",
+          "The person who has it (-ist)"
+        ],
+        [
+          "altruistic",
+          "Adjective",
+          "Describes a person or act that shows it (-ic)"
+        ]
+      ],
+      "highlight": [
+        2
+      ]
+    }
+  ],
+  "source": "Merriam-Webster entries: altruism, altruist, altruistic, -ist, -istic, -ic"
+}

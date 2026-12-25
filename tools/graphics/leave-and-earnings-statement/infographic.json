@@ -1,0 +1,52 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/leave-and-earnings-statement/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/leave-and-earnings-statement",
+ "kicker": "Pay and leave",
+ "title": "The LES on one page",
+ "subtitle": "Military and civilian rules, lines that only look wrong, and who fixes the rest.",
+ "hero": {
+  "value": "2.5",
+  "label": "days of leave earned each month of active duty",
+  "note": "10 U.S.C. 701. That is 30 days a year, with 60 days as the usual carryover limit on September 30."
+ },
+ "sections": [
+  {"type": "table", "title": "Military or civilian?", "icon": "layers",
+   "columns": ["Rule", "Military", "Civilian"],
+   "rows": [
+    ["Statement", "Monthly", "Every two weeks"],
+    ["Leave earned", "2.5 days a month", "4, 6 or 8 hours a pay period"],
+    ["Carryover limit", "60 days", "240 hours in the U.S."],
+    ["Leave deadline", "September 30", "End of leave year, January"],
+    ["Key date", "PAY DATE", "SCD LEAVE"]
+   ],
+   "note": "Civilians overseas can carry 360 hours. Some deployed members can keep up to 90 days."},
+  {"type": "compare", "title": "Normal, or time to ask?", "icon": "eye",
+   "left": {"title": "Looks odd, is normal", "icon": "check", "tone": "green", "points": ["Mid-month pay as a deduction", "PAY DATE that is not payday", "AFRH fee of up to $1", "Year-to-date back to zero in January"]},
+   "right": {"title": "Ask right away", "icon": "alert", "tone": "red", "points": ["Any new DEBT line", "NO PAY DUE", "An allotment you did not start", "A special pay that should have ended"]}},
+  {"type": "bars", "title": "Why 58 days of leave can still cost you 18", "icon": "sun", "items": [
+   {"label": "Balance now", "value": 58, "text": "58", "tone": "blue"},
+   {"label": "Forecast for September 30", "value": 78, "text": "78", "tone": "red"},
+   {"label": "Limit you can keep", "value": 60, "text": "60", "tone": "green"}
+  ],
+  "note": "Invented example read in January: 8 more months at 2.5 days adds 20 days."},
+  {"type": "table", "title": "Who fixes what", "icon": "tool",
+   "columns": ["Wrong line", "Go first to"],
+   "rows": [
+    ["Pay or allowance", "Pay clerk or finance office"],
+    ["PAY DATE, ETS, DIEMS", "Military personnel office"],
+    ["Leave days", "Unit leave clerk or timekeeper"],
+    ["Civilian grade, step, SCD", "Human resources office"],
+    ["Tax, TSP, allotments", "You, in myPay"]
+   ]},
+  {"type": "steps", "title": "Paid too much?", "icon": "shield", "items": [
+   {"title": "Do not spend it", "text": "The Government can collect it even if the error was not yours.", "icon": "alert"},
+   {"title": "Report it in writing", "text": "Keep a copy of the LES and your message.", "icon": "info"},
+   {"title": "Ask about a waiver", "text": "Within 5 years for members, 3 years for civilians.", "icon": "law"}
+  ]}
+ ],
+ "sources": [
+  "DFAS Guide to Understanding Your LES (May 2026); DFAS civilian LES field guide",
+  "10 U.S.C. 701 and 2774; 5 U.S.C. 5584; OPM annual leave fact sheet"
+ ]
+}

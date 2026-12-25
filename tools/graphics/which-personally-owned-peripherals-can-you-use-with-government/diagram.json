@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-personally-owned-peripherals-can-you-use-with-government/diagram-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness: personal peripherals with GFE",
+ "title": "Wired and USB: yes. Wireless or USB monitors: no",
+ "subtitle": "The course's list for personally owned peripherals on government furnished equipment when you telework",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Permitted",
+    "tone": "ok",
+    "points": [
+     "Monitors via VGA, DVI, HDMI or DisplayPort, with no other devices connected to the monitor",
+     "Wired keyboards, mice and trackballs through USB",
+     "USB hubs",
+     "Headphones and headsets, with or without microphones, through a USB port"
+    ]
+   },
+   "right": {
+    "title": "Not permitted",
+    "tone": "bad",
+    "points": [
+     "Monitors connected via USB",
+     "Peripherals made by any prohibited source",
+     "Bluetooth and other wireless external peripherals",
+     "Installing drivers to support personally owned peripherals"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Question version",
+    "Keyed answer"
+   ],
+   "rows": [
+    [
+     "Recent telework sets",
+     "A wired keyboard connected via USB"
+    ],
+    [
+     "Older Use of GFE sets",
+     "A headset with a microphone through a USB port"
+    ],
+    [
+     "Collateral classified space",
+     "A personally owned wired headset without a microphone"
+    ]
+   ],
+   "highlight": []
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026, Telework and Home Computer Security; Government Facilities and Resources"
+}

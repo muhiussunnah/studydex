@@ -1,0 +1,18 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-eoc-configuration-aligns-with-the-on-scene-incident",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-700.B / IS-2200: EOC structures",
+  "title": "The ICS or ICS-like EOC aligns with the scene",
+  "subtitle": "NIMS describes three common ways to organize EOC teams; only one mirrors on-scene ICS",
+  "blocks": [
+    {"type": "table", "columns": ["EOC structure", "Sections or layout", "Mirrors on-scene ICS?"], "rows": [
+      ["ICS or ICS-like", "Operations, Planning, Logistics, Finance/Admin (often '... Coordination')", "Yes: the answer"],
+      ["Incident Support Model", "Situational Awareness, Planning Support, Resources Support, Center Support", "No"],
+      ["Departmental", "The jurisdiction's day-to-day departments and agencies", "No"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "NIMS reason to pick standard ICS:", "tone": "teal", "text": "EOC managers want to mirror the organization of on-scene personnel (Appendix B, p. 117)."}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017), pp. 36-38 and Appendix B, pp. 117-122"
+}

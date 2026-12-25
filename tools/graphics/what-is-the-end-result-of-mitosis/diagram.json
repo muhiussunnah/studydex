@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-end-result-of-mitosis/diagram-render.webp",
+  "slug": "study-guides/biology/what-is-the-end-result-of-mitosis",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: cell division",
+  "title": "Mitosis ends with two genetically identical cells",
+  "subtitle": "DNA is copied once in S phase and split once in anaphase, so each daughter keeps the parent's chromosome number",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "S phase (interphase)", "text": "Each chromosome is copied into two sister chromatids."},
+      {"title": "Prophase to metaphase", "text": "Chromatids condense, attach to the spindle and line up."},
+      {"title": "Anaphase", "text": "Sister chromatids separate: one copy goes to each pole."},
+      {"title": "Telophase, cytokinesis", "text": "Two nuclei re-form, then the cytoplasm divides."}
+    ]},
+    {"type": "table", "title": "The end result: mitosis compared with meiosis",
+     "columns": ["Feature", "Mitosis", "Meiosis"],
+     "rows": [
+       ["Nuclear divisions", "One", "Two"],
+       ["Cells at the end", "2", "4"],
+       ["Chromosome number", "Same as the parent (human: 46 to 46)", "Half of the parent (human: 46 to 23)"],
+       ["Genetic makeup", "Identical to each other and the parent", "Not genetically identical"]
+     ], "highlight": [1]}
+  ],
+  "source": "OpenStax Biology 2e, sections 10.1, 10.2 and 11.1"
+}

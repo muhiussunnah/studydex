@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-navy-enlisted-advancement-system-has-what-primary-objective/diagram-render.webp",
+  "slug": "study-guides/government-civics/the-navy-enlisted-advancement-system-has-what-primary-objective",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Navy advancement",
+  "title": "Best-qualified Sailors into open vacancies",
+  "subtitle": "How the Navy Enlisted Advancement System turns its primary objective into steps",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Meet eligibility", "text": "Every rule in BUPERSINST 1430.16H, including the Enlisted Leader Development course."},
+      {"title": "Compete", "text": "Take the Navy-wide exam for your rate, or apply to a billet."},
+      {"title": "Get ranked", "text": "Final multiple score: exam, evaluations, awards, education, PNA points, service in paygrade."},
+      {"title": "Advance up to the quota", "text": "Only as many as there are vacancies. The rest are passed not advanced."}
+    ]},
+    {"type": "callout", "label": "The exam answer", "text": "The primary objective is to advance the best-qualified Sailors to fill vacancies. Passing the exam alone does not guarantee advancement.", "tone": "ok"}
+  ],
+  "source": "NETC Advancement FAQs; BUPERSINST 1430.16H (21 January 2026)"
+}

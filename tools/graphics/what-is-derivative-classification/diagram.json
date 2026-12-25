@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-derivative-classification/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-derivative-classification",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Derivative classification",
+ "title": "Original, derivative or just a copy?",
+ "subtitle": "Derivative classification sits between the first decision to classify and plain reproduction",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Original",
+    "Derivative",
+    "Reproduction"
+   ],
+   "rows": [
+    [
+     "What happens",
+     "First decision to protect it",
+     "Classified facts in new material",
+     "An exact copy is made"
+    ],
+    [
+     "Who may do it",
+     "An official authorized in writing",
+     "Any cleared, trained person",
+     "Authorized persons only"
+    ],
+    [
+     "What it rests on",
+     "Categories in E.O. section 1.4",
+     "A guide or a marked source",
+     "The original document"
+    ],
+    [
+     "What you mark",
+     "Classified By, Reason, Declassify On",
+     "Classified By, Derived From, Declassify On",
+     "Nothing new: markings stay"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Four ways to classify derivatively",
+   "items": [
+    {
+     "title": "Extract",
+     "text": "Quote a marked passage word for word in a new document."
+    },
+    {
+     "title": "Paraphrase",
+     "text": "Reword or summarize it. Check the new wording again."
+    },
+    {
+     "title": "Generate",
+     "text": "Put it in a new form, such as a video."
+    },
+    {
+     "title": "Apply a guide",
+     "text": "Classify a new fact from an entry in the guide."
+    }
+   ]
+  }
+ ],
+ "source": "E.O. 13526, sections 1.3, 1.4, 2.1 and 6.1; 32 CFR 2001.22 and 2001.45; CDSE IF103 student guide (September 2026)"
+}

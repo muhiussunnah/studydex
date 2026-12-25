@@ -1,0 +1,109 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/while-picking-up-lunch-at-a-cafe-thom/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/while-picking-up-lunch-at-a-cafe-thom",
+ "kicker": "Cyber Awareness: working in public",
+ "title": "Your devices, your CAC and public Wi-Fi",
+ "subtitle": "What the DoD Cyber Awareness Challenge says to do in a cafe, hotel or airport.",
+ "hero": {
+  "value": "Always",
+  "label": "Keep laptops and phones under your visual or physical control",
+  "note": "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Before a device ever leaves your hand",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Lock it",
+     "text": "Password or two-factor authentication, plus automatic screen locking.",
+     "icon": "shield"
+    },
+    {
+     "title": "Encrypt it",
+     "text": "Encrypt sensitive data on laptops and mobile devices when possible.",
+     "icon": "layers"
+    },
+    {
+     "title": "Report a loss now",
+     "text": "If a device is lost or stolen, tell your security POC immediately.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CAC and PKI token rules",
+   "icon": "law",
+   "columns": [
+    "Do",
+    "Never"
+   ],
+   "rows": [
+    [
+     "Keep your CAC with you at all times",
+     "Use it in public card readers or kiosks"
+    ],
+    [
+     "Remove it when you leave your workstation",
+     "Swap it for a visitor pass"
+    ],
+    [
+     "Store it in a shielded sleeve",
+     "Write down or share your PIN"
+    ],
+    [
+     "Report a lost card immediately",
+     "Let a business photocopy it"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Public Wi-Fi",
+   "icon": "alert",
+   "left": {
+    "title": "The risk",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Exposed",
+    "caption": "data on public Wi-Fi",
+    "points": [
+     "Information may be exposed to theft",
+     "Fake access points can deceive you"
+    ]
+   },
+   "right": {
+    "title": "The rule",
+    "icon": "check",
+    "tone": "green",
+    "value": "VPN",
+    "caption": "Government VPN only",
+    "points": [
+     "Use public or free Wi-Fi only with it",
+     "A hotel login page first raises the risk"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "eye",
+   "tone": "amber",
+   "title": "Traveling overseas",
+   "text": "The course says devices not in your custody or in secure U.S. Government facility storage should be assumed to be compromised."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "After lunch",
+   "text": "Remove your security badge when you leave your controlled area, and don't talk about work outside your workspace."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Removable Media and Mobile Devices",
+  "DISA Cyber Awareness Challenge 2026: Government Facilities and Resources"
+ ]
+}

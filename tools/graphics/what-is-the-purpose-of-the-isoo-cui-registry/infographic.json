@@ -1,0 +1,150 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-purpose-of-the-isoo-cui-registry/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-the-purpose-of-the-isoo-cui-registry",
+ "kicker": "ISOO CUI Registry",
+ "title": "How to read the CUI Registry, and how fresh it is",
+ "subtitle": "The Registry holds rules about CUI. It never holds the CUI itself.",
+ "hero": {
+  "value": "125",
+  "label": "category pages opened, and every one was reviewed between May 2025 and July 2026",
+  "note": "StudyDex check, December 25, 2026. One further link did not open."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "One category page, top to bottom",
+   "icon": "eye",
+   "columns": [
+    "Line",
+    "General Privacy shows"
+   ],
+   "rows": [
+    [
+     "Banner, Specified law",
+     "CUI//SP-PRVCY"
+    ],
+    [
+     "Banner, Basic law",
+     "CUI"
+    ],
+    [
+     "Category marking",
+     "PRVCY"
+    ],
+    [
+     "Authority table",
+     "15 rows: 14 Basic, 1 Specified"
+    ],
+    [
+     "Sanctions",
+     "5 USC 552a(i)"
+    ],
+    [
+     "Last reviewed",
+     "July 20, 2026"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "When were the category pages reviewed?",
+   "icon": "clock",
+   "unit": "",
+   "max": 55,
+   "items": [
+    {
+     "label": "May 2025",
+     "value": 50,
+     "text": "50",
+     "tone": "blue"
+    },
+    {
+     "label": "June 2025",
+     "value": 12,
+     "text": "12",
+     "tone": "blue"
+    },
+    {
+     "label": "July 2025",
+     "value": 55,
+     "text": "55",
+     "tone": "blue"
+    },
+    {
+     "label": "August 2025",
+     "value": 1,
+     "text": "1",
+     "tone": "blue"
+    },
+    {
+     "label": "January to July 2026",
+     "value": 7,
+     "text": "7",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Number of category pages by printed review date."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Do not judge it by the change log",
+   "text": "The newest change log entry is dated September 9, 2022. The log leaves out routine updates, so check the review date on the page itself."
+  },
+  {
+   "type": "compare",
+   "title": "Two registries, two jobs",
+   "icon": "layers",
+   "left": {
+    "title": "ISOO Registry",
+    "icon": "law",
+    "tone": "blue",
+    "points": [
+     "Run by the National Archives",
+     "Covers all executive branch agencies",
+     "Gives the law and the official code"
+    ]
+   },
+   "right": {
+    "title": "DoD Registry",
+    "icon": "shield",
+    "tone": "green",
+    "points": [
+     "Run by the DoD CUI Program",
+     "Built on the ISOO Registry",
+     "Adds DoD policies and examples"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Three things it cannot tell you",
+   "icon": "info",
+   "columns": [
+    "Question",
+    "Who can answer"
+   ],
+   "rows": [
+    [
+     "Does my document really fit?",
+     "Your CUI program office"
+    ],
+    [
+     "Is it classified?",
+     "Your security office"
+    ],
+    [
+     "May it go public?",
+     "Your public release office"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "NARA CUI Registry category pages and Change Log (checked December 25, 2026)",
+  "32 CFR 2002.10 (eCFR)",
+  "DoD Mandatory CUI Training, Registry lessons (DCSA)"
+ ]
+}

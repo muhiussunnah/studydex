@@ -1,0 +1,74 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/classified-information-can-be-safeguarded-by-using/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/classified-information-can-be-safeguarded-by-using",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Safeguarding",
+ "title": "How classified information is safeguarded, step by step",
+ "subtitle": "Vaults, secure rooms and secure telephones are three links in a longer chain",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Use",
+     "text": "Constant watch, cover sheet on top."
+    },
+    {
+     "title": "Store",
+     "text": "Approved container, vault or secure room."
+    },
+    {
+     "title": "Talk",
+     "text": "Secure telephone at the right level."
+    },
+    {
+     "title": "Send or carry",
+     "text": "Approved channel, two layers, never left alone."
+    },
+    {
+     "title": "Destroy",
+     "text": "NSA-listed shredder or an approved method."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Extra controls when it is stored",
+   "columns": [
+    "Where",
+    "Top Secret",
+    "Secret",
+    "Confidential"
+   ],
+   "rows": [
+    [
+     "Approved container",
+     "2-hour check, alarm, or layers + lock",
+     "None",
+     "None"
+    ],
+    [
+     "Vault (FED-STD 832)",
+     "None listed",
+     "None",
+     "None"
+    ],
+    [
+     "Secure room",
+     "Alarm answered in 5 or 15 min",
+     "4-hour check or 30-min alarm",
+     "None"
+    ],
+    [
+     "Desk or home safe",
+     "Not allowed",
+     "Not allowed",
+     "Not allowed"
+    ]
+   ]
+  }
+ ],
+ "source": "32 CFR 2001.41 to 2001.47 and 2001.53; DoDM 5200.01, Vol. 3 (Change 1 text)"
+}

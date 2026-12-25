@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-recommended-to-minimize-interruptions-in-compressions-when/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-recommended-to-minimize-interruptions-in-compressions-when",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "AHA BLS: AED and CPR",
+  "title": "Keep compressing until the AED analyzes",
+  "subtitle": "Hands come off the chest only for analysis and the shock, and every pause stays under 10 seconds",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "AED arrives", "text": "Rescuer 1 keeps compressing while rescuer 2 powers it on."},
+      {"title": "Pads go on", "text": "Pads go on the bare chest while compressions continue."},
+      {"title": "Analysis", "text": "Hands off and clear only when the AED analyzes."},
+      {"title": "Shock if advised", "text": "Clear again, shock, keep the pause as short as possible."},
+      {"title": "Restart at once", "text": "Compressions resume right away, with no pulse check."}
+    ]},
+    {"type": "callout", "label": "Not recommended:", "tone": "bad", "text": "Stopping CPR to set up the AED, checking a pulse after the shock, or pausing 10 seconds or more."}
+  ],
+  "source": "AHA BLS Lesson Plans (2020), lessons 3 and 6A; AHA 2025 Guidelines Highlights"
+}

@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-two-factors-combine-to-form-an-author-s-purpose-for-writing/diagram-render.webp",
+  "slug": "study-guides/literature-writing/which-two-factors-combine-to-form-an-author-s-purpose-for-writing",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Reading skill: author's purpose",
+  "title": "Audience + message = the author's purpose",
+  "subtitle": "Who a text is for and what it says point to why it was written",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Audience (to whom)", "text": "Who is the text written for: experts, children, voters, buyers?"},
+      {"title": "Message (what)", "text": "What should that reader understand, believe or feel?"},
+      {"title": "Purpose (why)", "text": "Persuade, inform, entertain or describe."},
+      {"title": "Check the word choice", "text": "Imagery, repetition and tone should fit the purpose."}
+    ]},
+    {"type": "table", "title": "Same method, four different purposes",
+     "columns": ["Audience", "Message", "Purpose"],
+     "rows": [
+       ["Undecided voters", "Back this school-funding plan", "Persuade"],
+       ["Science students", "How the water cycle works", "Inform"],
+       ["Readers who want a thrill", "A ghost story with a twist ending", "Entertain"],
+       ["Travel readers", "What a city market looks like at dawn", "Describe"]
+     ]}
+  ],
+  "source": "OpenStax Writing Guide with Handbook, sec. 9.3; Purdue OWL, Purposes; Common Core RI.6.6"
+}

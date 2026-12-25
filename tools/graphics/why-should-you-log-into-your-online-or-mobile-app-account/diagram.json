@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-should-you-log-into-your-online-or-mobile-app-account/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/why-should-you-log-into-your-online-or-mobile-app-account",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Travel card",
+  "title": "Log in for statements, payments and alerts",
+  "subtitle": "What CitiManager online and mobile give a DoD travel cardholder, and the clock an unpaid balance starts",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "Statements", "label": "View the statement and balance any time, or go paperless", "tone": "teal"},
+      {"value": "Payments", "label": "Pay Citibank from your own checking or savings account by the due date", "tone": "teal"},
+      {"value": "Alerts", "label": "Email or text alerts, including payment-due reminders", "tone": "teal"}
+    ]},
+    {"type": "timeline", "title": "Unpaid undisputed balance: days past billing", "start": 0, "end": 130, "items": [
+      {"at": 31, "label": "Day 31: past due", "tone": "warn"},
+      {"at": 45, "label": "Day 45: pre-suspension notice", "tone": "warn"},
+      {"at": 61, "label": "Day 61: delinquent, card suspended", "tone": "bad"},
+      {"at": 91, "label": "Day 91: delinquency notification", "tone": "bad"},
+      {"at": 121, "label": "Day 121: account cancelled", "tone": "bad"}
+    ]}
+  ],
+  "source": "DTMO GTCC cardholder page; DD Form 3120; DoD GTCC Regulations (DoDI 5154.31, Vol. 4)"
+}

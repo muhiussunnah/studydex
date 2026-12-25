@@ -1,0 +1,33 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-was-brazil-s-road-to-independence-different/diagram-render.webp",
+  "slug": "study-guides/history/how-was-brazil-s-road-to-independence-different",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "History: Latin American independence",
+  "title": "Brazil 1822: a prince's declaration, not a long war",
+  "subtitle": "Brazil's road compared with Spanish America's, 1807 to 1825",
+  "blocks": [
+    {"type": "timeline", "title": "Brazil's road", "start": 1806, "end": 1826, "format": "{v}", "items": [
+      {"at": 1807, "to": 1808, "label": "Court flees to Brazil", "tone": "teal"},
+      {"at": 1815, "label": "Kingdom status", "tone": "teal"},
+      {"at": 1821, "label": "João VI goes home", "tone": "gray"},
+      {"at": 1822, "label": "Pedro declares independence", "tone": "ok"},
+      {"at": 1825, "label": "Portugal recognizes it", "tone": "teal"}
+    ]},
+    {"type": "compare",
+     "left": {"title": "Brazil (Portuguese America)", "tone": "ok", "points": [
+       "Led by Pedro, son of the Portuguese king",
+       "Relatively peaceful; Portuguese forces out of the north by 1823",
+       "Became a constitutional monarchy, an empire",
+       "Stayed one nation"
+     ]},
+     "right": {"title": "Spanish America", "tone": "warn", "points": [
+       "Creole juntas and armies from 1810: Bolívar, San Martín",
+       "Wars until Ayacucho (1824) and Upper Peru (1825)",
+       "Republics; Mexico had a short empire, 1822-1823",
+       "Split into many countries"
+     ]}}
+  ],
+  "source": "OpenStax World History Vol. 2, sections 8.2-8.4; U.S. Office of the Historian, Brazil"
+}

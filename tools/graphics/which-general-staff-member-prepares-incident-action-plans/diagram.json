@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-general-staff-member-prepares-incident-action-plans/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-general-staff-member-prepares-incident-action-plans",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS: the Incident Action Plan",
+  "title": "The Planning Section Chief prepares the IAP",
+  "subtitle": "Command sets objectives and approves; Planning supervises preparation and assembles the plan",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "Who normally prepares each IAP part (NIMS Table A-2)", "columns": ["IAP component", "Prepared by"], "rows": [
+        ["Incident Objectives (ICS 202)", "Incident Commander / Unified Command"],
+        ["Assignment lists (ICS 203, 204)", "Resources Unit (Planning)"],
+        ["Radio Communications Plan (ICS 205)", "Communications Unit (Logistics)"],
+        ["Medical Plan (ICS 206)", "Medical Unit (Logistics)"],
+        ["Incident maps", "Situation Unit (Planning)"]
+      ]},
+      {"type": "steps", "title": "Roles", "items": [
+        {"title": "Operations Section Chief", "text": "Develops tactics, leads the Tactics Meeting"},
+        {"title": "Planning Section Chief", "text": "Supervises preparation of the IAP"},
+        {"title": "IC or Unified Command", "text": "Approves the IAP"}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 28-29, 108-111, 114"
+}

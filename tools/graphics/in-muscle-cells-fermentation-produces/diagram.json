@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-muscle-cells-fermentation-produces/diagram-render.webp",
+  "slug": "study-guides/biology/in-muscle-cells-fermentation-produces",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: cellular respiration",
+  "title": "In muscle cells, fermentation produces lactate",
+  "subtitle": "Lactate is also called lactic acid. Pyruvate + NADH become lactate + NAD+ when oxygen runs short",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Glycolysis",
+          "text": "Glucose to 2 pyruvate, 2 NADH and a net 2 ATP."
+        },
+        {
+          "title": "Oxygen runs short",
+          "text": "NADH can no longer be reoxidized by aerobic respiration."
+        },
+        {
+          "title": "Fermentation",
+          "text": "Pyruvate takes the electrons and becomes lactate."
+        },
+        {
+          "title": "NAD+ is back",
+          "text": "Glycolysis keeps going and keeps making ATP."
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "ATP per glucose molecule",
+      "unit": "",
+      "max": 36,
+      "items": [
+        {
+          "label": "Glycolysis + lactic acid fermentation",
+          "value": 2,
+          "text": "2 ATP (net)",
+          "tone": "warn"
+        },
+        {
+          "label": "Aerobic respiration",
+          "value": 36,
+          "text": "about 36 ATP",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Key point:",
+      "text": "The fermentation step makes no ATP of its own. Its job is to turn NADH back into NAD+ so glycolysis can continue.",
+      "tone": "warn"
+    }
+  ],
+  "source": "OpenStax Biology 2e 7.2 and 7.5; Anatomy & Physiology 2e 10.3 (about 36 ATP; Biology 2e notes the count varies)"
+}

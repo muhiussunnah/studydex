@@ -1,0 +1,72 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-important-component-of-drug/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-is-an-important-component-of-drug",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "GCP: drug accountability",
+  "title": "Drug shipping and disposition records",
+  "subtitle": "Trace every unit of investigational product from delivery to disposition",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Delivery",
+          "text": "What arrived at the site, when, and how much"
+        },
+        {
+          "title": "Storage",
+          "text": "Kept as the sponsor specifies"
+        },
+        {
+          "title": "Use",
+          "text": "Doses given to each participant, per protocol"
+        },
+        {
+          "title": "Return",
+          "text": "Unused product retrieved and sent back"
+        },
+        {
+          "title": "Disposition",
+          "text": "Returned, destroyed or other approved disposition"
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "type": "callout",
+          "tone": "teal",
+          "label": "Every record:",
+          "text": "Dates, quantities, batch or serial numbers, expiration dates, and code numbers for product and participants (ICH E6(R3) 2.10.4)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Who",
+            "Must record",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Investigator",
+              "Disposition: dates, quantity, use by subjects",
+              "21 CFR 312.62(a)"
+            ],
+            [
+              "Sponsor",
+              "Receipt, shipment or other disposition",
+              "21 CFR 312.57(a)"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        2
+      ]
+    }
+  ],
+  "source": "21 CFR 312.57, 312.59 and 312.62; ICH E6(R3) sections 2.10 and 3.15.3 (2025)"
+}

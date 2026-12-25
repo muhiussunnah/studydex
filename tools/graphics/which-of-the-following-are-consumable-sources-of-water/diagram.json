@@ -1,0 +1,68 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-consumable-sources-of-water/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/which-of-the-following-are-consumable-sources-of-water",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Emergency water",
+  "title": "Consumable water: drink it, treat it first, or never",
+  "subtitle": "Fresh water you can collect or treat counts. Salt, heating-system and chemical water do not.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "compare",
+          "left": {
+            "title": "Drink: inside the home",
+            "tone": "ok",
+            "points": [
+              "Tap water heater tank",
+              "Melted clean ice cubes",
+              "Clear toilet tank, no cleaners",
+              "Canned fruit or veg liquid"
+            ]
+          },
+          "right": {
+            "title": "Treat first: outdoors",
+            "tone": "warn",
+            "points": [
+              "Rainwater",
+              "Streams and rivers",
+              "Ponds and lakes",
+              "Natural springs"
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Never drink",
+            "tone": "bad",
+            "points": [
+              "Seawater",
+              "Radiators, heating boilers",
+              "Pools and spas",
+              "Fuel or chemical water"
+            ]
+          },
+          "right": {
+            "title": "Treat how (CDC)",
+            "tone": "gray",
+            "points": [
+              "Boil 1 minute",
+              "3 min above 6,500 ft",
+              "Bleach: 8 drops a gallon",
+              "Double if cloudy or cold",
+              "Wait at least 30 min"
+            ]
+          }
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "CDC, How to find clean water in an emergency (2025) and Making water safe; NOAA; Ready.gov"
+}

@@ -1,0 +1,145 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-nims-component-includes-the-incident-command-system/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/which-nims-component-includes-the-incident-command-system",
+ "kicker": "NIMS components",
+ "title": "Where ICS lives in NIMS, edition by edition",
+ "subtitle": "The component was renamed in 2017, so older study material uses a different name.",
+ "hero": {
+  "value": "3",
+  "label": "NIMS components, and ICS sits in one of them: Command and Coordination",
+  "note": "NIMS, 3rd edition (October 2017), pp. 1-2 and 19"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The same idea under two names",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "2004: Command and Management",
+     "text": "One of six components in the first NIMS document.",
+     "icon": "info"
+    },
+    {
+     "title": "2008: Command and Management",
+     "text": "One of five. It covered ICS, Multiagency Coordination Systems and Public Information.",
+     "icon": "info"
+    },
+    {
+     "title": "2017: Command and Coordination",
+     "text": "One of three. It covers ICS, EOCs, MAC Groups and the Joint Information System.",
+     "icon": "check"
+    }
+   ],
+   "note": "FEMA, 20 Years of NIMS, pp. 11 and 15; NIMS (December 2008), pp. 7-8; NIMS (2017), p. 19."
+  },
+  {
+   "type": "bars",
+   "title": "Number of NIMS components",
+   "icon": "layers",
+   "unit": "",
+   "max": 6,
+   "items": [
+    {
+     "label": "2004 edition",
+     "value": 6,
+     "text": "6",
+     "tone": "cyan"
+    },
+    {
+     "label": "2008 edition",
+     "value": 5,
+     "text": "5",
+     "tone": "cyan"
+    },
+    {
+     "label": "2017 edition",
+     "value": 3,
+     "text": "3",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Items that are easy to file wrong",
+   "icon": "alert",
+   "columns": [
+    "Item",
+    "Looks like",
+    "Belongs in"
+   ],
+   "rows": [
+    [
+     "Joint Information System",
+     "Communications",
+     "Command and Coordination"
+    ],
+    [
+     "Integrated Communications",
+     "Communications",
+     "Command and Coordination"
+    ],
+    [
+     "Situation report (SITREP)",
+     "Command",
+     "Communications and Information Mgmt"
+    ],
+    [
+     "Credentialing",
+     "Command",
+     "Resource Management"
+    ],
+    [
+     "Mutual aid agreement",
+     "Coordination",
+     "Resource Management"
+    ]
+   ],
+   "note": "Placement by section of the 2017 doctrine; the Looks like column is StudyDex's."
+  },
+  {
+   "type": "compare",
+   "title": "Command and Coordination is wider than ICS",
+   "icon": "info",
+   "left": {
+    "title": "ICS",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "On scene",
+    "caption": "one of the four structures",
+    "points": [
+     "Incident Commander or Unified Command",
+     "Command Staff and General Staff",
+     "Tactical work at the incident"
+    ]
+   },
+   "right": {
+    "title": "Command and Coordination",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "All levels",
+    "caption": "the component around it",
+    "points": [
+     "EOCs support the scene",
+     "MAC Groups guide policy and priorities",
+     "The JIS keeps public messages consistent"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "MACS is the umbrella word",
+   "text": "Multiagency Coordination Systems (MACS) is the NIMS term for all four together: ICS, EOCs, MAC Groups and the JIS. A MAC Group is only one of the four."
+  }
+ ],
+ "sources": [
+  "FEMA, National Incident Management System, 3rd edition (October 2017), contents, pp. 1-2, 6-59, 67",
+  "DHS, National Incident Management System (December 2008), pp. 7-8 and 45",
+  "FEMA, 20 Years of the National Incident Management System, pp. 11-15",
+  "U.S. Fire Administration, NIMS: Command and Coordination"
+ ]
+}

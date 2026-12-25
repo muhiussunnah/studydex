@@ -1,0 +1,61 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-not-part-of-the-predictable-pattern/diagram-render.webp",
+  "slug": "study-guides/psychology/which-of-the-following-is-not-part-of-the-predictable-pattern",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Psychology: cycle of abuse",
+  "title": "The predictable pattern: four stages that repeat",
+  "subtitle": "Lenore Walker's cycle (1979). An option outside these stages is the NOT answer.",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Tension building",
+          "text": "Irritability and anger grow."
+        },
+        {
+          "title": "Incident",
+          "text": "The abusive event happens."
+        },
+        {
+          "title": "Reconciliation",
+          "text": "Apologies, gifts, promises, blame-shifting."
+        },
+        {
+          "title": "Calm",
+          "text": "Seems normal until tension returns."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Stage",
+        "Other names you may see"
+      ],
+      "rows": [
+        [
+          "Tension building",
+          "Tension build-up; tensions build"
+        ],
+        [
+          "Incident",
+          "Acute battering incident; explosion"
+        ],
+        [
+          "Reconciliation",
+          "Honeymoon phase; remorse; loving, contrite phase"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Limit:",
+      "text": "Not every abusive relationship follows the cycle. Abuse can come without warning, and stages can overlap or be skipped.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Cleveland Clinic, The Cycle of Abuse; IHS/BIA Child Protection Handbook (2005); Minnesota Advocates for Human Rights"
+}

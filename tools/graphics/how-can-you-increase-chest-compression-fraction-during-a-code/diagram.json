@@ -1,0 +1,69 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-increase-chest-compression-fraction-during-a-code/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/how-can-you-increase-chest-compression-fraction-during-a-code",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Chest compression fraction",
+  "title": "CCF: at least 60%, and 80% or more on a good team",
+  "subtitle": "CCF = compression time divided by total resuscitation time",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Compression time needed in a 10-minute code",
+          "type": "bars",
+          "unit": " min",
+          "max": 10,
+          "items": [
+            {
+              "label": "60% minimum",
+              "value": 6,
+              "tone": "warn",
+              "text": "6 of 10 min"
+            },
+            {
+              "label": "80%, good team",
+              "value": 8,
+              "tone": "teal",
+              "text": "8 of 10 min"
+            },
+            {
+              "label": "87%, AHA example",
+              "value": 8.67,
+              "tone": "ok",
+              "text": "520 of 600 s"
+            }
+          ]
+        },
+        {
+          "title": "Habits that raise CCF (AHA)",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Precharge",
+              "text": "Pulse check and charge about 15 s before the 2-min pause."
+            },
+            {
+              "title": "Hover hands",
+              "text": "Hands stay over the chest during pauses."
+            },
+            {
+              "title": "Swap smoothly",
+              "text": "New compressor every 2 min, ready behind the first."
+            },
+            {
+              "title": "Feedback and coach",
+              "text": "Feedback device or metronome, plus a CPR Coach."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "AHA BLS Lesson Plans (2020), lesson 6; AHA 2025 Guidelines (CCF Class 2b); ILCOR BLS 358"
+}

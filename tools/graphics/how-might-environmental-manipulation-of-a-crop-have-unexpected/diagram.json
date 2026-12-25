@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-might-environmental-manipulation-of-a-crop-have-unexpected/diagram-render.webp",
+  "slug": "study-guides/biology/how-might-environmental-manipulation-of-a-crop-have-unexpected",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: humans and ecosystems",
+  "title": "Crop changes that backfired: four documented U.S. cases",
+  "subtitle": "Each change was made for a benefit; the side effect was not part of the plan",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Manipulation", "Intended benefit", "Unexpected consequence"],
+     "rows": [
+       ["cms-T trait in hybrid seed corn", "No hand detasseling of seed fields", "1970 leaf blight destroyed about 15% of U.S. corn"],
+       ["Glyphosate-tolerant crops", "Simpler weed control", "17 glyphosate-resistant weed species (2025)"],
+       ["Bt corn", "Built-in insect control", "Rootworm resistant to multiple Bt proteins"],
+       ["Kudzu planting", "Erosion control, ornamental", "Invasive vine that crowds out native species"]
+     ], "highlight": [0]},
+    {"type": "stats", "items": [
+      {"value": ">85%", "label": "of U.S. hybrid corn in 1970 carried cms-T", "tone": "warn"},
+      {"value": "$1.0 billion", "label": "1970 blight loss at the time", "tone": "bad"},
+      {"value": "47%", "label": "of U.S. freshwater withdrawals went to irrigation, 2010-2020", "tone": "teal"}
+    ]}
+  ],
+  "source": "USDA ARS (Bruns, Agron. J. 2017); USDA ERS EIB-307 (2026) and Irrigation & Water Use; USDA NISIC"
+}

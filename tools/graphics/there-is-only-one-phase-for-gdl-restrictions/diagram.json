@@ -1,0 +1,58 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/there-is-only-one-phase-for-gdl-restrictions/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/there-is-only-one-phase-for-gdl-restrictions",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Graduated driver licensing",
+  "title": "False: GDL restrictions come in phases",
+  "subtitle": "Texas uses two restricted phases; CDC and IIHS describe three stages nationally",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Texas GDL program",
+      "columns": [
+        "Phase",
+        "Starts",
+        "Key rules"
+      ],
+      "rows": [
+        [
+          "Phase 1: learner license",
+          "Age 15",
+          "Licensed driver 21+ along; 30 hours practice, 10 at night; hold 6 months"
+        ],
+        [
+          "Phase 2: provisional license",
+          "Age 16",
+          "No driving midnight to 5 a.m.; no more than 1 passenger under 21 except family"
+        ],
+        [
+          "Both phases",
+          "",
+          "No wireless devices, hands-free or not; seat belt required"
+        ]
+      ],
+      "highlight": []
+    },
+    {
+      "type": "steps",
+      "title": "The national model (CDC, IIHS)",
+      "items": [
+        {
+          "title": "Stage 1: learner",
+          "text": "Supervised driving only."
+        },
+        {
+          "title": "Stage 2: intermediate",
+          "text": "Solo driving with night and passenger limits."
+        },
+        {
+          "title": "Stage 3: full license",
+          "text": "Restrictions lifted."
+        }
+      ]
+    }
+  ],
+  "source": "TxDOT Graduated Driver Licensing brochure (rev. 11/30/18); CDC Teen Drivers; IIHS Teenagers"
+}

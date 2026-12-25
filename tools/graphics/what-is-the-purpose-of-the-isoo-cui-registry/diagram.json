@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-purpose-of-the-isoo-cui-registry/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-the-purpose-of-the-isoo-cui-registry",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "ISOO CUI Registry",
+ "title": "One public site, five kinds of answer",
+ "subtitle": "Which page of the national CUI Registry answers which question",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Your question",
+    "Registry page",
+    "What it shows"
+   ],
+   "rows": [
+    [
+     "Does a category cover this?",
+     "Category list",
+     "126 entries in 20 groups"
+    ],
+    [
+     "What is the code?",
+     "CUI Markings",
+     "PRVCY, CTI, OPSEC and the rest"
+    ],
+    [
+     "Basic or Specified?",
+     "Category page",
+     "Authority table, law by law"
+    ],
+    [
+     "May I limit who gets it?",
+     "Limited Dissemination Controls",
+     "NOFORN, FEDCON, DL ONLY and others"
+    ],
+    [
+     "When does control end?",
+     "Decontrol",
+     "General principles; see 32 CFR 2002.18"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "Exam answer:",
+   "text": "The Government-wide online repository for Federal-level guidance regarding CUI policy and practice"
+  }
+ ],
+ "source": "NARA CUI Registry pages; 32 CFR 2002.10; tally by StudyDex, December 25, 2026"
+}

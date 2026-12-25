@@ -1,0 +1,160 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/dbids/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/dbids",
+ "kicker": "Base access",
+ "title": "DBIDS on one page",
+ "subtitle": "What the gate checks, how long access lasts, and how to contest a denial.",
+ "hero": {
+  "value": "3",
+  "label": "checks decide unescorted access: who you are, your background and your reason for coming.",
+  "note": "DoDM 5200.08 Vol. 3, section 3. A base can add its own rules."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Which system does your base use?",
+   "icon": "layers",
+   "left": {
+    "title": "DBIDS",
+    "icon": "shield",
+    "value": "3 services",
+    "points": [
+     "Mainly Navy, Marine Corps and Air Force bases",
+     "Paper pass, plastic card or your own license",
+     "Pre-enroll on the DMDC site"
+    ]
+   },
+   "right": {
+    "title": "AIE",
+    "icon": "shield",
+    "value": "Army",
+    "points": [
+     "Automated Installation Entry on Army posts",
+     "The pass is linked to your own ID",
+     "Pre-register at pass.aie.army.mil"
+    ]
+   },
+   "note": "DMDC is the Defense Manpower Data Center. Some other DoD sites use DBIDS too."
+  },
+  {
+   "type": "table",
+   "title": "How long access can last",
+   "icon": "clock",
+   "columns": [
+    "Type of access",
+    "Longest it lasts"
+   ],
+   "rows": [
+    [
+     "Short-term pass, DoD manual",
+     "7 days"
+    ],
+    [
+     "Long-term local credential, DoD manual",
+     "1 year"
+    ],
+    [
+     "Your own ID, enrolled for repeat visits",
+     "3 years"
+    ],
+    [
+     "Kirtland AFB, short-term and long-term",
+     "30 days and 1 year"
+    ],
+    [
+     "Naval Academy enrollment",
+     "2 years"
+    ]
+   ],
+   "note": "Enrollment also ends when the ID expires or after 1 year without a base visit."
+  },
+  {
+   "type": "table",
+   "title": "No REAL ID star? Add one of these to the license",
+   "icon": "check",
+   "columns": [
+    "Add this",
+    "It must show"
+   ],
+   "rows": [
+    [
+     "TWIC (transport worker card)",
+     "The same name and a similar photo"
+    ],
+    [
+     "VHIC (Veteran Health ID Card)",
+     "The same name and a similar photo"
+    ],
+    [
+     "Birth certificate and Social Security card",
+     "The same name, and a raised seal on the certificate"
+    ]
+   ],
+   "note": "Names differ? Bring the court order, marriage certificate or divorce decree."
+  },
+  {
+   "type": "table",
+   "title": "What stops you at the gate",
+   "icon": "alert",
+   "columns": [
+    "Finding",
+    "Who decides"
+   ],
+   "rows": [
+    [
+     "Felony want or warrant",
+     "The DoD manual: no unescorted access"
+    ],
+    [
+     "Terrorism watchlist",
+     "The DoD manual, with narrow exceptions"
+    ],
+    [
+     "Felony conviction",
+     "The service and base, after weighing the facts"
+    ],
+    [
+     "Barred from an installation",
+     "Lists are rechecked. Fort Jackson denies entry"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two ways to contest a denial",
+   "icon": "law",
+   "left": {
+    "title": "Redress",
+    "icon": "info",
+    "value": "Wrong person",
+    "points": [
+     "The record belongs to someone with a similar name",
+     "You give details that tell you apart"
+    ]
+   },
+   "right": {
+    "title": "Appeal",
+    "icon": "info",
+    "value": "Right person",
+    "points": [
+     "The record is yours and you ask for an exception",
+     "An approval covers that base only"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Bringing guests?",
+   "text": "A DBIDS card gives no escort rights at the Naval Academy. Every adult in the car needs an accepted credential."
+  }
+ ],
+ "sources": [
+  "DoDM 5200.08 Vol. 3 (2019, Change 1 of September 18, 2020)",
+  "U.S. Army, Fort Jackson (May 21, 2026) and Fort Lee (2025)",
+  "U.S. Naval Academy, Base Access (July 29, 2026)",
+  "Sandia National Laboratories, DBIDS at Kirtland AFB"
+ ]
+}

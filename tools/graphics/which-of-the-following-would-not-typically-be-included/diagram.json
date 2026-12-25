@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-would-not-typically-be-included/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/which-of-the-following-would-not-typically-be-included",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "IS-200.C / transfer of command",
+ "title": "What a transfer of command briefing leaves out",
+ "subtitle": "Anything not on FEMA's nine-element list is not typically included",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Included (IS-200.C list)",
+    "tone": "ok",
+    "points": [
+     "Situation status",
+     "Incident objectives and priorities",
+     "Current organization",
+     "Resource assignments",
+     "Resources ordered and en route",
+     "Incident facilities",
+     "Incident communications plan",
+     "Incident prognosis, concerns and other issues",
+     "Introduction of Command and General Staff"
+    ]
+   },
+   "right": {
+    "title": "Not typically included",
+    "tone": "bad",
+    "points": [
+     "Special requests from agency representatives",
+     "News releases and media monitoring reports",
+     "Both are left over in the IS-200.C Emerald City case study",
+     "Agency representatives coordinate through the Liaison Officer (NIMS)",
+     "Media monitoring is a Public Information Officer task (NIMS)"
+    ]
+   }
+  }
+ ],
+ "source": "FEMA EMI IS-200.C, Transfer of Command lesson; NIMS 3rd edition (2017), pp. 22 and 27"
+}

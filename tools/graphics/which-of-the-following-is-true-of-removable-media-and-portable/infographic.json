@@ -1,0 +1,139 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-removable-media-and-portable/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+ "kicker": "Removable media and PEDs",
+ "title": "Removable media and PEDs: one rule set",
+ "subtitle": "What counts, how to use them at work, what a SCIF label needs, and how to carry devices on travel.",
+ "hero": {
+  "value": "None",
+  "label": "Personally owned or non-organizational removable media you may use on your organization's systems",
+  "note": "DISA Cyber Awareness Challenge 2026. Your organization's media also stays off personal systems."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "What counts as each",
+   "icon": "layers",
+   "left": {
+    "title": "Removable media",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "Storage",
+    "caption": "added to or removed from a device",
+    "points": [
+     "Thumb drives, memory sticks and flash drives",
+     "External hard drives",
+     "CDs, DVDs and Blu-ray discs",
+     "Music players"
+    ]
+   },
+   "right": {
+    "title": "PEDs and mobile devices",
+    "icon": "eye",
+    "tone": "navy",
+    "value": "Devices",
+    "caption": "store, record or transmit data",
+    "points": [
+     "Laptops, tablets and smartphones",
+     "Fitness bands and e-readers",
+     "Bluetooth devices",
+     "Same rules and protections as removable media"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Using removable media at work",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Approved and needed",
+     "text": "Use only media your organization owns and approves, and only when operationally necessary.",
+     "icon": "check"
+    },
+    {
+     "title": "Never plug in unauthorized devices",
+     "text": "That includes found drives and anything with unknown content.",
+     "icon": "alert"
+    },
+    {
+     "title": "Label and encrypt",
+     "text": "Label all media, and encrypt data to match its classification or sensitivity.",
+     "icon": "layers"
+    },
+    {
+     "title": "Store and destroy by level",
+     "text": "Store in GSA-approved containers and destroy classified media according to its level.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Label on removable media in a SCIF",
+   "icon": "tool",
+   "columns": [
+    "Label field",
+    "What it records"
+   ],
+   "rows": [
+    [
+     "Maximum classification",
+     "The highest classification the media holds"
+    ],
+    [
+     "Date of creation",
+     "When the media was created"
+    ],
+    [
+     "Point of contact",
+     "The person responsible for it"
+    ],
+    [
+     "CM Control Number",
+     "Its local configuration management number"
+    ]
+   ],
+   "note": "Users must also disclose the media to local configuration management and property authorities."
+  },
+  {
+   "type": "steps",
+   "title": "Carrying a laptop or phone on travel",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Public Wi-Fi only with the Government VPN",
+     "text": "Fake Wi-Fi access points may be used for deception.",
+     "icon": "shield"
+    },
+    {
+     "title": "Watch hotel login pages",
+     "text": "Being sent to a login page before your VPN connects raises the risk of malware or data compromise.",
+     "icon": "alert"
+    },
+    {
+     "title": "Overseas, assume monitoring",
+     "text": "Treat any device out of your custody as compromised.",
+     "icon": "eye"
+    },
+    {
+     "title": "Report loss at once",
+     "text": "Tell your security POC immediately if a device is lost or stolen.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Your CAC stays out of public card readers",
+   "text": "DoD employees are prohibited from using a DoD CAC in card-reader-enabled public devices, such as those in public libraries and internet cafes."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices module",
+  "CNSSI 4009-2022 glossary, removable media and portable electronic device (via NIST CSRC)"
+ ]
+}

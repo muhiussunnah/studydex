@@ -1,0 +1,55 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/dave-mentions-that-insurance-is-the-defense-for-managing-your-money/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/dave-mentions-that-insurance-is-the-defense-for-managing-your-money",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Personal finance: insurance",
+  "title": "Insurance is defense: it shifts a large loss to the insurer",
+  "subtitle": "You pay a known premium; the insurer takes the risk of an unpredictable loss",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pay the premium",
+          "text": "A known cost, monthly or yearly."
+        },
+        {
+          "title": "A covered loss hits",
+          "text": "Fire, crash, illness or a wage earner's death."
+        },
+        {
+          "title": "You pay the deductible",
+          "text": "From your emergency fund, not a credit card."
+        },
+        {
+          "title": "The insurer pays the rest",
+          "text": "Covered costs, up to the policy limits."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "Without insurance",
+        "tone": "bad",
+        "points": [
+          "You pay the whole cost",
+          "Savings drained or assets sold",
+          "Often new debt"
+        ]
+      },
+      "right": {
+        "title": "With insurance",
+        "tone": "ok",
+        "points": [
+          "You pay premium and deductible",
+          "Health plan share capped: $10,600 single (2026)",
+          "Savings stay intact"
+        ]
+      }
+    }
+  ],
+  "source": "HealthCare.gov glossary; NAIC consumer guides; CFPB emergency fund guide"
+}

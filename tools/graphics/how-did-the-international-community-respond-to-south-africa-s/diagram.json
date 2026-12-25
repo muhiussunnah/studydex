@@ -1,0 +1,71 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-did-the-international-community-respond-to-south-africa-s/diagram-render.webp",
+ "slug": "study-guides/history/how-did-the-international-community-respond-to-south-africa-s",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Apartheid and the world, 1977-1994",
+ "title": "The world answered apartheid with sanctions, not troops",
+ "subtitle": "Arms embargo, a bank pullback and a U.S. law passed over a presidential veto",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "313-83",
+     "label": "House vote to override Reagan's veto, 29 Sep 1986",
+     "tone": "teal"
+    },
+    {
+     "value": "78-21",
+     "label": "Senate vote to override, 2 Oct 1986",
+     "tone": "teal"
+    },
+    {
+     "value": "-27%",
+     "label": "Rand's effective exchange rate, end-June to 27 Aug 1985",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Year",
+    "Measure",
+    "Who acted"
+   ],
+   "rows": [
+    [
+     "1977",
+     "Mandatory arms embargo (Resolution 418), adopted unanimously",
+     "UN Security Council"
+    ],
+    [
+     "1985",
+     "Banks call in credits; rand falls 27% from end-June to 27 Aug",
+     "Foreign banks"
+    ],
+    [
+     "1985",
+     "EO 12532: no loans to the government, computer and nuclear curbs",
+     "U.S. President"
+    ],
+    [
+     "1986",
+     "Anti-Apartheid Act: no new investment, import bans, no landing rights",
+     "U.S. Congress, over veto"
+    ],
+    [
+     "1990-94",
+     "Mandela freed 11 Feb 1990; first democratic election 27 Apr 1994",
+     "South Africans"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  }
+ ],
+ "source": "UN S/RES/418 (1977); SA Reserve Bank Quarterly Bulletin 1985; EO 12532; Public Law 99-440; history.house.gov; Nelson Mandela Foundation"
+}

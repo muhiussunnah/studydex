@@ -1,0 +1,59 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-a-sign-of-severe-airway-obstruction/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-a-sign-of-severe-airway-obstruction",
+  "kicker": "Choking: mild or severe?",
+  "title": "Weak or no cough and no voice means severe",
+  "subtitle": "Signs from the AHA 2025 Guidelines and Red Cross, and the 2025 response",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Mild: air still moving",
+        "tone": "ok",
+        "points": [
+          "Coughing, can speak or make sounds",
+          "Let them keep coughing",
+          "Stay and watch for severe signs"
+        ]
+      },
+      "right": {
+        "title": "Severe: act now",
+        "tone": "bad",
+        "points": [
+          "Weak or no cough",
+          "Cannot speak, cry or cough",
+          "Squeaking noise or silence",
+          "Pale or blue skin, hands at throat"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Response to severe obstruction under AHA 2025",
+      "columns": [
+        "Who",
+        "Responsive",
+        "Becomes unresponsive"
+      ],
+      "rows": [
+        [
+          "Adult or child",
+          "5 back blows, then 5 abdominal thrusts",
+          "Call 911, CPR from compressions"
+        ],
+        [
+          "Infant",
+          "5 back blows, then 5 chest thrusts",
+          "Call 911, CPR from compressions"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7, section 10 and Part 6, section 6.3; Red Cross Adult/Child Choking"
+}

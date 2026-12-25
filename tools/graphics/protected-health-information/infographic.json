@@ -1,0 +1,151 @@
+{
+ "kicker": "HIPAA basics",
+ "title": "PHI: 18 identifiers and one reading in five places",
+ "subtitle": "What has to come out before health data stops being PHI, and why the holder matters as much as the data.",
+ "hero": {
+  "value": "18",
+  "label": "identifiers must be removed under the Safe Harbor method",
+  "note": "45 CFR 164.514(b)(2)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The 18 identifiers in six groups",
+   "icon": "layers",
+   "columns": [
+    "Group",
+    "Identifiers"
+   ],
+   "rows": [
+    [
+     "Who (3)",
+     "Names, full-face photos, biometrics"
+    ],
+    [
+     "Where and when (2)",
+     "Areas smaller than a state; dates except the year"
+    ],
+    [
+     "Contact (3)",
+     "Phone, fax, email"
+    ],
+    [
+     "Numbers (5)",
+     "SSN, medical record, health plan, account, license"
+    ],
+    [
+     "Things and online (4)",
+     "Vehicles, devices, URLs, IP addresses"
+    ],
+    [
+     "Everything else (1)",
+     "Any other unique number, mark or code"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "One blood pressure reading, five places",
+   "icon": "eye",
+   "columns": [
+    "Where it sits",
+    "PHI?",
+    "What covers it"
+   ],
+   "rows": [
+    [
+     "Your clinic's chart",
+     "Yes",
+     "HIPAA"
+    ],
+    [
+     "Employer's fitness file",
+     "No",
+     "Employment laws"
+    ],
+    [
+     "School nurse's file",
+     "No",
+     "FERPA, in most schools"
+    ],
+    [
+     "Watch app you bought",
+     "No",
+     "FTC breach rule"
+    ],
+    [
+     "Your own notebook",
+     "No",
+     "No federal health privacy rule"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two ways to share data without names",
+   "icon": "shield",
+   "left": {
+    "title": "Limited data set",
+    "icon": "info",
+    "tone": "amber",
+    "value": "Still PHI",
+    "caption": "needs a data use agreement",
+    "points": [
+     "Keeps dates, city, state and ZIP code",
+     "Research, public health or operations only"
+    ]
+   },
+   "right": {
+    "title": "De-identified data",
+    "icon": "check",
+    "tone": "green",
+    "value": "Not PHI",
+    "caption": "outside the Privacy Rule",
+    "points": [
+     "All 18 identifiers removed",
+     "Or an expert documents a very small risk"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Three numbers people miss",
+   "icon": "info",
+   "items": [
+    {
+     "value": "50 years",
+     "label": "protection after a person dies",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "Over 89",
+     "label": "ages become 90 or older",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "20,000",
+     "label": "an area needs more people than this to keep 3 ZIP digits",
+     "icon": "layers",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "What changes in 2027",
+   "icon": "law",
+   "tone": "navy",
+   "text": "Privacy Rule changes take effect January 19, 2027. They do not change the definition of PHI."
+  }
+ ],
+ "sources": [
+  "45 CFR 160.103, 164.502(f) and 164.514",
+  "16 CFR Part 318",
+  "91 FR 74848 (Nov. 19, 2026)"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/protected-health-information/infographic-render.webp",
+ "slug": "study-guides/health-medicine/protected-health-information"
+}

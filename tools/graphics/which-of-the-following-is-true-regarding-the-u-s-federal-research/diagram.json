@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-regarding-the-u-s-federal-research/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-is-true-regarding-the-u-s-federal-research",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI RCR: research misconduct",
+ "title": "Misconduct means FFP, not honest error",
+ "subtitle": "The federal research misconduct policy (OSTP, December 6, 2000) and 42 CFR Part 93",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Element",
+    "What the federal policy says"
+   ],
+   "rows": [
+    [
+     "Definition",
+     "Fabrication, falsification or plagiarism (FFP)"
+    ],
+    [
+     "Not misconduct",
+     "Honest error or differences of opinion"
+    ],
+    [
+     "Finding, test 1",
+     "Significant departure from accepted practices"
+    ],
+    [
+     "Finding, test 2",
+     "Committed intentionally, knowingly or recklessly"
+    ],
+    [
+     "Finding, test 3",
+     "Proven by a preponderance of the evidence"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Who does what",
+   "items": [
+    {
+     "title": "Inquiry",
+     "text": "The institution checks whether the allegation has substance."
+    },
+    {
+     "title": "Investigation",
+     "text": "The institution builds the formal factual record."
+    },
+    {
+     "title": "Adjudication",
+     "text": "Separate officials decide on corrective actions."
+    },
+    {
+     "title": "Federal oversight",
+     "text": "Funding agencies (ORI for PHS) keep ultimate oversight."
+    }
+   ]
+  }
+ ],
+ "source": "OSTP Federal Research Misconduct Policy, 65 FR 76260 (2000); 42 CFR 93.103 and 93.234 (2024 rule)"
+}

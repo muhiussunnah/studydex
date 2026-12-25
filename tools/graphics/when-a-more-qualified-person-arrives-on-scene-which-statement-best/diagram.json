@@ -1,0 +1,25 @@
+{
+  "slug": "study-guides/fema-ics-nims/when-a-more-qualified-person-arrives-on-scene-which-statement-best",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C: transfer of command",
+  "title": "A more qualified arrival brings options, not a new IC",
+  "subtitle": "Arrival does NOT necessarily mean a change in incident command; agency guidelines decide",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "The more qualified person may", "items": [
+        {"title": "Assume command", "text": "According to agency guidelines."},
+        {"title": "Maintain command as it is", "text": "And monitor command activity and effectiveness."},
+        {"title": "Request a more qualified IC", "text": "From the agency with higher jurisdictional responsibility."}
+      ]},
+      {"type": "steps", "title": "If command does transfer", "items": [
+        {"title": "Face-to-face", "text": "Whenever possible."},
+        {"title": "Complete briefing", "text": "Essential information for safe, effective operations."},
+        {"title": "Tell all personnel", "text": "The effective time and date of the transfer."}
+      ]}
+    ], "widths": [1, 1]},
+    {"type": "callout", "label": "Wrong:", "tone": "bad", "text": "The more qualified person automatically becomes the Incident Commander on arrival."}
+  ],
+  "source": "FEMA EMI, Transfer of Command (extracted from IS-0200.C, 2018); NIMS 3rd ed. (2017), p. 22"
+}

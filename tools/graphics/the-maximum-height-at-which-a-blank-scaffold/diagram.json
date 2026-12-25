@@ -1,0 +1,84 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-maximum-height-at-which-a-blank-scaffold/diagram-render.webp",
+  "slug": "study-guides/osha-safety/the-maximum-height-at-which-a-blank-scaffold",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA scaffold height limits",
+  "title": "4 times the base width, or the type's own limit",
+  "subtitle": "Fill-in-the-blank answers by scaffold type",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Ratio limits",
+          "type": "table",
+          "columns": [
+            "Scaffold",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Free-standing or mobile",
+              "4 x minimum base width"
+            ],
+            [
+              "Mobile, moved with riders",
+              "2 x base width"
+            ],
+            [
+              "Above the 4:1 height",
+              "Guy, tie or brace it"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "title": "Fixed heights in 1926.452",
+          "type": "bars",
+          "unit": " ft",
+          "max": 125,
+          "items": [
+            {
+              "label": "Horse",
+              "value": 10,
+              "tone": "warn",
+              "text": "10 ft or 2 tiers"
+            },
+            {
+              "label": "Ladder jack platform",
+              "value": 20,
+              "tone": "warn",
+              "text": "20 ft max"
+            },
+            {
+              "label": "Pole (engineer above)",
+              "value": 60,
+              "tone": "gray",
+              "text": "60 ft"
+            },
+            {
+              "label": "Tube, frame: engineer",
+              "value": 125,
+              "tone": "gray",
+              "text": "125 ft"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Ties:",
+      "tone": "ok",
+      "text": "Repeat every 20 ft (3 ft wide or less) or 26 ft (wider), 1926.451(c)(1)(ii)."
+    }
+  ],
+  "source": "29 CFR 1926.451(c)(1); 1926.452(a), (b), (c), (f), (k), (w)"
+}

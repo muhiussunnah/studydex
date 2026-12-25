@@ -1,0 +1,63 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/which-action-requires-an-organization-to-carry-out-a-privacy-impact",
+ "kicker": "Privacy impact assessment",
+ "title": "New system + PII = do the PIA first",
+ "subtitle": "The decision path from Section 208 of the E-Government Act and DoDI 5400.16",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "PII involved?",
+     "text": "Will the system collect, maintain, use or share PII? If not, no PIA."
+    },
+    {
+     "title": "Electronic?",
+     "text": "An IT system or electronic collection, not a national security system."
+    },
+    {
+     "title": "New or changed?",
+     "text": "New, converted from paper, or changed in a way that adds privacy risk."
+    },
+    {
+     "title": "PIA first",
+     "text": "DoD uses DD Form 2930, completed before you build, buy or contract."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Does this action require a PIA?",
+   "columns": [
+    "Action",
+    "PIA required?"
+   ],
+   "rows": [
+    [
+     "Collecting PII to store in a new information system",
+     "Yes"
+    ],
+    [
+     "Converting paper records to an electronic system",
+     "Yes"
+    ],
+    [
+     "Running a system that collects no PII",
+     "No"
+    ],
+    [
+     "Operating a national security system",
+     "No, but privacy is still considered"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "E-Government Act of 2002, Sec. 208; OMB M-03-22; DoDI 5400.16 (Change 1, 2017)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-action-requires-an-organization-to-carry-out-a-privacy-impact/diagram-render.webp"
+}

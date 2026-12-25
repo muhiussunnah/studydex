@@ -1,0 +1,61 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-below-correctly-describes-how-to-manage-span/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-statement-below-correctly-describes-how-to-manage-span",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Manageable span of control",
+  "title": "Add a layer when a supervisor has too many to manage",
+  "subtitle": "Span of control ratios by edition, drawn to scale (subordinates per supervisor)",
+  "blocks": [
+    {
+      "type": "ranges",
+      "unit": "",
+      "min": 0,
+      "max": 10,
+      "items": [
+        {
+          "label": "NIMS 2008: range for any supervisor",
+          "lo": 3,
+          "hi": 7,
+          "tone": "gray"
+        },
+        {
+          "label": "NIMS 2008: large law enforcement operations",
+          "lo": 8,
+          "hi": 10,
+          "tone": "warn"
+        },
+        {
+          "label": "NIMS 2017: optimal guideline",
+          "lo": 5,
+          "hi": 5,
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "The layers, from the working level up",
+      "items": [
+        {
+          "title": "Teams",
+          "text": "Strike teams and task forces put single resources under one leader."
+        },
+        {
+          "title": "Divisions or groups",
+          "text": "Added when resources exceed the Operations chief's span."
+        },
+        {
+          "title": "Branches",
+          "text": "Added when divisions or groups exceed a manageable span."
+        },
+        {
+          "title": "Sections",
+          "text": "Major functional areas the IC activates as needed."
+        }
+      ]
+    }
+  ],
+  "source": "NIMS (FEMA, December 2008) p. 47; NIMS 3rd ed. (FEMA, October 2017) pp. 22, 28, 81, 87-88"
+}

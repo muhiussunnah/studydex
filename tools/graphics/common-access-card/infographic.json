@@ -1,0 +1,144 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/common-access-card/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/common-access-card",
+ "kicker": "DoD ID cards",
+ "title": "The Common Access Card on one page",
+ "subtitle": "How long it lasts, what is on the chip, what to do when it fails, and how to use it at home.",
+ "hero": {
+  "value": "3 years",
+  "label": "is the standard limit for a CAC. A contractor's card ends sooner if the contract does.",
+  "note": "32 CFR 161.7(e)(2). Service academy cards run 4 years. Renewal opens 90 days before the date on the card."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "DoD is stricter than the federal standard",
+   "icon": "law",
+   "columns": [
+    "Limit",
+    "DoD CAC",
+    "Federal PIV maximum"
+   ],
+   "rows": [
+    [
+     "Years on the card",
+     "3",
+     "6"
+    ],
+    [
+     "Wrong PINs in a row",
+     "3",
+     "10"
+    ],
+    [
+     "Resetting a blocked PIN",
+     "In person, live fingerprint",
+     "In person, kiosk or remote"
+    ]
+   ],
+   "note": "Federal limits: NIST FIPS 201-3. The CAC limit of three PIN tries is as reported by MilitaryCAC, an independent site."
+  },
+  {
+   "type": "table",
+   "title": "What is on the chip",
+   "icon": "layers",
+   "columns": [
+    "Certificate",
+    "Use it for"
+   ],
+   "rows": [
+    [
+     "PIV authentication",
+     "Signing in to networks and websites"
+    ],
+    [
+     "Signature",
+     "Signing email and documents"
+    ],
+    [
+     "Encryption",
+     "Reading and sending encrypted email"
+    ]
+   ],
+   "note": "Set used on cards issued since May 1, 2020 (NAVADMIN 291/19)."
+  },
+  {
+   "type": "table",
+   "title": "When something goes wrong",
+   "icon": "alert",
+   "columns": [
+    "Problem",
+    "Do this",
+    "Bring"
+   ],
+   "rows": [
+    [
+     "Lost or stolen",
+     "Report it, then replace it",
+     "Written proof of the report, photo ID"
+    ],
+    [
+     "PIN blocked",
+     "Reset at a CPR station or ID office",
+     "The card, second photo ID"
+    ],
+    [
+     "Expired",
+     "New card, two documents",
+     "Two unexpired IDs, old card"
+    ],
+    [
+     "New name",
+     "New card",
+     "Proof of the name change"
+    ],
+    [
+     "Leaving DoD",
+     "Return it to your sponsor",
+     "The card itself"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Using a CAC at home",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Get a reader",
+     "text": "A USB contact reader that follows the PC/SC standard.",
+     "icon": "tool"
+    },
+    {
+     "title": "Add DoD certificates",
+     "text": "Install the root certificates with DISA's InstallRoot tool.",
+     "icon": "layers"
+    },
+    {
+     "title": "Update first",
+     "text": "Only use computers with current updates and antivirus.",
+     "icon": "shield"
+    },
+    {
+     "title": "Check it is allowed",
+     "text": "Your organization decides which systems open from home.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Leaving your desk?",
+   "text": "Take the card with you. Never trade it for a visitor pass, and never let a business photocopy it."
+  }
+ ],
+ "sources": [
+  "32 CFR 161.7 and 161.8 (July 1, 2025 edition)",
+  "NIST FIPS 201-3 (January 2022)",
+  "DISA, Cyber Awareness Challenge 2026",
+  "NAVADMIN 291/19 (December 2019); DoD identity document list (June 2025)"
+ ]
+}

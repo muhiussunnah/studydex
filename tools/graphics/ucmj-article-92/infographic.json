@@ -1,0 +1,185 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/ucmj-article-92/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/ucmj-article-92",
+ "kicker": "Military justice",
+ "title": "UCMJ Article 92: maximum punishments",
+ "subtitle": "The ceilings for each offense, how Articles 90 and 91 compare, and who defends you for free.",
+ "hero": {
+  "value": "2 years",
+  "label": "is the most confinement Article 92 allows",
+  "note": "For breaking a general order or regulation, or for willful dereliction that causes death or grievous bodily harm"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Maximum confinement by offense",
+   "icon": "clock",
+   "unit": " months",
+   "max": 24,
+   "items": [
+    {
+     "label": "General order or regulation",
+     "value": 24,
+     "text": "24 mo",
+     "tone": "blue"
+    },
+    {
+     "label": "Willful dereliction, death or grievous harm",
+     "value": 24,
+     "text": "24 mo",
+     "tone": "blue"
+    },
+    {
+     "label": "Negligent dereliction, death or grievous harm",
+     "value": 18,
+     "text": "18 mo",
+     "tone": "cyan"
+    },
+    {
+     "label": "Other lawful order",
+     "value": 6,
+     "text": "6 mo",
+     "tone": "cyan"
+    },
+    {
+     "label": "Willful dereliction",
+     "value": 6,
+     "text": "6 mo",
+     "tone": "cyan"
+    },
+    {
+     "label": "Negligent dereliction",
+     "value": 3,
+     "text": "3 mo",
+     "tone": "cyan"
+    }
+   ],
+   "note": "These are ceilings, not typical sentences. Two years shown as 24 months."
+  },
+  {
+   "type": "table",
+   "title": "Discharge and pay",
+   "icon": "law",
+   "columns": [
+    "Offense",
+    "Worst discharge",
+    "Pay"
+   ],
+   "rows": [
+    [
+     "General order or regulation",
+     "Dishonorable",
+     "All pay and allowances"
+    ],
+    [
+     "Other lawful order",
+     "Bad-conduct",
+     "All pay and allowances"
+    ],
+    [
+     "Willful dereliction",
+     "Bad-conduct",
+     "All pay and allowances"
+    ],
+    [
+     "Negligent dereliction",
+     "None",
+     "Two-thirds per month, 3 months"
+    ]
+   ],
+   "note": "If dereliction causes death or grievous bodily harm: bad-conduct (negligent) or dishonorable (willful)."
+  },
+  {
+   "type": "table",
+   "title": "Refused on purpose? Look at 90 and 91",
+   "icon": "alert",
+   "columns": [
+    "Article",
+    "Whose order",
+    "Maximum confinement"
+   ],
+   "rows": [
+    [
+     "90",
+     "Superior commissioned officer",
+     "5 years; death possible in time of war"
+    ],
+    [
+     "91",
+     "Warrant officer",
+     "2 years"
+    ],
+    [
+     "91",
+     "NCO or petty officer",
+     "1 year"
+    ]
+   ],
+   "note": "Both need willful disobedience. Forgetting an order points to Article 92 instead."
+  },
+  {
+   "type": "compare",
+   "title": "Is the order lawful?",
+   "icon": "shield",
+   "left": {
+    "title": "Lawful",
+    "tone": "green",
+    "icon": "check",
+    "value": "Obey",
+    "caption": "the Manual allows this to be inferred",
+    "points": [
+     "Issuer has the authority",
+     "Tied to a military duty",
+     "Specific thing to do or not do"
+    ]
+   },
+   "right": {
+    "title": "Not lawful",
+    "tone": "red",
+    "icon": "alert",
+    "value": "No duty",
+    "caption": "a military judge decides",
+    "points": [
+     "Directs a crime",
+     "Only for private benefit",
+     "Conflicts with constitutional rights"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Free defense lawyers by service",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Army",
+     "text": "Trial Defense Service (TDS)",
+     "icon": "shield"
+    },
+    {
+     "title": "Air Force and Space Force",
+     "text": "Area Defense Counsel (ADC)",
+     "icon": "shield"
+    },
+    {
+     "title": "Navy",
+     "text": "Defense Service Office (DSO)",
+     "icon": "shield"
+    },
+    {
+     "title": "Marine Corps",
+     "text": "Defense Services Organization (DSO)",
+     "icon": "shield"
+    }
+   ],
+   "note": "Study aid, not legal advice. Ask for defense counsel before you answer questions."
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 890, 891 and 892",
+  "Manual for Courts-Martial (2024 edition), Part IV, paras. 16 to 18",
+  "The Orders Project Sourcebook, Fifth Edition (Dec 2025)",
+  "Army, Air Force, Navy and Marine Corps defense offices"
+ ]
+}

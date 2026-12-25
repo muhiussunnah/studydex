@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/all-of-the-following-bacteria-can-cause-foodborne-illness-except/diagram-render.webp",
+  "slug": "study-guides/food-safety/all-of-the-following-bacteria-can-cause-foodborne-illness-except",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: pathogens",
+  "title": "Lactobacillus acidophilus is the bacterium that does not belong",
+  "subtitle": "CDC's top 5 foodborne germs in the US, by illnesses, hospitalizations and deaths",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "CDC rank",
+        "Illnesses",
+        "Hospitalizations",
+        "Deaths"
+      ],
+      "rows": [
+        [
+          "1",
+          "Norovirus (virus)",
+          "Norovirus (virus)",
+          "Salmonella"
+        ],
+        [
+          "2",
+          "Campylobacter",
+          "Campylobacter",
+          "Campylobacter"
+        ],
+        [
+          "3",
+          "Salmonella",
+          "Salmonella",
+          "Norovirus (virus)"
+        ],
+        [
+          "4",
+          "C. perfringens",
+          "STEC (E. coli)",
+          "Listeria"
+        ],
+        [
+          "5",
+          "STEC (E. coli)",
+          "Listeria",
+          "STEC (E. coli)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not a pathogen:",
+      "tone": "ok",
+      "text": "Lactobacillus acidophilus, a probiotic added to some yogurt (MedlinePlus)."
+    }
+  ],
+  "source": "CDC, Facts About Food Poisoning (Nov. 24, 2025); MedlinePlus, Lactobacillus acidophilus"
+}

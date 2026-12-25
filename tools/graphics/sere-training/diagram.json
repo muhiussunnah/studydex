@@ -1,0 +1,64 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/sere-training/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/sere-training",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "SERE levels",
+ "title": "SERE training: which level is yours?",
+ "subtitle": "Survival, Evasion, Resistance and Escape, from a three-hour class to a resident school",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Level A: basic",
+     "text": "Initial military training, or SERE 100.2 online before a trip."
+    },
+    {
+     "title": "Level B: intermediate",
+     "text": "Taught in the unit for people who may work near enemy lines."
+    },
+    {
+     "title": "Level C: advanced",
+     "text": "Resident school for people at high risk of capture."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What most people need",
+   "columns": [
+    "Who",
+    "Usual level",
+    "Who decides"
+   ],
+   "rows": [
+    [
+     "New service member",
+     "A, built into initial training",
+     "Your service"
+    ],
+    [
+     "Combat aircrew, special operations, attaché",
+     "C, at least once in a career",
+     "DoD minimum list and your service"
+    ],
+    [
+     "Service member or civilian on official travel",
+     "A, as SERE 100.2 on JKO",
+     "The theater you travel to"
+    ],
+    [
+     "Contractor deploying with the force",
+     "Whatever the contract names",
+     "The contract and the theater"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  }
+ ],
+ "source": "AR 525-28; DoDI 1300.21 as quoted in the USAJFKSWCS catalog; DFARS 252.225-7040; NPS guide (2017)"
+}

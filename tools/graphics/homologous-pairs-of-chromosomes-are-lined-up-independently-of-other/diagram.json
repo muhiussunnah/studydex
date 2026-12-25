@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/homologous-pairs-of-chromosomes-are-lined-up-independently-of-other/diagram-render.webp",
+  "slug": "study-guides/biology/homologous-pairs-of-chromosomes-are-lined-up-independently-of-other",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: meiosis",
+  "title": "Homologous pairs line up independently in metaphase I",
+  "subtitle": "Each pair faces the poles at random, whatever the other pairs do, giving 2^n combinations",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Prophase I", "text": "Homologs pair up (synapsis) as tetrads and can cross over."},
+      {"title": "Metaphase I", "text": "Pairs line up at the plate; each pair's orientation is random."},
+      {"title": "Anaphase I", "text": "Homologs are pulled apart; sister chromatids stay joined."},
+      {"title": "Meiosis II", "text": "Single chromosomes line up and sister chromatids separate."}
+    ]},
+    {"type": "stats", "title": "Independent assortment in numbers", "items": [
+      {"value": "2^n", "label": "possible alignments, n = chromosomes per haploid set", "tone": "teal"},
+      {"value": "23", "label": "chromosome pairs in a human cell (n = 23)", "tone": "gray"},
+      {"value": "8,388,608", "label": "combinations in humans (2^23), before crossing over", "tone": "ok"}
+    ]}
+  ],
+  "source": "OpenStax Biology 2e, sections 11.1 and 12.3"
+}

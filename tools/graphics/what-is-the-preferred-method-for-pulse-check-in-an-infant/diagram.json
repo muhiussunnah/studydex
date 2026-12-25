@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-preferred-method-for-pulse-check-in-an-infant/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-the-preferred-method-for-pulse-check-in-an-infant",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Infant BLS: pulse check",
+  "title": "Infant pulse check: brachial pulse, 5 to 10 seconds",
+  "subtitle": "Healthcare providers only. No definite pulse means start CPR.",
+  "blocks": [
+    {"type": "table", "columns": ["Rescuer", "Pulse check", "Limit", "Then"], "rows": [
+      ["Healthcare provider, infant", "Brachial pulse, upper arm", "5 to 10 s, with breathing", "CPR unless a definite pulse"],
+      ["Healthcare provider, child", "Carotid pulse", "No more than 10 s", "CPR unless a definite pulse"],
+      ["Lay rescuer", "No pulse check", "None", "Unresponsive, not breathing normally: CPR"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "2025 change:", "tone": "warn", "text": "Infant compressions: heel of 1 hand or 2 thumb-encircling hands. The 2-finger technique is no longer recommended."}
+  ],
+  "source": "AHA/AAP 2025 Guidelines Part 6; ILCOR PLS 4080.18; AHA 2025 BLS Science Summary Table"
+}

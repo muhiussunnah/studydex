@@ -1,0 +1,55 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-identify-the-separation-of-sensitive-compartmented-information/diagram-render.webp",
+ "slug": "study-guides/dod-security-training",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "SCI markings",
+ "title": "How to read the banner on an SCI document",
+ "subtitle": "ODNI's published sample: TOP SECRET//HCS/TK//SAR-BP//NOFORN. Double slashes split it into four parts.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "TOP SECRET",
+     "text": "Classification level. Says how much damage disclosure could do. Not a sign of SCI."
+    },
+    {
+     "title": "//HCS/TK",
+     "text": "SCI control systems. This block is the separation. The single slash means both apply."
+    },
+    {
+     "title": "//SAR-BP",
+     "text": "Special access program. A different kind of program, in its own slot."
+    },
+    {
+     "title": "//NOFORN",
+     "text": "Dissemination control. Says who may not receive it."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Shows SCI separation",
+    "tone": "ok",
+    "points": [
+     "SI, TK or HCS after the level",
+     "SI-G: a hyphen marks a subset",
+     "(TS//SI//NF) before one paragraph"
+    ]
+   },
+   "right": {
+    "title": "Does not show it",
+    "tone": "bad",
+    "points": [
+     "The level on its own",
+     "NOFORN, ORCON or REL TO",
+     "An SF 703, 704 or 705 cover sheet"
+    ]
+   }
+  }
+ ],
+ "source": "CAPCO Register, 2008 public release (ODNI); DISA Cyber Awareness Challenge 2026; 32 CFR 2001.80"
+}

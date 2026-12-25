@@ -1,0 +1,77 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-best-approach-to-lowering-the-risk-for-infection-when/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-the-best-approach-to-lowering-the-risk-for-infection-when",
+  "kicker": "First aid infection control",
+  "title": "Treat all blood and body fluids as infectious",
+  "subtitle": "The standard-precautions routine from Red Cross guidance, OSHA 1910.1030 and AHA 2025",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Gloves on",
+          "text": "Disposable, latex-free; nitrile for blood"
+        },
+        {
+          "title": "Breathing barrier",
+          "text": "Mask or face shield for rescue breaths"
+        },
+        {
+          "title": "Splash cover",
+          "text": "Mask, eyewear, gown if fluids can splash"
+        },
+        {
+          "title": "Gloves off",
+          "text": "Inside out; outside never touches skin"
+        },
+        {
+          "title": "Wash hands",
+          "text": "Soap and water, even after gloves"
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Glove type (Red Cross 2020)",
+          "columns": [
+            "Glove",
+            "Use for first aid?"
+          ],
+          "rows": [
+            [
+              "Latex",
+              "Avoid: use latex-free gloves"
+            ],
+            [
+              "Vinyl",
+              "No, even though latex-free"
+            ],
+            [
+              "Nitrile",
+              "Yes: recommended with blood"
+            ]
+          ],
+          "highlight": [
+            2
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Do not:",
+          "tone": "bad",
+          "text": "judge the risk by how the person looks, or reuse gloves on a second person."
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "Red Cross Bloodborne Pathogens fact sheet; Red Cross Guidelines 2020, glove use; OSHA 29 CFR 1910.1030(b), (d)(1); AHA 2025 Part 7"
+}

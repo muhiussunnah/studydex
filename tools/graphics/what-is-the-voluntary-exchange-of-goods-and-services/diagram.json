@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-voluntary-exchange-of-goods-and-services/diagram-render.webp",
+  "slug": "study-guides/economics/what-is-the-voluntary-exchange-of-goods-and-services",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: trade",
+  "title": "The voluntary exchange of goods and services is trade",
+  "subtitle": "Both sides choose freely, and each expects to end up better off",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Voluntary exchange (trade)", "points": ["Both sides agree and either can say no", "The buyer values the item more than its price", "The seller values the payment more than the item", "Each side expects to gain"], "tone": "ok"},
+     "right": {"title": "Not voluntary", "points": ["Theft: goods taken without consent", "Force or the threat of violence", "Goods handed over by command, not choice", "No built-in reason to expect both sides gain"], "tone": "bad"}},
+    {"type": "table", "title": "Terms that show up as answer choices",
+     "columns": ["Term", "Meaning"],
+     "rows": [
+       ["Trade", "Exchanging goods, services or money by agreement: the answer"],
+       ["Barter", "Trading goods and services directly, with no money"],
+       ["Market", "An institution that brings buyers and sellers together"]
+     ], "highlight": [0]}
+  ],
+  "source": "CEE National Content Standards in K-12 Economics, 3rd ed., Standard 3; OpenStax Principles of Economics 3e, 1.1 and 1.4"
+}

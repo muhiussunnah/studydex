@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // studydex.io on Cloudflare Workers. Push to main = build and deploy (Workers Builds).
+  // Secrets (ADMIN_PASSWORD, SESSION_SECRET, API keys) are set in the dashboard:
+  // Workers & Pages -> studydex -> Settings -> Variables and Secrets.
+  "name": "studydex",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "keep_vars": true,
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "studydex" }],
+  // CMS tables (cloudflare/schema.sql).
+  "d1_databases": [{ "binding": "DB", "database_name": "studydex-cms", "database_id": "a46da123-90cc-42f1-893a-37d4f95607f1" }],
+  "r2_buckets": [
+    { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "studydex-page-cache" },
+    { "binding": "UPLOADS", "bucket_name": "studydex-uploads" }
+  ],
+  "images": { "binding": "IMAGES" },
+  // Rebuilds of cached pages and "refresh now" after an admin save.
+  "durable_objects": {
+    "bindings": [
+      { "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" },
+      { "name": "NEXT_TAG_CACHE_DO_SHARDED", "class_name": "DOShardedTagCache" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler", "DOShardedTagCache"] }],
+  "ratelimits": [{ "name": "LOGIN_LIMIT", "namespace_id": "4101", "simple": { "limit": 10, "period": 60 } }],
+  // Announces guides whose publish time has just passed (cloudflare/announce.mjs).
+  "triggers": { "crons": ["*/10 * * * *"] },
+  "observability": { "enabled": true }
+}

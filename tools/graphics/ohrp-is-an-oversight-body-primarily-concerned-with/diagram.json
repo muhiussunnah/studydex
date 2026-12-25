@@ -1,0 +1,66 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/ohrp-is-an-oversight-body-primarily-concerned-with/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/ohrp-is-an-oversight-body-primarily-concerned-with",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: oversight bodies",
+ "title": "OHRP protects human subjects in HHS research",
+ "subtitle": "Which federal body oversees what, and what triggers its authority",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Body",
+    "Primarily concerned with",
+    "Authority is triggered by"
+   ],
+   "rows": [
+    [
+     "OHRP (HHS)",
+     "Protecting human research subjects",
+     "HHS conduct or support; 45 CFR 46"
+    ],
+    [
+     "FDA",
+     "Subjects in studies of FDA-regulated products",
+     "Regulated product, any funding; 21 CFR 50, 56"
+    ],
+    [
+     "ORI (HHS)",
+     "Research integrity and misconduct",
+     "PHS support; 42 CFR Part 93"
+    ],
+    [
+     "Local IRB",
+     "Reviewing individual studies",
+     "Its own institution's research"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "2000",
+     "label": "HHS replaces OPRR with OHRP",
+     "tone": "teal"
+    },
+    {
+     "value": "Jan 21, 2019",
+     "label": "2018 Common Rule compliance date",
+     "tone": "gray"
+    },
+    {
+     "value": "Jan 20, 2020",
+     "label": "Cooperative research rule, 46.114(b)",
+     "tone": "gray"
+    }
+   ]
+  }
+ ],
+ "source": "CRS RL32909 (2005); 45 CFR 46.101(l), 46.103, 46.108; ORI; 21 CFR 50 and 56"
+}

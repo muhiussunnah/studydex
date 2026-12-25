@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/to-whom-would-you-forward-a-request-for-an-advance-decision-when/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/to-whom-would-you-forward-a-request-for-an-advance-decision-when",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Advance decisions",
+  "title": "A questionable payment goes to the General Counsel",
+  "subtitle": "How a certifying officer asks for a ruling before certifying a voucher",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Stop before certifying", "text": "A payment not yet made looks illegal or improper. No hypothetical cases."},
+      {"title": "Write the request", "text": "Cite 31 U.S.C. 3529, give the facts and reasons, attach the voucher."},
+      {"title": "Route via your OGC", "text": "Component or DFAS Office of General Counsel adds a legal memo."},
+      {"title": "DoD General Counsel", "text": "Decides, or forwards civilian pay to OPM and civilian travel to GSA."}
+    ]},
+    {"type": "table", "title": "CLG 006 exam answer, by wording",
+     "columns": ["Question wording", "Answer"],
+     "rows": [
+       ["To whom would you forward a request for an advance decision?", "General Counsel"],
+       ["From whom may a Certifying Officer seek an advance decision?", "General Counsel"],
+       ["Wrong options: Director DFAS-HQ, Disbursing Officer, Commanding Officer", "Not decision authorities"]
+     ], "highlight": [0, 1]}
+  ],
+  "source": "31 U.S.C. 3529; 32 CFR Part 282, Appendix F; DoD FMR Vol. 5, Ch. 12, par. 120301"
+}

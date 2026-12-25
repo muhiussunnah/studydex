@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/in-nims-when-do-managers-plan-and-prepare-for-the-demobilization/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/in-nims-when-do-managers-plan-and-prepare-for-the-demobilization",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "NIMS resource management",
+ "title": "Demobilization planning starts when mobilization starts",
+ "subtitle": "The six resource management tasks during an incident, NIMS 3rd edition (2017), Figure 2",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Task",
+    "What happens",
+    "Demobilization planning"
+   ],
+   "rows": [
+    [
+     "1. Identify Requirements",
+     "Type, quantity and destination of resources (p. 12)",
+     "Resources not yet moving"
+    ],
+    [
+     "2. Order and Acquire",
+     "Activate or request resources (p. 13)",
+     "Resources not yet moving"
+    ],
+    [
+     "3. Mobilize",
+     "Notify, equip and deliver resources (p. 15)",
+     "STARTS HERE: rosters built at check-in"
+    ],
+    [
+     "4. Track and Report",
+     "Track from mobilization through demobilization (p. 16)",
+     "Plan updated on major incidents (p. 92)"
+    ],
+    [
+     "5. Demobilize",
+     "Return to original location and status (p. 16)",
+     "IC or UC approves the plan (p. 92)"
+    ],
+    [
+     "6. Reimburse and Restock",
+     "Pay providers, replace or repair (p. 16)",
+     "Cycle closes"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "NIMS 2017, p. 15:",
+   "tone": "teal",
+   "text": "Managers plan and prepare for the demobilization process at the same time they begin mobilizing resources."
+  }
+ ],
+ "source": "FEMA, National Incident Management System, 3rd edition (2017), pp. 12-16 and 92"
+}

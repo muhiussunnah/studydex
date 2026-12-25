@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/true-or-false-the-national-safety-council-reports-that-distracted/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/true-or-false-the-national-safety-council-reports-that-distracted",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "True or false: distracted driving",
+  "title": "False: 16 thousand crashes a year is far too low",
+  "subtitle": "The quiz figure next to the NSC estimate and NHTSA's own crash count, drawn to scale",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "",
+      "max": 1600000,
+      "items": [
+        {
+          "label": "Quiz claim",
+          "value": 16000,
+          "text": "16,000",
+          "tone": "bad"
+        },
+        {
+          "label": "NHTSA crash count, 2024",
+          "value": 732914,
+          "text": "732,914",
+          "tone": "teal"
+        },
+        {
+          "label": "NSC phone estimate, 2010",
+          "value": 1600000,
+          "text": "1.6 million",
+          "tone": "warn"
+        }
+      ],
+      "title": "Crashes per year: the claim against the real figures"
+    },
+    {
+      "type": "stats",
+      "title": "Distraction-affected crashes in 2024 (NHTSA)",
+      "items": [
+        {
+          "value": "3,208",
+          "label": "people killed",
+          "tone": "bad"
+        },
+        {
+          "value": "315,167",
+          "label": "people injured (estimate)",
+          "tone": "warn"
+        },
+        {
+          "value": "12%",
+          "label": "of all police-reported crashes",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "NHTSA, Distracted Driving in 2024 (DOT HS 813 790, April 2026); NSC estimate via Safety+Health, Jan. 14, 2010"
+}

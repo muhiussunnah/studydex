@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/william-is-a-sanitation-worker-at-a-dod-facility/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/william-is-a-sanitation-worker-at-a-dod-facility",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Insider threat awareness",
+  "title": "William's photo meets the insider threat test: Yes",
+  "subtitle": "Two elements decide it: authorized access, and harm done wittingly or unwittingly",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Authorized access?", "text": "Yes. He is allowed in the facility to do his job."},
+      {"title": "Harm to security?", "text": "Yes. SECRET papers reached people with no clearance."},
+      {"title": "Intent needed?", "text": "No. Definitions say wittingly or unwittingly."},
+      {"title": "Clearance needed?", "text": "No. Insiders are defined by access, not clearance."}
+    ]},
+    {"type": "table", "title": "The four answer choices",
+     "columns": ["Choice", "Verdict"],
+     "rows": [
+       ["Yes: authorized access, intention irrelevant", "Correct"],
+       ["No: he did not act intentionally", "Wrong: unwitting harm counts"],
+       ["No: he holds no clearance", "Wrong: access, not clearance, makes an insider"],
+       ["Maybe: only if the class read the papers", "Wrong: a possible disclosure must be reported"]
+     ], "highlight": [0]}
+  ],
+  "source": "CDSE INT101.16 exam; DISA Cyber Awareness Challenge 2026; 32 CFR 117.3; 32 CFR 2001.48(a)"
+}

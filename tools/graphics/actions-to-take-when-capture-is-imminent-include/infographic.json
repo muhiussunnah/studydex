@@ -1,0 +1,130 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/actions-to-take-when-capture-is-imminent-include/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/actions-to-take-when-capture-is-imminent-include",
+ "kicker": "Code of Conduct / SERE 100.2",
+ "title": "Capture, what the captor can take, and recovery",
+ "subtitle": "The exam versions, the Geneva Convention rules on property, and how recovery starts.",
+ "hero": {
+  "value": "Four",
+  "label": "options on the longer version, and published keys mark all of them correct",
+  "note": "The three-option version drops communicate your situation"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Two versions of the question",
+   "icon": "check",
+   "columns": [
+    "Option",
+    "3-option",
+    "4-option"
+   ],
+   "rows": [
+    [
+     "Sanitize personal or sensitive materials",
+     "Correct",
+     "Correct"
+    ],
+    [
+     "Try to retain your personal cell phone",
+     "Correct",
+     "Correct"
+    ],
+    [
+     "Leave evidence of presence at capture point",
+     "Correct",
+     "Correct"
+    ],
+    [
+     "Communicate your situation",
+     "Not listed",
+     "Correct"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Geneva Convention III, Article 18",
+   "icon": "law",
+   "left": {
+    "title": "Captor may take",
+    "tone": "red",
+    "icon": "alert",
+    "points": [
+     "Arms",
+     "Military equipment",
+     "Military documents"
+    ]
+   },
+   "right": {
+    "title": "Stays with you",
+    "tone": "green",
+    "icon": "check",
+    "points": [
+     "Personal effects",
+     "Helmets and protective gear",
+     "Badges of rank, decorations",
+     "Identity documents"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "How recovery starts",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Someone knows you are missing",
+     "text": "Your own report is the best confirmation of an isolation event (JP 3-50).",
+     "icon": "alert"
+    },
+    {
+     "title": "They know where",
+     "text": "Evidence at the capture point marks where you were last.",
+     "icon": "eye"
+    },
+    {
+     "title": "They know it is you",
+     "text": "The ISOPREP (DD Form 1833) verifies identity (AR 525-28).",
+     "icon": "shield"
+    },
+    {
+     "title": "Contractors are reported",
+     "text": "The employer files a search and rescue incident report (32 CFR 158).",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Who is trained",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "2018",
+     "label": "Army ends Level A for all personnel; commanders decide",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3 levels",
+     "label": "A basic, B intermediate, C for high isolation risk",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "3 phases",
+     "label": "Reintegration after recovery, also for contractors",
+     "icon": "check",
+     "tone": "green"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "SERE 100.2 study keys; E.O. 10631 as amended",
+  "Geneva Convention III (1949), Article 18; JP 3-50, Personnel Recovery",
+  "AR 525-28 (2010); Army Directive 2018-07-5; 32 CFR Part 158 (Federal Register, 2023)"
+ ]
+}

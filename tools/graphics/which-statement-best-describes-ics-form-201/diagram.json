@@ -1,0 +1,30 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-best-describes-ics-form-201/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-statement-best-describes-ics-form-201",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS Form 201, Incident Briefing",
+  "title": "ICS 201: the briefing for the incoming commander",
+  "subtitle": "Basic information on the incident situation and the resources allocated to it",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Four pages, 10 blocks", "items": [
+        {"title": "Page 1: blocks 4-5", "text": "Map/sketch; situation summary and safety briefing"},
+        {"title": "Page 2: blocks 7-8", "text": "Objectives; actions, strategies and tactics"},
+        {"title": "Page 3: block 9", "text": "Current organization chart"},
+        {"title": "Page 4: block 10", "text": "Resource summary: ordered, ETA, arrived"}
+      ]},
+      {"type": "table", "title": "Who prepares it and who gets it",
+       "columns": ["Step", "Per FEMA 502-2"],
+       "rows": [
+         ["Prepared by", "Initial Incident Commander"],
+         ["Presented to", "Incoming IC, with an oral briefing"],
+         ["Pages 1-2 go to", "Situation Unit"],
+         ["Pages 3-4 go to", "Resources Unit"],
+         ["Also serves as", "Initial action worksheet and record"]
+       ], "highlight": [0]}
+    ], "widths": [1, 1]}
+  ],
+  "source": "FEMA 502-2, NIMS ICS Forms Booklet (September 2010), ICS 201 instructions"
+}

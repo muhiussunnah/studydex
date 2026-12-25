@@ -1,0 +1,71 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/cui-basic-vs-cui-specified/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/cui-basic-vs-cui-specified",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CUI Basic vs CUI Specified",
+  "title": "Specified is not a higher level of CUI, it follows its own law",
+  "subtitle": "How the two kinds of Controlled Unclassified Information differ under 32 CFR 2002 and the NARA CUI Registry",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "compare",
+          "left": {
+            "title": "CUI Basic",
+            "tone": "ok",
+            "points": [
+              "Its law sets no special handling rules",
+              "Uniform 32 CFR 2002 controls apply",
+              "Banner: CUI (category optional)",
+              "Rules from: ISOO and the CUI Registry"
+            ]
+          },
+          "right": {
+            "title": "CUI Specified",
+            "tone": "warn",
+            "points": [
+              "Its law spells out its own controls",
+              "Follow that law; Basic fills the gaps",
+              "Banner must show SP-: CUI//SP-CTI",
+              "Rules from: e.g. DFARS 252.204-7012"
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "title": "115 Registry categories",
+          "items": [
+            {
+              "value": "59",
+              "label": "Basic only",
+              "tone": "ok"
+            },
+            {
+              "value": "29",
+              "label": "Specified only",
+              "tone": "warn"
+            },
+            {
+              "value": "27",
+              "label": "Both types",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "DoD:",
+      "tone": "gray",
+      "text": "The banner stays CUI. Categories go on the CUI Category line of the designation indicator (DoDI 5200.48, para 3.4)."
+    }
+  ],
+  "source": "32 CFR 2002.4, 2002.14, 2002.20; NARA CUI Registry, our count Dec 15, 2026; DoDI 5200.48"
+}

@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-author-is-normally-responsible-for-sharing-reprints/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-author-is-normally-responsible-for-sharing-reprints",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Authorship and publication",
+  "title": "Reprint requests go to the corresponding author",
+  "subtitle": "The one author responsible for communication, before and after publication",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Submission",
+          "text": "Authorship details, ethics approval, trial registration, disclosures"
+        },
+        {
+          "title": "Peer review",
+          "text": "Answers editorial queries promptly"
+        },
+        {
+          "title": "After publication",
+          "text": "Responds to critiques and data requests"
+        },
+        {
+          "title": "Reader inquiries",
+          "text": "Handles correspondence, such as reprint requests"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "ICMJE: every author, including the corresponding author, must meet all four",
+      "columns": [
+        "Criterion",
+        "Every author must have"
+      ],
+      "rows": [
+        [
+          "Contribution",
+          "Substantial contributions to design, or to acquiring, analyzing or interpreting data"
+        ],
+        [
+          "Drafting",
+          "Drafted the work or revised it critically"
+        ],
+        [
+          "Approval",
+          "Approved the version to be published"
+        ],
+        [
+          "Accountability",
+          "Agreed to be accountable for all aspects of the work"
+        ]
+      ]
+    }
+  ],
+  "source": "ICMJE Recommendations (updated January 2026); ORI Introduction to the Responsible Conduct of Research, ch. 9"
+}

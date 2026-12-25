@@ -1,0 +1,76 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-team-role-makes-treatment-decisions-and-assigns-roles/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/which-team-role-makes-treatment-decisions-and-assigns-roles",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Resuscitation team roles",
+  "title": "Only the Team Leader assigns roles and decides treatment",
+  "subtitle": "Five roles carry out tasks; one role runs the event with closed-loop communication",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "The six AHA team roles",
+          "columns": [
+            "Role",
+            "Decides or assigns?"
+          ],
+          "rows": [
+            [
+              "Team Leader",
+              "Yes: assigns roles, decides treatment"
+            ],
+            [
+              "Compressor",
+              "No: compresses, switches about every 2 min"
+            ],
+            [
+              "Airway",
+              "No: opens airway, gives breaths"
+            ],
+            [
+              "Monitor/Defibrillator/CPR Coach",
+              "No: runs AED, coaches quality"
+            ],
+            [
+              "IV/IO/Medications",
+              "No: access and drugs on orders"
+            ],
+            [
+              "Timer/Recorder",
+              "No: keeps time, records"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Closed-loop communication",
+          "items": [
+            {
+              "title": "Leader gives the order",
+              "text": "A message, order or assignment to one named member."
+            },
+            {
+              "title": "Member confirms",
+              "text": "Clear response and eye contact to show it was heard."
+            },
+            {
+              "title": "Leader listens for done",
+              "text": "Waits for confirmation before giving that member a new task."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "AHA BLS Instructor Manual, Part 5 lesson plans; AHA 2025 Guidelines Part 7, section 7.2"
+}

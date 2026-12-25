@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-direct-write-off-method-of-accounting-for-uncollectible-accounts/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/the-direct-write-off-method-of-accounting-for-uncollectible-accounts",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Uncollectible accounts",
+  "title": "Direct write-off waits for a specific bad account",
+  "subtitle": "Compared with the allowance method used in GAAP financial statements",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Direct write-off method",
+        "tone": "warn",
+        "points": [
+          "Expense recorded only when a specific account is judged uncollectible",
+          "Entry: Dr Bad Debt Expense, Cr Accounts Receivable",
+          "No estimate and no allowance account",
+          "Violates matching; not GAAP except with very little credit exposure",
+          "Generally required for U.S. tax: the specific charge-off method"
+        ]
+      },
+      "right": {
+        "title": "Allowance method",
+        "tone": "ok",
+        "points": [
+          "Bad debt estimated in the same period as the credit sales",
+          "Entry: Dr Bad Debt Expense, Cr Allowance for Doubtful Accounts",
+          "Write-off later: Dr Allowance, Cr Accounts Receivable",
+          "Receivables shown at net realizable value",
+          "ASC 326 (CECL) requires an allowance for expected credit losses"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "gray",
+      "label": "Why matching fails",
+      "text": "A credit sale in one year and its write-off the next year put the revenue and its bad debt expense in different periods."
+    }
+  ],
+  "source": "OpenStax Principles of Accounting Vol. 1, sec. 9.2; IRS Pub. 334; Federal Reserve CECL FAQ"
+}

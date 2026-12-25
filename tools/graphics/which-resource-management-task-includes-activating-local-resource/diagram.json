@@ -1,0 +1,29 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-resource-management-task-includes-activating-local-resource/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-resource-management-task-includes-activating-local-resource",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-700.B / NIMS resource management",
+  "title": "Activating local resources: Order and Acquire",
+  "subtitle": "Requirements available locally are activated or ordered; Mobilize starts only after resources are notified",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Order and Acquire (the answer)", "tone": "ok", "points": [
+       "Assess resource requirements (NIMS p. 13)",
+       "Activate requirements available locally (IS-700.B)",
+       "Order the rest: contracts, mutual aid agreements",
+       "Or ask another level of government (p. 13)",
+       "Provider consents and reports any gaps (p. 13)"
+     ]},
+     "right": {"title": "Mobilize (the trap)", "tone": "bad", "points": [
+       "Starts when resources are notified (p. 15)",
+       "Deployment planning, equipping, just-in-time training",
+       "Assembly points and delivery to the incident",
+       "Arriving resources check in (p. 15)",
+       "Here, activation refers to fixed facilities (p. 15)"
+     ]}},
+    {"type": "callout", "label": "Order of tasks:", "tone": "teal", "text": "Identify Requirements, then Order and Acquire, then Mobilize, Track and Report, Demobilize, Reimburse and Restock (NIMS 2017, Figure 2)."}
+  ],
+  "source": "FEMA EMI IS-700.B, Order and Acquire and Mobilize lessons; NIMS 3rd edition (2017), pp. 12-15"
+}

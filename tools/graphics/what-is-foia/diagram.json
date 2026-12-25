@@ -1,0 +1,59 @@
+{
+ "kicker": "FOIA clock",
+ "title": "An agency has 20 working days to decide",
+ "subtitle": "Days are working days, counted from the day the right FOIA office gets the request",
+ "blocks": [
+  {
+   "type": "timeline",
+   "start": 0,
+   "end": 30,
+   "format": "Day {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 20,
+     "label": "Request reaches the right office",
+     "tone": "teal"
+    },
+    {
+     "at": 20,
+     "to": 30,
+     "label": "Decision is due, unless the agency extends it",
+     "tone": "warn"
+    },
+    {
+     "at": 30,
+     "label": "Limit with written notice of unusual circumstances",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Can file",
+    "tone": "ok",
+    "points": [
+     "Any individual, citizen or not",
+     "Companies, reporters and nonprofits",
+     "State, local and foreign governments, but foreign ones not from intelligence agencies",
+     "Members of Congress"
+    ]
+   },
+   "right": {
+    "title": "Cannot file",
+    "tone": "bad",
+    "points": [
+     "Federal agencies",
+     "Federal employees asking for business reasons (agency practice)"
+    ]
+   }
+  }
+ ],
+ "source": "5 U.S.C. 551(2), 552(a)(3) and 552(a)(6)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-foia/diagram-render.webp",
+ "slug": "study-guides/government-civics/what-is-foia",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

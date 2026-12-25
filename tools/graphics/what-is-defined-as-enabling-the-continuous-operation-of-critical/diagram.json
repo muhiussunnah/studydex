@@ -1,0 +1,72 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-defined-as-enabling-the-continuous-operation-of-critical/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/what-is-defined-as-enabling-the-continuous-operation-of-critical",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "FEMA community lifelines",
+  "title": "The answer is a community lifeline",
+  "subtitle": "Enables continuous operation of critical government and business functions (NRF 2019, p. 8)",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Seven lifelines in 2019, eight since 2023",
+          "columns": [
+            "NRF 4th ed. (2019)",
+            "Toolkit 2.1 (July 2023)"
+          ],
+          "rows": [
+            [
+              "Safety and Security",
+              "Safety and Security"
+            ],
+            [
+              "Food, Water, Shelter",
+              "Food, Hydration, Shelter"
+            ],
+            [
+              "Health and Medical",
+              "Health and Medical"
+            ],
+            [
+              "Energy (Power and Fuel)",
+              "Energy"
+            ],
+            [
+              "Communications",
+              "Communications"
+            ],
+            [
+              "Transportation",
+              "Transportation"
+            ],
+            [
+              "Hazardous Material",
+              "Hazardous Material"
+            ],
+            [
+              "(inside Food, Water, Shelter)",
+              "Water Systems"
+            ]
+          ],
+          "highlight": [
+            7
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam note",
+          "tone": "accent",
+          "text": "Toolkit 2.1 split Water Systems out of the food lifeline. The definition is word for word the same in both versions."
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "FEMA, NRF 4th ed. (2019), pp. 1 and 8; Community Lifelines Implementation Toolkit 2.1 (July 2023), slides 5, 10 and 13"
+}

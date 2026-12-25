@@ -1,0 +1,72 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/all-of-the-following-are-ways-to-promote-the-sharing-of-information/diagram-render.webp",
+ "slug": "study-guides/government-civics/all-of-the-following-are-ways-to-promote-the-sharing-of-information",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Derivative classification: information sharing",
+ "title": "Sharing spreads access. It never declassifies.",
+ "subtitle": "The EXCEPT answer is automatically declassifying information that is shared",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "compare",
+     "title": "Promotes sharing vs the exception",
+     "left": {
+      "title": "Ways that promote sharing",
+      "tone": "ok",
+      "points": [
+       "Avoid unnecessary and over-classification",
+       "Classified addendum or a lowest-level product",
+       "Portion mark each part",
+       "Access for every eligible person with need-to-know"
+      ]
+     },
+     "right": {
+      "title": "Not a way (the answer)",
+      "tone": "bad",
+      "points": [
+       "Automatically declassifying what is shared",
+       "Shared information keeps its markings",
+       "Even emergency disclosure is not declassification"
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "title": "How declassification really happens",
+     "columns": [
+      "Trigger",
+      "E.O. 13526"
+     ],
+     "rows": [
+      [
+       "Date or event set by the OCA",
+       "Sec. 1.5(a)"
+      ],
+      [
+       "Decision by an authorized official",
+       "Sec. 3.1(b)"
+      ],
+      [
+       "25-year rule for historical records",
+       "Sec. 3.3(a)"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    3,
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Remember:",
+   "tone": "warn",
+   "text": "Declassification needs its own trigger. Who receives the information has nothing to do with it."
+  }
+ ],
+ "source": "E.O. 13526 Secs. 1.5, 2.1(c), 3.1, 3.3, 4.2; Pub. L. 111-258; 32 CFR 2001.21, 2001.70"
+}

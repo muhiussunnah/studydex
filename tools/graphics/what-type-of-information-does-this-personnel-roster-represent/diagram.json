@@ -1,0 +1,60 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/what-type-of-information-does-this-personnel-roster-represent",
+ "kicker": "Controlled Unclassified Information",
+ "title": "A personnel roster is CUI because it holds PII",
+ "subtitle": "Unclassified does not mean releasable: how a roster of names and identifiers is classed",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Classified?",
+     "text": "Not unless it reveals classified information. A routine roster is unclassified."
+    },
+    {
+     "title": "Safeguarding required?",
+     "text": "Yes. Names with identifiers are PII, which law and policy protect."
+    },
+    {
+     "title": "So it is CUI",
+     "text": "Mark CUI at top and bottom, limit access to need-to-know."
+    },
+    {
+     "title": "Handle it as CUI",
+     "text": "Encrypted, signed Government e-mail; keep it out of public view."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CUI Registry categories a roster can fall under",
+   "columns": [
+    "Category",
+    "Marking",
+    "Covers"
+   ],
+   "rows": [
+    [
+     "General Privacy",
+     "PRVCY",
+     "Personal information or PII as defined in OMB M-17-12"
+    ],
+    [
+     "Personnel Records",
+     "PERS",
+     "Records related to employees of federal agencies"
+    ],
+    [
+     "Military Personnel Records",
+     "MIL",
+     "Members or former members of the armed forces"
+    ]
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026; DoDI 5200.48; NARA CUI Registry",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-type-of-information-does-this-personnel-roster-represent/diagram-render.webp"
+}

@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-the-most-effective-strategy-for-preventing/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-is-the-most-effective-strategy-for-preventing",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI RCR: research misconduct",
+ "title": "Good mentoring prevents misconduct where it starts",
+ "subtitle": "Trainees learn research practice by example, so the mentor sets the standard",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Good mentoring",
+    "tone": "ok",
+    "points": [
+     "Models accepted practice every day",
+     "Supervises and reviews trainees' work",
+     "Same scrutiny for every trainee",
+     "Builds RCR training into lab life"
+    ]
+   },
+   "right": {
+    "title": "Conditions that raise risk",
+    "tone": "bad",
+    "points": [
+     "Heavy pressure to publish",
+     "New researchers left unsupervised",
+     "Data and methods kept closed",
+     "Mentors who cut corners themselves"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Institutional duty, 42 CFR 93.300(c):",
+   "text": "Foster a research environment that promotes integrity and discourages research misconduct.",
+   "tone": "teal"
+  }
+ ],
+ "source": "ORI Introduction to the Responsible Conduct of Research (2007), ch. 7 and 9; 42 CFR 93.300(c)"
+}

@@ -1,0 +1,179 @@
+{
+ "dod-security-training": [
+  "cac-reader",
+  "privacy-screen",
+  "cross-cut-shredder",
+  "cac-reader-usbc",
+  "webcam-cover",
+  "fireproof-box"
+ ],
+ "it-cybersecurity": [
+  "cac-reader",
+  "privacy-screen",
+  "yubikey",
+  "webcam-cover",
+  "security-plus-book",
+  "cross-cut-shredder"
+ ],
+ "government-civics": [
+  "civics-flashcards",
+  "pocket-constitution",
+  "cross-cut-shredder",
+  "privacy-screen"
+ ],
+ "fema-ics-nims": [
+  "ics-field-guide",
+  "weather-radio",
+  "go-bag",
+  "first-aid-kit",
+  "crank-radio"
+ ],
+ "first-aid-cpr": [
+  "first-aid-kit",
+  "cpr-face-shield",
+  "bls-manual",
+  "tourniquet"
+ ],
+ "boating-license": [
+  "life-jacket",
+  "throwable-cushion",
+  "marine-extinguisher",
+  "e-flare-kit",
+  "safety-whistle"
+ ],
+ "food-safety": [
+  "fridge-thermometer",
+  "first-aid-kit",
+  "index-cards"
+ ],
+ "osha-safety": [
+  "hard-hat",
+  "safety-glasses",
+  "ear-plugs",
+  "hi-vis-vest",
+  "first-aid-kit"
+ ],
+ "driving-dmv": [
+  "dash-cam",
+  "tire-gauge",
+  "roadside-kit",
+  "first-aid-kit"
+ ],
+ "health-medicine": [
+  "pulse-oximeter",
+  "first-aid-kit",
+  "stethoscope",
+  "anatomy-coloring"
+ ],
+ "anatomy-nursing": [
+  "stethoscope",
+  "nclex-book",
+  "anatomy-coloring",
+  "pulse-oximeter"
+ ],
+ "research-ethics-citi": [
+  "henrietta-lacks",
+  "lab-notebook",
+  "privacy-screen"
+ ],
+ "accounting-finance": [
+  "ba-ii-plus",
+  "total-money-makeover",
+  "cash-envelopes",
+  "naked-economics"
+ ],
+ "economics": [
+  "naked-economics",
+  "total-money-makeover",
+  "ba-ii-plus",
+  "cash-envelopes"
+ ],
+ "business-management": [
+  "thinking-fast-slow",
+  "ba-ii-plus",
+  "desk-lamp",
+  "cube-timer"
+ ],
+ "marketing": [
+  "thinking-fast-slow",
+  "elements-of-style",
+  "index-cards"
+ ],
+ "psychology": [
+  "thinking-fast-slow",
+  "index-cards",
+  "highlighters"
+ ],
+ "sociology": [
+  "thinking-fast-slow",
+  "highlighters",
+  "index-cards"
+ ],
+ "history": [
+  "pocket-constitution",
+  "civics-flashcards",
+  "highlighters"
+ ],
+ "literature-writing": [
+  "elements-of-style",
+  "dictionary",
+  "highlighters"
+ ],
+ "language-vocab": [
+  "sat-vocab",
+  "dictionary",
+  "index-cards"
+ ],
+ "math": [
+  "ti84",
+  "ti36",
+  "index-cards"
+ ],
+ "statistics-data": [
+  "ti84",
+  "ti36",
+  "index-cards"
+ ],
+ "physics": [
+  "ti36",
+  "ti84",
+  "telescope"
+ ],
+ "chemistry": [
+  "molecular-model",
+  "ti36",
+  "lab-notebook"
+ ],
+ "biology": [
+  "microscope",
+  "anatomy-coloring",
+  "lab-notebook"
+ ],
+ "earth-space": [
+  "telescope",
+  "rock-kit",
+  "microscope"
+ ],
+ "geography": [
+  "rock-kit",
+  "telescope",
+  "highlighters"
+ ],
+ "computer-technology": [
+  "comptia-a-plus",
+  "raspberry-pi",
+  "yubikey"
+ ],
+ "fitness-pe": [
+  "fitbit",
+  "resistance-bands",
+  "jump-rope"
+ ],
+ "_default": [
+  "index-cards",
+  "highlighters",
+  "cube-timer",
+  "nc-headphones",
+  "desk-lamp"
+ ]
+}

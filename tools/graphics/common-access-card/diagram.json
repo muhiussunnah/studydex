@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/common-access-card/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/common-access-card",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "DoD ID cards",
+ "title": "How you get a Common Access Card",
+ "subtitle": "Five steps from sponsor to card, and which route each group takes",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Get sponsored",
+     "text": "A DoD official or employee confirms that you need the card."
+    },
+    {
+     "title": "Enter DEERS",
+     "text": "By personnel feed, or a trusted agent registers you in TASS."
+    },
+    {
+     "title": "Clear the check",
+     "text": "Favorable FBI fingerprints, and an investigation submitted."
+    },
+    {
+     "title": "Show two IDs",
+     "text": "Original and unexpired. One must be a primary photo ID."
+    },
+    {
+     "title": "Leave with the card",
+     "text": "Photo, two fingerprints and a PIN at an ID card office."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who takes which route",
+   "columns": [
+    "Who",
+    "Route into DEERS",
+    "Card stripe"
+   ],
+   "rows": [
+    [
+     "Service member or DoD civilian",
+     "Personnel feed",
+     "None"
+    ],
+    [
+     "Contractor, U.S. citizen",
+     "Trusted agent in TASS, re-checked every 180 days",
+     "Green"
+    ],
+    [
+     "Not a U.S. citizen",
+     "Sponsor, plus international agreement checks",
+     "Blue"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "32 CFR 161.7 and 161.8 (July 2025 edition); DoD List of Acceptable Identity Documents (June 2025)"
+}

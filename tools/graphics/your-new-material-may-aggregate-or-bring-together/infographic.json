@@ -1,0 +1,73 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/your-new-material-may-aggregate-or-bring-together/infographic-render.webp",
+ "slug": "study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+ "kicker": "Classification by compilation",
+ "title": "When the whole is more classified than its parts",
+ "subtitle": "What compilation means, who decides it, how ISOO marks it, and how it differs from contained in and revealed by.",
+ "hero": {
+  "value": "U+U=S",
+  "label": "Items that are unclassified on their own can form a classified compilation when together they reveal a new association",
+  "note": "E.O. 13526 Sec. 1.7(e); 32 CFR 2001.24(g)."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two kinds of compilation",
+   "icon": "layers",
+   "left": {
+    "title": "Original rule",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "U + U = S",
+    "caption": "example: individually unclassified items",
+    "points": ["Each portion is marked (U)", "Overall marking shows the compiled level, even if every portion is (U)"]
+   },
+   "right": {
+    "title": "ISOO Notice 2017-02",
+    "icon": "alert",
+    "tone": "blue",
+    "value": "C + C = S",
+    "caption": "example: lower-level classified items",
+    "points": ["Each portion keeps its own classification", "Overall marking shows the higher compiled level"]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Marking a classified compilation",
+   "icon": "tool",
+   "items": [
+    {"title": "Portion marks", "text": "Mark each portion at its own level, (U) for unclassified items.", "icon": "check"},
+    {"title": "Overall marking", "text": "Top and bottom of the page reflect the classification of the compiled information.", "icon": "shield"},
+    {"title": "Compilation statement", "text": "Explain when the portions form a classified compilation and when they do not.", "icon": "info"},
+    {"title": "Cite the guide", "text": "Use the explanation the SCG gives, with its specific reference.", "icon": "file"}
+   ],
+   "note": "32 CFR 2001.24(g); ISOO Derivative Classification Training (2017)."
+  },
+  {
+   "type": "table",
+   "title": "Three ways classified information gets into new material",
+   "icon": "eye",
+   "columns": ["Concept", "What it means"],
+   "rows": [
+    ["Contained in", "The classified fact is stated in the new material"],
+    ["Revealed by", "The fact is not stated, but a reader can work it out"],
+    ["Compilation", "Combined items reveal an association none of them reveals alone"]
+   ],
+   "note": "The three concepts CDSE teaches in Derivative Classification (IF103)."
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "amber",
+   "title": "Who decides",
+   "text": "An original classification authority decides which combinations are classified, usually in a security classification guide. Applying that guidance is a derivative action. If your combination reveals something no guide covers, refer it to an OCA (32 CFR 2001.13(c))."
+  }
+ ],
+ "sources": [
+  "E.O. 13526, Sec. 1.7(e)",
+  "32 CFR 2001.13(c) and 2001.24(g)",
+  "ISOO Derivative Classification Training (Aug 2017) and Marking booklet",
+  "CDSE IF103 Derivative Classification"
+ ]
+}

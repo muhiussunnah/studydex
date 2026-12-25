@@ -1,0 +1,101 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-many-nims-management-characteristics-are-there/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/how-many-nims-management-characteristics-are-there",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "IS-100.C and IS-700.B",
+ "title": "The 14 NIMS management characteristics, in FEMA's order",
+ "subtitle": "Same order in NIMS (October 2017), IS-100.C and IS-700.B",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "table",
+     "columns": [
+      "1 to 7",
+      "In plain words"
+     ],
+     "rows": [
+      [
+       "1. Common Terminology",
+       "Same names for everyone"
+      ],
+      [
+       "2. Modular Organization",
+       "Grows only as needed"
+      ],
+      [
+       "3. Management by Objectives",
+       "Goals drive the work"
+      ],
+      [
+       "4. Incident Action Planning",
+       "One plan per period"
+      ],
+      [
+       "5. Manageable Span of Control",
+       "About 5 per supervisor"
+      ],
+      [
+       "6. Incident Facilities and Locations",
+       "Named sites: ICP, base"
+      ],
+      [
+       "7. Comprehensive Resource Mgmt",
+       "Know what you have"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "8 to 14",
+      "In plain words"
+     ],
+     "rows": [
+      [
+       "8. Integrated Communications",
+       "Systems that connect"
+      ],
+      [
+       "9. Establishment and Transfer of Cmd",
+       "Who is in charge, handoff"
+      ],
+      [
+       "10. Unified Command",
+       "Agencies share command"
+      ],
+      [
+       "11. Chain and Unity of Command",
+       "One ladder, one boss"
+      ],
+      [
+       "12. Accountability",
+       "Check in, check out"
+      ],
+      [
+       "13. Dispatch/Deployment",
+       "Go only when sent"
+      ],
+      [
+       "14. Information and Intelligence Mgmt",
+       "Gather, analyze, share"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Not on the list:",
+   "tone": "warn",
+   "text": "Flexibility, Standardization and Unity of Effort. Those are the three NIMS guiding principles (p. 3)."
+  }
+ ],
+ "source": "NIMS, 3rd ed. (FEMA, October 2017), pp. 20-23; IS-100.C Lesson 2; IS-700.B Lesson 3. Plain wording by StudyDex."
+}

@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/at-minimum-how-often-must-a-meat-slicer-be-cleaned-and-sanitized/diagram-render.webp",
+  "slug": "study-guides/food-safety/at-minimum-how-often-must-a-meat-slicer-be-cleaned-and-sanitized",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: equipment",
+  "title": "Slicer in constant use: clean and sanitize every 4 hours",
+  "subtitle": "FDA Food Code 2022 §4-602.11(C); a refrigerated room allows longer intervals under §4-602.11(D)",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Longest time between full cleanings",
+      "unit": " h",
+      "max": 24,
+      "items": [
+        {
+          "label": "TCS food at room temperature: the deli slicer",
+          "value": 4,
+          "tone": "bad",
+          "text": "4 hours"
+        },
+        {
+          "label": "Refrigerated room above 50°F to 55°F",
+          "value": 10,
+          "tone": "teal",
+          "text": "10 hours"
+        },
+        {
+          "label": "Refrigerated room above 45°F to 50°F",
+          "value": 16,
+          "tone": "teal",
+          "text": "16 hours"
+        },
+        {
+          "label": "Refrigerated room above 41°F to 45°F",
+          "value": 20,
+          "tone": "teal",
+          "text": "20 hours"
+        },
+        {
+          "label": "Refrigerated room at 41°F or less",
+          "value": 24,
+          "tone": "teal",
+          "text": "24 hours"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Sooner:",
+      "tone": "warn",
+      "text": "Clean right away when contamination may have occurred and when you switch from raw to ready-to-eat food (§4-602.11(A))."
+    }
+  ],
+  "source": "FDA Food Code 2022 §4-602.11 (same intervals in 2017 and 2026); CDC MMWR 65(12), 2016"
+}

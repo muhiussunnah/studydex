@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/rn-alterations-in-cardiovascular-function-and-perfusion-assessment/diagram-render.webp",
+ "slug": "study-guides/anatomy-nursing/rn-alterations-in-cardiovascular-function-and-perfusion-assessment",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "RN cardiovascular and perfusion",
+ "title": "Match the finding to the problem, then act",
+ "subtitle": "High-yield assessment patterns for heart failure, dysrhythmia, pericardial disease and poor perfusion",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Finding pattern, likely problem, first nursing focus",
+   "columns": [
+    "Finding pattern",
+    "Points to",
+    "First nursing focus"
+   ],
+   "rows": [
+    [
+     "Crackles, orthopnea, pink frothy sputum",
+     "Left-sided heart failure",
+     "High Fowler's, oxygen, daily weight"
+    ],
+    [
+     "Irregular, fast pulse; palpitations",
+     "Atrial fibrillation",
+     "ECG, telemetry, stroke-risk meds as ordered"
+    ],
+    [
+     "Sharp pain eased by leaning forward, rub",
+     "Pericarditis",
+     "NSAID and colchicine as ordered"
+    ],
+    [
+     "Low BP, bulging neck veins, faint heart sounds",
+     "Cardiac tamponade",
+     "Emergency: fluid must be drained"
+    ],
+    [
+     "Chest pain at rest, not eased by nitroglycerin",
+     "Unstable angina",
+     "Call 911 if no better 5 min after nitroglycerin"
+    ],
+    [
+     "Capillary refill over 2 s, weak pulses, cool skin",
+     "Poor perfusion",
+     "Check pulses, BP and mentation; report"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "MedlinePlus (heart failure, AFib, pericarditis, tamponade, unstable angina, capillary refill); OpenStax Medical-Surgical Nursing 12.3"
+}

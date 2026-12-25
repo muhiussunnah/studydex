@@ -1,0 +1,22 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-nims-guiding-principle-supports-interoperability-among",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-700.B: NIMS guiding principles",
+  "title": "Standardization supports interoperability",
+  "subtitle": "NIMS has three guiding principles; only standardization is tied to interoperability among organizations",
+  "blocks": [
+    {"type": "table", "columns": ["Guiding principle", "What NIMS says it does", "Interoperability?"], "rows": [
+      ["Standardization", "Standard structures, standard practices and common terminology", "Yes: the answer"],
+      ["Flexibility", "Adaptable and scalable to any incident, routine to Federal", "No"],
+      ["Unity of effort", "Common objectives; each organization keeps its authority", "No"]
+    ], "highlight": [0]},
+    {"type": "steps", "title": "The three parts of standardization", "items": [
+      {"title": "Standard structures", "text": "Improve integration and connectivity."},
+      {"title": "Standard practices", "text": "Let personnel work together effectively."},
+      {"title": "Common terminology", "text": "Enables effective communication."}
+    ]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017), p. 3; IS-700.B Student Manual (2020), Lesson 1"
+}

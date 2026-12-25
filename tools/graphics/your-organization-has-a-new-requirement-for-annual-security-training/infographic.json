@@ -1,0 +1,109 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/your-organization-has-a-new-requirement-for-annual-security-training/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/your-organization-has-a-new-requirement-for-annual-security-training",
+ "kicker": "Safeguarding PII",
+ "title": "How to protect a training roster",
+ "subtitle": "The rules that apply once a file holds names and personal identifiers.",
+ "hero": {
+  "value": "#1",
+  "label": "Most commonly reported cause of PII breaches: failure to encrypt email messages containing PII",
+  "note": "DISA Cyber Awareness Challenge 2026, Information Security"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "PII examples the course names",
+   "icon": "info",
+   "columns": [
+    "PII the course names",
+    "Needed to log a completion?"
+   ],
+   "rows": [
+    [
+     "Social Security Number",
+     "No"
+    ],
+    [
+     "Date and place of birth",
+     "No"
+    ],
+    [
+     "Mother's maiden name",
+     "No"
+    ],
+    [
+     "Passport number, biometrics, health data",
+     "No"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Handling rules for the file",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Approved equipment",
+     "text": "Process PII only on Government-furnished or Government-approved equipment.",
+     "icon": "shield"
+    },
+    {
+     "title": "Access controls",
+     "text": "Keep PII out of shared folders unless access is limited to a need to know.",
+     "icon": "eye"
+    },
+    {
+     "title": "Encrypt and sign",
+     "text": "Email PII only between Government accounts, encrypted and signed when possible.",
+     "icon": "layers"
+    },
+    {
+     "title": "No personal accounts",
+     "text": "Never send PII to or from a personal email account.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "blue",
+   "title": "The Privacy Act duty",
+   "text": "5 U.S.C. 552a(e)(10) requires agencies to keep administrative, technical and physical safeguards for records about people."
+  },
+  {
+   "type": "compare",
+   "title": "Two rules apply to the same file",
+   "icon": "layers",
+   "left": {
+    "title": "Privacy rules",
+    "icon": "law",
+    "tone": "blue",
+    "value": "PII",
+    "caption": "Privacy Act and DoDI 1000.30",
+    "points": [
+     "Collect the least you need",
+     "Reduce or eliminate SSNs"
+    ]
+   },
+   "right": {
+    "title": "CUI rules",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "CUI",
+    "caption": "DoDI 5200.48",
+    "points": [
+     "PII is a CUI category",
+     "Mark, store and destroy as CUI"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Information Security",
+  "5 U.S.C. 552a(e)(10)",
+  "DoDI 1000.30",
+  "DoDI 5200.48"
+ ]
+}

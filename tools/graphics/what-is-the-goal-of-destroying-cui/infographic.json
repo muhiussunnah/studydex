@@ -1,0 +1,32 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-goal-of-destroying-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-the-goal-of-destroying-cui",
+ "kicker": "Destroying CUI",
+ "title": "How to destroy CUI, from paper to the cloud",
+ "subtitle": "One goal for every copy: unreadable, indecipherable, irrecoverable.",
+ "hero": {"value": "32x", "label": "A P-4 shredder particle can be 32 times the single-step size limit for CUI on paper", "note": "160 sq mm / 5 sq mm = 32 (our arithmetic)"},
+ "sections": [
+  {"type": "steps", "title": "Before you destroy anything", "icon": "check", "items": [
+    {"title": "Is it still needed?", "text": "The agency must no longer need the information.", "icon": "eye"},
+    {"title": "Does the records schedule allow it?", "text": "A schedule published or approved by NARA has to permit destruction.", "icon": "clock"},
+    {"title": "Does the category set a method?", "text": "A CUI Specified authority may name its own. That method is mandatory.", "icon": "law"}],
+   "note": "32 CFR 2002.14(f)(1) and (2)"},
+  {"type": "table", "title": "Match the method to the media", "icon": "layers",
+   "columns": ["Media", "What fits", "What does not count"],
+   "rows": [
+    ["Hard drive", "Sanitize command, or disintegrate or incinerate", "Deleting files, drilling a hole"],
+    ["Solid state drive", "Block or cryptographic erase, or destroy", "Degaussing, multi-pass overwriting"],
+    ["USB drive, memory card", "Destroy", "Reformatting"],
+    ["CD, DVD, Blu-ray", "Incinerate, or reduce to 0.5 mm edges", "Snapping, scratching"],
+    ["Copier or printer", "Full reset, and sanitize any drive inside", "Returning the lease as is"],
+    ["Microfilm", "Burn to white ash", "An office shredder"],
+    ["Cloud storage", "Cryptographic erase", "Emptying the online trash"]],
+   "note": "NIST SP 800-88 Rev. 1, Tables A-1 to A-8, read with the warnings in Rev. 2"},
+  {"type": "compare", "title": "NIST SP 800-88: what changed", "icon": "info",
+   "left": {"title": "Rev. 1", "icon": "clock", "tone": "navy", "value": "2014", "caption": "still named in 32 CFR 2002.2", "points": ["Media tables, including paper size", "Degaussing listed as a purge method", "Shredding a drive listed as destruction"]},
+   "right": {"title": "Rev. 2", "icon": "check", "tone": "blue", "value": "2025", "caption": "current NIST version, listed by NARA", "points": ["Tables removed; cites IEEE 2883", "Degaussing is not a destroy method", "Avoid shredding drives above the lowest categories"]}},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "Still CUI until it is gone", "text": "Papers in a shred bin or burn bag keep every CUI safeguard until they are destroyed. Never use a standard trash can or recycling bin."}
+ ],
+ "sources": ["32 CFR 2002.2 and 2002.14(f) (eCFR, checked December 2026)", "CUI Notice 2019-03 (July 15, 2019); NARA CUI destruction training script", "NIST SP 800-88 Rev. 1 (2014) and Rev. 2 (September 2025)", "DIN 66399 paper levels as published by HSM"]
+}

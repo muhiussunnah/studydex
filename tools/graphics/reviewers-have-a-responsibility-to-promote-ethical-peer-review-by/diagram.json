@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/reviewers-have-a-responsibility-to-promote-ethical-peer-review-by/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/reviewers-have-a-responsibility-to-promote-ethical-peer-review-by",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: peer review",
+  "title": "Answer: preserve the confidentiality of the submission",
+  "subtitle": "ICMJE calls manuscripts under review privileged communications and the authors' confidential property",
+  "blocks": [
+    {"type": "table", "title": "During and after a review, may you...",
+     "columns": ["Question", "Answer", "Source"],
+     "rows": [
+       ["Share the manuscript with a student or colleague?", "Only with the editor's permission", "Rockwell (ORI); ICMJE"],
+       ["Upload it to an AI tool?", "Only with the journal's permission", "ICMJE"],
+       ["Use its ideas or data in your own work?", "No, not before it is published", "ICMJE; Rockwell (ORI)"],
+       ["Keep a copy after you submit the review?", "No: destroy your copies", "ICMJE; Rockwell (ORI)"],
+       ["Discuss the review or its outcome?", "No", "Rockwell (ORI)"],
+       ["Contact the authors directly?", "No: go through the editor", "CSE 2.3"]
+     ], "highlight": []}
+  ],
+  "source": "ICMJE Recommendations II.C; CSE Publication Ethics 2.3; Rockwell, Ethics of Peer Review (ORI)"
+}

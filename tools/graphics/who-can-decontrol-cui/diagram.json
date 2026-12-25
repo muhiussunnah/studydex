@@ -1,0 +1,22 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/who-can-decontrol-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/who-can-decontrol-cui",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "CUI decontrol",
+ "title": "Three parties decide. Everyone else asks.",
+ "subtitle": "DoD authority from DoDI 5200.48; the government-wide rule from 32 CFR 2002.18",
+ "blocks": [
+  {"type": "compare",
+   "left": {"title": "Can decide to decontrol", "tone": "ok", "points": ["The originator of the information", "The OCA, if identified in a security classification guide", "A designated office for decontrolling"]},
+   "right": {"title": "Can only request it", "tone": "warn", "points": ["Authorized holders in other offices or agencies", "Contractors, beyond what the contract provides", "Anyone who thinks the CUI marking is wrong (challenge it)"]}},
+  {"type": "table", "title": "What can decontrol CUI automatically",
+   "columns": ["Trigger", "Condition"],
+   "rows": [
+    ["The law or policy no longer requires control", "The holder has authority under that law or policy"],
+    ["Official public release by the designating agency", "A leak does not count"],
+    ["FOIA or Privacy Act disclosure", "Built into the agency's public release process"],
+    ["A preset date or event", "No law or policy requires coordination first"]
+   ]}
+ ],
+ "source": "DoDI 5200.48 paras. 3.3.a and 4.4; DoD Mandatory CUI Training; 32 CFR 2002.18(b), (h), (j) and 2002.50"
+}

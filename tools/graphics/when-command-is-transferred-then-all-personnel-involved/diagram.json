@@ -1,0 +1,50 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-command-is-transferred-then-all-personnel-involved/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/when-command-is-transferred-then-all-personnel-involved",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Transfer of command",
+  "title": "Tell everyone the effective time and date of the transfer",
+  "subtitle": "The five steps for assuming command of an incident in progress, from FEMA's ICS 100 course",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Assess together",
+          "text": "Incoming IC reviews the situation with the current IC."
+        },
+        {
+          "title": "Get briefed",
+          "text": "By the current IC, face-to-face if possible."
+        },
+        {
+          "title": "Pick the time",
+          "text": "Incoming IC sets an appropriate time for the transfer."
+        },
+        {
+          "title": "Give notice",
+          "text": "Agency HQ, General and Command Staff, all personnel."
+        },
+        {
+          "title": "Reassign",
+          "text": "The previous IC may get another assignment."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Exam answer:",
+      "text": "The effective time and date of the transfer should be communicated to all personnel involved in the incident.",
+      "tone": "ok"
+    },
+    {
+      "type": "callout",
+      "label": "NIMS 2017:",
+      "text": "Every transfer includes a briefing and notifying all personnel involved in the incident (p. 22).",
+      "tone": "teal"
+    }
+  ],
+  "source": "FEMA IS-100.b Student Manual (2010) p. 3.16; FEMA EMI Transfer of Command job aid from IS-0200.C (2018); NIMS 3rd ed. (2017) p. 22"
+}

@@ -1,0 +1,44 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-312/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/sf-312",
+ "kicker": "SF 312",
+ "title": "SF 312: editions, signatures and common mistakes",
+ "subtitle": "What changed in the current form, how to sign it correctly and what a breach can lead to.",
+ "hero": {"value": "50 years", "label": "is how long the Government keeps your signed form. Your promise has no end date", "note": "32 CFR 2001.80(d)(2)(vii); SF 312, paragraph 8"},
+ "sections": [
+  {"type": "table", "title": "What the 12/2023 edition changed", "icon": "info",
+   "columns": ["Part", "Rev. 7-2013", "Rev. 12/2023"],
+   "rows": [
+    ["Paragraph 3", "Silent on prepublication", "Follow your review policy"],
+    ["Paragraph 10", "Inspector General", "Adds the Office of Special Counsel"],
+    ["Signature", "One signature line", "By hand or digital"],
+    ["Witness", "No exception", "Not needed if digital"]
+   ], "note": "Comparison of the two forms by StudyDex. Older signed forms stay valid."},
+  {"type": "compare", "title": "Two ways to sign", "icon": "check",
+   "left": {"title": "By hand", "icon": "eye", "tone": "blue", "value": "Witness", "caption": "is required",
+    "points": ["You and the witness use the same date", "An official accepts the form", "Some agencies allow a scan"]},
+   "right": {"title": "Digital", "icon": "shield", "tone": "navy", "value": "PIV or CAC", "caption": "or another approved certificate",
+    "points": ["No witness", "DCSA still wants the acceptance signature", "No DocuSign, typed /s/ or picture"]}},
+  {"type": "table", "title": "Six mistakes that send a form back", "icon": "alert",
+   "columns": ["Mistake", "Fix"],
+   "rows": [
+    ["One page is missing", "Send both pages in one PDF"],
+    ["The PDF has a password", "Remove it before upload"],
+    ["Your date and the witness date differ", "Sign on the same day"],
+    ["Organization name or address is blank", "Fill in both"],
+    ["The digital certificate is not approved", "Use a CAC or an approved certificate"],
+    ["The debriefing section is filled in", "Leave it blank until access ends"]
+   ], "note": "DCSA NDA job aid, February 2025. A correction does not affect eligibility or access."},
+  {"type": "table", "title": "What a breach can lead to", "icon": "law",
+   "columns": ["Type", "Examples"],
+   "rows": [
+    ["Administrative", "Reprimand, suspension, removal, loss of the clearance"],
+    ["Civil", "Court order, damages, loss of money earned"],
+    ["Criminal", "Statutes such as 18 U.S.C. 793, 798 and 1924"]
+   ], "note": "SF 312, paragraphs 4 to 6; ISOO briefing booklet, Question 20. General information, not legal advice."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "It was in the news",
+   "text": "A press report does not declassify anything. Confirming that the report is right is also a disclosure."}
+ ],
+ "sources": ["SF 312, Rev. 7-2013 and Rev. 12/2023", "32 CFR 2001.80 and 117.10; ISOO Notice 2022-01; ISOO SF 312 briefing booklet", "DCSA job aids of February 20, 2024 and February 2025"]
+}

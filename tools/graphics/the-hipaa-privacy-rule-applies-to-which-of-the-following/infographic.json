@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-hipaa-privacy-rule-applies-to-which-of-the-following/infographic-render.webp",
+ "slug": "study-guides/health-medicine/the-hipaa-privacy-rule-applies-to-which-of-the-following",
+ "kicker": "HIPAA Privacy Rule",
+ "title": "Who the HIPAA Privacy Rule binds, and what it leaves out",
+ "subtitle": "Covered entities, the federal health plans named in the rule, the four exclusions from PHI, and how the Security Rule differs.",
+ "hero": {
+  "value": "3",
+  "label": "Forms of PHI the Privacy Rule covers: spoken, paper and electronic",
+  "note": "45 CFR 160.103, definition of protected health information"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Three kinds of covered entity",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "Plans",
+     "label": "provide or pay the cost of medical care",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "Clearinghouses",
+     "label": "convert health data to or from standard transactions",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "Providers",
+     "label": "who transmit health information electronically in a covered transaction",
+     "icon": "check",
+     "tone": "navy"
+    }
+   ],
+   "note": "45 CFR 160.103, definition of covered entity"
+  },
+  {
+   "type": "table",
+   "title": "Federal programs named as health plans",
+   "icon": "law",
+   "columns": [
+    "Program",
+    "Authority"
+   ],
+   "rows": [
+    [
+     "Health care program for uniformed services (TRICARE)",
+     "Title 10, U.S. Code"
+    ],
+    [
+     "Veterans health care program",
+     "38 U.S.C. chapter 17"
+    ],
+    [
+     "Medicare Parts A, B, C and D; Medicaid",
+     "Social Security Act titles XVIII and XIX"
+    ],
+    [
+     "Federal Employees Health Benefits Program",
+     "5 U.S.C. 8902 et seq."
+    ],
+    [
+     "Indian Health Service program",
+     "25 U.S.C. 1601 et seq."
+    ]
+   ],
+   "note": "45 CFR 160.103, definition of health plan, paragraph (1)"
+  },
+  {
+   "type": "steps",
+   "title": "Not PHI, even with health details",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "FERPA education records",
+     "text": "Records covered by 20 U.S.C. 1232g.",
+     "icon": "info"
+    },
+    {
+     "title": "Student treatment records",
+     "text": "Records described at 20 U.S.C. 1232g(a)(4)(B)(iv).",
+     "icon": "info"
+    },
+    {
+     "title": "Employment records",
+     "text": "Held by a covered entity in its role as employer.",
+     "icon": "info"
+    },
+    {
+     "title": "Deceased more than 50 years",
+     "text": "Information about a person who died over 50 years ago.",
+     "icon": "clock"
+    }
+   ],
+   "note": "45 CFR 160.103, definition of protected health information, paragraph (2)"
+  },
+  {
+   "type": "compare",
+   "title": "Privacy Rule versus Security Rule",
+   "icon": "layers",
+   "left": {
+    "title": "Privacy Rule",
+    "icon": "eye",
+    "tone": "blue",
+    "value": "Any form",
+    "caption": "45 CFR 164, Subpart E",
+    "points": [
+     "Uses and disclosures",
+     "Minimum necessary",
+     "Patient rights and notice"
+    ]
+   },
+   "right": {
+    "title": "Security Rule",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "ePHI only",
+    "caption": "45 CFR 164, Subpart C",
+    "points": [
+     "Administrative safeguards",
+     "Physical safeguards",
+     "Technical safeguards"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The overseas exception",
+   "text": "The Privacy Rule does not apply to the Department of Defense, or any other federal agency or organization acting for it, when providing health care to overseas foreign national beneficiaries (45 CFR 164.500(d))."
+  }
+ ],
+ "sources": [
+  "45 CFR 160.103, 164.302 and 164.500 (eCFR, current to Dec 11, 2026)",
+  "20 U.S.C. 1232g (FERPA)"
+ ]
+}

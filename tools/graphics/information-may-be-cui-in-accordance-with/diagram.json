@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/information-may-be-cui-in-accordance-with/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "What makes information CUI",
+ "title": "It is CUI only if a law, regulation or policy says so",
+ "subtitle": "Four tests from 32 CFR Part 2002 and E.O. 13556. Fail any one and the information is not CUI.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Government information?",
+     "text": "Created or held by an agency, or for or on behalf of one (2002.4(h))."
+    },
+    {
+     "title": "Law, regulation or policy?",
+     "text": "It must require or specifically permit controls (2002.4(nn))."
+    },
+    {
+     "title": "In the CUI Registry?",
+     "text": "Only NARA-approved Registry categories may be used (2002.12(b))."
+    },
+    {
+     "title": "Not classified?",
+     "text": "E.O. 13526 and Atomic Energy Act information is excluded (2002.4(h))."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Option",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Law, regulation, or government-wide policy",
+     "Correct: the definition in 32 CFR 2002.4(h)"
+    ],
+    [
+     "Executive Order 13526",
+     "Wrong: it governs classified information"
+    ],
+    [
+     "FOIA withholding criteria",
+     "Wrong: FOIA may not be cited as a CUI authority"
+    ],
+    [
+     "Public Affairs guidance",
+     "Wrong: not a CUI authority in the Registry"
+    ]
+   ],
+   "highlight": [
+    0
+   ],
+   "title": "The knowledge check: Information may be CUI in accordance with..."
+  }
+ ],
+ "source": "32 CFR 2002.4(e), (h), (nn); 2002.12(b); 2002.44(b); E.O. 13556"
+}

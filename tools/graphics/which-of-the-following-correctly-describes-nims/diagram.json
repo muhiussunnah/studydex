@@ -1,0 +1,30 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-correctly-describes-nims/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-correctly-describes-nims",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS 2017, Table 1",
+  "title": "What NIMS is, and what it is not",
+  "subtitle": "Options from the left column correctly describe NIMS; options from the right column are distractors",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "NIMS is", "tone": "ok", "points": [
+       "A comprehensive, nationwide, systematic approach to incident management",
+       "Concepts and principles for all threats, hazards and events",
+       "Scalable, flexible and adaptable, for day-to-day to large-scale incidents",
+       "Standard resource management procedures across jurisdictions",
+       "Essential principles for communications and information management"
+     ]},
+     "right": {"title": "NIMS is not", "tone": "bad", "points": [
+       "Only the ICS",
+       "Only for certain emergency or incident response personnel",
+       "A static system",
+       "A response plan",
+       "Used only during large-scale incidents",
+       "A resource-ordering system",
+       "A communications plan"
+     ]}}
+  ],
+  "source": "FEMA, National Incident Management System, 3rd edition (2017), Table 1: Overview of NIMS, p. 2"
+}

@@ -1,0 +1,68 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-periodic-reinvestigation-is-required-for-continued-secret/diagram-render.webp",
+ "slug": "study-guides/government-civics/which-periodic-reinvestigation-is-required-for-continued-secret",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Secret reinvestigation",
+ "title": "Exam answer: T3R. Today: continuous vetting.",
+ "subtitle": "How the reinvestigation for continued Secret eligibility changed from a 10-year cycle to continuous vetting",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "From a fixed cycle to continuous vetting",
+   "start": 1996,
+   "end": 2027,
+   "items": [
+    {
+     "at": 1998,
+     "label": "1998: 32 CFR 147 sets a 10-year limit for Secret",
+     "tone": "gray"
+    },
+    {
+     "at": 2015,
+     "label": "2015: NACLC renamed T3R",
+     "tone": "teal"
+    },
+    {
+     "at": 2020,
+     "label": "2020: CV enrollment satisfies the PR",
+     "tone": "teal"
+    },
+    {
+     "at": 2026,
+     "label": "June 2026: DCSA sunsets legacy PRs",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Reinvestigation names by clearance level",
+   "columns": [
+    "Eligibility",
+    "Old name",
+    "Tier name",
+    "Old limit (32 CFR 147)"
+   ],
+   "rows": [
+    [
+     "Secret or L",
+     "NACLC",
+     "T3R",
+     "10 years"
+    ],
+    [
+     "Top Secret, SCI or Q",
+     "SSBI-PR",
+     "T5R",
+     "5 years"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "32 CFR 147; NRC 87 FR 45237; TW 2.0 Transition Report (Jan 2025); TW 2.0 QPR FY2026-Q3"
+}

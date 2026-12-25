@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/ppra-gives-parents-some-level-of-control-over-their-child-s/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/ppra-gives-parents-some-level-of-control-over-their-child-s",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: research in schools",
+  "title": "PPRA: control over surveys and research materials",
+  "subtitle": "20 U.S.C. 1232h and 34 CFR Part 98 cover what a school asks and uses, not the records it keeps",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Activity at school", "Parent's right", "Rule"],
+     "rows": [
+       ["ED-funded survey on a protected area", "Prior written consent for a minor", "1232h(b)"],
+       ["Any school survey with protected items", "Notice, inspection and opt-out", "1232h(c)(1)(B), (c)(2)"],
+       ["Survey created by a third party", "Inspect it before it is given", "1232h(c)(1)(A)"],
+       ["Materials used in a research program", "Inspect the materials", "34 CFR 98.3"],
+       ["Student data collected for marketing", "Notice and opt-out", "1232h(c)(2)(C)(i)"],
+       ["Non-emergency invasive physical exam", "Notice and opt-out", "1232h(c)(2)(C)(iii)"]
+     ], "highlight": [0, 3]},
+    {"type": "callout", "label": "Not PPRA:", "text": "education records (FERPA). PPRA rights pass to the student at 18 or on emancipation.", "tone": "warn"}
+  ],
+  "source": "20 U.S.C. 1232h; 34 CFR 98.3 and 98.4; U.S. Department of Education, studentprivacy.ed.gov"
+}

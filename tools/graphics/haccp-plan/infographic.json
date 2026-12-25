@@ -1,0 +1,132 @@
+{
+ "file": "haccp-plan-infographic",
+ "kicker": "Food safety",
+ "title": "Who needs a written HACCP plan?",
+ "subtitle": "The rule depends on what you make and where you sell it. Most restaurants need one only for special processes.",
+ "hero": {
+  "value": "7",
+  "label": "principles, and each critical control point gets its own row in the plan",
+  "note": "FDA HACCP Principles & Application Guidelines, 1997"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Who has to write one",
+   "icon": "check",
+   "columns": [
+    "Business",
+    "Written plan?",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Juice processor",
+     "Yes, if hazards are likely",
+     "21 CFR 120.8"
+    ],
+    [
+     "Seafood processor",
+     "Yes, if hazards are likely",
+     "21 CFR 123.6"
+    ],
+    [
+     "Meat or poultry plant",
+     "Yes, if hazards are likely",
+     "9 CFR 417.2"
+    ],
+    [
+     "Other food factory",
+     "A food safety plan instead",
+     "21 CFR 117.126"
+    ],
+    [
+     "Restaurant or store",
+     "Only for special processes",
+     "Food Code 8-201.13"
+    ]
+   ],
+   "note": "State and local rules decide which Food Code edition applies to a restaurant."
+  },
+  {
+   "type": "steps",
+   "title": "Restaurant jobs that trigger a plan",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Curing food, or smoking it to preserve it",
+     "text": "Smoking only for flavor does not count.",
+     "icon": "sun"
+    },
+    {
+     "title": "Making food non-TCS with an additive",
+     "text": "For example vinegar in sushi rice.",
+     "icon": "drop"
+    },
+    {
+     "title": "Vacuum packing, sous vide or cook-chill",
+     "text": "No plan is needed if the pack is labeled, kept at 41°F and the food is taken out within 48 hours.",
+     "icon": "layers"
+    },
+    {
+     "title": "Sprouting seeds or beans",
+     "text": "Needs a variance as well.",
+     "icon": "info"
+    },
+    {
+     "title": "Live shellfish tanks",
+     "text": "When the shellfish are sold for people to eat.",
+     "icon": "drop"
+    }
+   ],
+   "note": "FDA Food Code 2026, 3-502.11, 3-502.12, 4-204.110 and 8-201.13."
+  },
+  {
+   "type": "table",
+   "title": "How long to keep the records",
+   "icon": "clock",
+   "columns": [
+    "Product",
+    "Refrigerated",
+    "Frozen or shelf-stable"
+   ],
+   "rows": [
+    [
+     "Juice",
+     "1 year",
+     "2 years or shelf life, if longer"
+    ],
+    [
+     "Seafood",
+     "1 year",
+     "2 years"
+    ],
+    [
+     "Meat and poultry",
+     "1 year",
+     "2 years"
+    ],
+    [
+     "Cook-chill or sous vide in a restaurant",
+     "6 months",
+     "6 months"
+    ]
+   ],
+   "note": "21 CFR 120.12 and 123.9, 9 CFR 417.5, Food Code 3-502.12(D)."
+  },
+  {
+   "type": "fact",
+   "title": "New in the 2026 Food Code",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Restaurants will need a written food safety management system: procedures, training and monitoring records. It is due within four years after the state or local authority adopts the 2026 Code. It is not a HACCP plan."
+  }
+ ],
+ "sources": [
+  "FDA HACCP Principles & Application Guidelines",
+  "FDA Food Code 2026",
+  "21 CFR 117, 120 and 123",
+  "9 CFR 417"
+ ],
+ "brand": "studydex",
+ "slug": "study-guides/food-safety/haccp-plan"
+}

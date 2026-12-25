@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/informed-consent-is-considered-an-application-of-which-belmont/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/informed-consent-is-considered-an-application-of-which-belmont",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: Belmont Report",
+  "title": "Informed consent applies respect for persons",
+  "subtitle": "Each Belmont principle has one application in Part C of the report",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Principle (Part B)", "Application (Part C)", "Where it shows up in 45 CFR 46"],
+     "rows": [
+       ["Respect for persons", "Informed consent", "46.111(a)(4)-(5), 46.116, 46.117"],
+       ["Beneficence", "Assessment of risks and benefits", "46.111(a)(1)-(2)"],
+       ["Justice", "Selection of subjects", "46.111(a)(3)"]
+     ], "highlight": [0]},
+    {"type": "steps", "title": "The three elements of consent in the Belmont Report", "items": [
+      {"title": "Information", "text": "What a person needs to decide whether to take part."},
+      {"title": "Comprehension", "text": "Presented so the person can understand it."},
+      {"title": "Voluntariness", "text": "Free of coercion and undue influence."}
+    ]}
+  ],
+  "source": "Belmont Report (April 18, 1979), Parts B and C; 45 CFR 46 (2018 Requirements)"
+}

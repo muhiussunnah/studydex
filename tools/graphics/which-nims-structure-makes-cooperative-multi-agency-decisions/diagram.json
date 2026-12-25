@@ -1,0 +1,19 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-nims-structure-makes-cooperative-multi-agency-decisions",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-700.B: NIMS command and coordination",
+  "title": "MAC Groups make cooperative multiagency decisions",
+  "subtitle": "Four NIMS structures work together; only the MAC Group is the policy-level decision body",
+  "blocks": [
+    {"type": "table", "columns": ["NIMS structure", "Role", "Cooperative decisions?"], "rows": [
+      ["MAC Group (policy group)", "Resource priorities and allocation; policy guidance", "Yes: the answer"],
+      ["ICS / Unified Command", "Commands the incident on scene", "No"],
+      ["EOC", "Coordinates information and resources off scene", "No"],
+      ["Joint Information System", "Coordinated public messaging", "No"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Who sits on it:", "tone": "teal", "text": "Agency administrators, executives or their designees, authorized to commit their agency's resources and funds; decisions by consensus."}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017), pp. 22-47; IS-700.B Student Manual (2020), Lessons 4 and 6"
+}

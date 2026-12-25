@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-are-bloodborne-pathogens/infographic-render.webp",
+ "slug": "study-guides/osha-safety/what-are-bloodborne-pathogens",
+ "kicker": "Bloodborne pathogens",
+ "title": "Bloodborne pathogens: the risk and the clock",
+ "subtitle": "What one needlestick can mean, what to do first, and how fast to act.",
+ "hero": {
+  "value": "7",
+  "label": "days or longer: how long hepatitis B virus can stay infectious on a surface",
+  "note": "CDC, MMWR 2018"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Infection risk after one needlestick",
+   "icon": "alert",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Hepatitis B, high end",
+     "value": 62,
+     "text": "62%",
+     "tone": "red"
+    },
+    {
+     "label": "Hepatitis B, low end",
+     "value": 23,
+     "text": "23%",
+     "tone": "red"
+    },
+    {
+     "label": "HIV",
+     "value": 0.23,
+     "text": "0.23%",
+     "tone": "blue"
+    },
+    {
+     "label": "Hepatitis C",
+     "value": 0.2,
+     "text": "0.2%",
+     "tone": "blue"
+    }
+   ],
+   "note": "From an infected source. Hepatitis B depends on how infectious the source is. CDC 2001, 2020, 2025."
+  },
+  {
+   "type": "steps",
+   "title": "If you are exposed, do this now",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Wash or flush",
+     "text": "Soap and water for skin and wounds. Water for the eyes, nose and mouth.",
+     "icon": "check"
+    },
+    {
+     "title": "Report it",
+     "text": "Tell your supervisor at once: what device, what happened, whose blood if known.",
+     "icon": "check"
+    },
+    {
+     "title": "Get medical care right away",
+     "text": "Your employer must make a confidential evaluation available immediately, at no cost.",
+     "icon": "check"
+    }
+   ],
+   "note": "29 CFR 1910.1030(d)(2)(vi) and (f)(3)."
+  },
+  {
+   "type": "table",
+   "title": "The time windows",
+   "icon": "clock",
+   "columns": [
+    "Step",
+    "When"
+   ],
+   "rows": [
+    [
+     "HIV medicine, if needed",
+     "As soon as possible, then 4 weeks"
+    ],
+    [
+     "Hepatitis B vaccine, if unprotected",
+     "Preferably within 24 hours"
+    ],
+    [
+     "Hepatitis C baseline test",
+     "Preferably within 48 hours"
+    ],
+    [
+     "Hepatitis C follow-up tests",
+     "3 to 6 weeks, then 4 to 6 months"
+    ],
+    [
+     "Written medical opinion to you",
+     "Within 15 days after the evaluation"
+    ]
+   ],
+   "note": "Public Health Service 2013; CDC 2018 and 2020; 29 CFR 1910.1030(f)(5)."
+  },
+  {
+   "type": "table",
+   "title": "Who OSHA's standard covers",
+   "icon": "shield",
+   "columns": [
+    "Worker",
+    "Covered?"
+   ],
+   "rows": [
+    [
+     "Designated first aider",
+     "Yes, even with no injuries so far"
+    ],
+    [
+     "Custodian who must clean up blood",
+     "Yes"
+    ],
+    [
+     "Part-time or temporary staff",
+     "Yes"
+    ],
+    [
+     "Good Samaritan coworker",
+     "No, but follow-up is encouraged"
+    ],
+    [
+     "Construction worker",
+     "No, the general duty clause applies"
+    ]
+   ],
+   "note": "OSHA directive CPL 02-02-069."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Study material, not medical advice",
+   "text": "After a real exposure, do not wait for symptoms or test results. Wash, report it and get care."
+  }
+ ],
+ "sources": [
+  "29 CFR 1910.1030, eCFR current to December 21, 2026; OSHA directive CPL 02-02-069",
+  "CDC MMWR 2001 (RR-11), 2018 (RR-1), 2020 (RR-6) and 2025 (RR-1); U.S. Public Health Service, 2013"
+ ]
+}

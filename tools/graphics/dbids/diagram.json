@@ -1,0 +1,28 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/dbids/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/dbids",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Base access",
+ "title": "How a visitor gets on base with DBIDS",
+ "subtitle": "Five steps, and what each ID proves before anyone runs a check",
+ "blocks": [
+  {"type": "steps", "items": [
+   {"title": "Read the base page", "text": "Who needs a sponsor, how early to apply, which ID works."},
+   {"title": "Pre-enroll online", "text": "Your details, your sponsor, the dates and the purpose."},
+   {"title": "Save the code", "text": "The visitor center scans it. A phone camera cannot."},
+   {"title": "Finish in person", "text": "ID check and background check at the visitor center."},
+   {"title": "Scan at the gate", "text": "Use the same ID or pass that was enrolled."}
+  ]},
+  {"type": "table", "title": "What your ID proves on its own",
+   "columns": ["ID", "Who you are", "Background", "Reason to enter"],
+   "rows": [
+    ["Common Access Card", "Yes", "Yes", "Yes"],
+    ["Federal PIV card", "Yes", "Yes", "No"],
+    ["REAL ID license or U.S. passport", "Yes", "No", "No"]
+   ],
+   "highlight": [0]}
+ ],
+ "source": "DoDM 5200.08 Vol. 3, Table 1 (bases with connected scanners); U.S. Naval Academy (July 2026); Camp Murray (January 2023)"
+}

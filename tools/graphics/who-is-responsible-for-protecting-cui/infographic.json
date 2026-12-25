@@ -1,0 +1,120 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/who-is-responsible-for-protecting-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/who-is-responsible-for-protecting-cui",
+ "kicker": "Protecting CUI",
+ "title": "Protecting CUI: your part, whatever your role",
+ "subtitle": "What every authorized holder does, and what changes for contractors.",
+ "hero": {
+  "value": "3",
+  "label": "groups share the duty to protect CUI: DoD military, civilians and contractors",
+  "note": "DoD Mandatory CUI Training; DoDI 5200.48"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Four precautions every holder takes",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Use a controlled environment",
+     "text": "A space with enough security to prevent or detect unauthorized access.",
+     "icon": "shield"
+    },
+    {
+     "title": "Block eyes and ears",
+     "text": "Nobody unauthorized should see the CUI or overhear a talk about it.",
+     "icon": "eye"
+    },
+    {
+     "title": "Keep it with you or behind a barrier",
+     "text": "Outside a controlled environment, use at least one physical barrier.",
+     "icon": "layers"
+    },
+    {
+     "title": "Protect it on federal systems",
+     "text": "Moderate confidentiality or higher, with the matching controls.",
+     "icon": "tool"
+    }
+   ],
+   "note": "32 CFR 2002.14(c) and (g)"
+  },
+  {
+   "type": "table",
+   "title": "Where does CUI go after hours?",
+   "icon": "moon",
+   "columns": [
+    "Your building",
+    "Where to store it"
+   ],
+   "rows": [
+    [
+     "Continuous monitoring of access",
+     "Unlocked desk, cabinet or container is acceptable"
+    ],
+    [
+     "No such security",
+     "Locked desk, file cabinet, bookcase or room"
+    ]
+   ],
+   "note": "DoDI 5200.48, paragraph 4.1.e.(1)"
+  },
+  {
+   "type": "compare",
+   "title": "Federal staff and contractors",
+   "icon": "law",
+   "left": {
+    "title": "Federal",
+    "icon": "law",
+    "tone": "navy",
+    "value": "800-53",
+    "caption": "NIST controls, moderate or higher",
+    "points": [
+     "Duty: 32 CFR 2002, DoDI 5200.48",
+     "The creator decides what is CUI",
+     "Report through your component"
+    ]
+   },
+   "right": {
+    "title": "Contractor",
+    "icon": "tool",
+    "tone": "blue",
+    "value": "800-171",
+    "caption": "NIST Rev. 2, as DoD requires",
+    "points": [
+     "Duty: DFARS clause in the contract",
+     "The program office says what is CUI",
+     "Cyber incidents to DoD in 72 hours"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "If something goes wrong",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Stop the spread",
+     "text": "Secure the document or close the share.",
+     "icon": "shield"
+    },
+    {
+     "title": "Report it",
+     "text": "Supervisor, security manager or CUI program office.",
+     "icon": "alert"
+    },
+    {
+     "title": "Keep protecting it",
+     "text": "A leak does not end its CUI status.",
+     "icon": "check"
+    }
+   ],
+   "note": "Unintentional errors can also be misuse: 32 CFR 2002.4(ee)"
+  }
+ ],
+ "sources": [
+  "32 CFR 2002.4, 2002.14 and 2002.18(j) (eCFR, checked December 2026)",
+  "DoDI 5200.48 (March 6, 2020); DoD Mandatory CUI Training",
+  "DFARS 252.204-7012 and DoD class deviation 2024-O0013 (NIST SP 800-171 Rev. 2)"
+ ]
+}

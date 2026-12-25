@@ -1,0 +1,61 @@
+{
+ "kicker": "HIPAA violations",
+ "title": "Was it a HIPAA violation to look or share?",
+ "subtitle": "It is one only when all three answers are yes",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Bound by HIPAA?",
+     "text": "A health plan, clearinghouse, provider that bills electronically, or their business associate"
+    },
+    {
+     "title": "Is it PHI?",
+     "text": "Not a school record under FERPA or a file held as an employer"
+    },
+    {
+     "title": "No rule allows it?",
+     "text": "No consent, treatment, public interest or other permission fits"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Four everyday cases run through the questions",
+   "columns": [
+    "Situation",
+    "Where it stops",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "A gym asks if you are vaccinated",
+     "Question 1: a gym is not covered",
+     "Not a violation"
+    ],
+    [
+     "HR keeps your sick note on file",
+     "Question 2: an employment record is not PHI",
+     "Not a violation"
+    ],
+    [
+     "A nurse updates the relative you brought in",
+     "Question 3: 164.510(b) allows it",
+     "Not a violation"
+    ],
+    [
+     "A coworker opens a neighbor's chart",
+     "It does not stop: no rule allows it",
+     "Violation"
+    ]
+   ]
+  }
+ ],
+ "source": "45 CFR 160.103, 164.502, 164.510(b)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/hipaa-violation-examples/diagram-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-violation-examples",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

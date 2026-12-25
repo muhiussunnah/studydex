@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/classified-information-can-be-safeguarded-by-using/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/classified-information-can-be-safeguarded-by-using",
+ "kicker": "Safeguarding",
+ "title": "Safeguarding classified information: the numbers and the wrapping",
+ "subtitle": "Response times, time limits and approval levels behind the refresher question.",
+ "hero": {
+  "value": "All 3",
+  "label": "GSA-approved vaults, secure rooms and secure telephones are all correct answers",
+  "note": "DoD Annual Security Awareness Refresher, select all that apply"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "How fast someone must answer the alarm",
+   "icon": "alert",
+   "unit": " min",
+   "max": 30,
+   "items": [
+    {
+     "label": "Secret, secure room",
+     "value": 30,
+     "text": "30 min",
+     "tone": "blue"
+    },
+    {
+     "label": "Top Secret, container",
+     "value": 15,
+     "text": "15 min",
+     "tone": "navy"
+    },
+    {
+     "label": "Top Secret, secure room with security in depth",
+     "value": 15,
+     "text": "15 min",
+     "tone": "navy"
+    },
+    {
+     "label": "Top Secret, secure room without it",
+     "value": 5,
+     "text": "5 min",
+     "tone": "red"
+    }
+   ],
+   "note": "32 CFR 2001.43(b), where an alarm is the control used."
+  },
+  {
+   "type": "compare",
+   "title": "Wrap it in two layers",
+   "icon": "layers",
+   "left": {
+    "title": "Inner layer",
+    "icon": "eye",
+    "tone": "navy",
+    "value": "Marked",
+    "caption": "sealed so tampering shows",
+    "points": [
+     "Sender and recipient addresses",
+     "Highest classification inside",
+     "Warning notices, attention line"
+    ]
+   },
+   "right": {
+    "title": "Outer layer",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Plain",
+    "caption": "opaque, sealed, says nothing",
+    "points": [
+     "Sender and recipient addresses",
+     "No classification marking",
+     "Addressed to an office, not a person"
+    ]
+   },
+   "note": "32 CFR 2001.46(b); DoDM 5200.01, Vol. 3, Enclosure 4."
+  },
+  {
+   "type": "stats",
+   "title": "Time limits worth knowing",
+   "icon": "check",
+   "items": [
+    {
+     "value": "2 hours",
+     "label": "between checks of a Top Secret container, if checks are the control used",
+     "icon": "eye",
+     "tone": "blue"
+    },
+    {
+     "value": "180 days",
+     "label": "before working papers are controlled as a finished document",
+     "icon": "info",
+     "tone": "green"
+    },
+    {
+     "value": "2 years",
+     "label": "maximum life of a DD Form 2501 courier card",
+     "icon": "law",
+     "tone": "amber"
+    }
+   ],
+   "note": "32 CFR 2001.43 and 2001.24; DoDM 5200.01, Vol. 3."
+  },
+  {
+   "type": "table",
+   "title": "Who can approve classified work at home?",
+   "icon": "law",
+   "columns": [
+    "Level",
+    "Lowest approval level in DoD"
+   ],
+   "rows": [
+    [
+     "Top Secret",
+     "Named senior leaders, such as a military department secretary or combatant commander"
+    ],
+    [
+     "Secret and Confidential",
+     "DoD component head, or major command level if delegated"
+    ],
+    [
+     "All levels",
+     "A GSA-approved container must be supplied for the home"
+    ]
+   ],
+   "note": "DoDM 5200.01, Vol. 3, Enclosure 2 (Change 1 text)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Found it unattended?",
+   "text": "Take control of it if you can, do not read it, and notify security at once. Save the details for a secure line."
+  }
+ ],
+ "sources": [
+  "32 CFR Part 2001, Subparts C and E (eCFR, December 2026)",
+  "DoDM 5200.01, Volume 3 (Change 1 text, March 2012)",
+  "CDSE, Introduction to Information Security"
+ ]
+}

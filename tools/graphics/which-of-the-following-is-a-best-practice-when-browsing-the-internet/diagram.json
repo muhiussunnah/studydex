@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-best-practice-when-browsing-the-internet/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-of-the-following-is-a-best-practice-when-browsing-the-internet",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: browsing the internet",
+  "title": "Best practice: confirm the site uses an encrypted link",
+  "subtitle": "Look for h-t-t-p-s in the URL or the browser's encryption icon, and control which sites can store cookies",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Set the browser to prompt", "text": "If you have the option, get asked each time a site wants to store a cookie."},
+      {"title": "Trust only reputable sites", "text": "Accept cookies only from reputable, trusted websites."},
+      {"title": "Confirm encryption", "text": "Look for h-t-t-p-s in the URL or an icon showing encryption works."},
+      {"title": "Take extra care", "text": "Especially on sites that ask for card or personal details."}
+    ]},
+    {"type": "table", "title": "Which statement is a best practice?",
+     "columns": ["Statement", "Verdict and reason"],
+     "rows": [
+       ["Look for h-t-t-p-s in the URL name", "BEST PRACTICE: course wording"],
+       ["Look for an icon that shows encryption is functioning", "BEST PRACTICE: also course wording"],
+       ["Accept cookies from any site so pages work", "No: only reputable, trusted websites"],
+       ["Any site with https is safe to trust", "No: not all https sites are legitimate"]
+     ], "highlight": [0, 1]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety (Cookies section)"
+}

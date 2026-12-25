@@ -1,0 +1,144 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/steps-in-derivative-classification/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/steps-in-derivative-classification",
+ "kicker": "Derivative classification",
+ "title": "Original vs derivative classification, on one page",
+ "subtitle": "Who decides, who carries the decision forward, which sources count, and what the marking block says.",
+ "hero": {
+  "value": "2 years",
+  "label": "Derivative classifiers must be trained at least this often, or their authority is suspended until they are",
+  "note": "E.O. 13526 Sec. 2.1(d); 32 CFR 2001.70(d)(3). OCAs train at least once each calendar year."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two kinds of classification",
+   "icon": "law",
+   "left": {
+    "title": "Original",
+    "icon": "law",
+    "tone": "navy",
+    "value": "OCA",
+    "caption": "an official authorized in writing to classify",
+    "points": [
+     "Makes the initial determination that information needs protection",
+     "Sets the level, the reason and the declassification date",
+     "Signs or approves the security classification guide"
+    ]
+   },
+   "right": {
+    "title": "Derivative",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "You",
+    "caption": "any cleared person whose work restates classified information",
+    "points": [
+     "Incorporates, paraphrases, restates or generates already classified information in new form",
+     "Carries the existing markings forward",
+     "Needs no original classification authority"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Which sources count",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "SCG",
+     "label": "Security classification guide, issued by an OCA: the primary source",
+     "icon": "shield",
+     "tone": "blue"
+    },
+    {
+     "value": "Source doc",
+     "label": "A properly marked classified document",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "DD 254",
+     "label": "Contractors: names the guides and documents to use, but is not itself a source",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "Memory",
+     "label": "Never allowed, and neither are general rules about broad classes of information",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ],
+   "note": "CDSE: the only two authorized sources are an SCG and a properly marked source document."
+  },
+  {
+   "type": "steps",
+   "title": "Three ways classified information gets into a new document",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Contained in",
+     "text": "The classified fact is stated in the new text, so its classification is clear without extra analysis.",
+     "icon": "check"
+    },
+    {
+     "title": "Revealed by",
+     "text": "The fact is not stated, but a reader can work it out by analysis or interpretation.",
+     "icon": "eye"
+    },
+    {
+     "title": "Compilation",
+     "text": "Items that are unclassified (or lower) alone reveal a classified association when combined. Only an OCA decides this, usually through the SCG.",
+     "icon": "layers"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The classification authority block on a derivative document",
+   "icon": "tool",
+   "columns": [
+    "Line",
+    "What goes on it",
+    "ISOO booklet example"
+   ],
+   "rows": [
+    [
+     "Classified By",
+     "The derivative classifier, by name and position or personal identifier",
+     "Joe Carver, Director"
+    ],
+    [
+     "Derived From",
+     "The source document or guide, with agency and date; or \"Multiple Sources\" plus a list",
+     "Department of Good Works Memorandum dated June 27, 2010"
+    ],
+    [
+     "Declassify On",
+     "Carried forward from the source; the longest duration if several; YYYYMMDD",
+     "20151231"
+    ],
+    [
+     "Reason",
+     "Not carried forward on derivative documents",
+     "(left off)"
+    ]
+   ],
+   "note": "Example values are ISOO's own fictional training example, not a real document."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Not a step in derivative classification",
+   "text": "Making the initial determination that information requires protection is original classification. Recommending markings for someone else to apply is not a step either: the derivative classifier marks the document."
+  }
+ ],
+ "sources": [
+  "E.O. 13526 (Dec 29, 2009), Secs. 1.3, 1.7(e), 2.1, 6.1",
+  "32 CFR 2001.22 and 2001.70",
+  "ISOO Marking booklet and Derivative Classification Training (Aug 2017)",
+  "CDSE IF103.16 student guide, glossary and job aid"
+ ]
+}

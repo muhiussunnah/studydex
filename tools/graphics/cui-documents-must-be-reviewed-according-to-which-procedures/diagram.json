@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/cui-documents-must-be-reviewed-according-to-which-procedures/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "DoD Mandatory CUI Training",
+  "title": "Before CUI is destroyed: Records Management",
+  "subtitle": "Records rules decide whether CUI may be destroyed; CUI rules decide how",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "No longer needed", "text": "The agency no longer needs the information."},
+      {"title": "Records Management", "text": "Identify the record as temporary or permanent."},
+      {"title": "Schedule allows", "text": "A NARA-approved disposition schedule permits it."},
+      {"title": "Destroy", "text": "Unreadable, indecipherable and unrecoverable."}
+    ]},
+    {"type": "table", "title": "The four answer choices",
+     "columns": ["Choice", "Verdict"],
+     "rows": [
+       ["Safeguarding", "Wrong: protects CUI while it is held"],
+       ["Transmission", "Wrong: covers how CUI is sent"],
+       ["Records Management", "Correct: decides if destruction is allowed"],
+       ["Marking", "Wrong: applied at creation"]
+     ], "highlight": [2]}
+  ],
+  "source": "DoD Mandatory CUI Training (Handling of CUI, final exam); 32 CFR 2002.14(f); DoDI 5200.48"
+}

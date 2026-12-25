@@ -1,0 +1,44 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-statements-is-true-regarding/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-statements-is-true-regarding",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI peer review",
+ "title": "Disclose a conflict to whoever assigned the review",
+ "subtitle": "How journals and NIH grant review handle a reviewer's conflict of interest",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Journal manuscript (ICMJE)",
+    "tone": "teal",
+    "points": [
+     "Tell the editor",
+     "Declare conflicts; recuse if one exists",
+     "Keep the manuscript confidential",
+     "Do not retain a copy",
+     "Ask before using AI tools"
+    ]
+   },
+   "right": {
+    "title": "NIH grant review (42 CFR 52h.5)",
+    "tone": "teal",
+    "points": [
+     "Tell the funding agency",
+     "Real conflict: recuse unless waived",
+     "Employee of the applicant: real conflict",
+     "Appearance of conflict: recusal unless waived",
+     "Review meetings are closed (52h.6)"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Not allowed without permission:",
+   "tone": "bad",
+   "text": "handing the review to a student, sharing it with colleagues, or using its ideas (ORI)."
+  }
+ ],
+ "source": "ICMJE Recommendations; 42 CFR 52h.5 and 52h.6; ORI Introduction to the Responsible Conduct of Research, ch. 10"
+}

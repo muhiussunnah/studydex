@@ -1,0 +1,78 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/scaffold-blank-are-the-workers-qualified-to-design-scaffolds/diagram-render.webp",
+  "slug": "study-guides/osha-safety/scaffold-blank-are-the-workers-qualified-to-design-scaffolds",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Scaffold roles: 29 CFR Subpart L",
+  "title": "Scaffold designers: a qualified person",
+  "subtitle": "Who designs, when an engineer is required, and who inspects",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Roles",
+          "type": "table",
+          "columns": [
+            "Role",
+            "Duty"
+          ],
+          "rows": [
+            [
+              "Qualified person",
+              "Designs every scaffold; trains users"
+            ],
+            [
+              "Registered engineer",
+              "Tall, outrigger or ridden-while-moved"
+            ],
+            [
+              "Competent person",
+              "Supervises erection; inspects each shift"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "title": "Engineer design required above",
+          "type": "bars",
+          "unit": " ft",
+          "max": 125,
+          "items": [
+            {
+              "label": "Pole",
+              "value": 60,
+              "tone": "teal",
+              "text": "60 ft"
+            },
+            {
+              "label": "Tube and coupler",
+              "value": 125,
+              "tone": "teal",
+              "text": "125 ft"
+            },
+            {
+              "label": "Fabricated frame",
+              "value": 125,
+              "tone": "teal",
+              "text": "125 ft"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Always:",
+      "tone": "ok",
+      "text": "Outrigger scaffolds need a registered engineer's design, 1926.452(i)(8)."
+    }
+  ],
+  "source": "29 CFR 1926.450(b), 1926.451(a)(6), (f), 1926.452, 1926.454"
+}

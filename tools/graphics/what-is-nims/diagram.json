@@ -1,0 +1,65 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-nims/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/what-is-nims",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "National Incident Management System",
+ "title": "NIMS: 3 principles and 3 components",
+ "subtitle": "Principles say how to think. Components are the parts of the system.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Guiding principles",
+   "columns": [
+    "Principle",
+    "The problem it solves",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Flexibility",
+     "No two incidents are alike",
+     "A minor crash or a hurricane"
+    ],
+    [
+     "Standardization",
+     "Strangers have to work together",
+     "One job title, one meaning"
+    ],
+    [
+     "Unity of effort",
+     "Each agency has its own authority",
+     "Shared goals, separate crews"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Components",
+   "columns": [
+    "Component",
+    "What it covers",
+    "Includes"
+   ],
+   "rows": [
+    [
+     "Resource Management",
+     "People, equipment, supplies, teams",
+     "Typing, credentialing, mutual aid"
+    ],
+    [
+     "Command and Coordination",
+     "Who leads and how groups connect",
+     "ICS, EOCs, MAC Groups, JIS"
+    ],
+    [
+     "Communications and Information Management",
+     "What people need to decide",
+     "Shared, checked information"
+    ]
+   ]
+  }
+ ],
+ "source": "NIMS, third edition (October 2017), pp. 1-3 and 19. Problem and example wording by StudyDex."
+}

@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/a-provides-contrast-with-the-main-character/diagram-render.webp",
+ "slug": "study-guides/literature-writing/a-provides-contrast-with-the-main-character",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Literary term: foil",
+ "title": "A foil is the character who makes the hero stand out",
+ "subtitle": "The name comes from the thin metal leaf jewelers set under a gem to make it shine",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Find the shared situation",
+     "text": "Both characters face the same test, loss or setting."
+    },
+    {
+     "title": "Spot the key difference",
+     "text": "One acts, chooses or believes the opposite way."
+    },
+    {
+     "title": "Ask what it reveals",
+     "text": "The difference sharpens a trait of the main character."
+    },
+    {
+     "title": "Contrast, not conflict",
+     "text": "A foil can be a friend. An antagonist opposes the hero."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three classic pairs",
+   "columns": [
+    "Pair",
+    "Shared situation",
+    "What the contrast reveals"
+   ],
+   "rows": [
+    [
+     "Hamlet and Laertes",
+     "Each has a father killed",
+     "Laertes rushes to revenge; Hamlet delays"
+    ],
+    [
+     "Holmes and Watson",
+     "The same cases and rooms",
+     "Watson's ordinary reasoning shows Holmes's genius"
+    ],
+    [
+     "Darcy and Wickham",
+     "Wickham's father was steward to Darcy's",
+     "Wickham's charm hides lies; Darcy's pride hides honesty"
+    ]
+   ]
+  }
+ ],
+ "source": "Merriam-Webster, foil; Folger Shakespeare Library, Hamlet 5.2; Doyle, The Hound of the Baskervilles, ch. 1; Austen, Pride and Prejudice"
+}

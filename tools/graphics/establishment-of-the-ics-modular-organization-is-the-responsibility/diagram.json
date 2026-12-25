@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/establishment-of-the-ics-modular-organization-is-the-responsibility/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/establishment-of-the-ics-modular-organization-is-the-responsibility",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS 100: modular organization",
+  "title": "The Incident Commander establishes the ICS organization",
+  "subtitle": "Or Unified Command when agencies share command. Only the positions the incident needs are filled.",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Establish command", "text": "The IC or Unified Command sets up command at the start (p. 22)."},
+      {"title": "Hold every function", "text": "Unassigned functions stay with the IC until delegated (p. 28)."},
+      {"title": "Staff what is needed", "text": "The IC fills Command and General Staff posts as needed (p. 81)."},
+      {"title": "Delegate downward", "text": "Section chiefs add branches, divisions, groups or units (p. 81)."}
+    ]},
+    {"type": "table", "title": "Who builds the ICS organization, by source",
+     "columns": ["Source", "Wording"],
+     "rows": [
+       ["NIMS 3rd edition, October 2017, p. 20", "Incident Commander (or Unified Command) and EOC director"],
+       ["NIMS, December 2008, p. 47", "Incident Command"],
+       ["FEMA ICS Review Document, March 2018", "IC duty: establish the ICS organization needed"]
+     ], "highlight": [0]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, 2017) pp. 20-28 and Appendix A; NIMS (2008) p. 47; FEMA EMI ICS Review Document (2018)"
+}

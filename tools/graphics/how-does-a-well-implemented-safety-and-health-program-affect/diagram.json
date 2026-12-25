@@ -1,0 +1,54 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-does-a-well-implemented-safety-and-health-program-affect/diagram-render.webp",
+  "slug": "study-guides/osha-safety/how-does-a-well-implemented-safety-and-health-program-affect",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA Recommended Practices (2016)",
+  "title": "A good safety program improves retention",
+  "subtitle": "How OSHA links safety and health programs to keeping workers",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Find and fix hazards together",
+          "text": "Management and workers collaborate."
+        },
+        {
+          "title": "Trust and communication grow",
+          "text": "OSHA's words for the effect."
+        },
+        {
+          "title": "Fewer injured or lost workers",
+          "text": "Less disruption and turnover."
+        },
+        {
+          "title": "Better morale and retention",
+          "text": "Listed benefits in OSHA 3885."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "2.7x",
+          "label": "Indirect costs vs direct costs of incidents, incl. replacing workers",
+          "tone": "warn"
+        },
+        {
+          "value": "7",
+          "label": "Core elements in the 2016 Recommended Practices",
+          "tone": "teal"
+        },
+        {
+          "value": "1989",
+          "label": "Earlier OSHA program guidelines the 2016 version updates",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "OSHA 3885, Recommended Practices for Safety and Health Programs (Oct 2016)"
+}

@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-these-is-true-about-intense-emotions/diagram-render.webp",
+  "slug": "study-guides/psychology/which-of-these-is-true-about-intense-emotions",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Psychology: emotion",
+  "title": "True: intense emotions are a normal part of life",
+  "subtitle": "An emotion reacts to an event and passes; a mood lingers. Very high arousal makes complex thinking harder.",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Emotion", "tone": "ok", "points": ["A reaction to a specific experience", "Can be intense", "Rises with the event, then passes"]},
+     "right": {"title": "Mood", "tone": "gray", "points": ["Prolonged affective state", "Less intense", "No specific triggering experience"]}},
+    {"type": "table",
+     "columns": ["Statement", "Verdict"],
+     "rows": [
+       ["Intense emotions are a normal part of life", "TRUE"],
+       ["They are a sign of mental illness", "False: only if highly disturbing and disruptive"],
+       ["They never affect thinking", "False: high arousal hurts complex tasks"],
+       ["Nothing can be done about them", "False: people regulate emotions"]
+     ], "highlight": [0]}
+  ],
+  "source": "OpenStax Psychology 2e, 10.1 Motivation (Yerkes-Dodson), 10.4 Emotion, 15.1 What Are Psychological Disorders?"
+}

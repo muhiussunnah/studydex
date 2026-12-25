@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-providing-proof-of-life-what-information-should-you-include/diagram-render.webp",
+  "slug": "study-guides/government-civics/when-providing-proof-of-life-what-information-should-you-include",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Code of Conduct / SERE",
+  "title": "A proof of life answers three questions",
+  "subtitle": "All three elements are correct on the select-all question",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "A verifiable date", "text": "Shows when you were alive. It must be checkable against something the captor does not control."},
+      {"title": "Health and welfare", "text": "Shows what condition you are in, so your side knows what care you may need."},
+      {"title": "Who is held", "text": "You and your fellow captives' identities account for everyone, not only the person on camera."}
+    ]},
+    {"type": "callout", "label": "Leave out:", "tone": "bad", "text": "Unit, mission, plans or locations. Code of Conduct Article V: evade questions beyond name, rank, service number and date of birth."},
+    {"type": "callout", "label": "Same idea in law:", "tone": "teal", "text": "Geneva Convention III, Article 70: a capture card telling relatives of the capture, address and state of health."}
+  ],
+  "source": "SERE study keys; E.O. 10631 as amended (Code of Conduct); Geneva Convention III (1949), Article 70"
+}

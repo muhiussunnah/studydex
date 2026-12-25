@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/prior-to-foreign-travel-all-dod-government-personnel-must/diagram-render.webp",
+  "slug": "study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Foreign travel",
+  "title": "Notify security and keep AT/FP Level 1 current",
+  "subtitle": "What all DoD government personnel do before official or unofficial foreign travel",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Advance notice", "text": "Tell the Security Office about official and unofficial trips and get approval before you go."},
+      {"title": "Defensive briefing", "text": "Before travel or at least once a year; a country-specific CI briefing if your destination needs one."},
+      {"title": "AT/FP Level 1 current", "text": "Your antiterrorism training must be current before you leave."},
+      {"title": "Clearance if official", "text": "Country, theater or special area clearance in APACS, per the Foreign Clearance Guide."}
+    ]},
+    {"type": "callout", "label": "If detained or harassed abroad:", "tone": "warn", "text": "Contact the nearest U.S. Consulate, Defense Attache, Embassy Regional Security Officer or Post Duty Officer."},
+    {"type": "callout", "label": "After the trip:", "tone": "teal", "text": "Report itinerary deviations and unplanned Canada or Mexico day trips within five business days of return (SEAD 3)."}
+  ],
+  "source": "CDSE IF142 student guide (2024); SEAD 3; DoD Foreign Clearance Guide; Federal Register, NISPOM rule (2020)"
+}

@@ -1,0 +1,29 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/cmmc-level-2-requirements/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/cmmc-level-2-requirements",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "CMMC Level 2 scoring",
+ "title": "Four families hold over half the points you can lose",
+ "subtitle": "Most points lost if every requirement in a family is not met. You start at 110; the 14 families add up to 313.",
+ "blocks": [
+  {"row": [
+   {"type": "bars", "unit": "", "max": 60, "items": [
+    {"label": "Access Control", "value": 54, "text": "54", "tone": "teal"},
+    {"label": "System and Comms", "value": 42, "text": "42", "tone": "teal"},
+    {"label": "Configuration", "value": 33, "text": "33", "tone": "teal"},
+    {"label": "System Integrity", "value": 31, "text": "31", "tone": "teal"},
+    {"label": "Identification", "value": 27, "text": "27", "tone": "gray"},
+    {"label": "Media Protection", "value": 23, "text": "23", "tone": "gray"},
+    {"label": "Audit", "value": 19, "text": "19", "tone": "gray"}]},
+   {"type": "bars", "unit": "", "max": 60, "items": [
+    {"label": "Maintenance", "value": 18, "text": "18", "tone": "gray"},
+    {"label": "Physical", "value": 14, "text": "14", "tone": "gray"},
+    {"label": "Security Assessment", "value": 13, "text": "13", "tone": "gray"},
+    {"label": "Training", "value": 11, "text": "11", "tone": "gray"},
+    {"label": "Incident Response", "value": 11, "text": "11", "tone": "gray"},
+    {"label": "Risk Assessment", "value": 9, "text": "9", "tone": "gray"},
+    {"label": "Personnel Security", "value": 8, "text": "8", "tone": "gray"}]}
+  ], "widths": [1, 1]}
+ ],
+ "source": "Our count from NIST SP 800-171 Rev. 2 and the point values in 32 CFR 170.24"
+}

@@ -1,0 +1,33 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-group-of-core-capabilities-spans-all-seven-community-lifelines/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-group-of-core-capabilities-spans-all-seven-community-lifelines",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NRF 2019, Table 2",
+  "title": "Five core capabilities span all seven lifelines",
+  "subtitle": "Planning, Public Information and Warning, and Operational Coordination also apply to all five mission areas",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "Lifeline-specific capabilities (examples)",
+       "columns": ["Lifeline", "Related capabilities"],
+       "rows": [
+         ["Safety and Security", "Law enforcement, fire, search and rescue"],
+         ["Food, Water, Shelter", "Mass Care; Logistics and Supply Chain"],
+         ["Health and Medical", "Public Health and EMS; Fatality Mgmt"],
+         ["Energy (Power and Fuel)", "Logistics and Supply Chain"],
+         ["Communications", "Operational Communications"],
+         ["Transportation", "Critical Transportation"],
+         ["Hazardous Material", "Environmental Response"]
+       ]},
+      {"type": "steps", "title": "Spans all seven lifelines", "items": [
+         {"title": "Planning", "text": "All five mission areas"},
+         {"title": "Public Info and Warning", "text": "All five mission areas"},
+         {"title": "Operational Coordination", "text": "All five mission areas"},
+         {"title": "Situational Assessment", "text": "Not common to all mission areas"},
+         {"title": "Infrastructure Systems", "text": "Not common to all mission areas"}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "FEMA, National Response Framework, 4th edition (2019), Table 2, p. 13; FEMA Mission Areas and Core Capabilities"
+}

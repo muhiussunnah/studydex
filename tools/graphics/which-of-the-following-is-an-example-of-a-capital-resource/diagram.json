@@ -1,0 +1,29 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-example-of-a-capital-resource/diagram-render.webp",
+  "slug": "study-guides/economics/which-of-the-following-is-an-example-of-a-capital-resource",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: factors of production",
+  "title": "A capital resource is a human-made tool used to make other goods",
+  "subtitle": "It must pass both tests: people made it, and it is used to produce goods or services",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "The two-part test", "items": [
+        {"title": "Did people make it?", "text": "Coal, water and trees fail: nature supplied them."},
+        {"title": "Is it used to produce?", "text": "A meal you eat fails: it makes nothing else."}
+      ]},
+      {"type": "table", "title": "How common quiz items sort",
+       "columns": ["Item", "Resource type"],
+       "rows": [
+         ["Machinery or tools", "Capital"],
+         ["Factory building", "Capital"],
+         ["Oven in a pizza shop", "Capital"],
+         ["Coal or water", "Natural resource"],
+         ["A worker's skills", "Human resource (labor)"],
+         ["Money", "Not capital: it produces nothing"]
+       ], "highlight": [0, 1, 2]}
+    ], "widths": [2, 3]}
+  ],
+  "source": "OpenStax Introduction to Business 1.1; OpenStax Principles of Economics 3e, 7.2 and 20.3"
+}

@@ -1,0 +1,64 @@
+{
+ "kicker": "PHI test",
+ "title": "Is it PHI? It takes three yes answers",
+ "subtitle": "One no takes the information out of HIPAA's definition",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "About health, care or payment?",
+     "text": "Past, present or future, spoken or recorded"
+    },
+    {
+     "title": "Does it identify the person?",
+     "text": "Or could it reasonably be used to identify them"
+    },
+    {
+     "title": "Held by a covered entity?",
+     "text": "Or its business associate, and outside the exclusions"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The course question, run through the test",
+   "columns": [
+    "Option",
+    "Where it stops",
+    "PHI?"
+   ],
+   "highlight": [
+    0
+   ],
+   "rows": [
+    [
+     "Name and diagnosis in a progress report",
+     "It does not stop: three yes answers",
+     "Yes"
+    ],
+    [
+     "Health information in employment records",
+     "Question 3: excluded",
+     "No"
+    ],
+    [
+     "Eye exam taken at the DMV",
+     "Question 3: not a covered entity",
+     "No"
+    ],
+    [
+     "Records of people dead over 50 years",
+     "Question 3: excluded",
+     "No"
+    ]
+   ]
+  }
+ ],
+ "source": "45 CFR 160.103 (eCFR, December 2026)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/protected-health-information/diagram-render.webp",
+ "slug": "study-guides/health-medicine/protected-health-information",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

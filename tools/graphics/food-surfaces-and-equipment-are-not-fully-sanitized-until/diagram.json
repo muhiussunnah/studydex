@@ -1,0 +1,45 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/food-surfaces-and-equipment-are-not-fully-sanitized-until/diagram-render.webp",
+  "slug": "study-guides/food-safety/food-surfaces-and-equipment-are-not-fully-sanitized-until",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: sanitizing",
+  "title": "Not fully sanitized until the surface has air-dried",
+  "subtitle": "The five steps for food-contact surfaces in FDA Food Code 2026 (same in 2022)",
+  "blocks": [
+    {
+      "type": "steps",
+      "title": "Clean and sanitize in this order",
+      "items": [
+        {
+          "title": "1. Scrape",
+          "text": "Remove food debris (§4-603.12)"
+        },
+        {
+          "title": "2. Wash",
+          "text": "Detergent and water loosen soil (§4-603.14)"
+        },
+        {
+          "title": "3. Rinse",
+          "text": "Remove cleaning chemicals (§4-603.16)"
+        },
+        {
+          "title": "4. Sanitize",
+          "text": "171°F water for 30 s, or a chemical at its contact time (§4-703.11)"
+        },
+        {
+          "title": "5. Air-dry",
+          "text": "Air-dry or drain before food contact (§4-901.11)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not allowed:",
+      "tone": "bad",
+      "text": "Drying equipment or utensils with a cloth (§4-901.11(B)). Air-dried utensils may only be polished with a clean, dry cloth."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§4-603.12, 4-603.14, 4-603.16, 4-703.11, 4-901.11"
+}

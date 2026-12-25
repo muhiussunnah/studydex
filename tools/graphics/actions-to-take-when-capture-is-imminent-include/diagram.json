@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/actions-to-take-when-capture-is-imminent-include/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/actions-to-take-when-capture-is-imminent-include",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Code of Conduct / SERE 100.2",
+  "title": "When capture is imminent: all four options count",
+  "subtitle": "Published SERE 100.2 keys mark every option on the select-all question correct",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Communicate", "text": "Tell your side what is happening, if you can. Your own report is the best confirmation (JP 3-50)."},
+      {"title": "Sanitize", "text": "Remove or destroy anything of intelligence value. A captor may take military documents (GC III Art. 18)."},
+      {"title": "Keep your phone", "text": "Try to retain your personal cell phone, as the keys mark correct. Clear anything sensitive on it."},
+      {"title": "Leave evidence", "text": "Leave signs of your presence at the capture point so recovery forces know where you were."}
+    ]},
+    {"type": "callout", "label": "Then the Code of Conduct applies:", "tone": "teal", "text": "Never surrender of your own free will (Art. II); resist by all means available and make every effort to escape (Art. III)."}
+  ],
+  "source": "SERE 100.2 study keys; Geneva Convention III (1949), Art. 18; JP 3-50, Personnel Recovery; E.O. 10631"
+}

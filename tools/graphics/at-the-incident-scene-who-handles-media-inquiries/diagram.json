@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/at-the-incident-scene-who-handles-media-inquiries/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/at-the-incident-scene-who-handles-media-inquiries",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS Command Staff",
+  "title": "Media inquiries go to the PIO",
+  "subtitle": "Each Command Staff officer has a different audience; command approves every release",
+  "blocks": [
+    {"type": "table", "columns": ["Command Staff officer", "Point of contact for", "Handles media?"], "rows": [
+      ["Public Information Officer", "The public, the media and others with information needs", "Yes"],
+      ["Liaison Officer", "Agency and organization representatives not in Unified Command", "No"],
+      ["Safety Officer", "Health and safety of incident personnel; stops unsafe acts", "No"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Who approves:", "tone": "teal", "text": "The IC or Unified Command approves every release and names one lead PIO if several agencies send PIOs."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 27, 42, 113-114; FEMA IS-700.B SM-98"
+}

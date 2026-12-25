@@ -1,0 +1,51 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/why-is-it-important-to-engage-communities-in-preparedness-efforts/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/why-is-it-important-to-engage-communities-in-preparedness-efforts",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "NRF 2019 / Whole Community",
+ "title": "Engage communities: learn needs, use contributions",
+ "subtitle": "The National Response Framework's reason, and the three FEMA principles behind it",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "callout",
+     "label": "NRF 2019, p. 26:",
+     "tone": "teal",
+     "text": "Engaging community groups identifies their needs and takes advantage of their potential contributions."
+    },
+    {
+     "type": "callout",
+     "label": "Communities in the NRF:",
+     "tone": "gray",
+     "text": "Faith-based and voluntary organizations, neighborhood partnerships, advocacy groups, academia, cultural and social groups, associations."
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "FEMA Whole Community principles (FDOC 104-008-1, 2011)",
+   "items": [
+    {
+     "title": "Understand needs",
+     "text": "Meet the community's actual needs"
+    },
+    {
+     "title": "Engage and empower",
+     "text": "Make every part of the community part of the team"
+    },
+    {
+     "title": "Strengthen what works",
+     "text": "Build on networks that already work daily"
+    }
+   ]
+  }
+ ],
+ "source": "FEMA, National Response Framework, 4th edition (2019), p. 26; FEMA, A Whole Community Approach to Emergency Management (2011), p. 4"
+}

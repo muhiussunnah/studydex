@@ -1,0 +1,47 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-person-who-responds-but-is-not-fully-awake-should-be-placed/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/a-person-who-responds-but-is-not-fully-awake-should-be-placed",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "First aid positioning",
+  "title": "Drowsy but breathing normally: place them on their side",
+  "subtitle": "Match the position to breathing, alertness and possible injury",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Person's condition",
+        "Position"
+      ],
+      "rows": [
+        [
+          "Unresponsive, not breathing normally or only gasping",
+          "On the back: call 911 and start CPR"
+        ],
+        [
+          "Decreased alertness, nontraumatic cause, breathing normally",
+          "Recovery (side-lying) position"
+        ],
+        [
+          "Possible neck, back, hip or pelvic injury",
+          "Leave as found unless the area is unsafe"
+        ],
+        [
+          "Awake and alert but short of breath",
+          "Position of comfort, usually sitting up"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Keep checking breathing",
+      "tone": "warn",
+      "text": "The recovery position is linked to later recognition of respiratory arrest. If breathing stops or turns to gasping, roll them onto their back and start CPR."
+    }
+  ],
+  "source": "2024 AHA and American Red Cross Guidelines for First Aid, section 5.1"
+}

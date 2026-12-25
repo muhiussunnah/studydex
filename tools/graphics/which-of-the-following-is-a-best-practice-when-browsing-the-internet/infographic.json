@@ -1,0 +1,61 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-best-practice-when-browsing-the-internet/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-a-best-practice-when-browsing-the-internet",
+ "kicker": "Browsing on government equipment",
+ "title": "What the course expects when you browse",
+ "subtitle": "Cookies, the rules for using government-furnished equipment online, approved tools, and where your CAC may go.",
+ "hero": {
+  "value": "https",
+  "label": "Necessary, not enough: the course notes that not all https sites are legitimate",
+  "note": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety. There is still a risk to entering your information online."
+ },
+ "sections": [
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "What a cookie is",
+   "text": "A cookie is a text file that a web server stores on your hard drive. It may pose a security threat, particularly when it saves unencrypted personal information, and it may track your activities on the web."
+  },
+  {
+   "type": "table",
+   "title": "Selected rules for using GFE online",
+   "icon": "shield",
+   "columns": ["Rule", "Detail from the course"],
+   "rows": [
+    ["Official purposes only", "And don't let unauthorized users use your GFE"],
+    ["No personal or unauthorized software", "Such as Dropbox or peer-to-peer (P2P) software"],
+    ["Streaming for official business", "And only under your organization's policy"],
+    ["No illegal downloads", "Of copyrighted programs or material"],
+    ["Personal e-mail and games", "Only if your organization allows it"],
+    ["Expect monitoring", "All DoD-owned devices are subject to monitoring"]
+   ],
+   "note": "Ethical Use of GFE, Government Facilities and Resources module. The full list has more items."
+  },
+  {
+   "type": "steps",
+   "title": "Approved tools and apps",
+   "icon": "check",
+   "items": [
+    {"title": "TikTok is banned", "text": "The course says the app is banned on all Government devices.", "icon": "alert"},
+    {"title": "Adaptive AI: approved tools only", "text": "Use only AI tools your organization approves on Government devices, and use caution on personal devices.", "icon": "spark"},
+    {"title": "Webmail with caution", "text": "If permitted, it may bypass built-in security features such as encryption.", "icon": "info"},
+    {"title": "Chats may be records", "text": "Messages on Teams or by SMS may be official records; check before deleting.", "icon": "layers"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Where your CAC or PKI token may go",
+   "icon": "shield",
+   "items": [
+    {"title": "Only while you need it", "text": "Leave it in a system only while actively doing a PKI-required task.", "icon": "clock"},
+    {"title": "Never on public computers", "text": "No kiosks, internet cafes or public libraries.", "icon": "alert"},
+    {"title": "Only on protected systems", "text": "Not on a computer with out-of-date software or antivirus, or without spyware and malware protection.", "icon": "shield"}
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Web Use and Your Safety; Government Facilities and Resources; Online Behavior"
+ ]
+}

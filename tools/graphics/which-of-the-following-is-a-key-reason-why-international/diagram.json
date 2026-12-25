@@ -1,0 +1,81 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-key-reason-why-international/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-is-a-key-reason-why-international",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI RCR: collaborative research",
+ "title": "Partners work under different rules and norms",
+ "subtitle": "U.S. rules admit foreign procedures may differ, and OHRP tracks the standards country by country",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "stats",
+     "title": "OHRP International Compilation, 2024",
+     "items": [
+      {
+       "value": "1,000+",
+       "label": "standards listed",
+       "tone": "teal"
+      },
+      {
+       "value": "131",
+       "label": "countries covered",
+       "tone": "teal"
+      },
+      {
+       "value": "9",
+       "label": "topic categories",
+       "tone": "gray"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Where partners' expectations split",
+     "columns": [
+      "Difference",
+      "Rule or source"
+     ],
+     "rows": [
+      [
+       "Human subjects procedures differ",
+       "45 CFR 46.101(h)"
+      ],
+      [
+       "Host country adds protections",
+       "45 CFR 46.101(g)"
+      ],
+      [
+       "Ethical and cultural customs",
+       "ORI / UNH module"
+      ],
+      [
+       "Shipping materials, sharing findings",
+       "ORI / UNH module"
+      ],
+      [
+       "Authorship, data and COI practices",
+       "ORI Intro to RCR, ch. 8"
+      ]
+     ],
+     "highlight": [
+      0
+     ]
+    }
+   ],
+   "widths": [
+    2,
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "When rules conflict:",
+   "text": "Meet every rule that applies and pick the most demanding option (ORI).",
+   "tone": "teal"
+  }
+ ],
+ "source": "45 CFR 46.101; OHRP International Compilation of Human Research Standards (2024); ORI Introduction to RCR (2007)"
+}

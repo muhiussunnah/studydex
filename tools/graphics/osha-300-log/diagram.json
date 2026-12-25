@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/osha-300-log/diagram-render.webp",
+ "slug": "study-guides/osha-safety/osha-300-log",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "OSHA recordkeeping",
+ "title": "Does this injury go on the OSHA 300 Log?",
+ "subtitle": "Record it when all three answers are yes, within 7 calendar days",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Work-related?",
+     "text": "Work caused it, contributed to it or clearly made it worse, and no exception applies."
+    },
+    {
+     "title": "A new case?",
+     "text": "No earlier recorded case of the same type and body part, or a full recovery since."
+    },
+    {
+     "title": "Serious enough?",
+     "text": "It meets a general criterion or a special rule such as needlesticks."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Treatment alone can decide the third question",
+   "columns": [
+    "Medical treatment: record",
+    "First aid only: do not record"
+   ],
+   "rows": [
+    [
+     "Stitches, staples or wound glue",
+     "Bandage, butterfly strip or Steri-Strip"
+    ],
+    [
+     "Prescription-strength medicine",
+     "Over-the-counter medicine at label dose"
+    ],
+    [
+     "Rigid splint or brace to immobilize",
+     "Elastic wrap or non-rigid support"
+    ],
+    [
+     "Physical therapy or chiropractic care",
+     "Massage, hot or cold therapy"
+    ]
+   ]
+  }
+ ],
+ "source": "29 CFR 1904.4 to 1904.7 and 1904.29(b)(3), eCFR current to December 21, 2026; OSHA FAQs 7-5 and 7-8"
+}

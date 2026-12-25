@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-first-step-in-cooling-a-large-roast/diagram-render.webp",
+  "slug": "study-guides/food-safety/the-first-step-in-cooling-a-large-roast",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: cooling",
+  "title": "Cooling a large roast: cut it first, then beat two deadlines",
+  "subtitle": "FDA Food Code 2026 §3-501.15 cooling methods and §3-501.14 time limits",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Cut it smaller", "text": "Smaller or thinner portions: the first step. (A)(2)"},
+      {"title": "Shallow pans", "text": "Food no more than 2 inches deep. (A)(1), (A)(7)"},
+      {"title": "Chill fast", "text": "Blast chiller, ice-water bath or heat-transfer pans. (A)(3)-(5)"},
+      {"title": "Cover loosely", "text": "Arrange for airflow; never wrap tight while cooling. (B)"}
+    ]},
+    {"type": "timeline", "title": "Hours since the roast left 135°F", "start": 0, "end": 6, "format": "{v} h", "items": [
+      {"at": 0, "to": 2, "label": "Stage 1: 135°F to 70°F", "tone": "warn"},
+      {"at": 2, "to": 6, "label": "Stage 2: to 41°F by hour 6", "tone": "teal"}
+    ]}
+  ],
+  "source": "FDA Food Code 2026 §§3-501.14(A), 3-501.15(A), (B); Annex 3"
+}

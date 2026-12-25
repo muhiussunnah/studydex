@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-fda-regulations-governing-disclosure-of-individual-cois-require/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/the-fda-regulations-governing-disclosure-of-individual-cois-require",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "FDA financial disclosure: 21 CFR Part 54",
+  "title": "Applicants must disclose investigators' COIs",
+  "subtitle": "Or certify there are none, in every marketing application with covered clinical studies",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Investigator to sponsor",
+          "text": "Accurate financial information, updated to 1 year after the study (312.64(d))"
+        },
+        {
+          "title": "Applicant to FDA",
+          "text": "Form FDA 3454 (certification) or 3455 (disclosure)"
+        },
+        {
+          "title": "FDA evaluates",
+          "text": "Weighs the interest against study design (54.5)"
+        },
+        {
+          "title": "If missing",
+          "text": "FDA may refuse to file the application (54.4(c))"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Dollar thresholds (FDA vs PHS)",
+      "unit": "",
+      "max": 50000,
+      "items": [
+        {
+          "label": "FDA: equity in a publicly traded sponsor",
+          "value": 50000,
+          "text": "over $50,000",
+          "tone": "teal"
+        },
+        {
+          "label": "FDA: other payments from the sponsor",
+          "value": 25000,
+          "text": "over $25,000",
+          "tone": "teal"
+        },
+        {
+          "label": "PHS: significant financial interest",
+          "value": 5000,
+          "text": "over $5,000",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "21 CFR 54.2, 54.4 and 54.5; 21 CFR 312.64(d); 42 CFR 50.603"
+}

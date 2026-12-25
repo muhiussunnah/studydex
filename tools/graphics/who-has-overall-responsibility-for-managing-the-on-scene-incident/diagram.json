@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/who-has-overall-responsibility-for-managing-the-on-scene-incident/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/who-has-overall-responsibility-for-managing-the-on-scene-incident",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS command",
+  "title": "The Incident Commander has overall responsibility",
+  "subtitle": "Who does what at and around the scene, from NIMS 3rd edition (October 2017)",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Role", "Responsibility", "NIMS 2017"],
+     "rows": [
+       ["Incident Commander", "Overall authority and responsibility for incident operations", "p. 65"],
+       ["Unified Command", "Shares the command role; jointly approved objectives", "p. 22"],
+       ["Command Staff", "Public information, safety and liaison for the IC", "p. 82"],
+       ["General Staff", "Operations, Planning, Logistics, Finance/Admin sections", "p. 28"],
+       ["Agency Administrator", "Delegates authority; gives priorities and constraints", "p. 107"],
+       ["EOC staff", "Information, resource and planning support from off scene", "p. 4"]
+     ], "highlight": [0]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017): key terms p. 4, pp. 22-28, Appendix A p. 82, p. 107, glossary p. 65"
+}

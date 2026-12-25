@@ -1,0 +1,59 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/evelyn-is-a-system-administrator-at-her-agency/diagram-render.webp",
+ "slug": "study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness: removable media",
+ "title": "Evelyn's thumb drive passes all 3 tests: Yes",
+ "subtitle": "The Cyber Awareness Challenge rule for flash media on a Government system, applied to her facts",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Organization-owned?",
+     "text": "Hers is Government-provided. Never personal or found media."
+    },
+    {
+     "title": "Operationally necessary?",
+     "text": "She uses it for system tasks that are part of her duties."
+    },
+    {
+     "title": "Approved under policy?",
+     "text": "Agency procedures outline this use."
+    },
+    {
+     "title": "Then handle it right",
+     "text": "Encrypt it, label it, and keep it off personal computers."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Answer choices seen for this question",
+   "columns": [
+    "Choice",
+    "Verdict and reason"
+   ],
+   "rows": [
+    [
+     "Yes: operationally necessary, Government-owned, approved",
+     "Correct: matches the course rule word for word"
+    ],
+    [
+     "No: removable media is never permitted",
+     "Wrong: the course allows it where your organization does"
+    ],
+    [
+     "Test the drive on a non-organizational system first",
+     "Wrong: Government media must stay off personal systems"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices"
+}

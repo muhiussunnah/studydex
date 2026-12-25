@@ -1,0 +1,74 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/examples-of-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/examples-of-cui",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Examples of CUI",
+ "title": "Three of the four options are CUI",
+ "subtitle": "The exam item, and how everyday documents map to the CUI Registry",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Select these",
+    "tone": "ok",
+    "points": [
+     "Inspection reports",
+     "Investigation documents",
+     "Personally identifiable information (PII)"
+    ]
+   },
+   "right": {
+    "title": "Leave this one out",
+    "tone": "bad",
+    "points": [
+     "Classified information",
+     "CUI is unclassified by definition"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Everyday document",
+    "Registry category",
+    "Code",
+    "Level"
+   ],
+   "rows": [
+    [
+     "Engineering drawing for a military part",
+     "Controlled Technical Information",
+     "CTI",
+     "Specified"
+    ],
+    [
+     "Network vulnerability scan",
+     "Information Systems Vulnerability",
+     "ISVI",
+     "Basic"
+    ],
+    [
+     "Unit critical information list",
+     "Operations Security",
+     "OPSEC",
+     "Basic"
+    ],
+    [
+     "Patient treatment record",
+     "Health Information",
+     "HLTH",
+     "Either"
+    ],
+    [
+     "Proposal scoring sheet",
+     "Source Selection",
+     "SSEL",
+     "Either"
+    ]
+   ]
+  }
+ ],
+ "source": "NARA CUI Registry category pages; 32 CFR 2002.4(h); CDSE GS130 student guide"
+}

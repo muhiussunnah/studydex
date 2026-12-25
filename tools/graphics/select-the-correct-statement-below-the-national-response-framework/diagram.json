@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/select-the-correct-statement-below-the-national-response-framework/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/select-the-correct-statement-below-the-national-response-framework",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "National Response Framework",
+  "title": "Correct: the NRF is always in effect",
+  "subtitle": "Elements can be implemented at any time, partially or fully, scaled to the incident",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "What the NRF text says", "items": [
+        {"title": "NRF 2008, p. 1", "text": "Always in effect; implemented as needed, flexible and scalable"},
+        {"title": "NRF 2019, p. 4", "text": "Elements can be implemented at any time for any hazard"},
+        {"title": "NRF 2019, p. 22", "text": "Always in effect, so ESFs may be activated for any response"}
+      ]},
+      {"type": "table", "title": "Common false statements",
+       "columns": ["Statement", "Why false"],
+       "rows": [
+         ["Needs a disaster declaration", "Most incidents get none (p. 22)"],
+         ["Federal agencies only", "Whole community audience (p. 5)"],
+         ["Directs every responder", "Mandatory for federal only (p. 49)"],
+         ["Replaces NIMS", "Builds on NIMS (pp. 2, 11)"]
+       ]}
+    ], "widths": [2, 3]}
+  ],
+  "source": "DHS/FEMA, NRF (January 2008), p. 1; FEMA, NRF 4th edition (October 2019), pp. 2, 4, 5, 11, 22 and 49"
+}

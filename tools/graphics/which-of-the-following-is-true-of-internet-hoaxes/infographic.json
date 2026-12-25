@@ -1,0 +1,143 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-internet-hoaxes/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-internet-hoaxes",
+ "kicker": "Internet hoaxes",
+ "title": "Hoaxes, disinformation and your inbox",
+ "subtitle": "How the course separates hoaxes from disinformation, the e-mail rules that stop them spreading, and how to check a story.",
+ "hero": {
+  "value": "0",
+  "label": "E-mail hoaxes you should forward, even to ask a coworker whether one is real",
+  "note": "DISA Cyber Awareness Challenge 2026: don't forward e-mail hoaxes; use online sites to confirm or expose them."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two ways false information is covered",
+   "icon": "layers",
+   "left": {
+    "title": "Internet hoax",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Load",
+    "caption": "Web Use and Your Safety module",
+    "points": [
+     "Clogs networks",
+     "Slows internet and e-mail services",
+     "Can be part of a DDoS attack",
+     "Defense: confirm online, don't forward"
+    ]
+   },
+   "right": {
+    "title": "Disinformation",
+    "icon": "eye",
+    "tone": "navy",
+    "value": "Influence",
+    "caption": "Online Behavior module",
+    "points": [
+     "Spread by adversaries through fake accounts",
+     "False stories on U.S. military and security issues",
+     "Fake images, audio and video",
+     "Defense: digital literacy checks"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What government e-mail must not carry",
+   "icon": "shield",
+   "columns": [
+    "Do not send",
+    "Why it matters for hoaxes"
+   ],
+   "rows": [
+    [
+     "Chain letters",
+     "Built to be passed on"
+    ],
+    [
+     "Mass e-mails",
+     "One send reaches many inboxes"
+    ],
+    [
+     "Jokes and inspirational stories",
+     "Easy to forward without checking"
+    ],
+    [
+     "Unnecessary pictures",
+     "Extra load on mail servers"
+    ],
+    [
+     "Reply All (avoid it)",
+     "Prevents unnecessary e-mail traffic"
+    ]
+   ],
+   "note": "Rules from the Government Facilities and Resources module; the right-hand column is a StudyDex summary."
+  },
+  {
+   "type": "steps",
+   "title": "Digital literacy: ask three questions",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Who provided the information, and why?",
+     "text": "Most media messages intend to influence you, if only to attract traffic.",
+     "icon": "info"
+    },
+    {
+     "title": "How does the provider want you to act?",
+     "text": "Share, sign, donate or panic are all actions a hoax may want.",
+     "icon": "alert"
+    },
+    {
+     "title": "Whose interests would your reaction serve?",
+     "text": "If the answer is not yours or your organization's, slow down.",
+     "icon": "eye"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Five checks before you believe a story",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Research the source",
+     "text": "Judge its credibility and reliability.",
+     "icon": "check"
+    },
+    {
+     "title": "Read beyond the headline",
+     "text": "Headlines can mislead on their own.",
+     "icon": "eye"
+    },
+    {
+     "title": "Check other sources",
+     "text": "Compare against known facts on the topic.",
+     "icon": "layers"
+    },
+    {
+     "title": "Ask if it is a joke",
+     "text": "Satire is one form of fake news the course lists.",
+     "icon": "info"
+    },
+    {
+     "title": "Check your biases",
+     "text": "Seek opposing or disconfirming content.",
+     "icon": "spark"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "blue",
+   "title": "What NIST tells organizations",
+   "text": "NIST SP 800-83 says organizations should give help desk staff sources on real malware threats and virus hoaxes, and caution users not to forward malware alerts without first confirming they are legitimate."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Web Use and Your Safety; Online Behavior; Government Facilities and Resources",
+  "NIST SP 800-83 Rev. 1 (2013), Section 4.1.2"
+ ]
+}

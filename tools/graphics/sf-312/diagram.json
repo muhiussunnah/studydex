@@ -1,0 +1,26 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-312/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/sf-312",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "SF 312",
+ "title": "The life of an SF 312",
+ "subtitle": "You sign once, before your first access. The promise outlives the job.",
+ "blocks": [
+  {"type": "steps", "items": [
+    {"title": "Eligible", "text": "The government decides in your favor."},
+    {"title": "Briefed", "text": "You learn the rules and can ask questions."},
+    {"title": "Sign", "text": "By hand with a witness, or digitally."},
+    {"title": "Access", "text": "Only what you need to know for the work."},
+    {"title": "Debriefed", "text": "You return everything. The promise stays."}
+  ]},
+  {"type": "table", "title": "The main promises",
+   "columns": ["What you promise", "Paragraph", "How long it lasts"],
+   "rows": [
+    ["Share only with people you have verified, or with written permission", "3 and 8", "For life, unless released in writing"],
+    ["Ask an authorized official when you are unsure", "3 and 8", "For life, unless released in writing"],
+    ["Return all classified material", "7", "On demand, or when the job or access ends"],
+    ["Give up money earned from a breach", "5", "No end date"]
+   ], "highlight": [0]}
+ ],
+ "source": "SF 312 (Rev. 12/2023); 32 CFR 2001.80(d)(2); 32 CFR 117.10(g) and 117.12(l)"
+}

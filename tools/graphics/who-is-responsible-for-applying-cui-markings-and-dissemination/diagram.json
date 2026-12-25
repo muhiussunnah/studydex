@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/who-is-responsible-for-applying-cui-markings-and-dissemination/diagram-render.webp",
+  "slug": "study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CUI marking responsibility",
+  "title": "The authorized holder marks CUI at creation",
+  "subtitle": "DoDI 5200.48 para 3.6.a: whoever creates the document decides if it is CUI and applies the markings",
+  "blocks": [
+    {"type": "steps", "title": "What the authorized holder does at the time of creation",
+     "items": [
+       {"title": "Decide", "text": "Does the information fall into a CUI Registry category?"},
+       {"title": "Banner", "text": "Put CUI at the top and bottom of each page."},
+       {"title": "Designation indicator", "text": "Controlled by, CUI Category, dissemination, POC."},
+       {"title": "Dissemination", "text": "A limited dissemination control or a distribution statement."}
+     ]},
+    {"type": "table", "title": "Who does what",
+     "columns": ["Role", "Responsibility for CUI markings"],
+     "rows": [
+       ["Authorized holder who creates it", "Determines CUI status and applies markings and dissemination instructions"],
+       ["Recipient", "Protects CUI as marked; asks for a corrected copy if markings are wrong"],
+       ["OCA", "None: OCAs classify national security information; CUI is unclassified"]
+     ], "highlight": [0]}
+  ],
+  "source": "DoDI 5200.48 paras 3.4 and 3.6.a (quoted in DODIG-2023-078); 32 CFR 2002.20"
+}

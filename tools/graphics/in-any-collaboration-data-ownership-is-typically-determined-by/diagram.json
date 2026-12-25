@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-any-collaboration-data-ownership-is-typically-determined-by/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/in-any-collaboration-data-ownership-is-typically-determined-by",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI RCR: data ownership",
+  "title": "Funding type and source decide data ownership",
+  "subtitle": "Funds go to institutions, and each funder attaches its own ownership terms",
+  "blocks": [
+    {"type": "table", "title": "Who usually holds the data rights",
+     "columns": ["Funding", "Usual result", "Basis"],
+     "rows": [
+       ["Federal grant", "Recipient institution; government may obtain and use the data", "2 CFR 200.315; NIH GPS 8.2.1"],
+       ["Federal contract", "Government owns and controls the delivered product", "ORI Intro to RCR, ch. 6"],
+       ["Private company", "Company keeps commercial use rights by contract", "ORI Intro to RCR, ch. 6"],
+       ["Foundation", "Kept or given away, by the funder's interests", "ORI Intro to RCR, ch. 6"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Before collecting data, answer in writing:", "text": "Who owns the data? What rights do I have to publish it? What obligations does collecting it impose? (ORI)", "tone": "teal"}
+  ],
+  "source": "ORI Introduction to the Responsible Conduct of Research (2007), ch. 6; 2 CFR 200.315; NIH Grants Policy Statement 8.2.1"
+}

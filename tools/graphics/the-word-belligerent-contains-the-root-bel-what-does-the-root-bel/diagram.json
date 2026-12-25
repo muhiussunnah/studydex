@@ -1,0 +1,32 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-word-belligerent-contains-the-root-bel-what-does-the-root-bel/diagram-render.webp",
+  "slug": "study-guides/language-vocab/the-word-belligerent-contains-the-root-bel-what-does-the-root-bel",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Vocabulary: Latin roots",
+  "title": "In belligerent, the root bel means war (Latin bellum)",
+  "subtitle": "How the word was built, and the look-alike root that means beautiful",
+  "blocks": [
+    {"type": "steps", "title": "How belligerent was built", "items": [
+      {"title": "bellum", "text": "Latin noun meaning war"},
+      {"title": "+ gerere", "text": "Latin verb: to wage, to carry on"},
+      {"title": "belligerare", "text": "Latin verb: to wage war"},
+      {"title": "belligerent", "text": "In English since 1577: waging war; hostile"}
+    ]},
+    {"type": "compare",
+     "left": {"title": "bel from bellum = war", "tone": "bad", "points": [
+       "belligerent: waging war, combative",
+       "bellicose: from Latin bellicus, of war",
+       "antebellum: Latin ante bellum, before the war",
+       "rebel: Latin rebellis, re- + bellum"
+     ]},
+     "right": {"title": "bel from bellus = beautiful", "tone": "ok", "points": [
+       "embellish: Anglo-French embelir, from bel",
+       "belle: French, feminine of beau",
+       "beau: traced to Latin bellus, pretty",
+       "Same spelling, unrelated meaning"
+     ]}}
+  ],
+  "source": "Merriam-Webster entries: belligerent, bellicose, antebellum, rebel, embellish, belle"
+}

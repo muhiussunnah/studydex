@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-organizations-should-be-involved-in-communications-planning/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-organizations-should-be-involved-in-communications-planning",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS communications and information management",
+  "title": "All stakeholders plan communications together",
+  "subtitle": "Including NGOs, the private sector and critical infrastructure owners",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Planning decides", "tone": "ok", "points": [
+       "Which systems and platforms are used",
+       "Who can use them",
+       "What information is essential",
+       "Technical requirements for equipment"
+     ]},
+     "right": {"title": "Four key principles", "tone": "teal", "points": [
+       "Interoperability",
+       "Reliability, scalability and portability",
+       "Resilience and redundancy",
+       "Security"
+     ]}},
+    {"type": "callout", "label": "During an incident:", "tone": "gray", "text": "The Logistics Section's Communications Unit assigns radio frequencies and prepares the Incident Radio Communications Plan (ICS 205)."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 50-53, 95, 109; FEMA IS-700.B SM-164"
+}

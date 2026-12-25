@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-statement-is-not-true-about-receipts/diagram-render.webp",
+  "slug": "study-guides/government-civics/which-statement-is-not-true-about-receipts",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "DoD travel receipts",
+  "title": "Receipts: lodging and $75 or more, not every expense",
+  "subtitle": "Run each voucher line through the JTR par. 010301 test",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Lodging?",
+          "text": "Itemized receipt for every lodging charge, whatever the amount."
+        },
+        {
+          "title": "$75 or more?",
+          "text": "Any single expense of $75.00 or more needs a receipt."
+        },
+        {
+          "title": "M&IE per diem?",
+          "text": "No receipts, unless an actual expense allowance was authorized."
+        },
+        {
+          "title": "Under $75?",
+          "text": "No receipt needed. The AO may ask for one if a claim looks doubtful."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which statement is NOT true about receipts?",
+      "columns": [
+        "Statement",
+        "Verdict"
+      ],
+      "rows": [
+        [
+          "You must supply receipts for all trip expenses you claimed on the voucher",
+          "False: the answer"
+        ],
+        [
+          "Each lodging expense needs an itemized receipt, regardless of amount",
+          "True (JTR 010301A)"
+        ],
+        [
+          "Any individual expense of $75 or more needs a receipt",
+          "True (JTR 010301A)"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "Joint Travel Regulations pars. 010301 and 020304 (Oct 2024 edition); travel.dod.mil receipts FAQ"
+}

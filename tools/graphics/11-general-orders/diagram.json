@@ -1,0 +1,81 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/11-general-orders/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/11-general-orders",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "General orders",
+ "title": "Same duty, different general order",
+ "subtitle": "Where each sentry duty sits in the 11 orders and in the two sets of three",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Duty",
+    "Navy and Marine Corps",
+    "Army",
+    "Air Force Security Forces"
+   ],
+   "rows": [
+    [
+     "Protect what is on the post",
+     "Order 1",
+     "No. 1",
+     "First order"
+    ],
+    [
+     "Stay until properly relieved",
+     "Order 5",
+     "No. 1",
+     "First order"
+    ],
+    [
+     "Act in a military manner",
+     "Order 2",
+     "No. 2",
+     "Not stated"
+    ],
+    [
+     "Report violations",
+     "Order 3",
+     "No. 3",
+     "Second order"
+    ],
+    [
+     "Raise the alarm",
+     "Order 8",
+     "No. 3, \"emergencies\"",
+     "Third order"
+    ],
+    [
+     "Handle a case not covered",
+     "Order 9",
+     "No. 3",
+     "Second order"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who you call when your instructions run out",
+   "columns": [
+    "Marine Corps",
+    "Navy",
+    "Army",
+    "Air Force Security Forces"
+   ],
+   "rows": [
+    [
+     "Corporal of the guard",
+     "Officer of the deck",
+     "Commander of the Relief",
+     "\"My superior\""
+    ]
+   ]
+  }
+ ],
+ "source": "MCO 5530.15 poster (2019); NJROTC manual (2024); TC 3-22.6 (2017, C1 2019); AFMAN 31-201 Vol. 1 (2003 copy)"
+}

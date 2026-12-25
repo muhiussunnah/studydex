@@ -1,0 +1,59 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/as-specified-by-ferpa-noncustodial-parents/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/as-specified-by-ferpa-noncustodial-parents",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: FERPA",
+ "title": "Noncustodial parents keep full FERPA rights",
+ "subtitle": "How a school decides whether a parent can see a student's education records",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Is the requester a parent?",
+     "text": "Natural parent, guardian or someone acting as a parent (99.3)."
+    },
+    {
+     "title": "Is it an eligible student?",
+     "text": "At 18 or in postsecondary school, rights pass to the student (99.5)."
+    },
+    {
+     "title": "Any order revoking rights?",
+     "text": "Only a court order, statute or legal document that says so (99.4)."
+    },
+    {
+     "title": "Give access",
+     "text": "Within a reasonable time, no more than 45 days (99.10)."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Custody does not decide FERPA rights",
+   "columns": [
+    "Situation",
+    "Noncustodial parent's FERPA rights"
+   ],
+   "rows": [
+    [
+     "Divorce or custody order silent on records",
+     "Full rights, same as the custodial parent"
+    ],
+    [
+     "Document that specifically revokes the rights",
+     "No rights while the document applies"
+    ],
+    [
+     "Student turns 18 or enrolls in college",
+     "Rights transfer to the eligible student"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "34 CFR 99.3, 99.4, 99.5 and 99.10; U.S. Department of Education Student Privacy Policy Office"
+}

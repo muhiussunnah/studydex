@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-activities-constitutes-engagement-in-research/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-activities-constitutes-engagement-in-research",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OHRP: engagement in research",
+  "title": "Obtaining informed consent counts as engagement",
+  "subtitle": "What the institution's employees or agents do decides whether it is engaged",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Engaged",
+        "tone": "ok",
+        "points": [
+          "Obtaining subjects' informed consent",
+          "Intervening or interacting with subjects",
+          "Obtaining identifiable private information or specimens",
+          "Direct HHS award for the research (generally)"
+        ]
+      },
+      "right": {
+        "title": "Not engaged",
+        "tone": "gray",
+        "points": [
+          "Telling people a study exists",
+          "Giving study materials or investigator contacts",
+          "Asking permission for investigators to call",
+          "Releasing identifiable data to another institution"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "If engaged:",
+      "text": "Give a written assurance (an FWA) and certify IRB approval before the research begins (45 CFR 46.103)."
+    }
+  ],
+  "source": "OHRP Engagement of Institutions guidance (2008) and Federal Register notices; OHRP Assurance FAQs; 45 CFR 46.103"
+}

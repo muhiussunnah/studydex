@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-are-personnel-always-authorized-to-escape/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/when-are-personnel-always-authorized-to-escape",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Code of Conduct / SERE 100.2",
+  "title": "Physical or mortal danger always authorizes escape",
+  "subtitle": "The guidance changes with the type of captivity; danger to life is the common exception",
+  "blocks": [
+    {"type": "table", "columns": ["Type of captivity", "Escape guidance", "Source"], "rows": [
+      ["Prisoner of war in armed conflict", "Make every effort to escape and aid others to escape", "Code of Conduct, Art. III"],
+      ["Peacetime governmental detention", "Not recommended except in unique or life-threatening circumstances", "DoDI 1300.21"],
+      ["Terrorist or hostage detention", "Weigh conditions, chance of success, violence and reprisals", "DoDI 1300.21"],
+      ["Any captivity, in physical or mortal danger", "Always authorized: the exam answer", "SERE 100.2"]
+    ], "highlight": [3]},
+    {"type": "callout", "label": "Not the answer:", "tone": "bad", "text": "Harsh interrogation (you are trained to resist it) and food below U.S. standards (a hardship, not a trigger)."}
+  ],
+  "source": "E.O. 10631 as amended; DoDI 1300.21 (2001); SERE 100.2 study keys"
+}

@@ -1,0 +1,150 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-do-insider-threat-programs-defend-against-insider-threats/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/how-do-insider-threat-programs-defend-against-insider-threats",
+ "kicker": "Insider threat",
+ "title": "What to notice, what to report and who to tell",
+ "subtitle": "The warning signs, the eight things cleared people must report about each other, and the right office for each case.",
+ "hero": {
+  "value": "80%",
+  "label": "of known U.S. spies in one report had shown behavior of security concern. Someone nearby could have noticed.",
+  "note": "DISA Cyber Awareness Challenge 2026, Insider Threat"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "What one report on known U.S. spies found",
+   "icon": "eye",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Showed behaviors of security concern",
+     "value": 80,
+     "text": "80%",
+     "tone": "blue"
+    },
+    {
+     "label": "Volunteered to spy",
+     "value": 70,
+     "text": "70%",
+     "tone": "navy"
+    },
+    {
+     "label": "Went through a life crisis",
+     "value": 25,
+     "text": "25%",
+     "tone": "amber"
+    }
+   ],
+   "note": "Shares overlap, so they do not add up to 100%. Figures as given in the DISA course."
+  },
+  {
+   "type": "compare",
+   "title": "On the indicator list, or not?",
+   "icon": "info",
+   "left": {
+    "title": "Listed as an indicator",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Report it",
+    "caption": "the course lists these as possible signs",
+    "points": [
+     "Unreported foreign contact or travel",
+     "Untreated mental health issues",
+     "Sudden, unexplained wealth",
+     "Mishandling classified information"
+    ]
+   },
+   "right": {
+    "title": "Not on the list by itself",
+    "icon": "check",
+    "tone": "green",
+    "value": "No sign",
+    "caption": "nothing hidden, nothing mishandled",
+    "points": [
+     "Foreign travel that was reported",
+     "Treatment or counseling someone sought",
+     "Access that fits the person's job",
+     "A pay raise with a known cause"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Eight things SEAD 3 tells cleared people to report about each other",
+   "icon": "law",
+   "columns": [
+    "Area",
+    "Reportable actions by others"
+   ],
+   "rows": [
+    [
+     "Rules",
+     "Unwillingness to follow rules or cooperate with security"
+    ],
+    [
+     "Money",
+     "Unexplained affluence or excessive debt"
+    ],
+    [
+     "Substances",
+     "Alcohol abuse; illegal use or misuse of drugs"
+    ],
+    [
+     "Health",
+     "Apparent mental health issues that may affect protecting information"
+    ],
+    [
+     "Conduct",
+     "Criminal conduct; misuse of government property or systems"
+    ],
+    [
+     "Eligibility",
+     "Any activity that raises doubt about keeping access"
+    ]
+   ],
+   "note": "Security Executive Agent Directive 3, Section F.3. Two of the six rows combine two items each."
+  },
+  {
+   "type": "steps",
+   "title": "Who to tell",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Danger to people",
+     "text": "Call 911 or installation security forces first.",
+     "icon": "alert"
+    },
+    {
+     "title": "DoD military or civilian",
+     "text": "Security office, supervisor or component insider threat hub.",
+     "icon": "shield"
+    },
+    {
+     "title": "Cleared contractor",
+     "text": "Your ITPSO or facility security officer (FSO).",
+     "icon": "check"
+    },
+    {
+     "title": "Other federal agency",
+     "text": "The insider threat program page on your intranet, or your security office.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Give facts, then stop",
+   "text": "Say who, what, when, where and why it concerned you. Do not search a desk, follow the person or warn them. A contractor's report must not rest on rumor or innuendo (32 CFR 117.8)."
+  }
+ ],
+ "sources": [
+  "DISA, Cyber Awareness Challenge 2026: Insider Threat",
+  "National Insider Threat Policy and Minimum Standards (November 21, 2012)",
+  "SEAD 3, Section F.3; 32 CFR 117.7 and 117.8",
+  "DHS, how to report suspicious activity; DCSA"
+ ]
+}

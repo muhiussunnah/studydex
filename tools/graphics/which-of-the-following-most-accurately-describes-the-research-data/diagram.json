@@ -1,0 +1,78 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-most-accurately-describes-the-research-data/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-most-accurately-describes-the-research-data",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI data management",
+ "title": "Data outlive the project that made them",
+ "subtitle": "The six stages of the USGS Science Data Lifecycle Model",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Plan",
+       "text": "Data management plan before the project starts."
+      },
+      {
+       "title": "Acquire",
+       "text": "Collect new data or obtain existing data."
+      },
+      {
+       "title": "Process",
+       "text": "Validate, transform and subset."
+      },
+      {
+       "title": "Analyze",
+       "text": "Statistics, visualization, modeling."
+      },
+      {
+       "title": "Preserve",
+       "text": "Archive and keep the data usable."
+      },
+      {
+       "title": "Publish/Share",
+       "text": "Release the data for others to use."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Cross-cutting, at every stage",
+     "columns": [
+      "Activity",
+      "What it covers"
+     ],
+     "rows": [
+      [
+       "Describe",
+       "Metadata and documentation"
+      ],
+      [
+       "Manage quality",
+       "Checks that keep data fit for use"
+      ],
+      [
+       "Backup and secure",
+       "Copies stored apart; access limited"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "After the project:",
+   "tone": "teal",
+   "text": "keep federal award records 3 years after the final financial report (2 CFR 200.334)."
+  }
+ ],
+ "source": "USGS Science Data Lifecycle Model; 2 CFR 200.334"
+}

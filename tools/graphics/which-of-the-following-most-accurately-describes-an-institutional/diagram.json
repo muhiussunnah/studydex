@@ -1,0 +1,50 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-most-accurately-describes-an-institutional/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-most-accurately-describes-an-institutional",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: conflicts of interest",
+  "title": "Institutional COI: the institution's own stake",
+  "subtitle": "Interests of the institution, or of an official acting for it, that might affect or appear to affect its research",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Interests the AAMC-AAU model policy flags for review",
+      "columns": [
+        "Interest",
+        "When it warrants review"
+      ],
+      "rows": [
+        [
+          "Royalties",
+          "Significant royalties or milestone payments from sales of the product studied"
+        ],
+        [
+          "Equity, private company",
+          "Any value in a sponsor or maker of the product studied"
+        ],
+        [
+          "Equity, public company",
+          "Over $100,000 in a sponsor or maker of the product studied"
+        ],
+        [
+          "Gifts",
+          "Substantial gifts from a sponsor or owner of the product studied"
+        ],
+        [
+          "Senior officials",
+          "Officials over the research hold a significant financial interest or board seat"
+        ]
+      ],
+      "highlight": []
+    },
+    {
+      "type": "callout",
+      "label": "Federal rule:",
+      "text": "none specific. The 2011 PHS rule, 42 CFR 50 Subpart F, covers investigators only.",
+      "tone": "gray"
+    }
+  ],
+  "source": "AAMC-AAU Advisory Committee report, Protecting Patients, Preserving Integrity, Advancing Health (2008), App. A"
+}

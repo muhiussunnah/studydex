@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-nims-component-includes-the-incident-command-system/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/which-nims-component-includes-the-incident-command-system",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "NIMS components",
+ "title": "ICS sits in Command and Coordination",
+ "subtitle": "The three NIMS components, and the four structures inside the middle one",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "NIMS component",
+    "Pages",
+    "What you find inside"
+   ],
+   "rows": [
+    [
+     "Resource Management",
+     "6-18",
+     "Resource typing, credentialing, inventory, ordering, tracking, mutual aid"
+    ],
+    [
+     "Command and Coordination",
+     "19-49",
+     "14 management characteristics, ICS, EOCs, MAC Groups, JIS"
+    ],
+    [
+     "Communications and Information Management",
+     "50-59",
+     "Communication types, SITREPs, data collection, plain language, social media"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Inside Command and Coordination: one job per structure",
+   "columns": [
+    "Area of responsibility",
+    "Structure"
+   ],
+   "rows": [
+    [
+     "Tactical activities on scene",
+     "Incident Command System (ICS)"
+    ],
+    [
+     "Incident support",
+     "Emergency Operations Centers (EOCs)"
+    ],
+    [
+     "Policy guidance and senior decisions",
+     "MAC Groups"
+    ],
+    [
+     "Outreach to the media and public",
+     "Joint Information System (JIS)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "NIMS, 3rd ed. (FEMA, October 2017), contents and p. 19; IS-100.C Lesson 3"
+}

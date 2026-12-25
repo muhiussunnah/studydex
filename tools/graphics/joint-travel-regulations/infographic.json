@@ -1,0 +1,76 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/joint-travel-regulations/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/joint-travel-regulations",
+ "kicker": "Joint Travel Regulations",
+ "title": "The JTR on one page",
+ "subtitle": "What each chapter covers, what gets paid, and the numbers in force in December 2026.",
+ "hero": {
+  "value": "$0.76",
+  "label": "a mile for your own car on TDY, for travel from July 1, 2026",
+  "note": "It was $0.725 until June 30, 2026. The JTR gives the rule (par. 020210). GSA sets the rate, so check it before you file."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Which chapter has your answer",
+   "icon": "layers",
+   "columns": ["Chapter", "Covers", "Open it for"],
+   "rows": [
+    ["1", "General policy", "Orders, receipts, travel card"],
+    ["2", "Standard allowances", "Per diem, bags, cars, mileage"],
+    ["3", "TDY travel", "Leave with TDY, invited travelers"],
+    ["4", "Government-funded leave", "Emergency leave, R&R"],
+    ["5", "Permanent duty travel", "DLA, TLE, household goods, pets"],
+    ["6", "Evacuation travel", "Safe haven allowances"]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Paid or not paid?",
+   "icon": "check",
+   "left": {"title": "Usually paid", "icon": "check", "tone": "green", "points": ["First checked bag (020207-C1)", "Lodging tax in the U.S. (Table 2-15)", "Taxi tip up to 20% (020213-A)", "Tolls and parking with your own car (020210-H)"]},
+   "right": {"title": "Your own cost", "icon": "alert", "tone": "red", "points": ["Hotel above the rate without approval (020303-A)", "Laundry inside the continental U.S.", "Optional rental insurance in the U.S. (020209)", "Costs before orders are approved (010206)"]}
+  },
+  {
+   "type": "bars",
+   "title": "Meal money at the standard U.S. rate",
+   "icon": "sun",
+   "max": 80,
+   "items": [
+    {"label": "Full day", "value": 68, "text": "$68", "tone": "blue"},
+    {"label": "First or last day (75%)", "value": 51, "text": "$51", "tone": "amber"},
+    {"label": "Trip of 12 hours or less", "value": 0, "text": "$0", "tone": "red"}
+   ],
+   "note": "Fiscal year 2027 rate, from October 1, 2026. Many cities pay more. JTR Table 2-20 and par. 020310."
+  },
+  {
+   "type": "table",
+   "title": "TDY and PCS use different numbers",
+   "icon": "law",
+   "columns": ["Item", "TDY", "PCS"],
+   "rows": [
+    ["Driving your car", "$0.76 a mile", "$0.235 a mile"],
+    ["Hotel", "Actual cost up to the rate", "TLE: up to 21 days, $290 a day cap"],
+    ["Per diem on the drive", "Locality rate", "Flat amount per authorized day"],
+    ["Dislocation allowance", "None", "One per fiscal year"]
+   ],
+   "note": "TLE is for moves to a U.S. station. A PCS can also pay for one cat or dog, up to a limit set by the route (par. 050107)."
+  },
+  {
+   "type": "steps",
+   "title": "Three habits before you travel",
+   "icon": "tool",
+   "items": [
+    {"title": "Get it on the orders", "text": "Rental car, extra bag, leave and higher lodging all need an approval.", "icon": "check"},
+    {"title": "Note the paragraph", "text": "Six digits settle an argument faster than a memory.", "icon": "eye"},
+    {"title": "Keep the $75 receipts", "text": "And every lodging receipt, whatever it cost.", "icon": "shield"}
+   ]
+  }
+ ],
+ "sources": [
+  "Joint Travel Regulations, July 2020 full text and guides to the December 1, 2026 edition",
+  "GSA mileage rates (July 1, 2026); GSA fiscal year 2027 per diem notice",
+  "CBCA 8792-TRAV (March 2, 2026)"
+ ]
+}

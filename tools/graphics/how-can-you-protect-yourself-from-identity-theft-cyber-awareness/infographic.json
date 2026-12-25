@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-protect-yourself-from-identity-theft-cyber-awareness/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/how-can-you-protect-yourself-from-identity-theft-cyber-awareness",
+ "kicker": "Identity theft",
+ "title": "Protect your identity: the course list and the FTC tools",
+ "subtitle": "What the Cyber Awareness Challenge tells you to do, and the free tools federal law gives you to back it up.",
+ "hero": {
+  "value": "Weekly",
+  "label": "Free credit reports from each of Equifax, Experian and TransUnion at AnnualCreditReport.com",
+  "note": "FTC. Federal law guarantees at least one free report from each bureau every 12 months."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "The Cyber Awareness Challenge identity list",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Ask how information will be used before giving it out",
+     "Pay attention to credit card and bank statements",
+     "Shred personal documents",
+     "Pick up mail promptly",
+     "Order your credit report annually"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Share passwords and PINs",
+     "Use common names or dates for passwords and PINs",
+     "Carry your SSN card or passport",
+     "Leave outgoing mail in an unlocked mailbox"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Freeze or fraud alert? The FTC options",
+   "icon": "law",
+   "items": [
+    {
+     "value": "Freeze",
+     "label": "Free. Restricts access to your credit report and lasts until you lift it.",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "1 year",
+     "label": "Initial fraud alert, renewable",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "7 years",
+     "label": "Extended fraud alert, needs an FTC identity theft report or police report",
+     "icon": "layers",
+     "tone": "amber"
+    },
+    {
+     "value": "1 year",
+     "label": "Active duty alert for service members, renewable for the length of a deployment",
+     "icon": "shield",
+     "tone": "cyan"
+    }
+   ],
+   "note": "FTC, Credit Freezes and Fraud Alerts."
+  },
+  {
+   "type": "table",
+   "title": "Who builds your online identity",
+   "icon": "eye",
+   "columns": [
+    "Source the course names",
+    "What happens to the data"
+   ],
+   "rows": [
+    [
+     "Fitness and health trackers",
+     "Collected and shared"
+    ],
+    [
+     "Professional networking and dating apps",
+     "Collected and shared"
+    ],
+    [
+     "Secure chat and neighborhood advisory apps",
+     "Collected and shared"
+    ],
+    [
+     "Audio-enabled assistants, phones, TVs, speakers",
+     "Collected and shared"
+    ],
+    [
+     "Online data aggregators",
+     "Catalogue it with public records to target you"
+    ]
+   ],
+   "note": "The course says to opt out of data aggregation and use these apps and devices with caution."
+  },
+  {
+   "type": "steps",
+   "title": "If your identity is stolen",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Credit reporting agencies",
+     "text": "Contact the credit reporting agencies.",
+     "icon": "info"
+    },
+    {
+     "title": "Financial institutions",
+     "text": "Contact them to cancel affected accounts.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Statements",
+     "text": "Monitor credit card statements for unauthorized purchases.",
+     "icon": "eye"
+    },
+    {
+     "title": "Law enforcement",
+     "text": "Report the crime to your local police.",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The trap answers",
+   "text": "Scanning documents before you throw them away keeps the paper intact; the course says shred. Sharing passwords and PINs in a household breaks the rule never to share them."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety",
+  "DISA Cyber Awareness Challenge 2024 and 2025 knowledge checks",
+  "FTC, Free Credit Reports (June 2026)",
+  "FTC, Credit Freezes and Fraud Alerts (Aug 2025)"
+ ]
+}

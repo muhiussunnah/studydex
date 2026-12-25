@@ -1,0 +1,1101 @@
+[
+ {
+  "slug": "who-can-decontrol-cui",
+  "subject": "dod-security-training",
+  "map_node": "A CUI: decontrol",
+  "volume": 14800,
+  "keywords": {
+   "who can decontrol cui": "14,800 / SD 9",
+   "who can decontrol controlled unclassified information": "14,800 / SD 16"
+  },
+  "serp_now": "Quizlet, cybersheath (DA 31), rsisecurity (DA 37), CourseHero, fissionpoint (DA 3), wilmarth-associates (DA 18)",
+  "angle": "The exam answer, then who really holds the authority in DoD and in other agencies, automatic decontrol triggers, and what decontrol does and does not allow (public release is a separate step).",
+  "tool": {
+   "type": "decision-path",
+   "idea": "Can you decontrol this CUI yourself? Role (designating agency official, authorized holder, contractor) and trigger (law no longer requires it, public release, FOIA, date or event) lead to: yes, request it, or not you, with the steps."
+  },
+  "notes_to_verify": "The DoD CUI training question has a 'select the best answer' option set; find it. Rules: 32 CFR 2002.18 and the decontrol part of DoDI 5200.48. Check whether the instruction names originator, OCA (when in a security classification guide) and designated offices.",
+  "products": [
+   "cross-cut-shredder",
+   "privacy-screen",
+   "fireproof-box",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+   "/study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+   "/study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+   "/study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures"
+  ],
+  "publishAt": "2026-12-27T16:34:00.000Z",
+  "position": 1,
+  "links_after": []
+ },
+ {
+  "slug": "how-do-insider-threat-programs-defend-against-insider-threats",
+  "subject": "dod-security-training",
+  "map_node": "C insider threat: programs",
+  "volume": 6600,
+  "keywords": {
+   "how do insider threat programs defend against insider threats": "6,600 / SD 21",
+   "what is insider threat": "1,900 / SD 22"
+  },
+  "serp_now": "CourseHero x2, syteca (DA 37), CliffsNotes, exabeam, Quora, leaksid (DA 17), cayosoft (DA 38)",
+  "angle": "The Cyber Awareness answer (gather information from many sources and analyze it for indicators) plus how a real program works: E.O. 13587, the National Insider Threat Policy and Minimum Standards, DoDD 5205.16, the NISPOM rule for contractors, and the DoD hub process.",
+  "tool": {
+   "type": "decision-path",
+   "idea": "You noticed something about a coworker: what now? Kind of concern and immediacy lead to who to report to (911/security forces, security office, insider threat hub, supervisor or EAP), with what to report and what not to do."
+  },
+  "notes_to_verify": "Exact option in the Cyber Awareness Challenge; whether DoDD 5205.16 has been reissued; 32 CFR 117.7 contractor program duties; DITMAC's role under DCSA.",
+  "products": [
+   "privacy-screen",
+   "security-plus-book",
+   "webcam-cover",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+   "/study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+   "/study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii",
+   "/study-guides/government-civics/which-of-the-following-information-must-be-reported"
+  ],
+  "publishAt": "2026-12-27T20:15:00.000Z",
+  "position": 2,
+  "links_after": []
+ },
+ {
+  "slug": "what-is-the-goal-of-destroying-cui",
+  "subject": "dod-security-training",
+  "map_node": "A CUI: destruction",
+  "volume": 6600,
+  "keywords": {
+   "what is the goal of destroying cui": "6,600 / SD 19"
+  },
+  "serp_now": "cdse.edu toolkit, Quizlet x3, summit7 (DA 38), Brainly x2, petronellatech (DA 38)",
+  "angle": "Answer: make it unreadable, indecipherable and irrecoverable. Then what that means for paper, hard drives, SSDs, phones, optical discs and cloud copies.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "How do I destroy this? 14-20 media types, each with the NIST SP 800-88 method (clear, purge, destroy), particle size where a rule gives one, what does not count (recycle bin, strip-cut, delete key), and who usually does it."
+  },
+  "notes_to_verify": "32 CFR 2002.14(f). NIST SP 800-88 has a newer revision (Rev. 2, 2025): confirm and use the current one. ISOO notice on single-step cross-cut shredding 1 mm x 5 mm. Whether a P-4 shredder alone meets the single-step standard (believed: no).",
+  "products": [
+   "micro-cut-shredder",
+   "cross-cut-shredder",
+   "fireproof-box",
+   "privacy-screen"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+   "/study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+   "/study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+   "/study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures"
+  ],
+  "publishAt": "2026-12-28T12:42:00.000Z",
+  "position": 3,
+  "links_after": [
+   "/study-guides/dod-security-training/who-can-decontrol-cui"
+  ]
+ },
+ {
+  "slug": "which-item-is-a-benefit-of-using-the-travel-card",
+  "subject": "dod-security-training",
+  "map_node": "E travel card",
+  "volume": 3600,
+  "keywords": {
+   "which item is a benefit of using the travel card": "3,600 / SD 7",
+   "government travel card": "5,400 / SD 28",
+   "travel card 101 quizlet": "880 / SD 25",
+   "requires split disbursement to the travel card vendor": "880 / SD 22"
+  },
+  "serp_now": "Travel Card 101 queries show only Quizlet sets, plus Citi pages and an old Scott AFB slide PDF for the broader term",
+  "angle": "The Travel Card 101 answer, then what the card really gives the traveler (no out-of-pocket cost, ATM cash advance, rental and travel insurance, tax exemption in some states) and what it does not.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Can I put this on my GTCC? 16-22 purchases (lodging, rental car, gas, meals, ATM cash for incidentals, conference fee, spouse's ticket, gym, gift, PCS costs) with verdict, rule and what to use instead."
+  },
+  "notes_to_verify": "Option set in the DTMO 'Travel Card Program (Travel Card 101) [Mandatory]' course. Governing rule: DoD GTCC Regulations (check the current date), JTR, DoD FMR Vol. 9. Split disbursement rule. Card bank is Citi. No alcohol examples: use other misuse examples.",
+  "products": [
+   "rfid-sleeves",
+   "index-cards",
+   "go-bag"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/accounting-finance/why-should-you-log-into-your-online-or-mobile-app-account",
+   "/study-guides/accounting-finance/what-should-you-do-if-there-are-incorrect-transactions",
+   "/study-guides/government-civics/which-statement-is-not-true-about-receipts"
+  ],
+  "publishAt": "2026-12-28T22:16:00.000Z",
+  "position": 4,
+  "links_after": []
+ },
+ {
+  "slug": "who-is-responsible-for-protecting-cui",
+  "subject": "dod-security-training",
+  "map_node": "A CUI: responsibility",
+  "volume": 6600,
+  "keywords": {
+   "who is responsible for protecting cui": "6,600 / SD 13"
+  },
+  "serp_now": "Quizlet x2, preveil (DA 42), fortra, doi.gov, exostar (DA 42), petronellatech (DA 38), etactics (DA 37), askfilo",
+  "angle": "Answer in the course: DoD military, civilians and contractors, i.e. every authorized holder. Then who does which job: creator, holder, recipient, component program manager, contracting officer, system owner, contractor.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "What is my CUI duty? Pick a role (15+ roles from new hire and teleworker to subcontractor, IT admin, courier, FOIA officer) and get the duty, the rule and the one mistake to avoid."
+  },
+  "notes_to_verify": "Exact option wording; DoDI 5200.48 responsibilities section; 32 CFR 2002.14; DFARS 252.204-7012; NIST SP 800-171 revision that DFARS currently requires.",
+  "products": [
+   "privacy-screen",
+   "cross-cut-shredder",
+   "fireproof-box",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+   "/study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+   "/study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+   "/study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures"
+  ],
+  "publishAt": "2026-12-29T18:21:00.000Z",
+  "position": 5,
+  "links_after": [
+   "/study-guides/dod-security-training/who-can-decontrol-cui",
+   "/study-guides/dod-security-training/what-is-the-goal-of-destroying-cui"
+  ]
+ },
+ {
+  "slug": "how-can-you-prevent-spillage",
+  "subject": "dod-security-training",
+  "map_node": "C spillage: prevention",
+  "volume": 5400,
+  "keywords": {
+   "how can you prevent spillage": "5,400 / SD 22",
+   "how can you prevent spillage cyber awareness": "1,900 / SD 24",
+   "how can you prevent spillage cyber awareness 2026": "1,300 / SD 24"
+  },
+  "serp_now": "CliffsNotes, Quizlet x2, ccslearningacademy (DA 28), a page about liquid spills (DA 30), weegy, itque (DA 25), CourseHero x2",
+  "angle": "The Cyber Awareness answer (label all files, removable media and subject headers with classification markings; check content before sending) and a before-you-send routine. Do not repeat the existing page on what spillage is and what to do after it: link to it.",
+  "tool": {
+   "type": "checklist-sorter",
+   "idea": "Before you hit send: tick what is true of the file or email. Items sort into stop, fix first, and fine, each with the reason and the safe action."
+  },
+  "notes_to_verify": "Option sets across the 2023-2026 challenge versions; DoDM 5200.01 Vol. 3; CNSSI 1001; how email subject lines and banner lines are marked.",
+  "products": [
+   "privacy-screen",
+   "cac-reader",
+   "security-plus-book",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+   "/study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+   "/study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii",
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/steps-in-derivative-classification"
+  ],
+  "publishAt": "2026-12-30T16:01:00.000Z",
+  "position": 6,
+  "links_after": []
+ },
+ {
+  "slug": "correct-banner-marking-for-unclassified-documents-with-cui",
+  "subject": "dod-security-training",
+  "map_node": "A CUI: banner marking",
+  "volume": 3600,
+  "keywords": {
+   "the correct banner marking for unclassified documents with cui": "3,600 / SD 6",
+   "cui documents should always have a designation indicator": "210 / SD 24"
+  },
+  "serp_now": "Quizlet x3, a dodcui.mil training aid PDF, askfilo, summit7 (DA 38), Brainly, isidefense (DA 24)",
+  "angle": "Answer: CUI, at the top and bottom of every page. Then the cases people get wrong: portion marks, designation indicator block, email subject, slides, spreadsheets, forms, commingled with classified, dissemination controls.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "What goes in the banner? 14-18 documents (memo, email, slide deck, spreadsheet, photo, form, web page, CUI Specified file, NOFORN, Secret document that also holds CUI, legacy FOUO) with the exact banner text, where it goes, and the rule."
+  },
+  "notes_to_verify": "DoD practice differs from the NARA handbook (DoD does not use CUI//SP- in many cases): verify in DoDI 5200.48 and the DoD CUI marking aid. The site already has a marking builder on the CUI Basic vs Specified page: link to it, do not rebuild it.",
+  "products": [
+   "fireproof-box",
+   "highlighters",
+   "privacy-screen",
+   "cross-cut-shredder"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+   "/study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+   "/study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+   "/study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures"
+  ],
+  "publishAt": "2026-12-30T20:08:00.000Z",
+  "position": 7,
+  "links_after": [
+   "/study-guides/dod-security-training/who-is-responsible-for-protecting-cui",
+   "/study-guides/dod-security-training/who-can-decontrol-cui"
+  ]
+ },
+ {
+  "slug": "what-is-a-security-classification-guide",
+  "subject": "dod-security-training",
+  "map_node": "B classified: classification guides",
+  "volume": 12100,
+  "keywords": {
+   "what is a security classification guide": "12,100 / SD 19",
+   "what is a security classification guide cyber awareness 2026": "2,900 / SD 20",
+   "security classification guide": "about 5,000 more in close variants, SD 20-28"
+  },
+  "serp_now": "Brainly x2, ideasshelter (DA 41), dodcui.mil policy list, Reddit, archives.gov PDF, askfilo, Quizlet, a hacked legacy.cfmt.org PDF",
+  "angle": "Answer for the Cyber Awareness question, then how a guide is built, who signs it, how to read an entry (element, level, reason, downgrade date), and where guides are kept.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Which source do I use? 12-16 situations a derivative classifier meets (guide covers it, guide silent, guide conflicts with source document, guide expired or cancelled, compilation, two guides disagree, contractor with only a DD 254) with the right move and the citation."
+  },
+  "notes_to_verify": "E.O. 13526 sec. 2.2, 32 CFR 2001.15, DoDM 5200.45 (check reissue), review cycle (5 years), DTIC index, DD Form 2024. Exact Cyber Awareness option wording. Use only invented, clearly unclassified sample entries and say they are samples.",
+  "products": [
+   "highlighters",
+   "security-plus-book",
+   "fireproof-box",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/steps-in-derivative-classification",
+   "/study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+   "/study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+   "/study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+   "/study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive"
+  ],
+  "publishAt": "2026-12-31T15:45:00.000Z",
+  "position": 8,
+  "links_after": [
+   "/study-guides/dod-security-training/who-can-decontrol-cui"
+  ]
+ },
+ {
+  "slug": "how-to-get-a-security-clearance",
+  "subject": "dod-security-training",
+  "map_node": "B/personnel security: getting cleared",
+  "volume": 9900,
+  "keywords": {
+   "how get security clearance": "9,900 / SD 8",
+   "how to get a security clearance": "8,100 / SD 26",
+   "how to obtain top secret security clearance": "2,900 / SD 6",
+   "top secret clearance": "4,400 / SD 25"
+  },
+  "serp_now": "cybersecurityguide.org (DA 44), a law firm page (DA 42), LinkedIn post, intelligencecareers.gov, YouTube, Quora, Reddit, federalcontractingcenter (DA 13), spiceworks",
+  "angle": "You cannot apply on your own: a job that needs it and a sponsor come first. Then each stage with who acts, real current timelines and what slows it down.",
+  "tool": {
+   "type": "decision-path",
+   "idea": "What is your route to a clearance? Situation (job offer, contractor employee, joining the military, student, non-citizen, held one before, wants one without a job) leads to the route, next step, and cost (none to the applicant)."
+  },
+  "notes_to_verify": "Use current names: eApp in NBIS (e-QIP retired), DCSA adjudication, SEAD 4 guidelines, Trusted Workforce 2.0 tiers, interim eligibility, E.O. 12968 citizenship rule and Limited Access Authorization. Use DCSA's latest published processing times with their date, or leave them out.",
+  "products": [
+   "security-plus-book",
+   "fireproof-box",
+   "cac-reader",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/government-civics/the-personnel-security-program-protects-national-security",
+   "/study-guides/government-civics/the-tier-3-investigation-is-designated-for-the-following-positions",
+   "/study-guides/government-civics/which-periodic-reinvestigation-is-required-for-continued-secret",
+   "/study-guides/government-civics/which-of-the-following-information-must-be-reported",
+   "/study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must"
+  ],
+  "publishAt": "2026-12-31T20:06:00.000Z",
+  "position": 9,
+  "links_after": []
+ },
+ {
+  "slug": "how-many-nims-management-characteristics-are-there",
+  "subject": "fema-ics-nims",
+  "map_node": "FEMA: NIMS management characteristics",
+  "volume": 4400,
+  "keywords": {
+   "how many nims management characteristics are there": "4,400 / SD 19",
+   "how many nims management characteristics": "880 / SD 25"
+  },
+  "serp_now": "Quizlet x2, studocu x3, weegy x2, brainscape, shaynly (DA 7), Brainly: no real guide on the page",
+  "angle": "Answer: 14. List them in order with one plain line and the exam wording that points to each.",
+  "tool": {
+   "type": "quiz-set",
+   "idea": "Name that characteristic: 10-12 scenario or definition prompts, pick the characteristic, with why it is not the look-alike (unified command vs unity of command, chain of command vs unity of command, IAP vs management by objectives)."
+  },
+  "notes_to_verify": "NIMS doctrine, third edition (October 2017): check whether FEMA has issued a newer edition. IS-100/IS-700 course version letters.",
+  "products": [
+   "ics-field-guide",
+   "index-cards",
+   "weather-radio",
+   "highlighters"
+  ],
+  "hub": "/study-guides/fema-ics-nims",
+  "links": [
+   "/study-guides/fema-ics-nims/which-of-the-following-correctly-describes-nims",
+   "/study-guides/fema-ics-nims/which-of-the-following-is-not-part-of-the-nims-management",
+   "/study-guides/fema-ics-nims/which-nims-guiding-principle-supports-interoperability-among",
+   "/study-guides/fema-ics-nims/which-item-is-included-in-the-nims-management-characteristic",
+   "/study-guides/fema-ics-nims/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic",
+   "/study-guides/fema-ics-nims/which-statement-below-correctly-describes-how-to-manage-span",
+   "/study-guides/fema-ics-nims/establishment-of-the-ics-modular-organization-is-the-responsibility"
+  ],
+  "publishAt": "2027-01-01T14:10:00.000Z",
+  "position": 10,
+  "links_after": []
+ },
+ {
+  "slug": "cyber-awareness-challenge",
+  "subject": "dod-security-training",
+  "map_node": "C cyber awareness: pillar",
+  "volume": 6600,
+  "keywords": {
+   "cyber awareness challenge 2026 answers": "6,600 / SD 21",
+   "cyber awareness challenge 2026": "5,400 / SD 20",
+   "cyber awareness 2026 knowledge check": "590 / SD 24",
+   "dod cyber awareness challenge": "720 / SD 7"
+  },
+  "serp_now": "cyber.mil, Quizlet, JKO, pmcsinc (DA 13) for the name; YouTube, docsity x5, quizzma (DA 30), Instagram for 'answers'",
+  "angle": "The pillar page: what the course is, who must take it and how often, current version, what each topic teaches, how the knowledge check works, certificate, and a link to our explanation for each topic. Explain the rule behind each topic; do not present a leaked answer key. Year only in the title.",
+  "tool": {
+   "type": "quiz-set",
+   "idea": "12-question practice drill, one per course topic, written by you from the public course outline and DoD rules (not copied from the test), each with the rule and the topic name."
+  },
+  "notes_to_verify": "Which version is current on 23 December 2026 (2026 or 2027)? Check public.cyber.mil / cyber.mil and dl.dod.cyber.mil. Topic list, time to complete, frequency requirement and authority (DoDM 8140.03 or its successor), CUI and spillage topics.",
+  "products": [
+   "cac-reader",
+   "privacy-screen",
+   "webcam-cover",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+   "/study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+   "/study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii",
+   "/study-guides/it-cybersecurity/how-can-you-protect-your-home-computer-cyber-awareness",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-compressed-urls",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-a-strong-password",
+   "/study-guides/it-cybersecurity/how-can-you-prevent-viruses-and-malicious-code"
+  ],
+  "publishAt": "2027-01-01T19:28:00.000Z",
+  "position": 11,
+  "links_after": [
+   "/study-guides/dod-security-training/how-can-you-prevent-spillage",
+   "/study-guides/dod-security-training/how-do-insider-threat-programs-defend-against-insider-threats",
+   "/study-guides/dod-security-training/what-is-a-security-classification-guide"
+  ]
+ },
+ {
+  "slug": "sf-86",
+  "subject": "dod-security-training",
+  "map_node": "Personnel security: SF 86",
+  "volume": 14800,
+  "keywords": {
+   "sf 86": "14,800 / SD 24",
+   "sf 86 form": "6,600 / SD 23",
+   "sf 85 vs sf 86": "320 / SD 34"
+  },
+  "serp_now": "pdffiller, YouTube, progovjobs (DA 31), clearancejobs, Reddit, an old Berkeley copy, clearance law firms (DA 10-34), a 2008 PDF",
+  "angle": "What the SF 86 asks, section by section, with the look-back period for each and the documents to gather first. State whether the form is still in use or being replaced by the Personnel Vetting Questionnaire (PVQ).",
+  "tool": {
+   "type": "date-planner",
+   "idea": "SF 86 look-back dates: enter your signing date and see how far back each section reaches (residence, employment, education, foreign travel, drug involvement, police record, finances...), split by section group."
+  },
+  "notes_to_verify": "A Federal Register notice of 2026-07-09 (2026-13868) concerns renewal of the SF 86: read it. PVQ status. Exact look-back years per section from the current form. Sections with an 'ever' question cannot be shown as a date: list them in the body.",
+  "products": [
+   "fireproof-box",
+   "index-cards",
+   "highlighters",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/government-civics/the-personnel-security-program-protects-national-security",
+   "/study-guides/government-civics/the-tier-3-investigation-is-designated-for-the-following-positions",
+   "/study-guides/government-civics/which-periodic-reinvestigation-is-required-for-continued-secret",
+   "/study-guides/government-civics/which-of-the-following-information-must-be-reported",
+   "/study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must"
+  ],
+  "publishAt": "2027-01-02T16:13:00.000Z",
+  "position": 12,
+  "links_after": [
+   "/study-guides/dod-security-training/how-to-get-a-security-clearance"
+  ]
+ },
+ {
+  "slug": "how-can-you-identify-the-separation-of-sensitive-compartmented-information",
+  "subject": "dod-security-training",
+  "map_node": "B classified: SCI",
+  "volume": 4400,
+  "keywords": {
+   "how can you identify the separation of sensitive compartmented information": "4,400 / SD 18",
+   "which of the following describes sensitive compartmented information": "390 / SD 21"
+  },
+  "serp_now": "cdse.edu PDFs x2, secomllc (DA 20), Quizlet x2, a course PDF, academized, Quora, nhimg (DA 38), Brainly",
+  "angle": "Answer (by the markings: control system markings in the banner and portion marks), then how SCI control systems and compartments are written, using only the public CAPCO/ISOO examples.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Decode a marking: 12-16 pieces that appear in public marking guides (//SI, //TK, NOFORN, ORCON, REL TO, HCS, SAP, compartments and sub-compartments, US classification level) with what each says and does not say."
+  },
+  "notes_to_verify": "Exact option in the current Cyber Awareness Challenge. Use only unclassified public documents: ISOO Marking Booklet, ICD 710, IC markings register public release, DoDM 5200.01 Vol. 2, CDSE SCI100 guide. If something is not in a public official document, leave it out.",
+  "products": [
+   "privacy-screen",
+   "index-cards",
+   "highlighters",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/steps-in-derivative-classification",
+   "/study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+   "/study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+   "/study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+   "/study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive"
+  ],
+  "publishAt": "2027-01-02T19:47:00.000Z",
+  "position": 13,
+  "links_after": [
+   "/study-guides/dod-security-training/what-is-a-security-classification-guide"
+  ]
+ },
+ {
+  "slug": "what-is-a-scif",
+  "subject": "dod-security-training",
+  "map_node": "B classified: SCIF",
+  "volume": 12100,
+  "keywords": {
+   "scif": "27,100 / SD 40",
+   "scif meaning": "12,100 / SD 33",
+   "what is a scif": "2,900 / SD 13",
+   "scif room": "1,300 / SD 17",
+   "what does scif stand for": "1,000 / SD 26"
+  },
+  "serp_now": "docsie (DA 35), a CDSE PDF, archived commerce.gov, howstuffworks, secomllc (DA 20), cooperbuilds (DA 15), sbprosecurity (DA 6), mgac (DA 42), tonex (DA 29)",
+  "angle": "Meaning, what makes a room a SCIF, who accredits it, types (fixed, temporary, tactical, SAPF compared), and what you may not bring in.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Can I bring it into a SCIF? 18-25 everyday items (phone, smartwatch, fitness tracker, wireless earbuds, hearing aid, insulin pump, car key fob, laptop, e-reader, paper notebook, CD, food, medical device) with verdict, reason and what to do."
+  },
+  "notes_to_verify": "ICD 705, ICS 705-1/705-2, IC Tech Spec for ICD/ICS 705 (check current version), DoDM 5105.21. Medical-device rules: approval by the SSO or accrediting official. Say local SSO rules decide.",
+  "products": [
+   "rfid-sleeves",
+   "privacy-screen",
+   "index-cards",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/steps-in-derivative-classification",
+   "/study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+   "/study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+   "/study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+   "/study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive"
+  ],
+  "publishAt": "2027-01-03T15:14:00.000Z",
+  "position": 14,
+  "links_after": [
+   "/study-guides/dod-security-training/how-can-you-identify-the-separation-of-sensitive-compartmented-information",
+   "/study-guides/dod-security-training/how-to-get-a-security-clearance"
+  ]
+ },
+ {
+  "slug": "cmmc-level-2-requirements",
+  "subject": "dod-security-training",
+  "map_node": "A CUI: contractors (bridge to IT security)",
+  "volume": 3600,
+  "keywords": {
+   "cmmc level 2": "3,600 / SD 12",
+   "cmmc level 1": "1,600 / SD 24",
+   "cmmc level 1 requirements": "590 / SD 15",
+   "cmmc level 2 requirements": "590 / SD 19"
+  },
+  "serp_now": "a law firm article, secureframe (DA 48), a 2021 DoD PDF, cybersheath (DA 31), bitlyft (DA 23), cynomi (DA 31), cmmccompliance.us (DA 17), peakinfosec (DA 12): vendors selling services",
+  "angle": "A neutral page with nothing to sell: which level applies, what the 110 requirements are by family, self-assessment vs C3PAO, scoring, POA&M rules and the phase-in dates.",
+  "tool": {
+   "type": "decision-path",
+   "idea": "Which CMMC level and which kind of assessment? FCI only or CUI, prime or sub, COTS only, prioritized acquisition, DIBCAC cases lead to level, assessment type, how often, and first three steps."
+  },
+  "notes_to_verify": "32 CFR Part 170, the DFARS rule (48 CFR, effective November 10, 2025), phase dates (Phase 2 in November 2026: check what actually happened and any 2026 change), NIST SP 800-171 Rev. 2 vs Rev. 3, 110 requirements in 14 families, minimum score for conditional status.",
+  "products": [
+   "security-plus-book",
+   "yubikey",
+   "cross-cut-shredder",
+   "privacy-screen"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/cui-basic-vs-cui-specified",
+   "/study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+   "/study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+   "/study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+   "/study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures"
+  ],
+  "publishAt": "2027-01-03T19:24:00.000Z",
+  "position": 15,
+  "links_after": [
+   "/study-guides/dod-security-training/who-is-responsible-for-protecting-cui",
+   "/study-guides/dod-security-training/correct-banner-marking-for-unclassified-documents-with-cui",
+   "/study-guides/dod-security-training/what-is-the-goal-of-destroying-cui"
+  ]
+ },
+ {
+  "slug": "the-incident-command-system-ics-is",
+  "subject": "fema-ics-nims",
+  "map_node": "FEMA: ICS definition",
+  "volume": 6600,
+  "keywords": {
+   "the incident command system ics is": "6,600 / SD 15",
+   "incident command system": "8,100 / SD 33"
+  },
+  "serp_now": "Quizlet x2, hpsm (DA 36), portalcip PDF (DA 32), harkcon (DA 19), thelightningpress (DA 33), kyro.ai (DA 22), scenariotrainer (DA 13), Facebook",
+  "angle": "The IS-100 answer (a standardized approach to incident management that ...), then the structure: Command, General Staff, sections, when it is used, and what ICS is not.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Who does this in ICS? 18-24 tasks (order more engines, brief the press, write the IAP, track costs, set objectives, run the staging area, check in, food for responders, safety stop) with the position, section and the form used."
+  },
+  "notes_to_verify": "Exact IS-100.c / IS-200 option wording. ICS forms booklet numbers. NIMS 2017 doctrine and any later edition; intelligence/investigations function.",
+  "products": [
+   "ics-field-guide",
+   "hi-vis-vest",
+   "weather-radio",
+   "index-cards"
+  ],
+  "hub": "/study-guides/fema-ics-nims",
+  "links": [
+   "/study-guides/fema-ics-nims/which-of-the-following-correctly-describes-nims",
+   "/study-guides/fema-ics-nims/which-of-the-following-is-not-part-of-the-nims-management",
+   "/study-guides/fema-ics-nims/which-nims-guiding-principle-supports-interoperability-among",
+   "/study-guides/fema-ics-nims/which-item-is-included-in-the-nims-management-characteristic",
+   "/study-guides/fema-ics-nims/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic",
+   "/study-guides/fema-ics-nims/which-statement-below-correctly-describes-how-to-manage-span",
+   "/study-guides/fema-ics-nims/establishment-of-the-ics-modular-organization-is-the-responsibility",
+   "/study-guides/fema-ics-nims/who-designates-the-process-for-transferring-command",
+   "/study-guides/fema-ics-nims/which-general-staff-member-prepares-incident-action-plans"
+  ],
+  "publishAt": "2027-01-04T15:12:00.000Z",
+  "position": 16,
+  "links_after": [
+   "/study-guides/fema-ics-nims/how-many-nims-management-characteristics-are-there"
+  ]
+ },
+ {
+  "slug": "individual-antiterrorism-plan",
+  "subject": "dod-security-training",
+  "map_node": "D antiterrorism: individual plan",
+  "volume": 5400,
+  "keywords": {
+   "individual antiterrorism plan": "5,400 / SD 23",
+   "level 1 antiterrorism training": "1,300 / SD 23 and about 5,000 more in quiz variants, SD 22-26"
+  },
+  "serp_now": "a Navy base contact page, an AFRICOM entry summary, the JKO library page, army.mil articles, a PACOM docx, an Army travel packet: nothing explains the plan itself",
+  "angle": "What an individual AT plan (IATP) is, who needs one, what goes in it, how long approval takes, and how it links to AT Level 1 training and APACS/Foreign Clearance Guide.",
+  "tool": {
+   "type": "checklist-sorter",
+   "idea": "Is your plan complete? Tick what you already have (AT Level 1 certificate, lodging, routes, emergency contacts, embassy details, comms plan, medical...). Better: tick what is still missing and get what to do and who provides it, grouped by before, during and after travel."
+  },
+  "notes_to_verify": "Which commands require it (USINDOPACOM TT-AT plan, USSOUTHCOM, USAFRICOM...), names differ by command; DoDI O-2000.16 is not fully public: use the public DoDI 2000.12, FCG public page and command web pages. Never publish a real plan.",
+  "products": [
+   "rfid-sleeves",
+   "go-bag",
+   "first-aid-kit",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must",
+   "/study-guides/dod-security-training/what-is-opsec",
+   "/study-guides/government-civics/when-providing-proof-of-life-what-information-should-you-include",
+   "/study-guides/government-civics/what-should-you-not-do-during-a-hostage-rescue-attempt"
+  ],
+  "publishAt": "2027-01-04T22:13:00.000Z",
+  "position": 17,
+  "links_after": []
+ },
+ {
+  "slug": "how-long-does-a-security-clearance-last",
+  "subject": "dod-security-training",
+  "map_node": "Personnel security: duration",
+  "volume": 1600,
+  "keywords": {
+   "how long does security clearance last": "1,600 / SD 12",
+   "how long is a clearance good for": "1,000 / SD 16"
+  },
+  "serp_now": "an archived 2009-2017 State Department FAQ, isidefense (DA 24), Reddit, ccsglobaltech (DA 28), a law blog (DA 34), an old Army PDF, getclearmatch (DA 8), divedeepsec (DA 5)",
+  "angle": "Old answer (5/10/15 years) vs today's (no fixed expiry while you are enrolled in continuous vetting), and what happens after you leave: active, current, expired.",
+  "tool": {
+   "type": "date-planner",
+   "idea": "Is my clearance still usable? Pick the case (left a cleared job, clearance suspended?, moving agency, investigation date) and enter the date to see when the 24-month window closes and which older milestones apply."
+  },
+  "notes_to_verify": "The 24-month break-in-access rule and its source; whether Trusted Workforce 2.0 changed the window (some guidance extends re-establishing trust to 36 months or 5 years: verify); reciprocity in SEAD 7. The existing page on the Secret periodic reinvestigation covers T3R: link, do not repeat.",
+  "products": [
+   "fireproof-box",
+   "index-cards",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/government-civics/the-personnel-security-program-protects-national-security",
+   "/study-guides/government-civics/the-tier-3-investigation-is-designated-for-the-following-positions",
+   "/study-guides/government-civics/which-periodic-reinvestigation-is-required-for-continued-secret",
+   "/study-guides/government-civics/which-of-the-following-information-must-be-reported",
+   "/study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must"
+  ],
+  "publishAt": "2027-01-05T13:44:00.000Z",
+  "position": 18,
+  "links_after": [
+   "/study-guides/dod-security-training/how-to-get-a-security-clearance",
+   "/study-guides/dod-security-training/sf-86"
+  ]
+ },
+ {
+  "slug": "common-access-card",
+  "subject": "dod-security-training",
+  "map_node": "C cyber awareness: CAC and identity authentication",
+  "volume": 12100,
+  "keywords": {
+   "common access card": "12,100 / SD 24",
+   "cac card": "12,100 / SD 24",
+   "cac card reader": "3,600 / SD 37",
+   "cac card appointment": "5,400 / SD 36",
+   "what is cac card": "1,900 / SD 35"
+  },
+  "serp_now": "a Facebook video, a cac.mil test page, Reddit x1, cardlogix (DA 34), an old Fort Monterey PDF, justanswer, Quora, eBay",
+  "angle": "What a CAC is, who gets one, how to get, renew, unlock and return it, what is on the chip, and how to use it at home with a reader.",
+  "tool": {
+   "type": "decision-path",
+   "idea": "What is wrong with my CAC? Lost, expired, locked after wrong PINs, reader not seen, certificate not trusted, name or contractor status change lead to the fix, who does it and what to bring."
+  },
+  "notes_to_verify": "cac.mil, RAPIDS site, FIPS 201-3, TWMS/TASS for contractors, certificates on current cards, PIN attempts before lock. Cyber Awareness rule: never leave it, remove it when you step away.",
+  "products": [
+   "cac-reader",
+   "cac-reader-usbc",
+   "rfid-sleeves",
+   "yubikey"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-removable-media-and-portable",
+   "/study-guides/it-cybersecurity/evelyn-is-a-system-administrator-at-her-agency",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+   "/study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii"
+  ],
+  "publishAt": "2027-01-05T20:44:00.000Z",
+  "position": 19,
+  "links_after": [
+   "/study-guides/dod-security-training/cyber-awareness-challenge"
+  ]
+ },
+ {
+  "slug": "foreign-intelligence-entity-threats",
+  "subject": "dod-security-training",
+  "map_node": "C/D counterintelligence: FIE",
+  "volume": 3600,
+  "keywords": {
+   "what are some examples of foreign intelligence entity threats": "3,600 / SD 21",
+   "counterintelligence awareness and reporting course for dod": "1,900 / SD 19 and about 2,300 more in variants, SD 18-24"
+  },
+  "serp_now": "CourseHero, Quizlet x3, askfilo, an hsdl.org record, gauthmath, a Scribd upload, Brainly x2",
+  "angle": "The CI awareness course answer (select all that apply), then how each method looks to an ordinary employee and what must be reported under DoDD 5240.06.",
+  "tool": {
+   "type": "checklist-sorter",
+   "idea": "Do I have to report this? Tick what happened (odd LinkedIn job offer, request for non-public details at a conference, unreported foreign contact, found device...), sorted into report now, report to security, and note and stay alert, with the DoDD 5240.06 basis."
+  },
+  "notes_to_verify": "DoDD 5240.06 (check current version) and its reportable contacts, activities and behaviors tables; failure to report is punishable under UCMJ Art. 92; DCSA's 'Targeting U.S. Technologies' latest report for collection methods.",
+  "products": [
+   "privacy-screen",
+   "webcam-cover",
+   "rfid-sleeves",
+   "index-cards"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/what-is-opsec",
+   "/study-guides/government-civics/which-of-the-following-information-must-be-reported",
+   "/study-guides/government-civics/prior-to-foreign-travel-all-dod-government-personnel-must"
+  ],
+  "publishAt": "2027-01-06T13:23:00.000Z",
+  "position": 20,
+  "links_after": [
+   "/study-guides/dod-security-training/how-do-insider-threat-programs-defend-against-insider-threats"
+  ]
+ },
+ {
+  "slug": "hipaa-training-for-medical-couriers",
+  "subject": "health-medicine",
+  "map_node": "Outer: HIPAA for couriers",
+  "volume": 8100,
+  "keywords": {
+   "hipaa certification for medical couriers": "8,100 / SD 15",
+   "hipaa training for medical couriers": "8,100 / SD 15 (close variants 6,600 / SD 21 and 5,400 / SD 7)"
+  },
+  "serp_now": "courseforhipaa (DA 14), msihealthsolutions (DA 17), Facebook groups x3, accountablehq (DA 38), hipaatraining.us (DA 17), hazmatschool (DA 34): course sellers",
+  "angle": "A neutral page: there is no official HIPAA certificate, who really must train a courier (covered entity, business associate, the conduit exception), and what else applies (OSHA bloodborne pathogens, DOT/PHMSA Category B UN3373, Division 6.2).",
+  "tool": {
+   "type": "decision-path",
+   "idea": "What training do I need for my courier work? What you carry (specimens, records, pharmacy, equipment, sealed parcels), for whom, employee or independent contractor lead to HIPAA role, required training, who must provide it, and proof to keep."
+  },
+  "notes_to_verify": "45 CFR 160.103, 164.530(b), 164.308(a)(5); HHS conduit guidance; 29 CFR 1910.1030; 49 CFR 172.704 and 173.199 (Category B hazmat employee training exception: read it closely). HHS statement on certification. Do not name or rate course sellers.",
+  "products": [
+   "first-aid-kit",
+   "safety-glasses",
+   "index-cards",
+   "fireproof-box"
+  ],
+  "hub": "/study-guides/health-medicine",
+  "links": [],
+  "publishAt": "2027-01-06T21:56:00.000Z",
+  "position": 21,
+  "links_after": []
+ },
+ {
+  "slug": "which-nims-component-includes-the-incident-command-system",
+  "subject": "fema-ics-nims",
+  "map_node": "FEMA: NIMS components",
+  "volume": 2900,
+  "keywords": {
+   "which nims component includes the incident command system": "2,900 / SD 21",
+   "which nims component includes the incident command system (ics) structures": "1,900 / SD 24",
+   "which major nims component describes": "720 / SD 20 and 590 / SD 21"
+  },
+  "serp_now": "Quizlet, bomzon (DA 15), a New York State page, USDA PDF, Brainly x2, nimslogic (DA 6), CourseHero, weegy",
+  "angle": "Answer: Command and Coordination. Then the three components with what sits inside each, and why ICS, EOCs, MAC Groups and JIS are in this one.",
+  "tool": {
+   "type": "quiz-set",
+   "idea": "Sort it into the right component: 10-12 items (resource typing, JIS, EOC, credentialing, common operating picture, mutual aid, incident reports) with why."
+  },
+  "notes_to_verify": "Current NIMS edition; IS-700.b option wording; the ICS definition question is on a sibling page: do not repeat it.",
+  "products": [
+   "ics-field-guide",
+   "index-cards",
+   "weather-radio"
+  ],
+  "hub": "/study-guides/fema-ics-nims",
+  "links": [
+   "/study-guides/fema-ics-nims/which-of-the-following-correctly-describes-nims",
+   "/study-guides/fema-ics-nims/which-of-the-following-is-not-part-of-the-nims-management",
+   "/study-guides/fema-ics-nims/which-nims-guiding-principle-supports-interoperability-among",
+   "/study-guides/fema-ics-nims/which-item-is-included-in-the-nims-management-characteristic",
+   "/study-guides/fema-ics-nims/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic",
+   "/study-guides/fema-ics-nims/which-statement-below-correctly-describes-how-to-manage-span",
+   "/study-guides/fema-ics-nims/establishment-of-the-ics-modular-organization-is-the-responsibility"
+  ],
+  "publishAt": "2027-01-07T14:03:00.000Z",
+  "position": 22,
+  "links_after": [
+   "/study-guides/fema-ics-nims/how-many-nims-management-characteristics-are-there",
+   "/study-guides/fema-ics-nims/the-incident-command-system-ics-is"
+  ]
+ },
+ {
+  "slug": "sere-training",
+  "subject": "dod-security-training",
+  "map_node": "D SERE: pillar",
+  "volume": 18100,
+  "keywords": {
+   "sere training": "18,100 / SD 28",
+   "sere training for civilians": "1,600 / SD 21",
+   "sere training air force": "3,600 / SD 27",
+   "what is sere training": "1,900 / SD 45",
+   "sere 100.2 (course family)": "about 3,000 in variants, SD 13-31"
+  },
+  "serp_now": "seretraining.us (DA 16), YouTube x2, Quora x2, a ROTC page, the JKO course listing, Wikipedia, operationmilitarykids (DA 50)",
+  "angle": "The pillar page: what SERE stands for, levels A, B and C, who must take which, SERE 100.2 on JKO vs the resident schools, and what civilians and contractors need. Not a how-to on resistance techniques.",
+  "tool": {
+   "type": "decision-path",
+   "idea": "Which SERE level do you need? Service member, DoD civilian, contractor, aircrew or special operations, travel to which kind of place lead to the level, where it is taken, how long it stays valid, and what to bring to registration."
+  },
+  "notes_to_verify": "DoDI 1300.21 / 1300.23 or their replacements, Joint Personnel Recovery Agency pages, JKO course numbers and hours, validity by combatant command. Keep to public, unclassified facts; leave out resistance techniques and exploitation details.",
+  "products": [
+   "go-bag",
+   "first-aid-kit",
+   "tourniquet",
+   "safety-whistle"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/fema-ics-nims/when-are-personnel-always-authorized-to-escape",
+   "/study-guides/fema-ics-nims/actions-to-take-when-capture-is-imminent-include",
+   "/study-guides/government-civics/when-providing-proof-of-life-what-information-should-you-include",
+   "/study-guides/government-civics/what-should-you-not-do-during-a-hostage-rescue-attempt",
+   "/study-guides/government-civics/what-are-the-goals-of-using-a-disguise"
+  ],
+  "publishAt": "2027-01-07T18:17:00.000Z",
+  "position": 23,
+  "links_after": [
+   "/study-guides/dod-security-training/individual-antiterrorism-plan"
+  ]
+ },
+ {
+  "slug": "classified-information-can-be-safeguarded-by-using",
+  "subject": "dod-security-training",
+  "map_node": "B classified: safeguarding",
+  "volume": 3600,
+  "keywords": {
+   "classified information can be safeguarded by using": "3,600 / SD 24"
+  },
+  "serp_now": "Quizlet x5, helprange (DA 17) at #2, docsity, YouTube, an eCFR part for another agency, a CDSE PDF",
+  "angle": "The DoD annual security refresher answer (GSA-approved storage containers, protective cover sheets, secure communications...; find the option set), then the full chain: use, store, copy, talk, send, carry, destroy.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "How do I protect it when... 14-18 moments (stepping away for five minutes, end of day, a phone call, taking it to another building, copying, shipping Secret, lost combination, fire alarm) with the rule for Confidential, Secret and Top Secret."
+  },
+  "notes_to_verify": "DoDM 5200.01 Vol. 3 (check for a reissue in 2025-2026), 32 CFR 2001 subpart E, SF 700/701/702, optional form 89, NSA evaluated products lists for destruction devices. A home or office safe sold on Amazon is not a GSA-approved container: say so.",
+  "products": [
+   "index-cards",
+   "highlighters",
+   "security-plus-book"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/dod-security-training/steps-in-derivative-classification",
+   "/study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+   "/study-guides/government-civics/your-new-material-may-aggregate-or-bring-together",
+   "/study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+   "/study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive"
+  ],
+  "publishAt": "2027-01-08T13:31:00.000Z",
+  "position": 24,
+  "links_after": [
+   "/study-guides/dod-security-training/what-is-a-security-classification-guide",
+   "/study-guides/dod-security-training/what-is-a-scif",
+   "/study-guides/dod-security-training/how-can-you-identify-the-separation-of-sensitive-compartmented-information"
+  ]
+ },
+ {
+  "slug": "9-line-medevac",
+  "subject": "dod-security-training",
+  "map_node": "D: first aid and TCCC (outer bridge)",
+  "volume": 8100,
+  "keywords": {
+   "9 line medevac": "8,100 / SD 30",
+   "9 line medevac card": "2,400 / SD 14",
+   "9 line medevac army": "1,000 / SD 29",
+   "9 line medevac examples": "480 / SD 26"
+  },
+  "serp_now": "an army.mil PDF, a 2018 ROTC PDF (DA 56), allogy PDF (DA 32), a notebook shop, esbguide (DA 4), semo.edu PDF, a TCCC Ukraine PDF (DA 35); for 'card': quizlet, skedco (DA 32), ctomsinc (DA 29)",
+  "angle": "All nine lines in one readable page: what to say, the brevity letters, which lines go first so the aircraft can launch, what changes between wartime and peacetime, and the MIST report that follows.",
+  "tool": {
+   "type": "fill-builder",
+   "idea": "Build a practice 9-line: pick or type each line (grid, frequency and call sign, precedence, equipment, patient type, security, marking, nationality, terrain or CBRN) and get the finished request to read aloud. Training use only: say no real data goes in."
+  },
+  "notes_to_verify": "Army ATP 4-02.2 (Medical Evacuation) and GTA 08-01-004: check current editions and whether precedence categories changed (urgent, urgent-surgical, priority, routine, convenience) and time limits. TC 4-02.1 for MIST. Use an obviously fictional grid and call sign.",
+  "products": [
+   "tourniquet",
+   "first-aid-kit",
+   "cpr-face-shield",
+   "ics-field-guide"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [
+   "/study-guides/first-aid-cpr/life-threatening-bleeding-is-characterized-by-which-of-the-following"
+  ],
+  "publishAt": "2027-01-08T19:01:00.000Z",
+  "position": 25,
+  "links_after": []
+ },
+ {
+  "slug": "11-general-orders",
+  "subject": "dod-security-training",
+  "map_node": "Outer: military recruit knowledge",
+  "volume": 8100,
+  "keywords": {
+   "11 general orders": "5,400 / SD 19",
+   "general orders marines": "8,100 / SD 24",
+   "11 general orders navy": "6,600 / SD 26",
+   "11 general orders of the sentry": "5,400 / SD 26",
+   "army 3 general orders": "2,900 / SD 22"
+  },
+  "serp_now": "an old yolasite page (DA 10), scribd, a JROTC site (DA 22), Quora, Quizlet, Facebook, reinamercedes.org (DA 9), seacadetscolumbus (DA 6), navytribe (DA 28), marinebootcamphq (DA 16); a Navy PDF leads only the 'of the sentry' variant",
+  "angle": "The orders word for word by branch (Navy and Marine Corps 11, Army 3, Air Force and Space Force, Coast Guard), what each means in plain words, and which words differ between branches.",
+  "tool": {
+   "type": "quiz-set",
+   "idea": "Which general order is it? 12 prompts: a watch situation or the plain meaning, pick the order number, with the wording that decides it."
+  },
+  "notes_to_verify": "Exact wording from official sources: Navy (Bluejacket's Manual text via navy.mil or cnrc.navy.mil), Marine Corps (marines.mil / MCO), Army TC 3-21.5 or TC 3-22.6 (Guard Duty, three orders), Air Force security forces general orders, Coast Guard. US government text is public domain, so quoting it in full is fine; say where each comes from.",
+  "products": [
+   "index-cards",
+   "highlighters",
+   "cube-timer",
+   "desk-lamp"
+  ],
+  "hub": "/study-guides/dod-security-training",
+  "links": [],
+  "publishAt": "2027-01-09T14:10:00.000Z",
+  "position": 26,
+  "links_after": [
+   "/study-guides/dod-security-training/sere-training"
+  ]
+ },
+ {
+  "slug": "osha-300-log",
+  "subject": "osha-safety",
+  "map_node": "Outer: OSHA recordkeeping",
+  "volume": 9900,
+  "keywords": {
+   "osha 300 a form": "9,900 / SD 12",
+   "osha 300 and 300a logs": "8,100 / SD 15",
+   "osha 300": "6,600 / SD 15",
+   "osha 300 log": "8,100 / SD 46"
+  },
+  "serp_now": "nulty (DA 29), osha300online (DA 23), pappasgrubbs (DA 25), redwoodsgroup (DA 38), a contractors' PDF (DA 31), threesixtysafety (DA 21), a state form PDF, medtrainer (DA 37)",
+  "angle": "What Forms 300, 300A and 301 each do, who must keep them, what counts as recordable, and the yearly dates (300A posting February 1 to April 30, electronic filing deadline).",
+  "tool": {
+   "type": "decision-path",
+   "idea": "Is this injury OSHA recordable? Work-related, new case, treatment given (first aid list vs medical treatment), days away, restricted work, loss of consciousness, special cases (needlestick, hearing loss, commuting, teleworking) lead to record on 300, do not record, or call OSHA within 8 or 24 hours."
+  },
+  "notes_to_verify": "29 CFR 1904 (1904.5, 1904.7, 1904.32, 1904.39, 1904.41). Electronic submission rule and thresholds as they stand in December 2026, exempt industries and the 10-employee rule. Put TRIR and DART formulas with a worked example in the body.",
+  "products": [
+   "first-aid-kit",
+   "hi-vis-vest",
+   "safety-glasses",
+   "hard-hat"
+  ],
+  "hub": "/study-guides/osha-safety",
+  "links": [
+   "/study-guides/osha-safety/which-of-the-following-are-safety-and-health-resources-workers-can",
+   "/study-guides/osha-safety/how-does-a-well-implemented-safety-and-health-program-affect",
+   "/study-guides/osha-safety/one-responsibility-of-the-employer-is-to-consider"
+  ],
+  "publishAt": "2026-12-29T13:59:00.000Z",
+  "position": 27,
+  "links_after": []
+ },
+ {
+  "slug": "what-is-an-emergency-action-plan",
+  "subject": "osha-safety",
+  "map_node": "Outer: emergency action plan (bridge to FEMA/ICS)",
+  "volume": 6600,
+  "keywords": {
+   "what is emergency action plan": "6,600 / SD 13",
+   "what is an emergency action plan": "4,400 / SD 12",
+   "emergency action plan for employees": "1,900 / SD 14",
+   "emergency action plan": "74,000 / SD 25"
+  },
+  "serp_now": "YouTube, americanmedicalcompliance (DA 16), jensenhughes (DA 44), patriotdrugtesting (DA 4), finnihealth (DA 15), emergencycareny (DA 25), amiosp (DA 6), michiganfarmnews (DA 41): no OSHA page",
+  "angle": "What an EAP is, which employers must have one, the minimum elements in 29 CFR 1910.38(c), when an oral plan is enough, and a sample for a small office.",
+  "tool": {
+   "type": "fill-builder",
+   "idea": "Draft your one-page EAP: workplace, how to report an emergency, alarm signal, evacuation route and assembly point, who stays behind for critical shutdown, headcount method, rescue or medical duties, contact for questions; the output is plan text to copy, one line per required element with its paragraph number."
+  },
+  "notes_to_verify": "29 CFR 1910.38 and .39, 1910.165 alarms, which standards trigger an EAP (1910.157, 1910.119, 1910.120...), the 10-or-fewer oral plan rule. OSHA's EAP eTool. Say state-plan states can add rules.",
+  "products": [
+   "go-bag",
+   "weather-radio",
+   "first-aid-kit",
+   "safety-whistle"
+  ],
+  "hub": "/study-guides/osha-safety",
+  "links": [
+   "/study-guides/osha-safety/one-responsibility-of-the-employer-is-to-consider",
+   "/study-guides/osha-safety/how-does-a-well-implemented-safety-and-health-program-affect",
+   "/study-guides/fema-ics-nims/which-of-the-following-correctly-describes-nims"
+  ],
+  "publishAt": "2027-01-09T20:10:00.000Z",
+  "position": 28,
+  "links_after": [
+   "/study-guides/osha-safety/osha-300-log",
+   "/study-guides/fema-ics-nims/the-incident-command-system-ics-is"
+  ]
+ },
+ {
+  "slug": "what-is-tcs-food",
+  "subject": "food-safety",
+  "map_node": "Outer: food handler, TCS foods",
+  "volume": 6600,
+  "keywords": {
+   "what is tcs food": "6,600 / SD 14",
+   "what are tcs food": "4,400 / SD 28",
+   "what is a tcs food": "2,900 / SD 11",
+   "tcs food": "18,100 / SD 24",
+   "define tcs food": "1,000 / SD 16",
+   "example of tcs food": "1,000 / SD 17"
+  },
+  "serp_now": "blog.martinbros (DA 34), a county PDF (DA 45), c-uphd (DA 42), smartfoodsafe (DA 25), a county PDF (DA 46), Quora, YouTube, xenia (DA 26), myfoodservicelicense (DA 20), Facebook",
+  "angle": "Time/temperature control for safety: what makes a food TCS (moisture, acidity, protein or starch), the list, the surprising ones, and the times and temperatures that apply.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Is it TCS? 22-25 foods people ask about (bread, cut melon, whole melon, cooked rice, cooked beans, raw sprouts, sliced tomatoes, whole tomatoes, cut leafy greens, garlic in oil, butter, hard cheese, whipped cream, shell eggs, baked potato, pumpkin pie, peanut butter, tofu, chicken, beef, fish) with yes, no or depends, why, and how to hold it."
+  },
+  "notes_to_verify": "FDA Food Code 2022 and its Supplement (check for a newer edition), sections 1-201.10 (definition and Tables A and B), 3-501.14, .16, .17, .19. Butter and some cheeses are conditional: explain. Do not use pork, ham or bacon as an example food, and no wine or beer: use chicken, beef, fish, eggs, dairy and plant foods.",
+  "products": [
+   "fridge-thermometer",
+   "cube-timer",
+   "index-cards"
+  ],
+  "hub": "/study-guides/food-safety",
+  "links": [
+   "/study-guides/food-safety/which-food-item-is-ideal-for-bacterial-growth",
+   "/study-guides/food-safety/raw-shell-eggs-must-be-received-at-what-temperature",
+   "/study-guides/food-safety/the-first-step-in-cooling-a-large-roast",
+   "/study-guides/food-safety/what-is-the-highest-temperature-allowed-for-cold-holding-tuna-salad",
+   "/study-guides/food-safety/how-frequently-should-a-thermometer-be-calibrated-for-accuracy"
+  ],
+  "publishAt": "2027-01-10T15:42:00.000Z",
+  "position": 29,
+  "links_after": []
+ },
+ {
+  "slug": "hipaa-violation-examples",
+  "subject": "health-medicine",
+  "map_node": "Outer: HIPAA violations",
+  "volume": 22200,
+  "keywords": {
+   "hipaa violation": "22,200 / SD 19",
+   "example of a hipaa violation": "3,600 / SD 9",
+   "what is hipaa violation": "2,900 / SD 8",
+   "hipaa violation example": "2,900 / SD 18",
+   "hipaa violation report": "2,400 / SD 15",
+   "hipaa violation fine": "2,400 / SD 16"
+  },
+  "serp_now": "vendor blogs only: hipaaexams x3 (DA 36), upguard, healthmark-group (DA 31), paubox (DA 48), compliancy-group (DA 44), brightsquid (DA 34), mconsent (DA 21); the 'example' wording also has hipaajournal and hhs.gov",
+  "angle": "What a HIPAA violation is and is not, sorted by real cases from the HHS Office for Civil Rights, with the current penalty tiers and how to report one.",
+  "tool": {
+   "type": "lookup-finder",
+   "idea": "Violation or not? 18-24 everyday situations (coworker looks up a neighbor's chart, name called in a waiting room, gym asks about vaccination, texting a photo, talking in an elevator, employer asks for a doctor's note, lost unencrypted laptop, family member told at the bedside) with verdict, rule and what to do."
+  },
+  "notes_to_verify": "45 CFR 160.103, 160.404 (current inflation-adjusted penalty amounts: check the latest Federal Register adjustment and HHS's 2019 enforcement discretion caps), 164.502, 164.510, 164.512, 164.400-414. Build your own table of 10-12 real OCR settlements with year, cause and amount, each checked on hhs.gov. Name only organizations OCR itself has published. 180-day complaint window. This is study material, not legal advice.",
+  "products": [
+   "privacy-screen",
+   "cross-cut-shredder",
+   "webcam-cover",
+   "fireproof-box"
+  ],
+  "hub": "/study-guides/health-medicine",
+  "links": [
+   "/study-guides/health-medicine/the-hipaa-privacy-rule-applies-to-which-of-the-following",
+   "/study-guides/health-medicine/the-hipaa-security-rule-applies-to-which-of-the-following",
+   "/study-guides/health-medicine/which-of-the-following-are-breach-prevention-best-practices",
+   "/study-guides/health-medicine/which-of-the-following-are-common-causes-of-breaches",
+   "/study-guides/health-medicine/under-hipaa-a-disclosure-accounting-is-required",
+   "/study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii"
+  ],
+  "publishAt": "2027-01-10T20:47:00.000Z",
+  "position": 30,
+  "links_after": [
+   "/study-guides/health-medicine/hipaa-training-for-medical-couriers"
+  ]
+ }
+]

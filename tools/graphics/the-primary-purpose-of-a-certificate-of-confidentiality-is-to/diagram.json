@@ -1,0 +1,61 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-primary-purpose-of-a-certificate-of-confidentiality-is-to/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/the-primary-purpose-of-a-certificate-of-confidentiality-is-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Certificate of Confidentiality",
+  "title": "Purpose: protect identifiable research data from compelled disclosure",
+  "subtitle": "Identifiable, sensitive information, protected in perpetuity under 42 U.S.C. 241(d)",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Before the 21st Century Cures Act",
+        "tone": "gray",
+        "points": [
+          "Issued on application",
+          "Researcher could not be compelled to disclose"
+        ]
+      },
+      "right": {
+        "title": "After the Cures Act (Public Law 114-255)",
+        "tone": "ok",
+        "points": [
+          "Mandatory for federally funded research",
+          "Holder may not disclose outside the research",
+          "Immune from legal process; protected in perpetuity"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Permitted disclosure, 241(d)(1)(C)",
+        "Allowed in a legal proceeding?"
+      ],
+      "rows": [
+        [
+          "Required by federal, state or local law",
+          "No"
+        ],
+        [
+          "Needed for medical treatment, with consent",
+          "No"
+        ],
+        [
+          "Made with the participant's consent",
+          "Yes, the only one"
+        ],
+        [
+          "Other research that follows human subjects rules",
+          "No"
+        ]
+      ],
+      "highlight": [
+        2
+      ]
+    }
+  ],
+  "source": "42 U.S.C. 241(d) as amended by the 21st Century Cures Act; FDA guidance, Certificates of Confidentiality (2020)"
+}

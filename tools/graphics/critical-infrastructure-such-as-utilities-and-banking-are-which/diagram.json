@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/critical-infrastructure-such-as-utilities-and-banking-are-which/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/critical-infrastructure-such-as-utilities-and-banking-are-which",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "National Response Framework 2019",
+  "title": "Utilities and banking: the private sector's job",
+  "subtitle": "Owners and operators have primary responsibility for operating and repairing their systems (p. 15)",
+  "blocks": [
+    {"type": "table",
+     "columns": ["NRF partner", "Main role in the NRF", "Page"],
+     "rows": [
+       ["Private sector", "Primary responsibility: operate, repair and restore its own systems", "15, 27"],
+       ["Individuals and households", "Reduce hazards at home, prepare kits and plans", "27"],
+       ["NGOs", "Shelter, food, volunteers and donated goods", "28"],
+       ["Local government", "Response generally begins here; coordinates", "29"],
+       ["State, tribal, territorial", "Coordinate statewide response, support locals", "32"],
+       ["Federal government", "Supports when federal interests or requests arise", "34"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Named private critical infrastructure (p. 27):", "tone": "teal", "text": "Transportation and transit, telecommunications, utilities, financial institutions, hospitals and health facilities."}
+  ],
+  "source": "FEMA, National Response Framework, 4th edition (2019), pp. 15, 27-34"
+}

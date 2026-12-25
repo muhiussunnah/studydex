@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-term-describes-a-ban-or-restriction-on-trade-with-another/diagram-render.webp",
+  "slug": "study-guides/economics/what-term-describes-a-ban-or-restriction-on-trade-with-another",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: trade barriers",
+  "title": "A ban or restriction on trade with a country is an embargo",
+  "subtitle": "How an embargo differs from the other trade barriers offered as answer choices",
+  "blocks": [
+    {"type": "table", "columns": ["Term", "What it does to trade", "Example or source"],
+     "rows": [
+       ["Embargo", "Bans or restricts trade with a country", "Cuba, Proclamation 3447 (1962)"],
+       ["Tariff", "Taxes imports; trade goes on at a higher price", "OpenStax Economics 34.1"],
+       ["Import quota", "Caps the quantity that can be imported", "OpenStax Economics 34.1"],
+       ["Sanctions", "Wider penalties tied to foreign policy and security", "Treasury OFAC"]
+     ], "highlight": [0]},
+    {"type": "stats", "items": [
+      {"value": "3", "label": "Countries under a general embargo or comprehensive sanctions in US export rules: Cuba, Iran, Syria", "tone": "bad"},
+      {"value": "10", "label": "Countries under UN Security Council arms embargoes, a partial ban on one kind of goods", "tone": "warn"}
+    ]}
+  ],
+  "source": "15 CFR 746.1 (Export Administration Regulations); Proclamation 3447; OpenStax Principles of Economics 3e"
+}

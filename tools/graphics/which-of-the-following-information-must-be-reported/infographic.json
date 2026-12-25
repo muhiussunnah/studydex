@@ -1,0 +1,96 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-information-must-be-reported/infographic-render.webp",
+ "slug": "study-guides/government-civics/which-of-the-following-information-must-be-reported",
+ "kicker": "Self-reporting",
+ "title": "What a clearance holder must self-report",
+ "subtitle": "The four CDSE categories, the SEAD 3 items that apply only at Top Secret, and the numbers to remember.",
+ "hero": {
+  "value": "Immediately",
+  "label": "CDSE: self-report changes in status, adverse information, foreign contacts and foreign travel to your security office",
+  "note": "CDSE IF142 student guide. Everyone eligible for classified access is covered by SEAD 3, effective June 12, 2017."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The four things you self-report",
+   "icon": "shield",
+   "items": [
+    {"value": "Status", "label": "Marriage, divorce, cohabitation, name change, birth of a child", "icon": "layers", "tone": "blue"},
+    {"value": "Adverse", "label": "Arrests, DUI/DWI, restraining orders, drug misuse, financial problems, security violations", "icon": "alert", "tone": "red"},
+    {"value": "Contacts", "label": "Foreign intelligence entities and close, continuing ties with foreign nationals", "icon": "eye", "tone": "amber"},
+    {"value": "Travel", "label": "All unofficial foreign travel, including day trips to Canada and Mexico", "icon": "info", "tone": "cyan"}
+   ],
+   "note": "Categories from CDSE IF142; examples from CDSE and the DCSA self-reporting fact sheet."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to remember",
+   "icon": "percent",
+   "items": [
+    {"value": "$10,000", "label": "Infusion of assets (inheritance, winnings, sale of a home or vehicle) that must be reported", "icon": "dollar", "tone": "blue"},
+    {"value": "$300", "label": "Traffic tickets above this amount are self-reported", "icon": "alert", "tone": "amber"},
+    {"value": "5 days", "label": "Business days after return to report itinerary deviations or an unplanned Canada or Mexico trip", "icon": "clock", "tone": "cyan"},
+    {"value": "No. 1", "label": "Financial issues: the top reason for eligibility revocations and denials", "icon": "law", "tone": "red"}
+   ],
+   "note": "CDSE IF142 ($10,000, $300, financial issues); SEAD 3 and its awareness briefing (5 business days)."
+  },
+  {
+   "type": "table",
+   "title": "SEAD 3: what changes at Top Secret",
+   "icon": "layers",
+   "columns": ["Reportable activity", "Secret", "Top Secret"],
+   "rows": [
+    ["Unofficial foreign travel and foreign contacts", "Yes", "Yes"],
+    ["Criminal activity, media contact, treatment and counseling", "Yes", "Yes"],
+    ["Foreign citizenship, voting in a foreign election", "Yes", "Yes"],
+    ["Marriage and cohabitation", "Not in SEAD 3", "Yes"],
+    ["Foreign bank accounts and foreign property", "No", "Yes"],
+    ["Foreign national roommates, financial anomalies", "No", "Yes"]
+   ],
+   "note": "From DCSA's SEAD 3 desktop aid. DoD training still tells all cleared personnel to report a divorce or new marriage."
+  },
+  {
+   "type": "compare",
+   "title": "Reportable or not?",
+   "icon": "check",
+   "left": {
+    "title": "Report it",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Yes",
+    "caption": "events that bear on continued eligibility",
+    "points": [
+     "Any arrest, even with no charges filed",
+     "Bankruptcy, garnishment, liens, eviction",
+     "A day trip to Tijuana, Mexico"
+    ]
+   },
+   "right": {
+    "title": "No report needed",
+    "icon": "check",
+    "tone": "green",
+    "value": "No",
+    "caption": "ordinary life with no security bearing",
+    "points": [
+     "Buying a car with your own money",
+     "A vacation inside the United States",
+     "A U.S. roommate, not a partner"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Reporting is not a penalty",
+   "text": "CDSE: reporting does not automatically lead to suspension or revocation, and concealing adverse information often hurts more than the information."
+  }
+ ],
+ "sources": [
+  "CDSE, DOD Annual Security Awareness Refresher (IF142) student guide, 2024",
+  "DCSA, Self-Reporting fact sheet; DCSA SEAD 3 desktop aid for cleared industry",
+  "ODNI, SEAD 3 and SEAD 3 awareness briefing",
+  "Federal Register, NISPOM final rule, Dec 21, 2020"
+ ]
+}

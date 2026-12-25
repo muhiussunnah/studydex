@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/any-computer-parts-that-you-can-actually-touch-are-considered-to-be/diagram-render.webp",
+  "slug": "study-guides/computer-technology/any-computer-parts-that-you-can-actually-touch-are-considered-to-be",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Computer basics",
+  "title": "If you can touch it, it is hardware",
+  "subtitle": "How NIST and OpenStax split a computer into hardware, software and firmware",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Hardware: physical, you can touch it", "tone": "ok", "points": [
+       "Keyboard, mouse, monitor and printer",
+       "Processor (CPU) and memory (RAM)",
+       "Hard drive, SSD or flash drive",
+       "Motherboard that connects the parts"]},
+     "right": {"title": "Software: programs and data, no physical form", "tone": "gray", "points": [
+       "Operating system, such as Windows or macOS",
+       "Apps, such as a web browser or media player",
+       "Files and data saved on a drive",
+       "Instructions that tell the hardware what to do"]}},
+    {"type": "callout", "label": "Firmware:", "tone": "warn",
+     "text": "programs and data stored in a hardware chip, typically ROM or flash. The chip is hardware; the code on it is software."}
+  ],
+  "source": "NIST CSRC Glossary (CNSSI 4009-2022): hardware, software, firmware; OpenStax Introduction to Computer Science (2024), 5.1"
+}

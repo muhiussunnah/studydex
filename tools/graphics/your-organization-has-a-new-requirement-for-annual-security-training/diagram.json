@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/your-organization-has-a-new-requirement-for-annual-security-training/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/your-organization-has-a-new-requirement-for-annual-security-training",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Identifying and Safeguarding PII",
+  "title": "Tracking training by SSN: not compliant",
+  "subtitle": "The tracker only has to tell employees apart, and a less sensitive identifier does that",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "What the organization did", "tone": "bad", "points": ["Used employee SSNs as record identifiers", "Put high-risk PII in a simple tracker", "Masking or the last four digits still counts"]},
+     "right": {"title": "What DoD policy says", "tone": "ok", "points": ["Reduce or eliminate SSN use (DoDI 1000.30)", "Use the DoD ID number instead", "Protect the roster as PII either way"]}},
+    {"type": "table", "title": "Identifiers for the same tracker",
+     "columns": ["Identifier", "Compliant?"],
+     "rows": [
+       ["Full SSN", "No"],
+       ["Last four, masked or encrypted SSN", "No: still SSN use"],
+       ["DoD ID number (EDI-PI)", "Yes, protected as personal data"]
+     ], "highlight": [2]}
+  ],
+  "source": "DoDI 1000.30; DISA Cyber Awareness Challenge 2026; DoD course Identifying and Safeguarding PII"
+}

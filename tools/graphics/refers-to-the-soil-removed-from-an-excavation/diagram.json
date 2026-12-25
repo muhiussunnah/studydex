@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/refers-to-the-soil-removed-from-an-excavation/diagram-render.webp",
+  "slug": "study-guides/osha-safety/refers-to-the-soil-removed-from-an-excavation",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA excavations: spoil",
+  "title": "Spoil is the soil removed from an excavation",
+  "subtitle": "29 CFR 1926.651(j)(2): keep it 2 ft from the edge, use a retaining device, or both",
+  "blocks": [
+    {"row": [
+      {"type": "stats", "items": [
+        {"value": "2 ft", "label": "Setback: 0.61 m", "tone": "teal"},
+        {"value": "Base", "label": "Measured at the pile base, not crown", "tone": "gray"}
+      ]},
+      {"type": "steps", "items": [
+        {"title": "Place", "text": "Temporary spoil 2 ft back, or held by a retainer"},
+        {"title": "Drain", "text": "Channel runoff away from the cut"},
+        {"title": "Inspect", "text": "Competent person, daily and when the pile changes"}
+      ]}
+    ], "widths": [2, 3]},
+    {"type": "callout", "label": "Permanent spoil:", "tone": "warn", "text": "Place it at some distance; too close, it can turn undisturbed soil into disturbed soil and change slope needs."}
+  ],
+  "source": "29 CFR 1926.651(j)(2), (k)(1); OSHA Technical Manual Sec. V Ch. 2; OSHA 2226-10R (2015)"
+}

@@ -1,0 +1,45 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-not-do-during-a-hostage-rescue-attempt/diagram-render.webp",
+ "slug": "study-guides/government-civics/what-should-you-not-do-during-a-hostage-rescue-attempt",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Antiterrorism Level 1",
+ "title": "During a rescue: get low, stay still, don't help",
+ "subtitle": "Rescuers cannot tell hostages from attackers, so they treat everyone as a threat until identified",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Do",
+    "tone": "ok",
+    "points": [
+     "Drop to the floor and stay there",
+     "Keep still; avoid sudden moves",
+     "Keep your hands and face visible",
+     "Do what the rescue team tells you",
+     "Encourage others to remain calm",
+     "Expect handcuffs until you are identified"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "tone": "bad",
+    "points": [
+     "Try to assist the hostage rescue team (the exam answer)",
+     "Move toward the rescuers",
+     "Make sudden moves",
+     "Get up before you are told to",
+     "Resist being handcuffed"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Why:",
+   "tone": "warn",
+   "text": "Everyone inside the crisis site is considered dangerous until properly identified (DTIC hostage rescue study)."
+  }
+ ],
+ "source": "JKO JS-US007 Level I Antiterrorism script; JS Guide 5260; 3 FAM 4140; DTIC, Anatomy of a Hostage Rescue"
+}

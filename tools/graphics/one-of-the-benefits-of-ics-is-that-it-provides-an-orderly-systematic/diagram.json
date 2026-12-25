@@ -1,0 +1,51 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/one-of-the-benefits-of-ics-is-that-it-provides-an-orderly-systematic",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS benefits",
+  "title": "ICS provides an orderly, systematic planning process",
+  "subtitle": "The weaknesses FEMA's ICS 100 course lists for responses run without ICS, and what ICS puts in their place",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Without ICS, responses typically suffer from",
+        "NIMS feature that answers it"
+      ],
+      "rows": [
+        [
+          "Unclear chains of command and supervision",
+          "Accountability, chain and unity of command"
+        ],
+        [
+          "Poor communication, conflicting codes and terms",
+          "Common terminology, integrated communications"
+        ],
+        [
+          "No orderly, systematic planning process",
+          "Incident Action Planning: the orderly, systematic planning process"
+        ],
+        [
+          "No common, flexible, predesigned structure",
+          "A modular organization that expands and contracts"
+        ],
+        [
+          "No set way to integrate other agencies",
+          "Unified Command and a common hierarchy"
+        ]
+      ],
+      "highlight": [
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Planning P:",
+      "text": "The leg is done once at the start; the loop repeats every operational period (NIMS 2017, p. 106).",
+      "tone": "teal"
+    }
+  ],
+  "source": "FEMA IS-100.b Student Manual (2010) p. 2.14; NIMS 3rd ed. (FEMA, October 2017) pp. 20-24, 105-106"
+}

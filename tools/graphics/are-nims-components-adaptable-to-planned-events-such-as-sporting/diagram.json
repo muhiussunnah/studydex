@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/are-nims-components-adaptable-to-planned-events-such-as-sporting/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/are-nims-components-adaptable-to-planned-events-such-as-sporting",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS guiding principles",
+  "title": "True: flexibility covers planned events",
+  "subtitle": "NIMS components are adaptable to any situation, from planned special events to routine local incidents",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "The three NIMS guiding principles (p. 3)",
+       "columns": ["Principle", "What it does"],
+       "rows": [
+         ["Flexibility", "Adapts NIMS to any situation; makes it scalable"],
+         ["Standardization", "Common structures, practices and terms"],
+         ["Unity of effort", "Common objectives, each keeps its authority"]
+       ], "highlight": [0]},
+      {"type": "steps", "title": "Where NIMS puts planned events", "items": [
+        {"title": "Footnote 1, p. 1", "text": "Incident includes planned events"},
+        {"title": "Scope, p. 2", "text": "Planned events, e.g. sporting events"},
+        {"title": "Flexibility, p. 3", "text": "Components adaptable to any situation"},
+        {"title": "Glossary, p. 68", "text": "Planned event: sporting event, concert, parade"}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "FEMA, National Incident Management System, 3rd edition (October 2017), pp. 1-3 and 68"
+}

@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-internet-hoaxes/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-internet-hoaxes",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: internet hoaxes",
+  "title": "True: hoaxes can be part of a DDoS attack",
+  "subtitle": "How forwarding turns a false message into a load on networks and e-mail (StudyDex summary of the course text)",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "A hoax arrives", "text": "A false warning, chain letter or petition that urges you to pass it on."},
+      {"title": "People forward it", "text": "Recipients pass it on to their own lists or hit Reply All."},
+      {"title": "Traffic piles up", "text": "Copies clog networks and slow internet and e-mail services."},
+      {"title": "Service suffers", "text": "At scale, the hoax can be part of a DDoS attack."}
+    ]},
+    {"type": "table", "title": "Statements about internet hoaxes",
+     "columns": ["Statement", "Verdict and reason"],
+     "rows": [
+       ["They can be part of a DDoS attack", "TRUE: the course says exactly this"],
+       ["They are harmless jokes", "False: they clog networks and slow e-mail"],
+       ["Forward them so others can judge", "False: the course says don't forward them"],
+       ["Checking a fact-check site is pointless", "False: use online sites to expose hoaxes"]
+     ], "highlight": [0]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety; Government Facilities and Resources (e-mail rules)"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-tactics-can-reduce-the-likelihood-of-injury/diagram.png",
+  "slug": "study-guides/osha-safety/which-of-the-following-tactics-can-reduce-the-likelihood-of-injury",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA ergonomics",
+  "title": "Select five tactics; static postures are the trap",
+  "subtitle": "Each correct option cuts a risk factor OSHA links to musculoskeletal disorders",
+  "blocks": [
+    {"type": "table", "columns": ["Option", "Risk factor it reduces", "Control type", "Verdict"], "rows": [
+      ["Tools that reduce repetitive actions", "Repetition, force", "Engineering", "Select"],
+      ["Low-vibration tools", "Hand-arm vibration", "Engineering", "Select"],
+      ["Ergonomic props or aids", "Force, awkward posture, pressure", "Engineering", "Select"],
+      ["Rotate tasks among workers", "Repetition, one posture for long periods", "Administrative", "Select"],
+      ["Take frequent breaks", "Length of continual exertion", "Administrative", "Select"],
+      ["Maintain static or awkward postures", "Is itself an OSHA risk factor", "None", "Do not select"]
+    ], "highlight": [0, 1, 2, 3, 4]},
+    {"type": "callout", "label": "Best first:", "tone": "ok", "text": "OSHA calls engineering controls the most desirable; rotation and breaks only limit exposure time."}
+  ],
+  "source": "OSHA Ergonomics: Identify Problems and Solutions to Control Hazards; NIOSH Hierarchy of Controls"
+}

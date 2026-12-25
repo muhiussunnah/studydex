@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-regarding-research-misconduct/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-is-true-regarding-research-misconduct",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: research misconduct",
+  "title": "The institution responds first; the agency oversees",
+  "subtitle": "True: federal funding agencies typically rely on the institution to make the initial response to an allegation",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Research institution", "tone": "ok", "points": [
+       "Primary responsibility to respond and report, 42 CFR 93.100(b)",
+       "Runs the assessment, inquiry and investigation",
+       "Limits who learns identities, 42 CFR 93.106"]},
+     "right": {"title": "Funding agency (ORI for PHS)", "tone": "teal", "points": [
+       "Ultimate oversight authority",
+       "May open its own inquiry or investigation at any time",
+       "Imposes administrative actions after findings"]}},
+    {"type": "callout", "label": "Not misconduct:", "text": "honest error, differences of opinion, self-plagiarism, authorship disputes (42 CFR 93.227, 93.234).", "tone": "warn"}
+  ],
+  "source": "OSTP Federal Policy on Research Misconduct, 65 FR 76260 (2000); 42 CFR Part 93 (2024 rule, applies from 2026)"
+}

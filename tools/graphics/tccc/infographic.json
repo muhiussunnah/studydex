@@ -1,0 +1,159 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/tccc/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/tccc",
+ "kicker": "Tactical Combat Casualty Care",
+ "title": "TCCC tiers: who needs which course",
+ "subtitle": "Four levels set by your role, how long each one takes, when it runs out, and what goes on the card.",
+ "hero": {
+  "value": "4",
+  "label": "training tiers, from 6 to 8 hours for everyone in uniform to 8 to 10 days for combat paramedics and providers"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The four tiers",
+   "icon": "layers",
+   "columns": [
+    "Tier",
+    "Who it is for",
+    "Length"
+   ],
+   "rows": [
+    [
+     "1. All Service Members",
+     "Everyone without a higher tier",
+     "6 to 8 hours"
+    ],
+    [
+     "2. Combat Lifesaver",
+     "Non-medical troops who back up the medic",
+     "40 hours, 5 days"
+    ],
+    [
+     "3. Combat Medic/Corpsman",
+     "Medics, corpsmen, pararescue",
+     "About 64 hours"
+    ],
+    [
+     "4. Combat Paramedic/Provider",
+     "Combat paramedics, Role 1 and 2 providers",
+     "8 to 10 days"
+    ]
+   ],
+   "note": "NAEMT lists 7 hours for Tier 1 and 63 hours for Tier 3."
+  },
+  {
+   "type": "table",
+   "title": "When you have to certify again",
+   "icon": "clock",
+   "columns": [
+    "Tier",
+    "DoD minimum",
+    "Army standard"
+   ],
+   "rows": [
+    [
+     "1",
+     "Before deployment; each service sets how often",
+     "12 months; 2 years for Reserve and Guard"
+    ],
+    [
+     "2",
+     "Every 3 years and within 12 months of deployment",
+     "Every 12 months"
+    ],
+    [
+     "3",
+     "Same as Tier 2",
+     "Every 24 months"
+    ],
+    [
+     "4",
+     "Same as Tier 2",
+     "24 months for medics, 36 for providers"
+    ]
+   ],
+   "note": "A refresher keeps skills fresh but does not certify you."
+  },
+  {
+   "type": "steps",
+   "title": "Five skills in the Tier 1 course",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Tourniquet",
+     "text": "Course goal: bleeding stopped within 1 minute, secured within 3.",
+     "icon": "check"
+    },
+    {
+     "title": "Wound packing",
+     "text": "Hemostatic dressing, then 3 minutes of direct pressure.",
+     "icon": "check"
+    },
+    {
+     "title": "Pressure bandage",
+     "text": "Keep steady tension over the wound.",
+     "icon": "check"
+    },
+    {
+     "title": "Airway",
+     "text": "Head-tilt/chin-lift or jaw-thrust, and the recovery position.",
+     "icon": "check"
+    },
+    {
+     "title": "Rapid casualty assessment",
+     "text": "Work in MARCH order: massive bleeding, airway, respiration, circulation, hypothermia.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The TCCC card, DD Form 1380",
+   "icon": "info",
+   "left": {
+    "title": "Front",
+    "tone": "navy",
+    "icon": "info",
+    "value": "The injury",
+    "caption": "who was hurt, when and how",
+    "points": [
+     "Name, unit, time, allergies",
+     "Evacuation priority",
+     "Cause and body drawing",
+     "Tourniquet type and time",
+     "Vital signs with times"
+    ]
+   },
+   "right": {
+    "title": "Back",
+    "tone": "blue",
+    "icon": "check",
+    "value": "The care",
+    "caption": "what was done and by whom",
+    "points": [
+     "Bleeding control",
+     "Airway, breathing, circulation",
+     "Fluids and medicines given",
+     "Other treatment and notes",
+     "First responder's name"
+    ]
+   },
+   "note": "Current edition: July 21, 2025. Field list from Deployed Medicine instructions for the earlier layout."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The two-hour line",
+   "text": "The May 2026 guidelines say people trained to Tier 1 or 2 should not try to convert a tourniquet after two hours unless medical personnel direct it. This graphic is for awareness and does not replace hands-on training."
+  }
+ ],
+ "sources": [
+  "TCCC Guidelines, May 1, 2026 (CoTCCC)",
+  "JTS course plans: TCCC-ASM-17-01 (Aug 2019), TCCC-CMC-09-01 (Mar 2022)",
+  "Army Standards for Executing TCCC Tiered Training; DoDI 1322.24 (Change 1, Feb 2022)",
+  "DoD Forms Management Program, DD Form 1380; Deployed Medicine; NAEMT"
+ ]
+}

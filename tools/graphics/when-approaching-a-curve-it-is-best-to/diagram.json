@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-approaching-a-curve-it-is-best-to/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/when-approaching-a-curve-it-is-best-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Driver's test: curves",
+  "title": "Slow down before the curve, not in it",
+  "subtitle": "What the California and Pennsylvania handbooks tell you to do as a curve comes up",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Read the curve", "text": "Check the sign. No posted speed? Judge how sharp it is."},
+      {"title": "Slow while straight", "text": "Braking on a curve may cause a skid."},
+      {"title": "Hold your lane", "text": "Right of center on right curves, middle on left ones."},
+      {"title": "Look through it", "text": "Watch the inside edge and oncoming traffic."}
+    ]},
+    {"type": "stats", "title": "Slow down more on slippery roads (California handbook)", "items": [
+      {"value": "5-10 mph", "label": "slower on a wet road", "tone": "teal"},
+      {"value": "Half", "label": "your speed on packed snow", "tone": "warn"},
+      {"value": "5 mph", "label": "top speed on ice", "tone": "bad"}
+    ]}
+  ],
+  "source": "California Driver Handbook (2020) p. 85 and current Section 8; Pennsylvania Driver's Manual, ch. 3"
+}

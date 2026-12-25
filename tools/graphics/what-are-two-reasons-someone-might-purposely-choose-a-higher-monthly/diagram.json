@@ -1,0 +1,65 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-two-reasons-someone-might-purposely-choose-a-higher-monthly/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-are-two-reasons-someone-might-purposely-choose-a-higher-monthly",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Personal finance: loans",
+  "title": "Higher payment: pay off sooner and pay less interest",
+  "subtitle": "Total interest on a $20,000 loan at 6% APR by term (our amortization arithmetic)",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Total interest paid",
+      "unit": "$",
+      "max": 4000,
+      "items": [
+        {
+          "label": "36 months, $608/mo",
+          "value": 1904,
+          "text": "$1,904",
+          "tone": "ok"
+        },
+        {
+          "label": "48 months, $470/mo",
+          "value": 2546,
+          "text": "$2,546",
+          "tone": "teal"
+        },
+        {
+          "label": "60 months, $387/mo",
+          "value": 3199,
+          "text": "$3,199",
+          "tone": "warn"
+        },
+        {
+          "label": "72 months, $331/mo",
+          "value": 3865,
+          "text": "$3,865",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "2 years",
+          "label": "sooner: 36 vs 60 months",
+          "tone": "ok"
+        },
+        {
+          "value": "$1,296",
+          "label": "less interest: 36 vs 60 months",
+          "tone": "ok"
+        },
+        {
+          "value": "$755",
+          "label": "saved by $100 extra a month on 60 months",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "Amortization arithmetic; principle from CFPB auto loan guidance"
+}

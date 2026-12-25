@@ -1,0 +1,111 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-navy-enlisted-advancement-system-has-what-primary-objective/infographic-render.webp",
+ "slug": "study-guides/government-civics/the-navy-enlisted-advancement-system-has-what-primary-objective",
+ "kicker": "Navy Enlisted Advancement System",
+ "title": "Why the Navy advances Sailors",
+ "subtitle": "The primary objective, how candidates are ranked and how the 2026 manual ties advancement to real jobs.",
+ "hero": {
+  "value": "Quota",
+  "label": "Only as many Sailors advance as there are vacancies in their rate",
+  "note": "Primary objective: advance the best-qualified Sailors to fill vacancies"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Parts of the final multiple score",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Exam standard score",
+     "text": "Your result on the Navy-wide advancement exam.",
+     "icon": "check"
+    },
+    {
+     "title": "Performance mark average",
+     "text": "From your evaluations; RSCA now counts for E-7.",
+     "icon": "check"
+    },
+    {
+     "title": "Awards and education",
+     "text": "Points for awards and accredited degrees.",
+     "icon": "check"
+    },
+    {
+     "title": "PNA points and service in paygrade",
+     "text": "Credit for passing without advancing, and for time in your paygrade.",
+     "icon": "check"
+    }
+   ],
+   "note": "Weights are set in BUPERSINST 1430.16 and NAVADMIN messages."
+  },
+  {
+   "type": "table",
+   "title": "Paths tied to a vacancy",
+   "icon": "tool",
+   "columns": [
+    "Path",
+    "How it works"
+   ],
+   "rows": [
+    [
+     "Navy-wide exam",
+     "Top candidates advance up to the rate's quota"
+    ],
+    [
+     "Billet-Based Advancement",
+     "Apply to a specific billet and advance into it"
+    ],
+    [
+     "Advancement-to-Position",
+     "Advance on reporting to a billet you competed for"
+    ],
+    [
+     "Command Advance-to-Position",
+     "Advance into a vacant billet in the same area"
+    ],
+    [
+     "Meritorious Advancement Program",
+     "Separate program, currently E-4 only"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "BUPERSINST 1430.16H in numbers",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "Jan 21, 2026",
+     "label": "Publication date; replaces all prior versions",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "14",
+     "label": "Ratings fully in Billet-Based Advancement from E-5 to E-9",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "E-2 to E-4",
+     "label": "Automatic advancement now uses time in service",
+     "icon": "check",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Passing is not advancing",
+   "text": "A Sailor who passes the exam but ranks below the quota line is passed not advanced (PNA) and can earn PNA points toward later cycles."
+  }
+ ],
+ "sources": [
+  "NETC Advancement FAQs and Navy Advancement Center",
+  "DVIDS / Chief of Naval Personnel, January 29, 2026",
+  "BUPERSINST 1430.16H"
+ ]
+}

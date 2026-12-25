@@ -1,0 +1,63 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-personally-owned-peripherals-can-you-use-with-government/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-personally-owned-peripherals-can-you-use-with-government",
+ "kicker": "Peripherals and GFE",
+ "title": "Peripherals: home office vs classified space",
+ "subtitle": "How the rules tighten in a collateral classified space, why wireless is the problem, and what telework itself requires.",
+ "hero": {
+  "value": "4",
+  "label": "Kinds of personally owned peripherals the course permits with GFE: certain monitors, wired USB input devices, USB hubs and USB headsets",
+  "note": "DISA Cyber Awareness Challenge 2026, Telework and Home Computer Security. Unchanged since the 2024 course."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "In a collateral classified space",
+   "icon": "shield",
+   "columns": ["Item", "Rule"],
+   "rows": [
+    ["Embedded camera, mic and Wi-Fi", "Physically disabled"],
+    ["Government-issued wired headset or mic", "Authorized"],
+    ["Government-issued wired webcam", "Designated areas only"],
+    ["Personal wired headset, no microphone", "Authorized"],
+    ["Any wireless headset, mic or webcam", "Prohibited"],
+    ["Other personal external peripherals", "Prohibited"]
+   ],
+   "note": "Applies to unclassified laptops and peripherals used in a collateral classified environment."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Airplane mode is not enough",
+   "text": "Mobile devices and peripherals can be hacked or infected and used to track, record, photograph or videotape their surroundings. Powering them off or switching to airplane mode does not remove that risk in a classified space."
+  },
+  {
+   "type": "steps",
+   "title": "Wireless technology rules",
+   "icon": "alert",
+   "items": [
+    {"title": "Configure wireless security", "text": "Make sure the security features are properly set, following your organization's policy.", "icon": "tool"},
+    {"title": "Turn wireless off on a LAN cable", "text": "And whenever you are not using it.", "icon": "check"},
+    {"title": "Avoid unencrypted wireless peripherals", "text": "Including keyboards and mice that are not Bluetooth-paired.", "icon": "alert"},
+    {"title": "Remember the rule behind it", "text": "The course calls wireless an inherently insecure technology.", "icon": "info"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What telework itself requires",
+   "icon": "check",
+   "items": [
+    {"title": "Permission", "text": "Your organization must allow you to telework.", "icon": "check"},
+    {"title": "Authorized equipment and software", "text": "Follow your organization's policies.", "icon": "tool"},
+    {"title": "A dedicated area", "text": "With the monitor not facing windows or easily seen by others.", "icon": "eye"},
+    {"title": "No classified work offsite", "text": "Classified documents, paper or electronic, are strictly prohibited.", "icon": "alert"}
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Telework and Home Computer Security; Government Facilities and Resources (Collateral Classified Spaces)",
+  "DISA Cyber Awareness Challenge 2024, Telework and Home Computer Security"
+ ]
+}

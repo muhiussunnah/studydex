@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-document-provides-the-basic-guidance-and-regulatory/diagram-render.webp",
+  "slug": "study-guides/government-civics/which-document-provides-the-basic-guidance-and-regulatory",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Derivative classification rules",
+  "title": "DoD staff: DoDM 5200.01. Contractors: the NISPOM",
+  "subtitle": "Where each rulebook sits between the executive order and the document you mark",
+  "blocks": [
+    {"type": "steps", "title": "The chain of authority",
+     "items": [
+       {"title": "E.O. 13526", "text": "Sets the classification system for the whole government (2009)."},
+       {"title": "32 CFR Part 2001", "text": "ISOO's directive that tells every agency how to apply it."},
+       {"title": "DoDM 5200.01 / 32 CFR 117", "text": "DoD's manual for its people; the NISPOM for cleared contractors."},
+       {"title": "SCG or source document", "text": "The guidance you classify from on each document."}
+     ]},
+    {"type": "table", "title": "The answer by version of the question",
+     "columns": ["Question asks about", "Answer"],
+     "rows": [
+       ["DoD personnel", "DoDM 5200.01, DoD Information Security Program (Vols. 1-3)"],
+       ["Industry (current)", "NISPOM, 32 CFR Part 117, in force since Feb 24, 2021"],
+       ["Industry (older keys)", "DoD 5220.22-M, the NISPOM before it became 32 CFR 117"]
+     ], "highlight": [0]}
+  ],
+  "source": "CDSE IF103; E.O. 13526; 32 CFR 2001; DoDM 5200.01; 85 FR 83300 (Dec 21, 2020); 32 CFR 117.13"
+}

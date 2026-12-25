@@ -1,0 +1,151 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/individual-antiterrorism-plan/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/individual-antiterrorism-plan",
+ "kicker": "Antiterrorism travel planning",
+ "title": "Your individual antiterrorism plan, before you open the form",
+ "subtitle": "What to collect, who has it, and the travel habits that belong in your notes.",
+ "hero": {
+  "value": "29 days",
+  "label": "An APACS request can take up to this long, and it waits for your plan's approval",
+  "note": "U.S. Naval Academy OCONUS Travel Guide, April 2025"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Collect these seven things first",
+   "icon": "layers",
+   "columns": [
+    "Detail",
+    "Where you get it"
+   ],
+   "rows": [
+    [
+     "Arrival date in each country",
+     "Your itinerary"
+    ],
+    [
+     "Everyone in your group",
+     "Your group lead"
+    ],
+    [
+     "24-hour contact",
+     "Your supervisor"
+    ],
+    [
+     "Training completion dates",
+     "Your certificates"
+    ],
+    [
+     "Travel buddy, or N/A",
+     "The country note on the form"
+    ],
+    [
+     "Lodging name, address and phone",
+     "Your hotel booking"
+    ],
+    [
+     "A contact who lives there",
+     "Your host or conference organizer"
+    ]
+   ],
+   "note": "Fields from the Travel Tracker and APACS forms as shown in the Naval Academy guide."
+  },
+  {
+   "type": "compare",
+   "title": "Two plans people mix up",
+   "icon": "info",
+   "left": {
+    "title": "Individual plan",
+    "icon": "check",
+    "tone": "blue",
+    "value": "One trip",
+    "caption": "written by the traveler",
+    "points": [
+     "Dates, places, lodging, contacts",
+     "Asked for by commands and countries",
+     "Approved before you leave"
+    ]
+   },
+   "right": {
+    "title": "Unit plan",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "All year",
+    "caption": "written by the commander's staff",
+    "points": [
+     "Covers a base, ship or unit",
+     "Run by the antiterrorism officer",
+     "Not something a traveler fills out"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Habits to write into your notes",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Keep rank off bookings",
+     "text": "No rank or military address on tickets, travel papers or hotel reservations.",
+     "icon": "check"
+    },
+    {
+     "title": "Choose the room",
+     "text": "Away from street-side windows, roughly the 4th to 10th floor.",
+     "icon": "check"
+    },
+    {
+     "title": "Vary the route",
+     "text": "Avoid choke points, and know the safe places along the way.",
+     "icon": "check"
+    },
+    {
+     "title": "Share your arrival times",
+     "text": "Tell someone your route and when to expect you.",
+     "icon": "check"
+    }
+   ],
+   "note": "U.S. Army, individual protective measures."
+  },
+  {
+   "type": "stats",
+   "title": "Level 1 antiterrorism training",
+   "icon": "law",
+   "items": [
+    {
+     "value": "3 years",
+     "label": "of yearly courses for soldiers, then one every third year",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "30 days",
+     "label": "for contractors who need routine base access, then every year",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "Age 14",
+     "label": "and older for family members on official overseas orders",
+     "icon": "shield",
+     "tone": "green"
+    }
+   ],
+   "note": "AR 350-1 (June 2025); DFARS 252.204-7004; U.S. Army (July 2022)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Keep it private",
+   "text": "A finished plan says where you will be and when. Send it only through the official system, and do not repost Foreign Clearance Guide entries."
+  }
+ ],
+ "sources": [
+  "U.S. Naval Academy, OCONUS Travel Guide (April 2025)",
+  "U.S. Army, individual protective measures; who takes Level I training (2022)",
+  "AR 350-1 (June 1, 2025); DFARS 252.204-7004",
+  "DoDI 2000.16, superseded copy (unit plans)"
+ ]
+}

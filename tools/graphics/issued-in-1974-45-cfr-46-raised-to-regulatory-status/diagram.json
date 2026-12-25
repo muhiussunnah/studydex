@@ -1,0 +1,59 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/issued-in-1974-45-cfr-46-raised-to-regulatory-status/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/issued-in-1974-45-cfr-46-raised-to-regulatory-status",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: history of 45 CFR 46",
+ "title": "45 CFR 46 made the PHS policy a regulation",
+ "subtitle": "How a 1966 Public Health Service policy became binding DHEW rules in May 1974",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Feb 1966: PHS policy",
+     "text": "Surgeon General requires committee prior review at PHS grantees."
+    },
+    {
+     "title": "1971: DHEW guide",
+     "text": "The Institutional Guide (Yellow Book) spells out the rules."
+    },
+    {
+     "title": "May 30, 1974: 45 CFR 46",
+     "text": "DHEW issues regulations: an IRB must approve before funding."
+    },
+    {
+     "title": "July 12, 1974: the Act",
+     "text": "National Research Act creates the National Commission."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What changed when the policy became a regulation",
+   "columns": [
+    "Before May 1974 (policy)",
+    "After May 1974 (45 CFR 46)"
+   ],
+   "rows": [
+    [
+     "PHS and DHEW policy statements and guidance",
+     "Codified federal regulations, 39 FR 18914"
+    ],
+    [
+     "Committee review of rights, consent methods and risks",
+     "IRB review of safety and adequacy of consent"
+    ],
+    [
+     "Consent procedure described, criteria not defined",
+     "Consent procedure and its criteria both defined"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "ACHRE Final Report (1995), ch. 3; CRS RL32909 (2005); Belmont Report (1979)"
+}

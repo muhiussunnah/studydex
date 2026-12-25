@@ -1,0 +1,140 @@
+{
+ "kicker": "GHS pictograms",
+ "title": "Which pictogram goes on the label?",
+ "subtitle": "The look-alikes, the rules that remove a symbol, and the hazards that get no symbol at all.",
+ "hero": {
+  "value": "8 of 9",
+  "label": "GHS pictograms are used by OSHA. The environment symbol is optional in the U.S.",
+  "note": "29 CFR 1910.1200 Appendix C, C.2.3.2"
+ },
+ "sections": [
+  {
+   "type": "pairs",
+   "title": "Three sets people mix up",
+   "icon": "info",
+   "items": [
+    {
+     "cells": [
+      {
+       "img": "flame",
+       "name": "Flame",
+       "text": "The chemical itself can burn."
+      },
+      {
+       "img": "flame-over-circle",
+       "name": "Flame over circle",
+       "text": "The chemical feeds a fire in something else."
+      }
+     ],
+     "tip": "Look for the ring under the flame. Store the two kinds apart."
+    },
+    {
+     "cells": [
+      {
+       "img": "bomb",
+       "name": "Exploding bomb",
+       "text": "The substance can explode."
+      },
+      {
+       "img": "cylinder",
+       "name": "Gas cylinder",
+       "text": "The container is under pressure and may explode if heated."
+      }
+     ]
+    },
+    {
+     "cols": 2,
+     "cells": [
+      {
+       "img": "skull",
+       "name": "Skull",
+       "text": "Fatal or toxic in one short exposure."
+      },
+      {
+       "img": "exclamation",
+       "name": "Exclamation mark",
+       "text": "Harmful or irritating. The lower level."
+      },
+      {
+       "img": "health",
+       "name": "Health hazard",
+       "text": "Lasting harm: cancer, asthma, organs."
+      },
+      {
+       "name": "Together on one label",
+       "text": "One chemical can carry the skull and the health hazard symbol. Methanol does."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "drop",
+   "title": "Three rules that remove the exclamation mark",
+   "icon": "shield",
+   "items": [
+    {
+     "keep": "skull",
+     "title": "Skull and crossbones",
+     "text": "No exclamation mark for acute toxicity (C.2.1.2)."
+    },
+    {
+     "keep": "corrosion",
+     "title": "Corrosion",
+     "text": "No exclamation mark for skin or eye irritation (C.2.1.3)."
+    },
+    {
+     "keep": "health",
+     "title": "Health hazard, for a respiratory sensitizer",
+     "text": "No exclamation mark for skin allergy or skin and eye irritation (C.2.1.4)."
+    }
+   ],
+   "note": "If the exclamation mark is there for another reason, such as drowsiness, it stays."
+  },
+  {
+   "type": "table",
+   "title": "Classified hazards with no pictogram",
+   "icon": "drop",
+   "columns": [
+    "Hazard",
+    "What the label says"
+   ],
+   "rows": [
+    [
+     "Flammable liquid, Category 4",
+     "Warning: Combustible liquid"
+    ],
+    [
+     "Flammable gas, Category 2",
+     "Warning: Flammable gas"
+    ],
+    [
+     "Aerosol, Category 3",
+     "Warning: Pressurized container: may burst if heated"
+    ],
+    [
+     "Eye irritation, Category 2B",
+     "Warning: Causes eye irritation"
+    ],
+    [
+     "Effects on or via lactation",
+     "May cause harm to breast-fed children"
+    ],
+    [
+     "Explosive, Division 1.5",
+     "Danger: May mass explode in fire"
+    ]
+   ],
+   "note": "No symbol does not mean no hazard. Read the signal word and the hazard statement."
+  }
+ ],
+ "sources": [
+  "29 CFR 1910.1200 Appendix C, C.2 and C.4",
+  "89 FR 44144 (May 20, 2024)",
+  "91 FR 562 (January 8, 2026)",
+  "PubChem GHS data for methanol",
+  "symbols: OSHA QuickCard 3491, public domain"
+ ],
+ "brand": "studydex",
+ "slug": "study-guides/osha-safety/ghs-pictograms"
+}

@@ -1,0 +1,72 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/according-to-federal-regulations-children-are-defined-as/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/according-to-federal-regulations-children-are-defined-as",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: research with children",
+ "title": "No fixed age: local consent law decides who is a child",
+ "subtitle": "45 CFR 46.402(a) ties the definition to the study's procedures and where it takes place",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Procedures",
+     "text": "List the study's treatments or procedures"
+    },
+    {
+     "title": "Place",
+     "text": "Find the jurisdiction where the research is conducted"
+    },
+    {
+     "title": "Consent age",
+     "text": "Check its legal age to consent to those procedures"
+    },
+    {
+     "title": "Child",
+     "text": "Below it: parental permission and child assent"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Term",
+    "Same meaning in both rules",
+    "HHS",
+    "FDA"
+   ],
+   "rows": [
+    [
+     "Children",
+     "Below the local legal age to consent to the procedures",
+     "46.402(a)",
+     "50.3(o)"
+    ],
+    [
+     "Assent",
+     "Child's affirmative agreement; not objecting is not assent",
+     "46.402(b)",
+     "50.3(n)"
+    ],
+    [
+     "Permission",
+     "Agreement of parent(s) or guardian",
+     "46.402(c)",
+     "50.3(r)"
+    ],
+    [
+     "Guardian",
+     "Authorized by local law to consent to general medical care",
+     "46.402(e)",
+     "50.3(s)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "45 CFR 46 Subpart D (1983; updated 89 FR 84822, 2024); 21 CFR 50.3 (66 FR 20589, 2001)"
+}

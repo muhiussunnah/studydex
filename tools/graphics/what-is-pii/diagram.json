@@ -1,0 +1,61 @@
+{
+ "kicker": "PII test",
+ "title": "Is it PII? Three questions decide",
+ "subtitle": "One yes makes it PII. How sensitive it is comes second.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Does it identify one person by itself?",
+     "text": "SSN, passport number, fingerprint, full name"
+    },
+    {
+     "title": "Is it linked to that person here?",
+     "text": "A birth date in the same row or system as a name"
+    },
+    {
+     "title": "Could another source link it?",
+     "text": "ZIP code plus birth date, matched to public records"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How sensitive is it?",
+   "columns": [
+    "Data element",
+    "By itself",
+    "Next to a name"
+   ],
+   "rows": [
+    [
+     "SSN, passport, driver's license, bank account",
+     "Sensitive",
+     "Sensitive"
+    ],
+    [
+     "Fingerprint or other biometric",
+     "Sensitive",
+     "Sensitive"
+    ],
+    [
+     "Last four of SSN, birth date, medical information",
+     "Lower, or not identifying",
+     "Sensitive"
+    ],
+    [
+     "Work email or office phone",
+     "Lower risk",
+     "Usually lower risk"
+    ]
+   ]
+  }
+ ],
+ "source": "OMB A-130 and M-17-12, NIST SP 800-122, DHS handbook (2017)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-pii/diagram-render.webp",
+ "slug": "study-guides/it-cybersecurity/what-is-pii",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

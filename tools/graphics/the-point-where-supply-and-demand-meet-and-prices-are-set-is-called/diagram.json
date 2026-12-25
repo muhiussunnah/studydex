@@ -1,0 +1,29 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-point-where-supply-and-demand-meet-and-prices-are-set-is-called/diagram-render.webp",
+  "slug": "study-guides/economics/the-point-where-supply-and-demand-meet-and-prices-are-set-is-called",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: supply and demand",
+  "title": "Where supply meets demand: equilibrium at $1.40",
+  "subtitle": "OpenStax gasoline example. Quantities in millions of gallons; shortage and surplus are our subtraction",
+  "blocks": [
+    {"row": [
+      {"type": "table", "columns": ["Price per gallon", "Demanded", "Supplied", "Result"],
+       "rows": [
+         ["$1.00", "800", "500", "Shortage of 300"],
+         ["$1.20", "700", "550", "Shortage of 150"],
+         ["$1.40", "600", "600", "Equilibrium"],
+         ["$1.60", "550", "640", "Surplus of 90"],
+         ["$1.80", "500", "680", "Surplus of 180"],
+         ["$2.00", "460", "700", "Surplus of 240"],
+         ["$2.20", "420", "720", "Surplus of 300"]
+       ], "highlight": [2]},
+      {"type": "stats", "items": [
+        {"value": "$1.40", "label": "Equilibrium price: the only price where buyers' and sellers' plans agree", "tone": "ok"},
+        {"value": "600", "label": "Equilibrium quantity, millions of gallons", "tone": "teal"}
+      ]}
+    ], "widths": [2, 1]}
+  ],
+  "source": "OpenStax Principles of Economics 3e, section 3.1, Table 3.3 and Figure 3.4"
+}

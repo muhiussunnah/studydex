@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-need-for-can-complicate-information-sharing-among-emergency/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/the-need-for-can-complicate-information-sharing-among-emergency",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS 3rd ed., p. 59",
+  "title": "The answer is confidentiality",
+  "subtitle": "The need for confidentiality sometimes complicates sharing information among incident personnel",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Who may get restricted information", "items": [
+        {"title": "Applicable law", "text": "Privacy, data protection and classification rules"},
+        {"title": "Security clearance", "text": "The level the information requires"},
+        {"title": "Need to know", "text": "Needed for the person's incident role"}
+      ]},
+      {"type": "table", "title": "NIMS communications principles (pp. 50-51)",
+       "columns": ["Principle", "Effect on sharing"],
+       "rows": [
+         ["Interoperability", "Helps: real-time voice, data, video"],
+         ["Reliability, scalability, portability", "Helps: works at any size"],
+         ["Resilience and redundancy", "Helps: survives damage"],
+         ["Security", "Limits: protects sensitive data"]
+       ], "highlight": [3]}
+    ], "widths": [2, 3]}
+  ],
+  "source": "FEMA, National Incident Management System, 3rd edition (October 2017), pp. 50-51 and 59"
+}

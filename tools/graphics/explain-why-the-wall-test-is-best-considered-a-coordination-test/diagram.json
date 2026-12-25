@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/explain-why-the-wall-test-is-best-considered-a-coordination-test/diagram-render.webp",
+  "slug": "study-guides/fitness-pe/explain-why-the-wall-test-is-best-considered-a-coordination-test",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "PE: skill-related fitness",
+  "title": "The wall toss is a coordination test",
+  "subtitle": "The score counts clean catches, and each catch needs your eyes and hands to work together",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Stand behind a 2 m line", "text": "Face the wall holding a standard tennis ball."},
+      {"title": "Throw with one hand", "text": "Bounce the ball off the wall."},
+      {"title": "Catch with the other", "text": "Then throw back and catch with the first hand."},
+      {"title": "Count for 30 seconds", "text": "Drops are not counted."}
+    ]},
+    {"type": "table", "title": "What drives the score",
+     "columns": ["Component", "Role in the wall toss"],
+     "rows": [
+       ["Coordination", "Main factor: eyes track the ball, hands time each catch"],
+       ["Muscular strength", "Little role: a tennis ball needs very little force"],
+       ["Cardio endurance", "Little role: 30 seconds is too short"],
+       ["Flexibility", "Little role: small, comfortable range of motion"]
+     ], "highlight": [0]}
+  ],
+  "source": "ClinicalTrials.gov study protocol (2026), Alternate Hand Wall Toss; Washington OSPI Physical Education Glossary"
+}

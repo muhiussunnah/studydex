@@ -1,0 +1,56 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/to-be-considered-an-official-record-the-document-must-be/diagram-render.webp",
+  "slug": "study-guides/business-management/to-be-considered-an-official-record-the-document-must-be",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Federal records management",
+  "title": "Made or received in official business, kept as evidence",
+  "subtitle": "The two-part test in 44 U.S.C. 3301, plus the three exclusions",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Made or received",
+          "text": "By the agency, under federal law or in public business."
+        },
+        {
+          "title": "Preserved or should be",
+          "text": "As evidence of agency activity, or for its information."
+        },
+        {
+          "title": "Not excluded",
+          "text": "Not library material, a convenience copy or publication stock."
+        },
+        {
+          "title": "It is a record",
+          "text": "In any format, signed or not, draft or final."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "Decides record status",
+        "tone": "ok",
+        "points": [
+          "Made or received in official business",
+          "Kept as evidence of agency activity",
+          "Kept for the value of its information"
+        ]
+      },
+      "right": {
+        "title": "Does not decide it",
+        "tone": "bad",
+        "points": [
+          "Paper or electronic format",
+          "A signature",
+          "Draft or final version",
+          "Original or copy"
+        ]
+      }
+    }
+  ],
+  "source": "44 U.S.C. 3301; 36 CFR 1222.10, 1222.12, 1222.14 and 1222.20"
+}

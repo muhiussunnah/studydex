@@ -1,0 +1,76 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-frequently-should-a-thermometer-be-calibrated-for-accuracy/diagram-render.webp",
+  "slug": "study-guides/food-safety/how-frequently-should-a-thermometer-be-calibrated-for-accuracy",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: thermometers",
+  "title": "Check a food thermometer daily and after every drop",
+  "subtitle": "When to check calibration, and the accuracy the FDA Food Code requires",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "When to check or calibrate",
+          "columns": [
+            "Trigger",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Before first use",
+              "FDA seafood hazards guidance, ch. 13"
+            ],
+            [
+              "Every day, before work starts",
+              "USDA-funded NFSMI lesson; FDA guidance"
+            ],
+            [
+              "After it is dropped or bumped",
+              "USDA-funded NFSMI lesson"
+            ],
+            [
+              "Readings drift or look wrong",
+              "FDA guidance (drift)"
+            ],
+            [
+              "Per the maker's instructions",
+              "Food Code §4-502.11(B)"
+            ]
+          ],
+          "highlight": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Numbers to know",
+          "items": [
+            {
+              "value": "32°F",
+              "label": "Ice slurry reading",
+              "tone": "teal"
+            },
+            {
+              "value": "±2°F",
+              "label": "Food thermometer accuracy (§4-203.11)",
+              "tone": "ok"
+            },
+            {
+              "value": "±3°F",
+              "label": "Fridge air thermometer (§4-203.12)",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2026 §§4-203.11, 4-203.12, 4-502.11; FDA Fish and Fishery Products Hazards and Controls Guidance ch. 13; NFSMI"
+}

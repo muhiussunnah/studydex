@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-army-s-file-plan-is-better-known-as/diagram-render.webp",
+  "slug": "study-guides/business-management/the-army-s-file-plan-is-better-known-as",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Army records",
+  "title": "The Army's file plan is the Office Records List (ORL)",
+  "subtitle": "How an office builds its ORL in ARIMS under AR 25-400-2",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "List your records", "text": "Every kind of record the office creates or receives, paper, electronic and system."},
+      {"title": "Match RRS-A numbers", "text": "Pick the RRS-A record title and number that fits each one."},
+      {"title": "Build it in ARIMS", "text": "Use the office records lists and folders module."},
+      {"title": "Coordinate with the RMO", "text": "The organization or installation records official reviews it."}
+    ]},
+    {"type": "table", "title": "What each ORL entry carries",
+     "columns": ["Field", "What it tells you"],
+     "rows": [
+       ["RRS-A record title and number", "Which kind of record this is"],
+       ["ACRS and disposition code", "How long to keep it and what happens next"],
+       ["System of Records Notice and prescribing directive", "Privacy Act coverage and the rule that requires the record"]
+     ], "highlight": [0]}
+  ],
+  "source": "AR 25-400-2, Army Records Management Program (18 October 2022), glossary and pars. 5-2, 5-3"
+}

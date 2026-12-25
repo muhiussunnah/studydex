@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/one-responsibility-of-the-employer-is-to-consider/diagram-render.webp",
+  "slug": "study-guides/osha-safety/one-responsibility-of-the-employer-is-to-consider",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA PPE: 29 CFR 1910.132",
+  "title": "Employers must consider PPE fit and comfort",
+  "subtitle": "OSHA 3151: PPE that fits well and is comfortable encourages use",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Assess hazards",
+          "text": "Present or likely, (d)(1)."
+        },
+        {
+          "title": "Select PPE",
+          "text": "Protects against them, (d)(1)(i)."
+        },
+        {
+          "title": "Make sure it fits",
+          "text": "Each employee, (d)(1)(iii)."
+        },
+        {
+          "title": "Tell and certify",
+          "text": "(d)(1)(ii) and (d)(2)."
+        },
+        {
+          "title": "Train and pay",
+          "text": "(f) training; (h) no cost."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Construction:",
+      "tone": "ok",
+      "text": "1926.95(c)(2) also requires PPE that properly fits, since the December 2024 amendment."
+    }
+  ],
+  "source": "OSHA 3151 (2023); 29 CFR 1910.132(d), (f), (h); 29 CFR 1926.95(c)"
+}

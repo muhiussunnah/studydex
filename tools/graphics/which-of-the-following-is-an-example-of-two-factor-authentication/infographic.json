@@ -1,0 +1,108 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-example-of-two-factor-authentication/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+ "kicker": "Two-factor authentication",
+ "title": "Two factors, the CAC, and what counts as phishing-resistant",
+ "subtitle": "How the Cyber Awareness Challenge defines two-factor authentication, and how to protect the card that DoD relies on.",
+ "hero": {
+  "value": "2",
+  "label": "Different factor types, out of three: something you possess, something you know, something you are",
+  "note": "DISA Cyber Awareness Challenge 2026, Identity Authentication."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The three factor types",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "Possess",
+     "label": "Common Access Card (CAC), PIV card, security token",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "Know",
+     "label": "Password or Personal Identification Number (PIN)",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "Are",
+     "label": "Fingerprint or other biometrics",
+     "icon": "eye",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Exam versions",
+   "icon": "check",
+   "columns": [
+    "Version",
+    "Question",
+    "Correct option"
+   ],
+   "rows": [
+    [
+     "2026",
+     "Which is an example of two-factor authentication?",
+     "Password and fingerprint"
+    ],
+    [
+     "2025",
+     "Which would work in combination for two-factor authentication?",
+     "CAC and PIN"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Protecting your CAC",
+   "icon": "shield",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Keep it in your possession",
+     "Remove it when you leave your workstation",
+     "Store it in a shielded sleeve against cloning",
+     "Report a lost card to your security POC at once"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Exchange it for a visitor pass",
+     "Use it as photo ID with a commercial entity",
+     "Let anyone photocopy it",
+     "Write down or share your PIN"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "blue",
+   "title": "Why DoD likes the CAC",
+   "text": "NIST SP 800-63B-4 names PIV and CAC cards as phishing-resistant, because client-authenticated TLS binds the login to the real site. Codes you type by hand, such as SMS or one-time passwords, are not phishing-resistant."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The biometric fine print",
+   "text": "NIST SP 800-63B-4 does not accept a biometric as an authenticator by itself. It must be paired with a physical authenticator, as when a fingerprint unlocks a card or security key. The exam answer follows the simpler course rule: two different factor types."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Identity Authentication and CAC/PIV lessons",
+  "DISA Cyber Awareness Challenge 2024, 2025 and 2026 knowledge checks",
+  "NIST SP 800-63B-4, Secs. 3.2.3 and 3.2.5 (July 2025)"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-method-of-trench-protection-involves-vertical-sidewalls/diagram.png",
+  "slug": "study-guides/osha-safety/which-method-of-trench-protection-involves-vertical-sidewalls",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA trenching",
+  "title": "Vertical uprights + horizontal struts = shoring",
+  "subtitle": "The four protective systems in 29 CFR 1926 Subpart P and what each one does",
+  "blocks": [
+    {"type": "table", "columns": ["System", "How it works (1926.650(b))", "Holds the walls up?"], "rows": [
+      ["Sloping", "Sides cut back, inclined away from the trench", "No: the slope keeps soil stable"],
+      ["Benching", "Sides cut into horizontal steps", "No: the steps keep soil stable"],
+      ["Shoring", "Uprights or sheeting braced by cross braces or hydraulic cylinders", "Yes: supports the sides"],
+      ["Shielding (trench box)", "Box withstands a cave-in and protects workers inside", "No: protects the space inside"]
+    ], "highlight": [2]},
+    {"type": "stats", "items": [
+      {"value": "5 ft", "label": "Protective system required (not stable rock)", "tone": "warn"},
+      {"value": "20 ft", "label": "Engineer-designed system; Appendix C/D tables stop here", "tone": "bad"},
+      {"value": "2 ft", "label": "Spoil and equipment kept back from the edge", "tone": "teal"}
+    ]}
+  ],
+  "source": "29 CFR 1926.650(b), 1926.651(j)(2), 1926.652(a); Subpart P Appendices C and D; OSHA FS-3476"
+}

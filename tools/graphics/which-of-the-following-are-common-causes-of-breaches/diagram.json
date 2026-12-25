@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-common-causes-of-breaches/diagram-render.webp",
+  "slug": "study-guides/health-medicine/which-of-the-following-are-common-causes-of-breaches",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "HIPAA breaches in 2022",
+  "title": "All of the above: every cause shows up in HHS data",
+  "subtitle": "626 breaches affecting 500 or more people in 2022, by type (share of reports)",
+  "blocks": [
+    {"row": [
+      {"type": "bars", "unit": "%", "max": 100, "items": [
+        {"label": "Hacking/IT incident", "value": 74, "text": "74% (462)", "tone": "bad"},
+        {"label": "Unauthorized access or disclosure", "value": 19, "text": "19% (122)", "tone": "warn"},
+        {"label": "Theft", "value": 4, "text": "4% (28)", "tone": "teal"},
+        {"label": "Loss", "value": 2, "text": "2% (11)", "tone": "teal"},
+        {"label": "Improper disposal", "value": 0.5, "text": "<1% (3)", "tone": "gray"}]},
+      {"type": "table", "columns": ["DHA option", "HHS type"], "rows": [
+        ["Theft and intentional unauthorized access", "Hacking/IT; access with no business need"],
+        ["Human error, e.g. misdirected mail", "Unauthorized disclosure"],
+        ["Lost or stolen media or paper", "Theft; loss"]]}
+    ], "widths": [1, 1]},
+    {"type": "callout", "tone": "teal", "label": "Small breaches flip the picture:", "text": "of 63,966 reports under 500 people, 93% were unauthorized access or disclosure, and 62% involved paper."}
+  ],
+  "source": "HHS OCR, Annual Report to Congress on Breaches of Unsecured PHI, Calendar Year 2022 (Feb. 13, 2024)"
+}

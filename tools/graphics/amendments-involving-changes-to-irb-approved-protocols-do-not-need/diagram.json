@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/amendments-involving-changes-to-irb-approved-protocols-do-not-need/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/amendments-involving-changes-to-irb-approved-protocols-do-not-need",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: IRB amendments",
+  "title": "No prior approval only to stop an immediate hazard",
+  "subtitle": "Changes to approved research need IRB approval first, with one exception",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Plan the change", "text": "New procedure, consent form, site, staff or eligibility."},
+      {"title": "Immediate hazard?", "text": "If the change removes an apparent immediate hazard, make it now."},
+      {"title": "Report it promptly", "text": "Tell the IRB; under an IND also file a protocol amendment."},
+      {"title": "Everything else waits", "text": "Submit and implement only after IRB approval."}
+    ]},
+    {"type": "table", "title": "Where the rule sits",
+     "columns": ["Rule set", "Section"],
+     "rows": [
+       ["Common Rule, 2018 Requirements", "45 CFR 46.108(a)(3)(iii)"],
+       ["Common Rule, pre-2018 Requirements", "45 CFR 46.103(b)(4)(iii)"],
+       ["FDA IRB rules and IND rules", "21 CFR 56.108(a)(4); 21 CFR 312.30(b)(2)(ii)"]
+     ], "highlight": [0]}
+  ],
+  "source": "45 CFR 46 (2016 edition and 2018 Requirements); 21 CFR 56.108; 21 CFR 312.30"
+}

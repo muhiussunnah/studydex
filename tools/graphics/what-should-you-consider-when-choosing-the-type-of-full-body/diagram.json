@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-consider-when-choosing-the-type-of-full-body/diagram-render.webp",
+  "slug": "study-guides/osha-safety/what-should-you-consider-when-choosing-the-type-of-full-body",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA PPE: body protection",
+  "title": "Full-body protection starts with the hazard you expect",
+  "subtitle": "Protective clothing is matched to the hazard; a full-body harness is matched to the fall",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Name the hazard", "text": "Heat, hot splash, impact, chemicals, cuts, radiation."},
+      {"title": "Match the material", "text": "Each material works against particular hazards."},
+      {"title": "Check fit and function", "text": "Proper fit, works with other PPE, does its job."},
+      {"title": "Inspect before each use", "text": "Damaged or defective PPE is not used."}
+    ]},
+    {"type": "table", "title": "If the question means a full-body harness",
+     "columns": ["Fall arrest limit", "Value", "General industry / construction"],
+     "rows": [
+       ["Maximum arresting force", "1,800 lb", "1910.140(d)(1)(i) / 1926.502(d)(16)(ii)"],
+       ["Maximum free fall", "6 ft", "1910.140(d)(2)(ii) / 1926.502(d)(16)(iii)"],
+       ["Maximum deceleration distance", "3.5 ft", "1910.140(d)(1)(ii) / 1926.502(d)(16)(iv)"],
+       ["Anchorage strength per worker", "5,000 lb", "1910.140(c)(13)(i) / 1926.502(d)(15)"]
+     ]}
+  ],
+  "source": "OSHA 3151-02R (2023); 29 CFR 1910.132; 29 CFR 1910.140; 29 CFR 1926.502(d)"
+}

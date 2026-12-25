@@ -1,0 +1,127 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/when-providing-proof-of-life-what-information-should-you-include/infographic-render.webp",
+ "slug": "study-guides/government-civics/when-providing-proof-of-life-what-information-should-you-include",
+ "kicker": "Code of Conduct / SERE",
+ "title": "Proof of life and the rules around it",
+ "subtitle": "What to include, what the Code of Conduct and Geneva Convention say, and how the ISOPREP proves who you are.",
+ "hero": {
+  "value": "Three",
+  "label": "options are correct: a verifiable date, your health and welfare, and you and your fellow captives' identities",
+  "note": "Select-all question, Code of Conduct Level A (SERE) training"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Include vs. leave out",
+   "icon": "check",
+   "left": {
+    "title": "Include",
+    "tone": "green",
+    "points": [
+     "A verifiable date",
+     "Your health and welfare",
+     "You and your fellow captives' identities"
+    ],
+    "icon": "check"
+   },
+   "right": {
+    "title": "Leave out",
+    "tone": "red",
+    "points": [
+     "Unit, mission or plans",
+     "Locations of other forces",
+     "Statements disloyal to the U.S. (Article V)"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "table",
+   "title": "The rules around a proof of life",
+   "icon": "law",
+   "columns": [
+    "Rule",
+    "What it says"
+   ],
+   "rows": [
+    [
+     "Code of Conduct, Art. V",
+     "Name, rank, service number, date of birth; evade further questions"
+    ],
+    [
+     "Code of Conduct, Art. IV",
+     "Give no information harmful to fellow prisoners"
+    ],
+    [
+     "Geneva Conv. III, Art. 17",
+     "Surname, first names, rank, date of birth, serial number"
+    ],
+    [
+     "Geneva Conv. III, Art. 70",
+     "Capture card to family: capture, address, state of health"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The ISOPREP: proving it is you",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "1833",
+     "label": "DD Form number of the Isolated Personnel Report",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "90 days",
+     "label": "Army: review your ISOPREP within 90 days of travel",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "Conf.",
+     "label": "Completed ISOPREPs are classified Confidential",
+     "icon": "law",
+     "tone": "amber"
+    }
+   ],
+   "note": "JP 3-50: recovery forces are normally committed after successful authentication."
+  },
+  {
+   "type": "steps",
+   "title": "Three dates in the Code of Conduct's history",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "1955",
+     "text": "E.O. 10631 establishes the Code of Conduct (August 17).",
+     "icon": "law"
+    },
+    {
+     "title": "1977",
+     "text": "E.O. 12017 amends Article V, the questioning rule.",
+     "icon": "info"
+    },
+    {
+     "title": "1988",
+     "text": "E.O. 12633 amends Articles I, II and VI.",
+     "icon": "layers"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "For civilians",
+   "text": "State Department advisories for high-risk countries: agree proof of life questions with your family before you travel."
+  }
+ ],
+ "sources": [
+  "E.O. 10631 as amended (National Archives); Geneva Convention III (1949), Articles 17 and 70",
+  "AR 525-28, Personnel Recovery (2010); JP 3-50, Personnel Recovery",
+  "U.S. Department of State, 3 FAM 4140 and travel advisories; SERE study keys"
+ ]
+}

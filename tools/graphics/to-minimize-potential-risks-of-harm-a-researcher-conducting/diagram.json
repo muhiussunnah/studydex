@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/to-minimize-potential-risks-of-harm-a-researcher-conducting/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/to-minimize-potential-risks-of-harm-a-researcher-conducting",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: online survey risk",
+  "title": "Collect no identifiers, and disclosure harms no one",
+  "subtitle": "Leave out direct and indirect identifiers when you design the survey",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Direct identifiers", "tone": "bad", "points": ["Name, email, phone number", "IP address logged by the platform", "Web URL or full-face photo"]},
+     "right": {"title": "Indirect identifiers", "tone": "warn", "points": ["ZIP code, city or county", "Dates except year, such as birth date", "Ages over 89, rare traits in combination"]}},
+    {"type": "table",
+     "columns": ["Survey design", "Review route", "Rule"],
+     "rows": [
+       ["No identifiers recorded", "Exempt, category 2", "46.104(d)(2)(i)"],
+       ["Identifiable, low-risk disclosure", "Exempt, category 2", "46.104(d)(2)(ii)"],
+       ["Identifiable and sensitive", "Exempt after limited IRB review", "46.104(d)(2)(iii)"]
+     ], "highlight": [0]}
+  ],
+  "source": "45 CFR 164.514(b)(2)(i) identifier list; 45 CFR 46.104(d)(2) and 46.111(a)(7)"
+}

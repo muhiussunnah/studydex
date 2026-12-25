@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-hipaa-privacy-rule-applies-to-which-of-the-following/diagram-render.webp",
+  "slug": "study-guides/health-medicine/the-hipaa-privacy-rule-applies-to-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "HIPAA Privacy Rule",
+  "title": "All of the above: PHI in every form",
+  "subtitle": "The Privacy Rule follows PHI however it travels; the Security Rule covers only the electronic part",
+  "blocks": [
+    {"type": "table", "columns": ["PHI format", "Privacy Rule", "Security Rule"], "rows": [
+      ["Spoken: rounds, phone calls, front desk", "Covered", "Not covered"],
+      ["Paper: charts, printouts, signed forms", "Covered", "Not covered"],
+      ["Electronic: EHR, email, portable media", "Covered", "Covered (ePHI)"]], "highlight": [2]},
+    {"type": "compare",
+     "left": {"title": "Covered entities (45 CFR 160.103)", "tone": "ok", "points": ["Health plans, including TRICARE and the VA health care program", "Health care clearinghouses", "Providers who send covered transactions electronically"]},
+     "right": {"title": "Business associates (164.500(c))", "tone": "teal", "points": ["Handle PHI on a covered entity's behalf", "Bound where the rule says so", "Subcontractors count too"]}}
+  ],
+  "source": "45 CFR 160.103, 164.302 and 164.500 (eCFR, current Dec 2026); DHA-US001 option set"
+}

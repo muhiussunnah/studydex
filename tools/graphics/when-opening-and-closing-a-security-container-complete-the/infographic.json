@@ -1,0 +1,103 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/when-opening-and-closing-a-security-container-complete-the/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/when-opening-and-closing-a-security-container-complete-the",
+ "kicker": "Security containers",
+ "title": "Combinations, checks and alarms",
+ "subtitle": "The rules that protect a classified security container beyond the SF 702.",
+ "hero": {
+  "value": "2",
+  "label": "Hours between inspections of Top Secret in a GSA-approved container without an alarm or Security-In-Depth",
+  "note": "32 CFR 2001.43(b)(1)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "When the combination must change",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Placed in use",
+     "text": "Change it when the container is put into service.",
+     "icon": "check"
+    },
+    {
+     "title": "Access ends",
+     "text": "Change it when someone who knows it no longer needs access.",
+     "icon": "eye"
+    },
+    {
+     "title": "Possible disclosure",
+     "text": "Change it when the combination may have been compromised.",
+     "icon": "alert"
+    },
+    {
+     "title": "Out of service",
+     "text": "Reset to 50-25-50, or 10-20-30 for padlocks.",
+     "icon": "tool"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Supplemental controls, 32 CFR 2001.43(b)",
+   "icon": "shield",
+   "columns": [
+    "Storage",
+    "One of these is required"
+   ],
+   "rows": [
+    [
+     "Top Secret, GSA-approved container",
+     "2-hour checks, 15-min alarm, or Security-In-Depth"
+    ],
+    [
+     "Secret, outside GSA container or vault",
+     "4-hour checks or 30-min alarm response"
+    ],
+    [
+     "Confidential",
+     "No supplemental controls required"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The two parts of the SF 700",
+   "icon": "layers",
+   "left": {
+    "title": "Part 1",
+    "icon": "info",
+    "tone": "blue",
+    "value": "PII",
+    "caption": "contacts if found open",
+    "points": [
+     "Unclassified but holds PII",
+     "Sealed in an opaque envelope"
+    ]
+   },
+   "right": {
+    "title": "Part 2",
+    "icon": "shield",
+    "tone": "red",
+    "value": "Classified",
+    "caption": "the combination",
+    "points": [
+     "At the container's highest level",
+     "Declassified when it changes"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "A practice dangerous to security",
+   "text": "Not changing container combinations promptly when required. DoDM 5200.01 Vol. 3 tells security managers to fix it."
+  }
+ ],
+ "sources": [
+  "32 CFR 2001.43 and 2001.80",
+  "DoDM 5200.01 Vol. 3, Encl. 3 paras 10-11 and Encl. 6"
+ ]
+}

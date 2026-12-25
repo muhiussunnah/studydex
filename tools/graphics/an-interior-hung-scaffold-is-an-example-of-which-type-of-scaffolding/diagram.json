@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/an-interior-hung-scaffold-is-an-example-of-which-type-of-scaffolding/diagram-render.webp",
+  "slug": "study-guides/osha-safety/an-interior-hung-scaffold-is-an-example-of-which-type-of-scaffolding",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA scaffold types: 1926.450(b)",
+  "title": "An interior hung scaffold is a suspension scaffold",
+  "subtitle": "Its platform hangs from the ceiling or roof structure on fixed-length supports",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Supported scaffold",
+        "tone": "gray",
+        "points": [
+          "Rigid support from below",
+          "Legs, poles, frames, brackets",
+          "Frame, mobile, ladder jack, pump jack"
+        ]
+      },
+      "right": {
+        "title": "Suspension scaffold",
+        "tone": "ok",
+        "points": [
+          "Ropes or non-rigid means",
+          "Hung from an overhead structure",
+          "Interior hung, float, needle beam, swing stage"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Interior hung scaffold rules",
+      "columns": [
+        "Rule",
+        "Requirement"
+      ],
+      "rows": [
+        [
+          "1926.452(t)(1)",
+          "Hang only from the roof structure or members such as ceiling beams"
+        ],
+        [
+          "1926.452(t)(2)",
+          "Inspect and check overhead members for strength before erection"
+        ],
+        [
+          "1926.451(g)(1)(vii)",
+          "Over 10 ft: personal fall arrest system or guardrail"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "29 CFR 1926.450(b), 1926.451, 1926.452(t); OSHA Scaffolding eTool"
+}

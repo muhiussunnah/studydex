@@ -1,0 +1,113 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-is-a-security-infraction-different-from-a-security-violation/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+ "kicker": "Security incidents",
+ "title": "From incident to inquiry to sanction",
+ "subtitle": "What happens after someone breaks a rule for protecting classified information.",
+ "hero": {
+  "value": "Every",
+  "label": "Security incident involving classified information gets an inquiry, an investigation or both",
+  "note": "DoDM 5200.01 Vol. 3, Enclosure 6"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Four terms to know",
+   "icon": "law",
+   "columns": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Infraction",
+     "Rule broken, no reasonable chance of loss or compromise"
+    ],
+    [
+     "Violation",
+     "Loss or compromise happened or could reasonably happen"
+    ],
+    [
+     "Compromise",
+     "Disclosure to someone without clearance, access or need to know"
+    ],
+    [
+     "Loss",
+     "Classified information cannot be located or accounted for"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What happens after an incident",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Report",
+     "text": "Anyone who knows of a loss or possible disclosure reports it immediately.",
+     "icon": "alert"
+    },
+    {
+     "title": "Secure",
+     "text": "Whoever finds classified material out of control takes custody if possible.",
+     "icon": "shield"
+    },
+    {
+     "title": "Inquiry",
+     "text": "An official not involved finds the facts and calls it an infraction or a violation.",
+     "icon": "eye"
+    },
+    {
+     "title": "Investigate",
+     "text": "A violation the inquiry cannot resolve goes to a full investigation.",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Dangerous, but not an incident",
+   "text": "A recycling box next to a classified copier, or burn bags next to regular trash. Security managers must still fix these."
+  },
+  {
+   "type": "stats",
+   "title": "Sanctions in E.O. 13526 Sec. 5.5(c)",
+   "icon": "law",
+   "items": [
+    {
+     "value": "Reprimand",
+     "label": "Reprimand of the person responsible",
+     "icon": "info",
+     "tone": "amber"
+    },
+    {
+     "value": "Suspension",
+     "label": "Suspension without pay",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "Removal",
+     "label": "Removal from employment",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "Access",
+     "label": "Loss or denial of access to classified information",
+     "icon": "shield",
+     "tone": "red"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "DoDM 5200.01 Vol. 3, Enclosure 6 and Glossary",
+  "E.O. 13526 Sec. 5.5",
+  "32 CFR 2001.48",
+  "32 CFR 117.3 and 117.8"
+ ]
+}

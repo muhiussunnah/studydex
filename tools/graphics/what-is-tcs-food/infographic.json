@@ -1,0 +1,147 @@
+{
+ "kicker": "TCS food",
+ "title": "TCS food by the numbers",
+ "subtitle": "The water, acid, temperature and time limits behind the definition.",
+ "hero": {
+  "value": "41°F / 135°F",
+  "label": "Hold TCS food at or below the first number, or at or above the second",
+  "note": "FDA Food Code 2026, 3-501.16"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Water activity: how much water bacteria can use",
+   "icon": "drop",
+   "unit": "",
+   "max": 1,
+   "items": [
+    {
+     "label": "Cut cantaloupe",
+     "value": 0.99,
+     "text": "over 0.99",
+     "tone": "red"
+    },
+    {
+     "label": "White bread",
+     "value": 0.97,
+     "text": "0.97",
+     "tone": "amber"
+    },
+    {
+     "label": "Jam",
+     "value": 0.8,
+     "text": "0.80",
+     "tone": "blue"
+    },
+    {
+     "label": "Parmesan",
+     "value": 0.76,
+     "text": "0.76",
+     "tone": "blue"
+    },
+    {
+     "label": "Honey",
+     "value": 0.75,
+     "text": "0.75",
+     "tone": "blue"
+    },
+    {
+     "label": "Peanut butter",
+     "value": 0.7,
+     "text": "0.70",
+     "tone": "blue"
+    }
+   ],
+   "note": "Below 0.88 is never TCS on Table B. Bread is the exception to know: its dry crust and long safe history keep it off the list. Bars show the top of each published range."
+  },
+  {
+   "type": "compare",
+   "title": "Same can, two answers",
+   "icon": "info",
+   "left": {
+    "title": "Unopened can of tuna",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Not TCS",
+    "caption": "commercially sterile and sealed",
+    "points": [
+     "Store at room temperature",
+     "No date mark"
+    ]
+   },
+   "right": {
+    "title": "Opened can of tuna",
+    "icon": "clock",
+    "tone": "blue",
+    "value": "TCS",
+    "caption": "from the moment it is opened",
+    "points": [
+     "Chill to 41°F within 4 hours",
+     "Date mark if kept over 24 hours"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Cooling cooked food in 6 hours",
+   "icon": "thermo",
+   "items": [
+    {
+     "title": "Start at 135°F",
+     "text": "The clock starts when the food falls to 135°F.",
+     "icon": "clock"
+    },
+    {
+     "title": "70°F within 2 hours",
+     "text": "The fastest growth happens in this stretch, so it gets the tightest limit.",
+     "icon": "clock"
+    },
+    {
+     "title": "41°F within 6 hours total",
+     "text": "Shallow pans, small portions, ice baths and ice paddles speed it up.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Three clocks for ready food",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "4 hours",
+     "label": "out of temperature control, then discard",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "6 hours",
+     "label": "if it starts at 41°F and never passes 70°F",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "7 days",
+     "label": "at 41°F, counting the day it was made as Day 1",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "What \"not TCS\" leaves out",
+   "text": "Not TCS does not mean germ-free. Salmonella cannot grow in peanut butter, but it can survive there.",
+   "icon": "info",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "FDA Food Code 2026, 1-201.10, 3-501.14 to 3-501.19",
+  "IFT report for FDA, water activity table",
+  "FDA, Water Activity in Foods"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-tcs-food/infographic-render.webp",
+ "slug": "study-guides/food-safety/what-is-tcs-food"
+}

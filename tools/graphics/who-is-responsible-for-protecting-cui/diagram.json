@@ -1,0 +1,64 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/who-is-responsible-for-protecting-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/who-is-responsible-for-protecting-cui",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Protecting CUI",
+ "title": "The duty moves with the information",
+ "subtitle": "Whoever holds the CUI protects it. Program offices support the holder; they do not take over.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Creator",
+     "text": "Decides if it is CUI, then marks it"
+    },
+    {
+     "title": "Holder",
+     "text": "Keeps others from seeing or overhearing it"
+    },
+    {
+     "title": "Sender",
+     "text": "Checks for a lawful government purpose"
+    },
+    {
+     "title": "System owner",
+     "text": "Secures the system at moderate or higher"
+    },
+    {
+     "title": "Last holder",
+     "text": "Destroys it when records rules allow"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who supports the holder in DoD",
+   "columns": [
+    "Office",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Component head",
+     "Provides resources, names officials, ensures training"
+    ],
+    [
+     "Senior agency official",
+     "Answers for the CUI program and appoints its manager"
+    ],
+    [
+     "Component program manager",
+     "Oversees the program, reports incidents, resolves challenges"
+    ],
+    [
+     "Program office",
+     "Tells contractors what is CUI at contract award"
+    ]
+   ]
+  }
+ ],
+ "source": "DoDI 5200.48 paras. 2.10, 3.5, 3.6.a, 3.7.b, 3.10.c, 4.5, 5.1.e; 32 CFR 2002.14"
+}

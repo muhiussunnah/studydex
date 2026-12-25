@@ -1,0 +1,152 @@
+{
+ "kicker": "PII at work",
+ "title": "PII: why combinations matter and how fast to report",
+ "subtitle": "What federal guidance says about context, sending personal data, and the first hour after a breach.",
+ "hero": {
+  "value": "97%",
+  "label": "of names and addresses on one voter list could be identified from ZIP code and birth date",
+  "note": "MIT study cited in NIST SP 800-122"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Same kind of list, different risk",
+   "icon": "layers",
+   "left": {
+    "title": "Office phone list",
+    "icon": "check",
+    "tone": "green",
+    "value": "Lower",
+    "caption": "names and office numbers",
+    "points": [
+     "Made to be shared for work",
+     "Still PII, because it names people"
+    ]
+   },
+   "right": {
+    "title": "Same list, new context",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Sensitive",
+    "caption": "when the context reveals more",
+    "points": [
+     "Sensitive law enforcement positions",
+     "Names beside a medical condition"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Sending and storing sensitive PII",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Email",
+     "text": "Encrypt it. DHS staff send the password in a separate message. The Navy also requires a digital signature.",
+     "icon": "shield"
+    },
+    {
+     "title": "Mail",
+     "text": "Use an opaque envelope with no sensitive PII on the label. The Navy double-wraps and tracks 25 or more records.",
+     "icon": "layers"
+    },
+    {
+     "title": "Shared drive",
+     "text": "Limit access to people with a need to know, and check the permissions again after changes.",
+     "icon": "eye"
+    },
+    {
+     "title": "Paper",
+     "text": "Lock it up. Destroy it with a cross-cut shredder or another approved method, not a strip shredder.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who has to report a breach, and how fast",
+   "icon": "clock",
+   "columns": [
+    "Who",
+    "Clock"
+   ],
+   "rows": [
+    [
+     "Anyone with federal access",
+     "As soon as possible"
+    ],
+    [
+     "DHS staff",
+     "Immediately"
+    ],
+    [
+     "Navy and Marine Corps",
+     "Within 1 hour of discovery"
+    ],
+    [
+     "Army",
+     "Within 24 hours of discovery"
+    ],
+    [
+     "Air Force and Space Force",
+     "Privacy manager told without delay"
+    ],
+    [
+     "Civilian agency, to CISA",
+     "1 hour after identifying an incident"
+    ]
+   ],
+   "note": "Air Force managers then report up within 24 hours."
+  },
+  {
+   "type": "stats",
+   "title": "Four facts to write down first",
+   "icon": "check",
+   "items": [
+    {
+     "value": "When",
+     "label": "it happened and when you found it",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "How many",
+     "label": "people are affected",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "Which",
+     "label": "data elements were involved",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "Protected?",
+     "label": "encrypted or locked, yes or no",
+     "icon": "shield",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Reporting without a second breach",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "Keep PII out of the report itself. Write \"12 SSNs\", never the numbers or the names."
+  }
+ ],
+ "sources": [
+  "OMB M-17-12 (2017)",
+  "NIST SP 800-122 (2010)",
+  "DHS handbook 047-01-007 (2017)",
+  "Navy PII guide (March 2026)",
+  "DAFGM2026-01",
+  "Army garrison policy",
+  "CISA notification guidelines"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-pii/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/what-is-pii"
+}

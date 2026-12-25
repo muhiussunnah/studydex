@@ -1,0 +1,78 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/joseph-stalin-placed-a-high-value-on-motherhood-because-he/diagram-render.webp",
+ "slug": "study-guides/history/joseph-stalin-placed-a-high-value-on-motherhood-because-he",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Soviet family policy, 1936-1944",
+ "title": "Stalin's state rewarded big families to raise the birth rate",
+ "subtitle": "Awards and the small-family tax under the edict of 8 July 1944",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "table",
+     "title": "Awards for mothers",
+     "columns": [
+      "Children raised",
+      "Award"
+     ],
+     "rows": [
+      [
+       "10",
+       "Mother Heroine title and order"
+      ],
+      [
+       "9 / 8 / 7",
+       "Order of Glory of Motherhood, 1st / 2nd / 3rd class"
+      ],
+      [
+       "6 / 5",
+       "Motherhood Medal, 1st / 2nd class"
+      ]
+     ],
+     "highlight": [
+      0
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "Tax on income-tax payers by family size",
+     "unit": "%",
+     "max": 6,
+     "items": [
+      {
+       "label": "No children",
+       "value": 6,
+       "tone": "bad",
+       "text": "6%"
+      },
+      {
+       "label": "One child",
+       "value": 1,
+       "tone": "warn",
+       "text": "1%"
+      },
+      {
+       "label": "Two children",
+       "value": 0.5,
+       "tone": "warn",
+       "text": "0.5%"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    3,
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Eight years earlier:",
+   "text": "The decree of 27 June 1936 banned abortion except on medical grounds, raised divorce fees and paid yearly allowances to mothers of large families.",
+   "tone": "gray"
+  }
+ ],
+ "source": "Edict of 8 July 1944, Arts. 12-17; Decree of 27 June 1936 (Seventeen Moments in Soviet History translations)"
+}

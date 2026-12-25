@@ -1,0 +1,73 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/force-acting-over-a-distance-is-the-definition-of/diagram-render.webp",
+  "slug": "study-guides/physics/force-acting-over-a-distance-is-the-definition-of",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Physics: work and energy",
+  "title": "Force acting over a distance is work: W = Fd cos θ",
+  "subtitle": "Only the part of the force along the motion counts; 1 joule = 1 newton-metre",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "How the angle between force and motion changes the work",
+      "columns": [
+        "Angle θ",
+        "cos θ",
+        "Work done",
+        "Example"
+      ],
+      "rows": [
+        [
+          "0°",
+          "1",
+          "W = Fd, the most work",
+          "Pushing straight along the motion"
+        ],
+        [
+          "35°",
+          "0.819",
+          "1,536 J",
+          "75.0 N on a lawn mower over 25.0 m"
+        ],
+        [
+          "90°",
+          "0",
+          "Zero",
+          "Carrying a briefcase level at steady speed"
+        ],
+        [
+          "180°",
+          "−1",
+          "Negative",
+          "Force points against the motion"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Distractors that are not work",
+      "items": [
+        {
+          "value": "P = W/t",
+          "label": "Power: rate of doing work, in watts",
+          "tone": "gray"
+        },
+        {
+          "value": "F·Δt",
+          "label": "Impulse: force over a time",
+          "tone": "gray"
+        },
+        {
+          "value": "p = mv",
+          "label": "Momentum: mass times velocity",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "OpenStax College Physics 2e, sections 7.1, 7.7, 8.1 and 8.2 (lawn mower: Example 7.1)"
+}

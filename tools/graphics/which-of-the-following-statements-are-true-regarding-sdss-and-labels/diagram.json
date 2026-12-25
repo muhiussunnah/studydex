@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-statements-are-true-regarding-sdss-and-labels/diagram-render.webp",
+  "slug": "study-guides/osha-safety/which-of-the-following-statements-are-true-regarding-sdss-and-labels",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA HazCom: SDSs and labels",
+  "title": "Every label element is in SDS Sections 1 and 2",
+  "subtitle": "29 CFR 1910.1200(f)(1) label elements and the SDS sections that repeat them",
+  "blocks": [
+    {"type": "table", "columns": ["Label element", "Rule", "SDS location"], "rows": [
+      ["Product identifier", "(f)(1)(i)", "Section 1, Identification"],
+      ["Signal word: Danger or Warning", "(f)(1)(ii)", "Section 2, Hazard(s) identification"],
+      ["Hazard statement(s)", "(f)(1)(iii)", "Section 2, Hazard(s) identification"],
+      ["Pictogram(s)", "(f)(1)(iv)", "Section 2, Hazard(s) identification"],
+      ["Precautionary statement(s)", "(f)(1)(v)", "Section 2; detail in Sections 4 to 8"],
+      ["Name, U.S. address, U.S. phone", "(f)(1)(vi)", "Section 1, Identification"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Access:", "tone": "ok", "text": "SDSs readily accessible in the work area during each shift; electronic is fine with no barriers, (g)(8)."}
+  ],
+  "source": "29 CFR 1910.1200(f), (g); OSHA Brief 3514 (2012)"
+}

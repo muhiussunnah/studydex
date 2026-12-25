@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-86/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/sf-86",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "SF 86",
+ "title": "How far back the SF 86 goes",
+ "subtitle": "Years counted back from the day you sign. Form edition: Revised November 2016.",
+ "blocks": [
+  {
+   "type": "bars",
+   "max": 10,
+   "unit": " years",
+   "items": [
+    {
+     "label": "Homes, schools, jobs (11-13)",
+     "value": 10,
+     "text": "10 years",
+     "tone": "teal"
+    },
+    {
+     "label": "Civil court cases (28)",
+     "value": 10,
+     "text": "10 years",
+     "tone": "teal"
+    },
+    {
+     "label": "Foreign contacts, travel (19-20)",
+     "value": 7,
+     "text": "7 years",
+     "tone": "warn"
+    },
+    {
+     "label": "Police, drugs, alcohol (22-24)",
+     "value": 7,
+     "text": "7 years",
+     "tone": "warn"
+    },
+    {
+     "label": "Money, IT misuse (26-27)",
+     "value": 7,
+     "text": "7 years",
+     "tone": "warn"
+    },
+    {
+     "label": "People who knew you there (11-12)",
+     "value": 3,
+     "text": "3 years",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "bad",
+   "label": "No time limit:",
+   "text": "other citizenships, foreign property, felony charges, drug or alcohol treatment, past clearance denials."
+  }
+ ],
+ "source": "OPM, Standard Form 86 (Revised November 2016). Section numbers in brackets."
+}

@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-stairway-has-6-steps-is-a-handrail-required/diagram.png",
+  "slug": "study-guides/osha-safety/a-stairway-has-6-steps-is-a-handrail-required",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA stairways",
+  "title": "6 steps: yes, a handrail is required",
+  "subtitle": "Both OSHA standards trigger at 4 risers; the heights differ by standard",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "4 risers", "label": "Trigger in both standards", "tone": "warn"},
+      {"value": "> 30 in", "label": "Construction: a total rise over 30 inches also triggers it", "tone": "teal"},
+      {"value": "19 in+", "label": "Construction: elevation break that needs stairs or a ladder", "tone": "gray"}
+    ]},
+    {"type": "table", "columns": ["Rule", "General industry (1910)", "Construction (1926)"], "rows": [
+      ["Handrail trigger", "3 treads and 4 risers", "4 risers or more than 30 inches"],
+      ["Handrail height", "30 to 38 inches", "30 to 37 inches"],
+      ["Stair rail height", "42 in (installed from Jan. 17, 2017)", "36 in (installed after Mar. 15, 1991)"],
+      ["Hand clearance", "2.25 inches", "3 inches (temporary handrails)"]
+    ]}
+  ],
+  "source": "29 CFR 1910.28(b)(11)(ii); 1910.29(f); 1926.1051(a); 1926.1052(c)"
+}

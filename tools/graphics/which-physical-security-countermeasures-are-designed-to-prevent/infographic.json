@@ -1,0 +1,58 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-physical-security-countermeasures-are-designed-to-prevent/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-physical-security-countermeasures-are-designed-to-prevent",
+ "kicker": "Physical security",
+ "title": "What each countermeasure protects",
+ "subtitle": "The assets, the layers and the habits behind physical security in DoD courses.",
+ "hero": {
+  "value": "6",
+  "label": "Asset types physical security protects, known as PIE-FAO",
+  "note": "CDSE Introduction to Physical Security (PY011)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "PIE-FAO: what is being protected",
+   "icon": "shield",
+   "columns": ["Letter", "Asset"],
+   "rows": [
+    ["P, I, E", "Personnel, information, equipment"],
+    ["F, A, O", "Facilities, activities, operations"]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What an IDS does",
+   "icon": "alert",
+   "items": [
+    {"value": "Deter", "label": "Discourage an intrusion attempt", "icon": "shield", "tone": "blue"},
+    {"value": "Detect", "label": "Sense a change in the environment", "icon": "eye", "tone": "blue"},
+    {"value": "Document", "label": "Record the event", "icon": "info", "tone": "navy"},
+    {"value": "Deny or delay", "label": "Slow or stop the intruder", "icon": "clock", "tone": "red"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Four kinds of protective lighting",
+   "icon": "sun",
+   "items": [
+    {"title": "Continuous", "text": "The most common type: fixed lights with overlapping cones of light.", "icon": "sun"},
+    {"title": "Standby", "text": "Like continuous lighting, but the lamps are not lit all the time.", "icon": "moon"},
+    {"title": "Emergency", "text": "Depends on alternative power sources.", "icon": "alert"},
+    {"title": "Movable", "text": "Used when supplemental lighting is needed.", "icon": "flashlight"}
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Your part at the door",
+   "icon": "check",
+   "left": {"title": "Do", "icon": "check", "tone": "green", "value": "Badge", "caption": "your own, every time", "points": ["Challenge people without badges", "Report suspicious activity"]},
+   "right": {"title": "Never", "icon": "alert", "tone": "red", "value": "Piggyback", "caption": "let others in behind you", "points": ["Post access rosters in public", "Wear your badge outside"]}
+  }
+ ],
+ "sources": [
+  "CDSE Introduction to Physical Security (PY011) student guide",
+  "DISA Cyber Awareness Challenge 2026: Government Facilities and Resources"
+ ]
+}

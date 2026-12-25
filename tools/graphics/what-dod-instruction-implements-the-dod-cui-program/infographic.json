@@ -1,0 +1,163 @@
+{
+  "brand": "studydex",
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-dod-instruction-implements-the-dod-cui-program/infographic-render.webp",
+  "slug": "study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+  "kicker": "DoD CUI Program",
+  "title": "DoDI 5200.48 at a glance",
+  "subtitle": "The DoD instruction that implements the CUI Program: what it replaced, what it requires, and where DoD still falls short.",
+  "hero": {
+    "value": "5200.48",
+    "label": "DoD Instruction \"Controlled Unclassified Information (CUI)\", the answer to the exam question",
+    "note": "Effective March 6, 2020. Issued by the Office of the Under Secretary of Defense for Intelligence and Security (OUSD(I&S))."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "What replaced what",
+      "icon": "layers",
+      "left": {
+        "title": "Before",
+        "icon": "clock",
+        "tone": "amber",
+        "value": "2012",
+        "caption": "DoDM 5200.01, Volume 4",
+        "points": [
+          "CUI manual dated Feb 24, 2012",
+          "FOUO still used as a protective marking",
+          "Cancelled effective March 6, 2020"
+        ]
+      },
+      "right": {
+        "title": "Now",
+        "icon": "shield",
+        "tone": "blue",
+        "value": "2020",
+        "caption": "DoDI 5200.48",
+        "points": [
+          "CUI markings only on new information",
+          "Legacy FOUO is reviewed, not automatically CUI (para. 3.2)",
+          "Creates the DoD CUI Registry"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "What DoDI 5200.48 requires",
+      "icon": "law",
+      "items": [
+        {
+          "title": "One senior official",
+          "text": "USD(I&S) leads DoD CUI policy, reports to NARA and resolves Registry disputes",
+          "icon": "law"
+        },
+        {
+          "title": "A program in every Component",
+          "text": "A senior agency official, a program manager and an annual report to OUSD(I&S)",
+          "icon": "layers"
+        },
+        {
+          "title": "Mark at creation",
+          "text": "The authorized holder decides if information is CUI and marks it (para. 3.6.a)",
+          "icon": "check"
+        },
+        {
+          "title": "Train and keep records",
+          "text": "Initial and annual refresher CUI training for personnel and contractors who handle CUI",
+          "icon": "clock"
+        },
+        {
+          "title": "Report misuse",
+          "text": "Misuse, mishandling or unauthorized disclosure of CUI goes up the security chain",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The designation indicator, line by line",
+      "icon": "info",
+      "columns": [
+        "Line",
+        "What goes on it"
+      ],
+      "rows": [
+        [
+          "1",
+          "DoD Component that decided the information is CUI"
+        ],
+        [
+          "2",
+          "Office within that Component"
+        ],
+        [
+          "3",
+          "Every CUI category in the document (CUI Registry)"
+        ],
+        [
+          "4",
+          "Distribution statement or dissemination control, if any"
+        ],
+        [
+          "5",
+          "Phone number or office mailbox of the originator"
+        ]
+      ],
+      "note": "Plus \"CUI\" in the header and footer. Portion marking is optional (para. 3.4.b), but if used, every portion is marked."
+    },
+    {
+      "type": "bars",
+      "title": "Where DoD Components fall short",
+      "icon": "alert",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "No CUI header/footer on emails (27 of 31)",
+          "value": 87,
+          "text": "87%",
+          "tone": "red"
+        },
+        {
+          "label": "No designation indicator (145 of 300 docs)",
+          "value": 48,
+          "text": "48%",
+          "tone": "amber"
+        },
+        {
+          "label": "No CUI header/footer on docs (139 of 300)",
+          "value": 46,
+          "text": "46%",
+          "tone": "amber"
+        },
+        {
+          "label": "No current training certificate (84 of 372 staff)",
+          "value": 23,
+          "text": "23%",
+          "tone": "blue"
+        },
+        {
+          "label": "No proper portion marks (26 of 300 docs)",
+          "value": 9,
+          "text": "9%",
+          "tone": "blue"
+        }
+      ],
+      "note": "DoD Inspector General audit DODIG-2023-078, June 1, 2023. Nonstatistical samples from 10 DoD Components."
+    },
+    {
+      "type": "fact",
+      "icon": "clock",
+      "tone": "amber",
+      "title": "How often is training due?",
+      "text": "DoDI 5200.48 says initial plus annual refresher. The federal floor in 32 CFR 2002.30(c) is at least every two years, and a September 30, 2025 Defense memo directed DoD to relax CUI training frequency. Follow your Component's current schedule."
+    }
+  ],
+  "sources": [
+    "DoDI 5200.48 (March 6, 2020)",
+    "DoD IG DODIG-2021-135 (Sept 23, 2021)",
+    "DoD IG DODIG-2023-078 (June 1, 2023)",
+    "32 CFR Part 2002",
+    "EO 13556",
+    "DefenseScoop, Oct 3, 2025"
+  ]
+}

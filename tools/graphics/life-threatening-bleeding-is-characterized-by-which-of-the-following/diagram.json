@@ -1,0 +1,35 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/life-threatening-bleeding-is-characterized-by-which-of-the-following/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/life-threatening-bleeding-is-characterized-by-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Stop the Bleed",
+  "title": "Spurting or won't stop: life-threatening bleeding",
+  "subtitle": "The seven signs from the Stop the Bleed booklet, and the three ways to compress",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "The 7 signs", "tone": "bad", "points": [
+         "Blood spurting out",
+         "Blood that won't stop",
+         "Blood pooling on the ground",
+         "Clothing soaked with blood",
+         "Bandages soaked with blood",
+         "Loss of all or part of a limb",
+         "Now confused or unconscious"]},
+       "right": {"title": "Then: A, B, C", "tone": "teal", "points": [
+         "Ensure your own safety",
+         "Alert: call 9-1-1",
+         "Bleeding: open clothing, find it",
+         "Compress: pressure, tourniquet or packing"]}},
+      {"type": "table", "title": "Compress", "columns": ["Wound", "Method"], "rows": [
+        ["Any, no kit", "Direct pressure, both hands"],
+        ["Arm or leg", "Tourniquet 2-3 in above"],
+        ["Neck, shoulder, groin", "Pack, then press"]
+      ]}
+    ], "widths": [3, 2]},
+    {"type": "callout", "label": "Red Cross rule of thumb:", "tone": "warn", "text": "About half a soda can of blood may be life-threatening; less for small children and infants."}
+  ],
+  "source": "ACS Stop the Bleed booklet; American Red Cross; DHS Stop the Bleed poster; 2024 AHA-ARC First Aid Guidelines"
+}

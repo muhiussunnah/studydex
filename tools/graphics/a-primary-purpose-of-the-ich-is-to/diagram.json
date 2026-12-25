@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-primary-purpose-of-the-ich-is-to/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/a-primary-purpose-of-the-ich-is-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICH and Good Clinical Practice",
+  "title": "ICH's purpose: minimize redundant research",
+  "subtitle": "Harmonised guidelines let one study support registration in many regions",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "No duplicate trials",
+          "text": "Prevents unnecessary duplication of clinical trials and post-market evaluations"
+        },
+        {
+          "title": "Development",
+          "text": "Supports development and manufacturing of new medicines"
+        },
+        {
+          "title": "Registration",
+          "text": "Supports registration and supervision of new medicines"
+        },
+        {
+          "title": "Less animal testing",
+          "text": "Cuts unnecessary animal testing without compromising safety"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The GCP guideline: E6(R2) vs E6(R3)",
+      "columns": [
+        "Feature",
+        "ICH E6(R2)",
+        "ICH E6(R3)"
+      ],
+      "rows": [
+        [
+          "Step 4 adoption",
+          "9 November 2016",
+          "6 January 2025 (Annex 2: 3 June 2026)"
+        ],
+        [
+          "Objective covers",
+          "EU, Japan and United States",
+          "ICH member countries and regions"
+        ],
+        [
+          "GCP principles",
+          "13",
+          "11"
+        ]
+      ]
+    }
+  ],
+  "source": "ICH Overview (June 2026); ICH E6(R2) and E6(R3) Step 4 guidelines"
+}

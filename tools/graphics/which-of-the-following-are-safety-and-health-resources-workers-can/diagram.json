@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-safety-and-health-resources-workers-can/diagram-render.webp",
+  "slug": "study-guides/osha-safety/which-of-the-following-are-safety-and-health-resources-workers-can",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Introduction to OSHA: worker resources",
+  "title": "Five resources inside the workplace, three outside",
+  "subtitle": "As listed in OSHA's Introduction to OSHA Outreach Trainer Guide, Topic 8 (January 2024)",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "Inside the workplace", "tone": "ok", "points": ["Employer or supervisor", "Co-workers and union representatives", "Safety Data Sheets (SDS)", "Labels and warning signs", "Orientation manuals, training materials"]},
+       "right": {"title": "Outside the workplace", "tone": "gray", "points": ["OSHA: osha.gov, area offices, 800-321-OSHA", "NIOSH: Health Hazard Evaluations", "Healthcare providers"]}}
+    ]},
+    {"type": "callout", "label": "Backed by rule:", "tone": "gray", "text": "SDSs readily accessible every shift, 1910.1200(g)(8); labels kept on containers, 1910.1200(f)."}
+  ],
+  "source": "OSHA Introduction to OSHA Trainer Guide (2024); OSHA 3165-02R 2026; 29 CFR 1910.1200"
+}

@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-an-emergency-action-plan/diagram-render.webp",
+ "slug": "study-guides/osha-safety/what-is-an-emergency-action-plan",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Emergency action plan",
+ "title": "Your extinguisher policy decides which plan you need",
+ "subtitle": "Four options under 29 CFR 1910.157, and the plan OSHA expects with each",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Your policy",
+    "Emergency action plan",
+    "Fire prevention plan",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "No extinguishers; everyone evacuates",
+     "Yes",
+     "Yes",
+     "1910.157(b)(1)"
+    ],
+    [
+     "Extinguishers on site, not for employee use",
+     "Yes",
+     "Yes",
+     "1910.157(a)"
+    ],
+    [
+     "Only designated employees use them",
+     "Yes",
+     "Not from this rule",
+     "1910.157(b)(2)"
+    ],
+    [
+     "Every employee may use them",
+     "Yes, if anyone will evacuate",
+     "Not from this rule",
+     "1910.157, OSHA eTool"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "How it is written:",
+   "text": "In writing and kept in the workplace. With 10 or fewer employees you may explain it orally instead.",
+   "tone": "teal"
+  }
+ ],
+ "source": "29 CFR 1910.38(b) and 1910.157, eCFR current to December 21, 2026; OSHA Evacuation eTool, Fight or Flee?"
+}

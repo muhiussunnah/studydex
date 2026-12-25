@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-reading-a-chemical-label-what-two-kinds-of-hazards/diagram-render.webp",
+  "slug": "study-guides/osha-safety/when-reading-a-chemical-label-what-two-kinds-of-hazards",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA HazCom: chemical labels",
+  "title": "Check every label for health and physical hazards",
+  "subtitle": "29 CFR 1910.1200 classifies hazardous chemicals into these two groups",
+  "blocks": [
+    {"row": [
+      {"type": "compare",
+       "left": {"title": "Health hazards: harm the body", "tone": "bad", "points": ["Acute toxicity, any route", "Skin corrosion, eye damage, irritation", "Respiratory or skin sensitization", "Carcinogenicity, mutagenicity, reproductive toxicity", "Target organ toxicity, aspiration hazard"]},
+       "right": {"title": "Physical hazards: physical effects", "tone": "warn", "points": ["Explosives, desensitized explosives", "Flammable gases, liquids, solids; aerosols", "Oxidizers, organic peroxides, self-reactives", "Gases and chemicals under pressure", "Pyrophorics, self-heating, corrosive to metal"]}}
+    ]},
+    {"row": [
+      {"type": "callout", "label": "Health pictograms:", "tone": "gray", "text": "Health hazard, skull and crossbones, exclamation mark, corrosion (skin and eyes)."},
+      {"type": "callout", "label": "Physical pictograms:", "tone": "gray", "text": "Flame, flame over circle, exploding bomb, gas cylinder, corrosion (metals)."}
+    ], "widths": [1, 1]}
+  ],
+  "source": "29 CFR 1910.1200(c) definitions (2024 text); OSHA QuickCard 3491-08R 2024"
+}

@@ -1,0 +1,73 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-item-is-a-benefit-of-using-the-travel-card/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/which-item-is-a-benefit-of-using-the-travel-card",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Government travel card",
+ "title": "How the travel card keeps your own money out of the trip",
+ "subtitle": "Split disbursement pays the bank from your voucher, and you get what is left",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Charge the trip",
+     "text": "Lodging, fares, an approved rental car, fuel and your own meals."
+    },
+    {
+     "title": "File the voucher",
+     "text": "Submit within 5 business days of the end of the trip."
+    },
+    {
+     "title": "Split disburse",
+     "text": "Assign every card charge to Citibank, ATM cash included."
+    },
+    {
+     "title": "Check the balance",
+     "text": "Any charge you missed is still yours to pay by the due date."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "A made-up trip, to show the split",
+   "columns": [
+    "Expense",
+    "Voucher pays",
+    "Charged to the card",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "Lodging and lodging tax",
+     "$672",
+     "$672",
+     "Sent to Citibank"
+    ],
+    [
+     "Rental car and fuel",
+     "$248",
+     "$248",
+     "Sent to Citibank"
+    ],
+    [
+     "Meals and incidentals",
+     "$400",
+     "$120",
+     "$120 to Citibank, $280 to you"
+    ],
+    [
+     "Total",
+     "$1,320",
+     "$1,040",
+     "$1,040 to Citibank, $280 to you"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  }
+ ],
+ "source": "10 U.S.C. 2784a; JTR par. 010204 (Oct 2024 edition); Citi trip sheet (2023); DTMO briefing (Feb 2026). Amounts are our own example."
+}

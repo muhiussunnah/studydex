@@ -1,0 +1,93 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/oxygen-concentration-in-the-air-is-considered-deficient/diagram-render.webp",
+  "slug": "study-guides/osha-safety/oxygen-concentration-in-the-air-is-considered-deficient",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA: oxygen-deficient air",
+  "title": "Below 19.5% oxygen, air is deficient and IDLH",
+  "subtitle": "Normal air is about 20.9%; above 23.5% it is oxygen-enriched",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Oxygen bands (% by volume)",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 25,
+          "items": [
+            {
+              "label": "Oxygen-enriched",
+              "lo": 23.5,
+              "hi": 25,
+              "tone": "warn"
+            },
+            {
+              "label": "Acceptable range",
+              "lo": 19.5,
+              "hi": 23.5,
+              "tone": "ok"
+            },
+            {
+              "label": "Symptoms on exertion",
+              "lo": 16,
+              "hi": 19.5,
+              "tone": "warn"
+            },
+            {
+              "label": "Impaired at rest",
+              "lo": 12,
+              "hi": 16,
+              "tone": "bad"
+            },
+            {
+              "label": "Faulty judgment",
+              "lo": 10,
+              "hi": 14,
+              "tone": "bad"
+            },
+            {
+              "label": "Nausea, collapse",
+              "lo": 6,
+              "hi": 10,
+              "tone": "bad"
+            },
+            {
+              "label": "Convulsions, death",
+              "lo": 0,
+              "hi": 6,
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Numbers to know",
+          "type": "stats",
+          "items": [
+            {
+              "value": "20.9%",
+              "label": "Normal air",
+              "tone": "gray"
+            },
+            {
+              "value": "<19.5%",
+              "label": "Deficient: IDLH",
+              "tone": "bad"
+            },
+            {
+              "value": ">23.5%",
+              "label": "Enriched",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "29 CFR 1910.146(b), 1910.134(d)(2)(iii); OSHA letter 2007-04-02; DOE OE-3 2021-05"
+}

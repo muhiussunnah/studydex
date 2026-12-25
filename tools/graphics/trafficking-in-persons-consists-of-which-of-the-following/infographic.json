@@ -1,0 +1,63 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/trafficking-in-persons-consists-of-which-of-the-following/infographic-render.webp",
+ "slug": "study-guides/government-civics/trafficking-in-persons-consists-of-which-of-the-following",
+ "kicker": "DoD CTIP",
+ "title": "Trafficking in persons: the exam and the rules",
+ "subtitle": "The answer, the practices contractors are barred from, and how often the training comes around.",
+ "hero": {
+  "value": "Two",
+  "label": "forms of trafficking in persons: sex trafficking and labor trafficking",
+  "note": "DoD CTIP student guide; 22 U.S.C. 7102"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The exam options",
+   "icon": "check",
+   "columns": ["Option", "Verdict"],
+   "rows": [
+    ["Sex trafficking", "Correct"],
+    ["Labor trafficking", "Correct"],
+    ["Drug trafficking", "Wrong: trades goods"],
+    ["Weapons trafficking", "Wrong: trades goods"]
+   ],
+   "highlight": [0, 1]
+  },
+  {
+   "type": "steps",
+   "title": "Nine practices FAR 52.222-50 bars contractors from",
+   "icon": "law",
+   "items": [
+    {"title": "Trafficking and forced labor", "text": "Severe forms of trafficking, procuring commercial sex acts, using forced labor.", "icon": "alert"},
+    {"title": "Taking documents", "text": "Destroying, hiding, confiscating or denying access to identity or immigration papers.", "icon": "shield"},
+    {"title": "Recruitment abuse", "text": "Misleading recruitment, non-compliant recruiters, charging recruitment fees.", "icon": "dollar"},
+    {"title": "Conditions of work", "text": "No return transportation, substandard housing, no required written contract.", "icon": "info"}
+   ],
+   "note": "FAR 52.222-50 (OCT 2025), paragraph (b), items 1 to 9."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers to know",
+   "icon": "percent",
+   "items": [
+    {"value": "1 year", "label": "CTIP general awareness due within a year of entry (DoD civilians)", "icon": "clock", "tone": "blue"},
+    {"value": "2 years", "label": "Refresher interval after that (DCPAS)", "icon": "layers", "tone": "cyan"},
+    {"value": "$700K", "label": "Above this, an overseas contract portion needs a compliance plan", "icon": "dollar", "tone": "amber"},
+    {"value": "Under 18", "label": "Commercial sex involving a minor needs no force, fraud or coercion", "icon": "alert", "tone": "red"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Hotline listed in the FAR clause",
+   "text": "Global Human Trafficking Hotline: 1-844-888-FREE, or help@befree.org."
+  }
+ ],
+ "sources": [
+  "22 U.S.C. 7102 (TVPA definitions); DoD CTIP student guide",
+  "FAR 52.222-50, Combating Trafficking in Persons (OCT 2025)",
+  "DCPAS mandatory training list; 32 CFR Part 158 (2023)"
+ ]
+}

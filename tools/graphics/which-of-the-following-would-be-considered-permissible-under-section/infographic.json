@@ -1,0 +1,48 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-would-be-considered-permissible-under-section/infographic-render.webp",
+ "slug": "study-guides/health-medicine/which-of-the-following-would-be-considered-permissible-under-section",
+ "kicker": "Section 1557 nondiscrimination",
+ "title": "Section 1557 for agents, brokers and plans",
+ "subtitle": "Protected grounds, who is covered, the duties in the 2024 rule, and when age or language distinctions are allowed.",
+ "hero": {"value": "6", "label": "Protected grounds: race, color, national origin, sex, age and disability", "note": "42 U.S.C. 18116; 45 CFR 92.101"},
+ "sections": [
+  {"type": "stats", "title": "Who must comply", "icon": "law",
+   "items": [
+    {"value": "HHS funds", "label": "programs any part of which receives HHS financial assistance", "icon": "dollar", "tone": "blue"},
+    {"value": "HHS", "label": "programs HHS itself administers", "icon": "shield", "tone": "cyan"},
+    {"value": "Title I", "label": "programs run by ACA title I entities, such as Marketplaces", "icon": "layers", "tone": "navy"}
+   ],
+   "note": "45 CFR 92.2"},
+  {"type": "table", "title": "Administrative duties in the 2024 rule", "icon": "check",
+   "columns": ["Duty", "Rule"],
+   "rows": [
+    ["Section 1557 Coordinator (15+ employees)", "92.7"],
+    ["Written nondiscrimination policy and procedures", "92.8"],
+    ["Grievance procedure; records kept 3 years (15+ employees)", "92.8(c)"],
+    ["Train relevant employees; records kept 3 years", "92.9"],
+    ["Notice of nondiscrimination", "92.10"],
+    ["Notice of language assistance and auxiliary aids", "92.11"]
+   ]},
+  {"type": "steps", "title": "Language assistance must be...", "icon": "info",
+   "items": [
+    {"title": "Free, accurate and timely", "text": "And protect privacy and independent decisions (92.201(b)).", "icon": "check"},
+    {"title": "From qualified interpreters", "text": "Never require people to bring or pay for their own (92.201(c), (e)).", "icon": "check"},
+    {"title": "Not from a minor child", "text": "Except temporarily in an emergency with no qualified interpreter (92.201(e)(3)).", "icon": "alert"}
+   ]},
+  {"type": "compare", "title": "Age: when a distinction is allowed", "icon": "layers",
+   "left": {"title": "Allowed", "icon": "check", "tone": "green", "value": "3:1", "caption": "max adult age rating, ACA individual and small group",
+    "points": ["Age-based eligibility such as Medicare", "Age as a factor necessary to normal operation (91.13)"]},
+   "right": {"title": "Not allowed", "icon": "alert", "tone": "red", "value": "Steering", "caption": "by age to cut plan costs",
+    "points": ["Marketing that discriminates by age (92.207(b)(2))", "Extra cost sharing based on age (92.207(b)(1))"]}},
+  {"type": "table", "title": "Three rules, one answer", "icon": "clock",
+   "columns": ["Rule", "Scope for an insurer"],
+   "rows": [
+    ["2016", "All operations covered"],
+    ["2020", "Only federally funded or title I products"],
+    ["2024 (current Part 92, effective July 5, 2024)", "All operations covered again"]
+   ],
+   "note": "Race, color and national origin were protected under every version"}
+ ],
+ "sources": ["45 CFR Part 92 (eCFR, current to Dec 11, 2026)", "45 CFR 91.13 and 147.102"]
+}

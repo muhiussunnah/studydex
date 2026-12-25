@@ -1,0 +1,55 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/cyber-awareness-challenge/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/cyber-awareness-challenge",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness Challenge 2026",
+ "title": "Two ways to finish the course",
+ "subtitle": "Both cover the same 16 lessons, and both end with a certificate you must save",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Standard Challenge",
+    "tone": "teal",
+    "points": [
+     "Required if you have not completed it in the past year",
+     "Do the activities in each lesson",
+     "Read the debrief to complete the lesson"
+    ]
+   },
+   "right": {
+    "title": "Knowledge Check",
+    "tone": "ok",
+    "points": [
+     "For people who completed it in the past year",
+     "25 multiple-choice questions",
+     "Correct lessons are marked complete"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Open your portal",
+     "text": "JKO, iCompass or your component's site."
+    },
+    {
+     "title": "Pick a route",
+     "text": "Standard Challenge or Knowledge Check."
+    },
+    {
+     "title": "Finish all 16 lessons",
+     "text": "Complete any the check left open."
+    },
+    {
+     "title": "Save the certificate",
+     "text": "Before you close the window."
+    }
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026; DoD 8140 Readiness Bulletin, December 2025"
+}

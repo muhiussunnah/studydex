@@ -1,0 +1,55 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/quid-pro-quo-sexual-harassment-is-illegal-but-hostile-environment/diagram-render.webp",
+  "slug": "study-guides/business-management/quid-pro-quo-sexual-harassment-is-illegal-but-hostile-environment",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Workplace law: harassment",
+  "title": "False: both forms of sexual harassment are illegal",
+  "subtitle": "Title VII of the Civil Rights Act of 1964 and the EEOC rule at 29 CFR 1604.11(a)",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Quid pro quo: illegal",
+        "tone": "bad",
+        "points": [
+          "Job benefit or penalty tied to sexual conduct",
+          "1604.11(a)(1) and (2)",
+          "Explicit or implied"
+        ]
+      },
+      "right": {
+        "title": "Hostile environment: illegal",
+        "tone": "bad",
+        "points": [
+          "Severe or pervasive unwelcome conduct",
+          "1604.11(a)(3)",
+          "No lost pay or job needed"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Supreme Court case",
+        "What it held"
+      ],
+      "rows": [
+        [
+          "Meritor Savings Bank v. Vinson (1986)",
+          "Hostile environment violates Title VII without economic loss"
+        ],
+        [
+          "Harris v. Forklift Systems (1993)",
+          "No need to prove psychological injury"
+        ],
+        [
+          "Burlington Industries v. Ellerth (1998)",
+          "Employer liable, no defense, after a supervisor's tangible job action"
+        ]
+      ]
+    }
+  ],
+  "source": "29 CFR 1604.11; Meritor (1986); Harris (1993); Ellerth (1998); EEOC"
+}

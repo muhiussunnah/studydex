@@ -1,0 +1,48 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-are-bloodborne-pathogens/diagram-render.webp",
+ "slug": "study-guides/osha-safety/what-are-bloodborne-pathogens",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Bloodborne pathogens",
+ "title": "Three ways in, and the barrier for each",
+ "subtitle": "How blood or another infectious fluid can enter your body at work",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Way in",
+    "What it looks like at work",
+    "What stops it",
+    "1910.1030"
+   ],
+   "rows": [
+    [
+     "Through pierced skin",
+     "Needlestick, cut, bite that breaks the skin",
+     "Sharps container, no two-handed recapping",
+     "(d)(2)(vii)"
+    ],
+    [
+     "Eyes, nose or mouth",
+     "Splash, spray or droplets of blood",
+     "Mask with eye protection, or a face shield",
+     "(d)(3)(x)"
+    ],
+    [
+     "Through broken skin",
+     "Blood on a cut, hangnail or dermatitis",
+     "Gloves, then handwashing",
+     "(d)(3)(ix)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Unbroken skin:",
+   "text": "Contact with intact skin alone is not an exposure incident under the rule. Wash it with soap and water anyway.",
+   "tone": "teal"
+  }
+ ],
+ "source": "29 CFR 1910.1030(b), (d)(2), (d)(3), eCFR current to December 21, 2026; OSHA CPL 02-02-069"
+}

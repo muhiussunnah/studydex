@@ -1,0 +1,61 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-compressed-urls/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-compressed-urls",
+ "kicker": "Compressed URLs",
+ "title": "Short links, hidden destinations",
+ "subtitle": "Where the rule sits in the course, the phishing signs short links ride on, and what to do instead of clicking.",
+ "hero": {
+  "value": "Preview",
+  "label": "The course's tool for any compressed URL: use the preview feature to see where the link actually leads before you open it",
+  "note": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety. Search for the preview instructions for each format, such as TinyURL."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Same rule, every recent course year",
+   "icon": "clock",
+   "columns": ["Course year", "Module", "Compressed URL text"],
+   "rows": [
+    ["2022", "Malicious Code", "May be used to mask malicious intent; preview first"],
+    ["2024", "Web Use and Your Safety", "Same wording"],
+    ["2025", "Web Use and Your Safety", "Same wording"],
+    ["2026", "Web Use and Your Safety", "Same wording"]
+   ],
+   "note": "From the DISA course resource PDFs for each year. The 2023 resources were not checked."
+  },
+  {
+   "type": "steps",
+   "title": "Phishing signs a short link often travels with",
+   "icon": "alert",
+   "items": [
+    {"title": "A plausible sender", "text": "It claims to be from your military service, agency, internet provider or bank.", "icon": "info"},
+    {"title": "A website that looks real", "text": "The link leads to a convincing copy of a real site.", "icon": "eye"},
+    {"title": "Update or validate now", "text": "It says you must update or confirm your information.", "icon": "clock"},
+    {"title": "Dire consequences", "text": "It threatens what happens if you do not act.", "icon": "alert"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What to do instead of clicking",
+   "icon": "check",
+   "items": [
+    {"title": "Type the address or use a bookmark", "text": "Do not reach sites through links in e-mails or pop-up messages.", "icon": "check"},
+    {"title": "Call a number you know", "text": "If a link or attachment looks suspicious, contact the organization on a phone number you know is legitimate.", "icon": "info"},
+    {"title": "Look for a digital signature", "text": "Digitally signed e-mail is more secure; the DoD requires signatures on mail with attachments or hyperlinks.", "icon": "shield"},
+    {"title": "Report it", "text": "Send e-mails asking for personal information to your security POC or help desk, then delete them.", "icon": "alert"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Texts count too",
+   "text": "Smishing uses text messages to get your personal information or access to your device. Do not reply or click the link; delete the message. The 2026 course also warns that attackers may use generative AI to write very convincing messages."
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026: Web Use and Your Safety; Online Behavior; Government Facilities and Resources",
+  "DISA Cyber Awareness Challenge 2022: Malicious Code; 2024 and 2025: Web Use and Your Safety"
+ ]
+}

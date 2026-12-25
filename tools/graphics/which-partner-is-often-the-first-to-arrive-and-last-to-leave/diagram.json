@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-partner-is-often-the-first-to-arrive-and-last-to-leave/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-partner-is-often-the-first-to-arrive-and-last-to-leave",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NRF tiered response",
+  "title": "Local government: first to arrive, last to leave",
+  "subtitle": "Most incidents begin and end locally; state and federal partners support when needed",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "How the tiers engage", "items": [
+        {"title": "Local government and responders", "text": "Response generally begins at the local level (p. 29)"},
+        {"title": "State", "text": "Supports locals as needed; other states via EMAC (p. 31)"},
+        {"title": "Federal", "text": "Stafford Act request or other federal authorities (pp. 22, 31)"},
+        {"title": "Local government stays", "text": "Often the last to leave the incident site (NRF 2008, p. 5)"}
+      ]},
+      {"type": "table", "title": "Which source names which partner?",
+       "columns": ["Source", "First and last"],
+       "rows": [
+         ["NRF 2008, p. 5", "Local responders"],
+         ["IS-288.a, Unit 1", "Voluntary organizations"]
+       ], "highlight": [0]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "DHS/FEMA, NRF (January 2008), p. 5; FEMA, NRF 4th ed. (2019), pp. 6, 22, 29 and 31; FEMA IS-288.a, Unit 1"
+}

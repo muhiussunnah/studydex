@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-is-a-security-infraction-different-from-a-security-violation/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/how-is-a-security-infraction-different-from-a-security-violation",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Information security incidents",
+  "title": "Infraction vs violation: one test decides it",
+  "subtitle": "Could the failure reasonably be expected to cause loss or compromise of classified information?",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Infraction: No", "tone": "warn", "points": ["No loss, compromise or suspected compromise", "May be unintentional or inadvertent", "Inquiry and immediate corrective action"]},
+     "right": {"title": "Violation: Yes", "tone": "bad", "points": ["Results in, or could result in, loss or compromise", "Knowing, willful or negligent action", "Inquiry, investigation or both"]}},
+    {"type": "table", "title": "How the exam asks it",
+     "columns": ["Exam wording", "Answer"],
+     "rows": [
+       ["How is a security infraction different from a violation?", "It does not involve loss, compromise or suspected compromise"],
+       ["True/False: an infraction involves loss or compromise", "False"]
+     ], "highlight": [0]}
+  ],
+  "source": "DoDM 5200.01 Vol. 3, Enclosure 6 para 1.a; CDSE Annual Security Awareness Refresher (IF142)"
+}

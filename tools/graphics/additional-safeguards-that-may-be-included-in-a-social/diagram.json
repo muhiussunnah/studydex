@@ -1,0 +1,65 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/additional-safeguards-that-may-be-included-in-a-social/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/additional-safeguards-that-may-be-included-in-a-social",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI social and behavioral research",
+ "title": "SBR safeguards protect information, not bodies",
+ "subtitle": "Remove identifiers early, collect anonymously, monitor the data",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Safeguard, the harm it reduces, and the rule behind it",
+   "columns": [
+    "Safeguard",
+    "Harm it reduces",
+    "Rule or guidance"
+   ],
+   "rows": [
+    [
+     "Remove direct identifiers early",
+     "A leak that names the participant",
+     "45 CFR 46.111(a)(7)"
+    ],
+    [
+     "Collect data anonymously",
+     "Any link between answers and a person",
+     "45 CFR 46.104(d)(2)(i)"
+    ],
+    [
+     "Monitor the data as collected",
+     "Problems found too late",
+     "45 CFR 46.111(a)(6)"
+    ],
+    [
+     "Random codes, key kept apart",
+     "Re-identification from a lost file",
+     "ORI Intro to RCR, ch. 6"
+    ],
+    [
+     "Certificate of Confidentiality",
+     "Subpoenas, compelled disclosure",
+     "42 U.S.C. 241(d)"
+    ],
+    [
+     "Extra protections, vulnerable subjects",
+     "Coercion or undue influence",
+     "45 CFR 46.111(b)"
+    ]
+   ],
+   "highlight": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Not SBR safeguards:",
+   "tone": "gray",
+   "text": "rescue medication and emergency staff on standby belong to drug and device studies."
+  }
+ ],
+ "source": "45 CFR 46 (2018 Common Rule); 42 U.S.C. 241(d); ORI Introduction to the Responsible Conduct of Research"
+}

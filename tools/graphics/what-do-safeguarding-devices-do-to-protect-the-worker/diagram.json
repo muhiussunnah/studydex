@@ -1,0 +1,44 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-do-safeguarding-devices-do-to-protect-the-worker/diagram-render.webp",
+  "slug": "study-guides/osha-safety/what-do-safeguarding-devices-do-to-protect-the-worker",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA machine guarding: devices",
+  "title": "Devices keep hands out of the danger area",
+  "subtitle": "OSHA lists four ways a safeguarding device protects the operator during the hazardous part of the cycle",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "What the device does",
+        "Device types (OSHA eTool, OSHA 3170)"
+      ],
+      "rows": [
+        [
+          "Stops the machine if a hand enters the danger area",
+          "Presence-sensing devices and mats; safety trip controls"
+        ],
+        [
+          "Restrains or withdraws the operator's hands",
+          "Restraint (holdback) devices; pullback devices"
+        ],
+        [
+          "Requires both hands on the controls, away from the hazard",
+          "Two-hand control; two-hand trip"
+        ],
+        [
+          "Provides a barrier synchronized with the operating cycle",
+          "Gate that must close before the cycle starts"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not a primary device:",
+      "tone": "warn",
+      "text": "Awareness devices, probe detection and safety edges only warn or detect; OSHA 3170 calls them secondary."
+    }
+  ],
+  "source": "OSHA Machine Guarding eTool; OSHA 3170-02R (2007); 29 CFR 1910.212(a)"
+}

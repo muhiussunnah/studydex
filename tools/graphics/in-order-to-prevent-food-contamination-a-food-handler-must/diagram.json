@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-order-to-prevent-food-contamination-a-food-handler-must/diagram-render.webp",
+  "slug": "study-guides/food-safety/in-order-to-prevent-food-contamination-a-food-handler-must",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: food handler duties",
+  "title": "Five things a food handler must do to protect food",
+  "subtitle": "Hands, health and hygiene duties in the FDA Food Code 2026",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Wash hands right", "text": "At least 20 seconds, scrub 10 to 15. §2-301.12"},
+      {"title": "Wash at the right times", "text": "After the toilet; before gloves; raw to ready-to-eat. §2-301.14"},
+      {"title": "No bare hands", "text": "Tongs, deli tissue or gloves for ready-to-eat food. §3-301.11"},
+      {"title": "Report illness", "text": "Vomiting, diarrhea, jaundice, sore throat with fever. §2-201.11"},
+      {"title": "Dress clean", "text": "Clean clothes, hair restraint, plain ring only. §§2-304.11, 2-402.11"}
+    ]},
+    {"type": "callout", "label": "Why hygiene comes first:", "tone": "teal",
+     "text": "Norovirus and hepatitis A reach food mainly through ill workers and unclean equipment, and cooking may not control them (Annex 4)."}
+  ],
+  "source": "FDA Food Code 2026 §§2-201.11, 2-301.12, 2-301.14, 2-303.11, 2-304.11, 2-402.11, 3-301.11; Annex 4"
+}

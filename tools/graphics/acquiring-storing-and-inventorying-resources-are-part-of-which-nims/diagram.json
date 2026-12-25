@@ -1,0 +1,29 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/acquiring-storing-and-inventorying-resources-are-part-of-which-nims/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/acquiring-storing-and-inventorying-resources-are-part-of-which-nims",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS management characteristic",
+  "title": "Comprehensive Resource Management",
+  "subtitle": "Acquiring, storing and inventorying is one of four resource management preparedness activities",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Before an incident: preparedness", "tone": "ok", "points": [
+       "Identifying and typing resources",
+       "Qualifying, certifying and credentialing personnel",
+       "Planning for resources",
+       "Acquiring, storing and inventorying resources"
+     ]},
+     "right": {"title": "During an incident: six tasks", "tone": "gray", "points": [
+       "Identify requirements",
+       "Order and acquire",
+       "Mobilize",
+       "Track and report",
+       "Demobilize",
+       "Reimburse and restock"
+     ]}},
+    {"type": "callout", "label": "Not the answer:", "tone": "bad", "text": "Accountability tracks resources during an incident; Incident Facilities and Locations covers places; Unified Command is a command structure."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 6-16, 20-23; FEMA IS-700.B SM-33"
+}

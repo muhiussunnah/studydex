@@ -1,0 +1,19 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/trafficking-in-persons-consists-of-which-of-the-following/diagram-render.webp",
+  "slug": "study-guides/government-civics/trafficking-in-persons-consists-of-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "DoD CTIP",
+  "title": "Two forms: sex trafficking and labor trafficking",
+  "subtitle": "Both exploit people; drug and weapons trafficking move goods and are not the answer",
+  "blocks": [
+    {"type": "table", "columns": ["Element", "Sex trafficking", "Labor trafficking"], "rows": [
+      ["Act", "Recruit, harbor, transport, provide, obtain, patronize or solicit", "Recruit, harbor, transport, provide or obtain"],
+      ["Means", "Force, fraud or coercion; none needed if under 18", "Force, fraud or coercion"],
+      ["Purpose", "A commercial sex act", "Involuntary servitude, peonage, debt bondage or slavery"]
+    ]},
+    {"type": "callout", "label": "Not trafficking in persons:", "tone": "bad", "text": "Drug trafficking and weapons trafficking. They are crimes involving goods, not the exploitation of people."}
+  ],
+  "source": "22 U.S.C. 7102 (TVPA definitions); DoD CTIP student guide"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/how-should-food-workers-keep-garbage-cans-clean-and-free-of-buildup/diagram-render.webp",
+  "slug": "study-guides/food-safety/how-should-food-workers-keep-garbage-cans-clean-and-free-of-buildup",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: garbage cans",
+  "title": "Line the can, then clean it whenever it is soiled",
+  "subtitle": "Five habits that keep garbage cans free of buildup, with the FDA Food Code 2026 rule behind each",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Line it", "text": "Plastic or wet-strength paper bag inside the can. §5-501.13(B)"},
+      {"title": "Cover it", "text": "When it holds food waste and sits idle, or is full. §5-501.113"},
+      {"title": "Empty it", "text": "Before odors build or pests are drawn in. §5-502.11"},
+      {"title": "Clean it", "text": "Away from food; wastewater to the sewer. §§5-501.116, 5-402.13"},
+      {"title": "Wash hands", "text": "Before you touch food or clean equipment. §2-301.14"}
+    ]},
+    {"type": "callout", "label": "The buildup rule:", "tone": "teal",
+     "text": "Soiled receptacles must be cleaned often enough to prevent a buildup of soil or attracting insects and rodents (§5-501.116(B))."}
+  ],
+  "source": "FDA Food Code 2026 §§2-301.14, 5-402.13, 5-501.13, 5-501.113, 5-501.116, 5-502.11"
+}

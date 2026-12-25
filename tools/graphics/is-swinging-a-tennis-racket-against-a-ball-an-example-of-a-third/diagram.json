@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/is-swinging-a-tennis-racket-against-a-ball-an-example-of-a-third/diagram-render.webp",
+  "slug": "study-guides/physics/is-swinging-a-tennis-racket-against-a-ball-an-example-of-a-third",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Physics: levers in the body",
+  "title": "True: a tennis swing is a third-class lever",
+  "subtitle": "The effort sits between the fulcrum and the load, so the racket head gains speed while the muscle pays in force",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Fulcrum", "text": "The joint the arm turns about: shoulder, elbow or wrist."},
+      {"title": "Effort", "text": "Muscles pull close to that joint."},
+      {"title": "Load", "text": "The ball meets the strings far out at the racket head."},
+      {"title": "Result", "text": "Effort in the middle: third class, MA below 1."}
+    ]},
+    {"type": "table", "title": "The three lever classes: what sits in the middle",
+     "columns": ["Class", "In the middle", "Body example", "Mechanical advantage"],
+     "rows": [
+       ["First", "Fulcrum", "Tilting the head back", "Above or below 1"],
+       ["Second", "Load (resistance)", "Standing on your toes", "Always above 1"],
+       ["Third", "Effort", "Biceps bending the elbow; a racket swing", "Always below 1"]
+     ], "highlight": [2]}
+  ],
+  "source": "Davis, Body Physics 6.2; Titus, Intro to Kinesiology 1.8; OpenStax College Physics 2e, 9.6"
+}

@@ -1,0 +1,45 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/in-order-to-prevent-pest-infestations-it-is-important-to/diagram-render.webp",
+  "slug": "study-guides/food-safety/in-order-to-prevent-pest-infestations-it-is-important-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: pest control",
+  "title": "Prevent pests: keep them out and take away food and shelter",
+  "subtitle": "Pest control steps in FDA Food Code 2026 (Chapter 6 is unchanged from 2022)",
+  "blocks": [
+    {
+      "type": "steps",
+      "title": "Five layers of pest prevention",
+      "items": [
+        {
+          "title": "Seal the building",
+          "text": "Fill gaps, tight windows, self-closing doors (§6-202.15)"
+        },
+        {
+          "title": "Inspect deliveries",
+          "text": "Check incoming food and supplies (§6-501.111(A))"
+        },
+        {
+          "title": "Remove food and shelter",
+          "text": "Lidded garbage, no clutter (§§5-501.110, 6-501.114)"
+        },
+        {
+          "title": "Inspect the premises",
+          "text": "Look for evidence of pests (§6-501.111(B))"
+        },
+        {
+          "title": "Control if found",
+          "text": "Traps, covered bait stations (§§6-501.111(C), 7-206.12)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Pesticides:",
+      "tone": "warn",
+      "text": "Use only as the label allows in a food establishment. Restricted-use pesticides need a certified applicator (§7-202.12)."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§5-501.110, 6-202.15, 6-501.111, 6-501.114, 7-202.12, 7-206.12"
+}

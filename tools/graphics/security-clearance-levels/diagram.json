@@ -1,0 +1,26 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/security-clearance-levels/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/security-clearance-levels",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "Security clearance",
+ "title": "Three clearance levels, and four things that are not levels",
+ "subtitle": "The level follows the harm a leak could cause. The investigation follows the position.",
+ "blocks": [
+  {"type": "table",
+   "columns": ["Level", "Harm if leaked", "Position sensitivity", "Investigation", "New tier", "Nuclear match"],
+   "rows": [
+    ["Confidential", "Damage", "Noncritical-sensitive", "Tier 3", "Moderate", "L"],
+    ["Secret", "Serious damage", "Noncritical-sensitive", "Tier 3", "Moderate", "L"],
+    ["Top Secret", "Exceptionally grave damage", "Critical-sensitive", "Tier 5", "High", "Q"]
+   ]},
+  {"type": "table", "title": "Not a level",
+   "columns": ["Term in a job ad", "What it really is"],
+   "rows": [
+    ["SCI", "Approval to see compartmented intelligence, added to a clearance"],
+    ["SAP", "Approval for one special access program"],
+    ["CI or full scope poly", "A polygraph exam that some agencies add"],
+    ["Public trust", "A suitability check with no access to classified information"]
+   ]}
+ ],
+ "source": "E.O. 13526, section 1.2; 5 CFR 1400.201 and 731.106; 10 CFR 1016.3; Personnel Vetting Basics fact sheet; SEAD 2"
+}

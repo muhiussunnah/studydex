@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/fpcon-levels/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/fpcon-levels",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Force Protection Condition",
+ "title": "FPCON levels: match the words to the level",
+ "subtitle": "Lowest to highest. The clue column is what separates each level from its neighbor.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The five levels",
+   "columns": [
+    "Level",
+    "When it applies",
+    "The clue"
+   ],
+   "rows": [
+    [
+     "Normal",
+     "General worldwide threat, routine security",
+     "Nothing beyond routine"
+    ],
+    [
+     "Alpha",
+     "Increased general threat to people or facilities",
+     "\"Unpredictable\""
+    ],
+    [
+     "Bravo",
+     "Increased or more predictable threat",
+     "\"More predictable\""
+    ],
+    [
+     "Charlie",
+     "An incident occurs, or action is likely",
+     "\"Likely\""
+    ],
+    [
+     "Delta",
+     "Attack in the immediate area, or about to happen",
+     "\"Imminent\" and a specific target"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Watch for",
+   "text": "Levels can jump. A base can go from Alpha to Charlie without stopping at Bravo, and Delta is normally declared for one location."
+  }
+ ],
+ "source": "Navy news (Feb 2013); U.S. Army Garrison Wiesbaden (Jan 2020); Military.com (Feb 2025)"
+}

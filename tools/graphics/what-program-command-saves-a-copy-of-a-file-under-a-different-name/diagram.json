@@ -1,0 +1,67 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-program-command-saves-a-copy-of-a-file-under-a-different-name/diagram-render.webp",
+  "slug": "study-guides/computer-technology/what-program-command-saves-a-copy-of-a-file-under-a-different-name",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "File commands",
+  "title": "Save As saves a copy under a different name",
+  "subtitle": "Save keeps one file; Save As writes a second file and leaves the original as it was last saved",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Save",
+        "tone": "gray",
+        "points": [
+          "Writes changes into the open file",
+          "You still have one file",
+          "The last saved version is replaced"
+        ]
+      },
+      "right": {
+        "title": "Save As",
+        "tone": "ok",
+        "points": [
+          "Writes a new file under a name you pick",
+          "You now have two files",
+          "The original stays as last saved"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Microsoft Word commands and shortcuts",
+      "columns": [
+        "Command",
+        "Windows",
+        "Mac",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Save As",
+          "F12",
+          "Command+Shift+S",
+          "Opens the Save As dialog box"
+        ],
+        [
+          "Save",
+          "Ctrl+S",
+          "File > Save",
+          "Saves the open document"
+        ],
+        [
+          "Save a Copy",
+          "File menu",
+          "File menu",
+          "Shown instead of Save As when AutoSave is on"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "Microsoft Support: Keyboard shortcuts in Word; What is AutoSave?"
+}

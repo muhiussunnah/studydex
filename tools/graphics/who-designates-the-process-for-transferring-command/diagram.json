@@ -1,0 +1,62 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/who-designates-the-process-for-transferring-command/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/who-designates-the-process-for-transferring-command",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Establishment and transfer of command",
+  "title": "The jurisdiction designates the transfer process",
+  "subtitle": "The jurisdiction or organization with primary responsibility sets who commands and how command passes",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Who does what in a transfer of command",
+      "columns": [
+        "Who",
+        "Part in the transfer"
+      ],
+      "rows": [
+        [
+          "Jurisdiction or organization with primary responsibility",
+          "Designates who establishes command and the transfer protocol"
+        ],
+        [
+          "Outgoing Incident Commander",
+          "Briefs the incoming IC, face-to-face whenever possible"
+        ],
+        [
+          "Incoming Incident Commander",
+          "Assesses, receives the briefing, sets the transfer time"
+        ],
+        [
+          "All personnel involved",
+          "Told the effective time and date of the transfer"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "NIMS edition",
+        "Who designates"
+      ],
+      "rows": [
+        [
+          "NIMS, December 2008, p. 48",
+          "Agency with primary jurisdictional authority (who establishes command)"
+        ],
+        [
+          "NIMS 3rd edition, October 2017, p. 22",
+          "Jurisdiction or organization with primary responsibility (person and protocol)"
+        ]
+      ],
+      "highlight": [
+        1
+      ]
+    }
+  ],
+  "source": "NIMS 3rd ed. (FEMA, 2017) p. 22; NIMS (2008) p. 48; FEMA EMI Transfer of Command job aid (2018); IS-100.b (2010) p. 3.16"
+}

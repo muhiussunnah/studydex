@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/ucmj-article-92/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/ucmj-article-92",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "UCMJ Article 92",
+ "title": "One article, three offenses",
+ "subtitle": "What must be proved for each part of Article 92, and what the person had to know",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "To prove",
+    "92(1) General order or regulation",
+    "92(2) Other lawful order",
+    "92(3) Dereliction of duty"
+   ],
+   "rows": [
+    [
+     "The rule",
+     "Lawful general order or regulation in effect",
+     "Lawful order from a member of the armed forces",
+     "The person had certain duties"
+    ],
+    [
+     "The duty",
+     "Had a duty to obey it",
+     "Had a duty to obey it",
+     "Set by law, order, procedure or custom"
+    ],
+    [
+     "Knowledge",
+     "Not needed: no defense",
+     "Actual knowledge",
+     "Knew or reasonably should have known"
+    ],
+    [
+     "The failure",
+     "Violated or failed to obey",
+     "Failed to obey",
+     "Willful, negligent or culpably inefficient"
+    ],
+    [
+     "Maximum",
+     "Dishonorable discharge, 2 years",
+     "Bad-conduct discharge, 6 months",
+     "Negligent: 3 months. Willful: 6 months"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "Not dereliction:",
+   "text": "Trying hard and failing. The Manual's example is a recruit who trains earnestly but does not qualify with a rifle."
+  }
+ ],
+ "source": "Manual for Courts-Martial (2024 edition), Part IV, paragraph 18. Dereliction maximums rise if someone dies or is badly hurt. Not legal advice."
+}

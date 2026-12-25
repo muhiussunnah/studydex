@@ -1,0 +1,60 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-best-describes-the-relationship-between-short-term-and-long/diagram-render.webp",
+  "slug": "study-guides/business-management/what-best-describes-the-relationship-between-short-term-and-long",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Goal setting",
+  "title": "Short-term goals are the steps to long-term goals",
+  "subtitle": "Your short-term plans support your long-term plans, in a career or in a company",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Set the long-term goal",
+          "text": "The broad direction, often several years out"
+        },
+        {
+          "title": "Break it into short-term goals",
+          "text": "Specific targets you can finish soon"
+        },
+        {
+          "title": "Make each one SMART",
+          "text": "Specific, Measurable, Attainable, Relevant, Time-bound"
+        },
+        {
+          "title": "Finish, review, adjust",
+          "text": "Each finished step moves you closer"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The same chain in a business (OpenStax Table 6.2)",
+      "columns": [
+        "Planning level",
+        "Time frame",
+        "Role"
+      ],
+      "rows": [
+        [
+          "Strategic",
+          "1 to 5 years",
+          "Mission and long-term goals"
+        ],
+        [
+          "Tactical",
+          "Less than 1 year",
+          "Mid-range goals that support the strategy"
+        ],
+        [
+          "Operational",
+          "Current",
+          "Specific objectives that carry out tactical plans"
+        ]
+      ]
+    }
+  ],
+  "source": "OpenStax Introduction to Business, sec. 6.2; OpenStax College Success, sec. 3.6"
+}

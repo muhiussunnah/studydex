@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/selection-of-incident-commanders-is-done-by-the/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/selection-of-incident-commanders-is-done-by-the",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS / NIMS: establishing command",
+  "title": "The responsible jurisdiction selects the IC",
+  "subtitle": "Authority flows from the jurisdiction or organization with primary responsibility for the incident",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Incident occurs", "text": "One jurisdiction or organization has primary responsibility."},
+      {"title": "It designates the IC", "text": "Names who establishes command at the scene (NIMS p. 22)."},
+      {"title": "Authority is delegated", "text": "Agency administrator sets priorities and limits, written or verbal."},
+      {"title": "IC builds the team", "text": "Selects Section Chiefs based on incident priorities (NIMS p. 25)."}
+    ]},
+    {"type": "callout", "label": "Shared responsibility:", "tone": "teal", "text": "Unified Command has no single commander. Each member is designated by its own jurisdiction or organization (NIMS p. 26)."}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 22, 25-26; FEMA ICS Training Reference Guide (Mar 2023)"
+}

@@ -1,0 +1,63 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-personnel-security-program-protects-national-security/infographic-render.webp",
+ "slug": "study-guides/government-civics/the-personnel-security-program-protects-national-security",
+ "kicker": "Personnel Security Program",
+ "title": "The 13 guidelines behind every clearance decision",
+ "subtitle": "How adjudicators decide whether a person is loyal, trustworthy and reliable enough for access, and how trust is kept over a career.",
+ "hero": {
+  "value": "13",
+  "label": "adjudicative guidelines in SEAD 4, weighed together as a whole person, decide national security eligibility",
+  "note": "SEAD 4, signed December 10, 2016, effective June 8, 2017."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The SEAD 4 adjudicative guidelines",
+   "icon": "law",
+   "columns": ["Guideline", "Concern area"],
+   "rows": [
+    ["A", "Allegiance to the United States"],
+    ["B", "Foreign Influence"],
+    ["C", "Foreign Preference"],
+    ["D", "Sexual Behavior"],
+    ["E", "Personal Conduct"],
+    ["F", "Financial Considerations"],
+    ["G", "Alcohol Consumption"],
+    ["H", "Drug Involvement and Substance Misuse"],
+    ["I", "Psychological Conditions"],
+    ["J", "Criminal Conduct"],
+    ["K", "Handling Protected Information"],
+    ["L", "Outside Activities"],
+    ["M", "Use of Information Technology"]
+   ],
+   "note": "Adjudicators also weigh 9 whole-person factors, such as recency, age at the time, rehabilitation and likelihood of recurrence."
+  },
+  {
+   "type": "steps",
+   "title": "The five Trusted Workforce 2.0 vetting scenarios",
+   "icon": "layers",
+   "items": [
+    {"title": "Initial vetting", "text": "An outsider enters the trusted workforce.", "icon": "check"},
+    {"title": "Continuous vetting", "text": "Automated record checks plus self-reporting keep trust current.", "icon": "eye"},
+    {"title": "Upgrading vetting", "text": "Moving to a position that needs a higher level of trust.", "icon": "layers"},
+    {"title": "Re-establishing trust", "text": "Returning after a break in service.", "icon": "clock"},
+    {"title": "Transfer of trust", "text": "Moving to another agency or role without repeating work.", "icon": "spark"}
+   ],
+   "note": "CDSE IF142 Annual Security Awareness Refresher (2024)."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Doubt goes to national security",
+   "text": "Eligibility is granted only where access is clearly consistent with the national security interests of the United States, and any doubt is resolved in favor of the national security (E.O. 12968 Sec. 3.1(b), August 2, 1995)."
+  }
+ ],
+ "sources": [
+  "CDSE IF142 Student Guide (2024)",
+  "SEAD 4 National Security Adjudicative Guidelines, as reproduced in 10 CFR 710 Appendix A",
+  "Executive Order 12968",
+  "32 CFR 156.5"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-information-must-be-reported/diagram-render.webp",
+  "slug": "study-guides/government-civics/which-of-the-following-information-must-be-reported",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Security awareness",
+  "title": "Report the restraining order, the DWI and the divorce",
+  "subtitle": "The five options on the DoD select-all question, checked against CDSE and DCSA self-reporting rules",
+  "blocks": [
+    {"type": "table", "title": "Which of the following information must be reported?",
+     "columns": ["Option", "Report?", "Rule behind it"],
+     "rows": [
+       ["Issuance of a restraining order", "Yes", "Criminal activity to self-report (CDSE IF142)"],
+       ["Driving while intoxicated", "Yes", "DUI/DWI; report any arrest, charged or not (DCSA)"],
+       ["Divorce", "Yes", "Change in personal status (CDSE IF142)"],
+       ["A new car purchase", "No", "Ordinary spending; report financial problems or gains over $10,000"],
+       ["Vacation to Disney World", "No", "Domestic trip; only foreign travel is reportable"]
+     ], "highlight": [0, 1, 2]},
+    {"type": "callout", "label": "Rule of thumb:", "tone": "teal", "text": "Report criminal activity, changes in status, financial problems, foreign contacts and foreign travel to your security office."}
+  ],
+  "source": "CDSE IF142 student guide (2024); DCSA Self-Reporting fact sheet; SEAD 3 (effective June 12, 2017)"
+}

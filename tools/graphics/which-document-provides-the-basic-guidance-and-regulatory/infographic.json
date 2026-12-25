@@ -1,0 +1,74 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-document-provides-the-basic-guidance-and-regulatory/infographic-render.webp",
+ "slug": "study-guides/government-civics/which-document-provides-the-basic-guidance-and-regulatory",
+ "kicker": "Derivative classification rules",
+ "title": "The rulebooks behind derivative classification",
+ "subtitle": "Which document governs DoD personnel, which governs contractors, and what each volume covers.",
+ "hero": {
+  "value": "Vols. 1-3",
+  "label": "DoDM 5200.01, DoD Information Security Program: the basic guidance and regulatory requirements for DoD personnel",
+  "note": "Volume 4 (CUI) was cancelled by DoDI 5200.48 on March 6, 2020."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What is in each volume of DoDM 5200.01",
+   "icon": "layers",
+   "columns": ["Volume", "Title", "Status"],
+   "rows": [
+    ["Vol. 1", "Overview, Classification, and Declassification", "In force (issued Feb 24, 2012, later changes)"],
+    ["Vol. 2", "Marking of Information", "In force (issued Feb 24, 2012, later changes)"],
+    ["Vol. 3", "Protection of Classified Information", "In force (issued Feb 24, 2012, later changes)"],
+    ["Vol. 4", "Controlled Unclassified Information", "Cancelled March 6, 2020 by DoDI 5200.48"]
+   ],
+   "note": "Check the DoD Issuances site for the current change to each volume."
+  },
+  {
+   "type": "compare",
+   "title": "Same job, two rulebooks",
+   "icon": "law",
+   "left": {
+    "title": "DoD personnel",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "DoDM 5200.01",
+    "caption": "DoD Information Security Program",
+    "points": ["Military members and DoD civilians", "Implements E.O. 13526 and 32 CFR 2001 inside DoD"]
+   },
+   "right": {
+    "title": "Cleared contractors",
+    "icon": "tool",
+    "tone": "blue",
+    "value": "32 CFR 117",
+    "caption": "the NISPOM, a federal regulation since Feb 24, 2021",
+    "points": ["Replaced DoD Manual 5220.22, published from 1995", "Contractors give employees the classification guidance they need (117.13(c))"]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Dates and numbers worth knowing",
+   "icon": "clock",
+   "items": [
+    {"value": "Dec 29, 2009", "label": "E.O. 13526 signed: the classification system all of these implement", "icon": "law", "tone": "navy"},
+    {"value": "2 years", "label": "Derivative classifiers retrain at least this often (E.O. 13526 Sec. 2.1(d))", "icon": "clock", "tone": "blue"},
+    {"value": "Feb 24, 2021", "label": "NISPOM rule took effect as 32 CFR Part 117", "icon": "file", "tone": "cyan"},
+    {"value": "6 months", "label": "Time contractors had to implement the new NISPOM", "icon": "check", "tone": "green"}
+   ],
+   "note": "85 FR 83300 (Dec 21, 2020); 32 CFR 117.1."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "A rulebook is not a source",
+   "text": "DoDM 5200.01 and the NISPOM tell you how to classify. The classification itself comes from a security classification guide or a properly marked source document. The DD Form 254 points contractors to those guides but is not a source."
+  }
+ ],
+ "sources": [
+  "CDSE IF103 Derivative Classification course and job aid",
+  "E.O. 13526; 32 CFR Part 2001",
+  "DoDM 5200.01 Vols. 1-3; DoDI 5200.48",
+  "NISPOM final rule, 85 FR 83300; 32 CFR Part 117"
+ ]
+}

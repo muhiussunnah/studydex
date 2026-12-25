@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-keys-to-success-in-joint-assignments-are/diagram-render.webp",
+  "slug": "study-guides/government-civics/the-keys-to-success-in-joint-assignments-are",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "SEJPME",
+  "title": "Three keys to success in joint assignments",
+  "subtitle": "The answer from the SEJPME Introduction to Joint Duty material, in both question formats",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "Competence", "label": "Be competent in what you are doing: your Service's expertise", "tone": "teal"},
+      {"value": "People", "label": "Know the people around you on a staff drawn from several Services", "tone": "teal"},
+      {"value": "Problems", "label": "Know how to solve problems that cross Service lines", "tone": "teal"}
+    ]},
+    {"type": "table", "title": "Select-all version",
+     "columns": ["Option", "Key to success?"],
+     "rows": [
+       ["Having competence in your area of service", "Yes"],
+       ["Knowing the people around you", "Yes"],
+       ["Knowing how to solve problems", "Yes"],
+       ["Checking the work of members from other Services", "No"]
+     ], "highlight": [0, 1, 2]}
+  ],
+  "source": "SEJPME Introduction to Joint Duty study material; 10 U.S.C. 668"
+}

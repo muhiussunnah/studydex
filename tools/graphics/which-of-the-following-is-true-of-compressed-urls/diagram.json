@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-compressed-urls/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-compressed-urls",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: compressed URLs",
+  "title": "True: compressed URLs may mask malicious intent",
+  "subtitle": "A short link such as tinyurl.com/2fcbvy hides its real destination until you preview it",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Stop before you click", "text": "Treat an unsolicited link in an e-mail, text or pop-up as a possible phish."},
+      {"title": "Use the preview feature", "text": "Search for how to preview that format, such as TinyURL."},
+      {"title": "Read the real address", "text": "Check that the destination is the site you expected."},
+      {"title": "Go there yourself", "text": "Type the address or use a bookmark instead of the link."}
+    ]},
+    {"type": "table", "title": "Statements about compressed URLs",
+     "columns": ["Statement", "Verdict and reason"],
+     "rows": [
+       ["They may be used to mask malicious intent", "TRUE: the course says exactly this"],
+       ["They pose no risk", "False: the destination is hidden"],
+       ["Hovering shows where they lead", "False: hovering shows only the short link"],
+       ["You must open them to see the destination", "False: a preview shows it without a visit"]
+     ], "highlight": [0]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Web Use and Your Safety; Online Behavior"
+}

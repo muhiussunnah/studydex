@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/economics-is-best-defined-as-the-study-of/diagram-render.webp",
+  "slug": "study-guides/economics/economics-is-best-defined-as-the-study-of",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: definition",
+  "title": "Economics is the study of choices made under scarcity",
+  "subtitle": "How humans make decisions when their wants exceed what is available",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Scarcity", "text": "Wants for goods, services and resources exceed what is available."},
+      {"title": "Choice", "text": "Individuals, families, businesses and societies must decide."},
+      {"title": "Opportunity cost", "text": "Each choice gives up the value of the next best alternative."}
+    ]},
+    {"type": "table", "title": "Rating the usual answer choices",
+     "columns": ["Answer choice", "Verdict"],
+     "rows": [
+       ["How people make choices about scarce resources", "Correct: matches the definition"],
+       ["Money or how to make money", "Wrong: too narrow"],
+       ["Business or the stock market", "Wrong: an application, not the field"],
+       ["How to use unlimited resources", "Wrong: resources are limited"]
+     ], "highlight": [0]}
+  ],
+  "source": "OpenStax Principles of Economics 3e, 1.1 and 2.1"
+}

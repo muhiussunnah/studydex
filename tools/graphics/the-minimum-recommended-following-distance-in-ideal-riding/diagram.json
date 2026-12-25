@@ -1,0 +1,98 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-minimum-recommended-following-distance-in-ideal-riding/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/the-minimum-recommended-following-distance-in-ideal-riding",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Motorcycle following distance",
+  "title": "Two seconds is the minimum in ideal riding conditions",
+  "subtitle": "Open up three seconds or more when the pavement is slippery, traffic is heavy, you cannot see ahead or it is dark",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Gap in feet (our arithmetic)",
+          "unit": " ft",
+          "max": 300,
+          "items": [
+            {
+              "label": "25 mph, 2 s",
+              "value": 73,
+              "tone": "teal",
+              "text": "73 ft"
+            },
+            {
+              "label": "25 mph, 3 s",
+              "value": 110,
+              "tone": "gray",
+              "text": "110 ft"
+            },
+            {
+              "label": "45 mph, 2 s",
+              "value": 132,
+              "tone": "teal",
+              "text": "132 ft"
+            },
+            {
+              "label": "45 mph, 3 s",
+              "value": 198,
+              "tone": "gray",
+              "text": "198 ft"
+            },
+            {
+              "label": "65 mph, 2 s",
+              "value": 191,
+              "tone": "teal",
+              "text": "191 ft"
+            },
+            {
+              "label": "65 mph, 3 s",
+              "value": 286,
+              "tone": "gray",
+              "text": "286 ft"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Which gap to use",
+          "columns": [
+            "Situation",
+            "Gap"
+          ],
+          "rows": [
+            [
+              "Ideal: dry, daylight, clear view",
+              "2 seconds"
+            ],
+            [
+              "Slippery pavement",
+              "3+ seconds"
+            ],
+            [
+              "Heavy traffic",
+              "3+ seconds"
+            ],
+            [
+              "Cannot see through vehicle ahead",
+              "3+ seconds"
+            ],
+            [
+              "Riding at night",
+              "3+ seconds"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "California Motorcycle Handbook, DL 665 (Rev. 2/2024), pp. 18 and 27; feet = mph x 5,280 / 3,600 x seconds"
+}

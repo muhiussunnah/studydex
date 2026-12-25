@@ -1,0 +1,49 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-regarding-industry-sponsored-research/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-is-true-regarding-industry-sponsored-research",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: industry funding",
+  "title": "Sponsors may seek to restrict disclosure of results",
+  "subtitle": "True, so the limits come from journals, FDA rules and ClinicalTrials.gov reporting",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "What a sponsor may want",
+        "The limit on it",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Control data access or publication",
+          "Authors must not sign agreements that block either",
+          "ICMJE II.B"
+        ],
+        [
+          "Decide where results appear",
+          "Such policies violate ICMJE's principle",
+          "ICMJE II.B"
+        ],
+        [
+          "Keep trial results private",
+          "Applicable trials: results due 1 year after primary completion",
+          "42 CFR 11.44"
+        ],
+        [
+          "Leave its role unstated",
+          "Papers state the sponsor's role, or that it had none",
+          "ICMJE II.B"
+        ],
+        [
+          "Start before IRB review",
+          "FDA-regulated trials need IRB approval first",
+          "21 CFR 56.103"
+        ]
+      ],
+      "highlight": []
+    }
+  ],
+  "source": "ICMJE Recommendations II.B; 42 CFR 11.44 (ClinicalTrials.gov results); 21 CFR 56.103"
+}

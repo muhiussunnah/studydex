@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/does-hipaa-exclude-information-considered-education-records-under/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/does-hipaa-exclude-information-considered-education-records-under",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: HIPAA and FERPA",
+  "title": "True: HIPAA excludes FERPA education records",
+  "subtitle": "45 CFR 160.103 removes education records and treatment records from protected health information",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Which law governs a student's health record?",
+      "columns": [
+        "Student health record",
+        "Law",
+        "Why"
+      ],
+      "rows": [
+        [
+          "K-12 nurse or immunization record kept by the school",
+          "FERPA",
+          "Education record: PHI definition (2)(i)"
+        ],
+        [
+          "College counseling record used only for treatment",
+          "FERPA",
+          "Treatment record: PHI definition (2)(ii)"
+        ],
+        [
+          "Campus clinic billing record on a student",
+          "FERPA",
+          "Not treatment-only, so an education record"
+        ],
+        [
+          "Public health nurse not acting for the school",
+          "Not FERPA",
+          "HIPAA only if the provider is a covered entity"
+        ],
+        [
+          "University hospital treating a student as any patient",
+          "HIPAA",
+          "Not a FERPA record, so it is PHI"
+        ]
+      ],
+      "highlight": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Also outside PHI:",
+      "text": "employment records a covered entity holds as employer, and information about a person dead more than 50 years, (2)(iii)-(iv).",
+      "tone": "gray"
+    }
+  ],
+  "source": "45 CFR 160.103; ED and HHS Joint Guidance on FERPA and HIPAA (December 2019 update), FAQs 1-6"
+}

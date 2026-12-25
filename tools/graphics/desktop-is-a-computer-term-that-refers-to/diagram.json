@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/desktop-is-a-computer-term-that-refers-to/diagram-render.webp",
+  "slug": "study-guides/computer-technology/desktop-is-a-computer-term-that-refers-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Computer basics",
+  "title": "The desktop is your main on-screen work area",
+  "subtitle": "The parts Microsoft names on the Windows desktop, and the term's second meaning",
+  "blocks": [
+    {"type": "table", "columns": ["Part of the desktop", "What it is for"],
+     "rows": [
+       ["Work area", "Where you work and keep programs, documents and their shortcuts"],
+       ["Start button", "The access point for all programs"],
+       ["Taskbar", "Buttons for the programs that are running"],
+       ["Notification area", "Short-term notifications and status"]
+     ], "highlight": [0]},
+    {"type": "callout", "label": "Second meaning:", "tone": "teal",
+     "text": "a desktop computer, a personal workstation set up at a fixed location with a separate tower, monitor and accessories."}
+  ],
+  "source": "Microsoft Learn, The Windows 7 Desktop (UX guide); OpenStax Workplace Software and Skills (2023), 1.2"
+}

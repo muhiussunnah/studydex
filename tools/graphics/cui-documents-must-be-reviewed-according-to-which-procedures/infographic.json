@@ -1,0 +1,94 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/cui-documents-must-be-reviewed-according-to-which-procedures/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/cui-documents-must-be-reviewed-according-to-which-procedures",
+ "kicker": "Destroying CUI",
+ "title": "How CUI is destroyed",
+ "subtitle": "The methods, the particle size and the related final exam answers.",
+ "hero": {
+  "value": "1x5",
+  "label": "Millimeters: the largest particle size for cross-cut shredding of paper CUI in the DoD course",
+  "note": "DoD Mandatory CUI Training, Handling of CUI"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two approved methods for paper CUI",
+   "icon": "tool",
+   "left": {
+    "title": "First method",
+    "icon": "tool",
+    "tone": "blue",
+    "value": "1 x 5 mm",
+    "caption": "cross-cut particles or smaller",
+    "points": [
+     "Named in the DoD CUI course",
+     "Check the shredder's particle size"
+    ]
+   },
+   "right": {
+    "title": "Second method",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "Pulverize",
+    "caption": "the other method the course names",
+    "points": [
+     "Also listed in 32 CFR 2001.47",
+     "Approved for classified too"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "If no law names a method",
+   "icon": "law",
+   "items": [
+    {
+     "title": "NIST guidance",
+     "text": "NIST SP 800-53 and SP 800-88 for media sanitization.",
+     "icon": "shield"
+    },
+    {
+     "title": "Classified methods",
+     "text": "Any method approved in 32 CFR 2001.47 for classified information.",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "layers",
+   "tone": "blue",
+   "title": "32 CFR 2001.47 methods",
+   "text": "Burning, cross-cut shredding, wet-pulping, melting, mutilation, chemical decomposition or pulverizing."
+  },
+  {
+   "type": "table",
+   "title": "Related final exam answers",
+   "icon": "check",
+   "columns": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Goal of destroying CUI",
+     "All of the above: unreadable, indecipherable and unrecoverable"
+    ],
+    [
+     "CUI system configuration",
+     "Moderate confidentiality"
+    ],
+    [
+     "Review before destruction",
+     "Records Management"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "DoD Mandatory CUI Training (Handling of CUI; final exam)",
+  "32 CFR 2002.14(f) and (g)",
+  "32 CFR 2001.47"
+ ]
+}

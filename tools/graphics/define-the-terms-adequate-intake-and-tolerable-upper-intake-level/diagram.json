@@ -1,0 +1,84 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/define-the-terms-adequate-intake-and-tolerable-upper-intake-level/diagram-render.webp",
+  "slug": "study-guides/health-medicine/define-the-terms-adequate-intake-and-tolerable-upper-intake-level",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Dietary Reference Intakes",
+  "title": "AI is a goal; the UL is a ceiling",
+  "subtitle": "Aim at the RDA or AI, stay under the UL. Adult values, ages 19 to 30.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "The DRI values",
+          "items": [
+            {
+              "title": "EAR",
+              "text": "Meets the needs of half of a group."
+            },
+            {
+              "title": "RDA",
+              "text": "Meets the needs of 97 to 98 percent."
+            },
+            {
+              "title": "AI",
+              "text": "Goal used when no RDA can be set."
+            },
+            {
+              "title": "UL",
+              "text": "Highest intake with no expected harm."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Goal vs ceiling",
+          "columns": [
+            "Nutrient",
+            "Goal (men / women)",
+            "UL"
+          ],
+          "rows": [
+            [
+              "Vitamin D",
+              "RDA 600 IU",
+              "4,000 IU"
+            ],
+            [
+              "Calcium",
+              "RDA 1,000 mg",
+              "2,500 mg"
+            ],
+            [
+              "Vitamin K",
+              "AI 120 / 90 mcg",
+              "Not set"
+            ],
+            [
+              "Potassium",
+              "AI 3,400 / 2,600 mg",
+              "Not set"
+            ]
+          ],
+          "highlight": [
+            2,
+            3
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not set is not safe:",
+      "tone": "warn",
+      "text": "no UL means data were too limited, not that high intakes carry no risk."
+    }
+  ],
+  "source": "Health Canada DRI reference tables; MedlinePlus; National Academies DRIs for sodium and potassium (2019)"
+}

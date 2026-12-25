@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/authority-to-upgrade-a-discharge-is-approved-by-what-authority/diagram-render.webp",
+  "slug": "study-guides/government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Discharge upgrades",
+  "title": "Who can upgrade a discharge?",
+  "subtitle": "Three boards, one final authority: the Secretary of the military department",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Discharge Review Board", "text": "10 U.S.C. 1553. DD Form 293, within 15 years. No general court-martial cases."},
+      {"title": "Board for Correction of Naval Records", "text": "10 U.S.C. 1552. DD Form 149. Civilian board; decisions final and conclusive."},
+      {"title": "DoD Discharge Appeal Review Board", "text": "10 U.S.C. 1553a. After both boards deny; discharged on or after 20 Dec 2019."},
+      {"title": "Secretary of the military department", "text": "Final say. Approves or disapproves a DARB recommendation within 90 days."}
+    ]},
+    {"type": "table", "title": "The exam options",
+     "columns": ["Option", "Can it approve an upgrade?"],
+     "rows": [
+       ["Board for Correction of Naval Records", "Yes: the answer in Navy study sets"],
+       ["Naval Discharge Review Board", "Yes, within 15 years"],
+       ["Commanding Officer or Chief of Naval Personnel", "No: not a review board under 10 U.S.C. 1552 or 1553"]
+     ], "highlight": [0]}
+  ],
+  "source": "10 U.S.C. 1552, 1553, 1553a; 32 CFR Parts 73, 723 and 724"
+}

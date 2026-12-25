@@ -1,0 +1,29 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/why-must-you-be-cautious-of-chemical-exposure-in-the-workplace/diagram-render.webp",
+  "slug": "study-guides/osha-safety/why-must-you-be-cautious-of-chemical-exposure-in-the-workplace",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA chemical hazards",
+  "title": "Chemicals can get into your body and harm you",
+  "subtitle": "Why caution is needed, from OSHA's Hazard Communication standard and chemical hazards guidance",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "How chemicals get in", "items": [
+        {"title": "Inhalation", "text": "Vapors, gases, dusts, mists, fumes"},
+        {"title": "Skin and eye contact", "text": "Some pass through skin into the blood"},
+        {"title": "Ingestion", "text": "Swallowing a chemical"}
+      ]},
+      {"type": "table", "title": "What they can do", "columns": ["Hazard", "Examples"],
+       "rows": [
+         ["Health", "Irritation, sensitization, cancer, organ damage"],
+         ["Timing", "Immediate, delayed or chronic effects"],
+         ["Physical", "Flammability, corrosion, explosibility"],
+         ["Limits", "Many OSHA PELs are outdated"]
+       ]}
+    ], "widths": [1, 1]},
+    {"type": "callout", "label": "HCS 2024 dates:", "tone": "teal",
+     "text": "Employers update labels, program and training by Nov 20, 2026 for substances and May 19, 2028 for mixtures."}
+  ],
+  "source": "29 CFR 1910.1200 and App. D; OSHA Chemical Hazards page; OSHA HCS 2024 Q&A (2026); CDC NIOSH"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-parking-parallel-it-is-best-to-leave-the-curbside-wheels/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/when-parking-parallel-it-is-best-to-leave-the-curbside-wheels",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Driver's test: parking",
+  "title": "Curbside wheels: straight and within 12 to 18 inches",
+  "subtitle": "The limit depends on your state; on a hill the front wheels also turn",
+  "blocks": [
+    {"row": [
+      {"type": "ranges", "title": "Allowed gap between wheels and curb", "unit": " in", "min": 0, "max": 18, "items": [
+        {"label": "California", "lo": 0, "hi": 18, "tone": "teal"},
+        {"label": "Texas", "lo": 0, "hi": 18, "tone": "teal"},
+        {"label": "New York", "lo": 0, "hi": 12, "tone": "ok"},
+        {"label": "Pennsylvania", "lo": 0, "hi": 12, "tone": "ok"},
+        {"label": "Georgia teen guide target", "lo": 6, "hi": 12, "tone": "warn"}
+      ]},
+      {"type": "table", "title": "On a hill", "columns": ["Parked", "Front wheels"],
+       "rows": [
+         ["Downhill", "Toward the curb"],
+         ["Uphill, curb", "Away from the curb"],
+         ["No curb", "Toward the road edge"]
+       ], "highlight": []}
+    ], "widths": [3, 2]}
+  ],
+  "source": "Cal. Veh. Code 22502; Tex. Transp. Code 545.303; NY and PA driver manuals; Georgia DDS teen guide; CA Driver's Handbook sec. 6"
+}

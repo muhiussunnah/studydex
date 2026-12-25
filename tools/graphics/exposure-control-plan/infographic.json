@@ -1,0 +1,135 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/exposure-control-plan/infographic-render.webp",
+ "slug": "study-guides/osha-safety/exposure-control-plan",
+ "kicker": "Exposure control plan",
+ "title": "What plans leave out, and how to fix it",
+ "subtitle": "Survey results, the yearly review and record keeping for a bloodborne pathogens exposure control plan.",
+ "hero": {
+  "value": "1",
+  "label": "exposed employee is enough to require a written plan",
+  "note": "29 CFR 1910.1030(c)(1)(i). There is no small-employer exemption."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Parts most often missing or unknown",
+   "icon": "alert",
+   "unit": "%",
+   "max": 25,
+   "items": [
+    {
+     "label": "Testing the source patient",
+     "value": 19.7,
+     "text": "19.7%",
+     "tone": "red"
+    },
+    {
+     "label": "List of exposed tasks",
+     "value": 13.6,
+     "text": "13.6%",
+     "tone": "amber"
+    },
+    {
+     "label": "Engineering and work controls",
+     "value": 12,
+     "text": "12.0%",
+     "tone": "amber"
+    },
+    {
+     "label": "Sharps injury log",
+     "value": 11.4,
+     "text": "11.4%",
+     "tone": "amber"
+    }
+   ],
+   "note": "Private dental practices, 2014 survey for NIOSH. \"No\" plus \"don't know\", our arithmetic. Not nationally representative."
+  },
+  {
+   "type": "steps",
+   "title": "What to write down at the yearly review",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Safer devices",
+     "text": "Which ones you considered, how you judged them, and what you decided.",
+     "icon": "check"
+    },
+    {
+     "title": "Staff input",
+     "text": "Which frontline employees you asked, how, and what they said.",
+     "icon": "check"
+    },
+    {
+     "title": "New jobs and tasks",
+     "text": "Anything that changes who is exposed. Update the plan then, not only once a year.",
+     "icon": "check"
+    }
+   ],
+   "note": "29 CFR 1910.1030(c)(1)(iv) and (v); 66 FR 5318 (2001)."
+  },
+  {
+   "type": "table",
+   "title": "How long to keep the records",
+   "icon": "layers",
+   "columns": [
+    "Record",
+    "Keep it for"
+   ],
+   "rows": [
+    [
+     "Employee medical records",
+     "Employment plus 30 years"
+    ],
+    [
+     "Training records",
+     "3 years"
+    ],
+    [
+     "Sharps injury log, if required",
+     "5 years after the year it covers"
+    ]
+   ],
+   "note": "29 CFR 1910.1030(h) and 1904.33."
+  },
+  {
+   "type": "table",
+   "title": "California asks for more",
+   "icon": "info",
+   "columns": [
+    "Topic",
+    "Federal rule",
+    "California 5193"
+   ],
+   "rows": [
+    [
+     "Sharps log entry",
+     "No deadline in the rule text",
+     "Within 14 working days"
+    ],
+    [
+     "Who keeps the log",
+     "Employers who keep a 300 log",
+     "No such limit in the section"
+    ],
+    [
+     "Log detail",
+     "Device, area, how it happened",
+     "Adds date, time, task, body part and more"
+    ]
+   ],
+   "note": "29 CFR 1910.1030(h)(5); California Title 8, section 5193(c)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "List tasks as if nobody wore gloves",
+   "text": "The exposure determination is made without regard to PPE. Good gloves do not take a job off the list."
+  }
+ ],
+ "sources": [
+  "29 CFR 1910.1030 and 1904.33, eCFR current to December 21, 2026; 66 FR 5318 (January 18, 2001)",
+  "Laramie et al., Compendium of Continuing Education in Dentistry (2016); California Title 8, section 5193"
+ ]
+}

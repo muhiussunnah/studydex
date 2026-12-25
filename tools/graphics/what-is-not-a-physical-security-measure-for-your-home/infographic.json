@@ -1,0 +1,113 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-not-a-physical-security-measure-for-your-home/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/what-is-not-a-physical-security-measure-for-your-home",
+ "kicker": "Home security",
+ "title": "The Joint Staff household security checklist",
+ "subtitle": "What CJCS Guide 5260 asks you to check at home, and the habits it tells you to drop.",
+ "hero": {
+  "value": "14+",
+  "label": "Age from which DoD family members traveling outside CONUS on official orders or PCS must complete Level I Antiterrorism Awareness Training",
+  "note": "CJCS Guide 5260 (10 June 2013), citing DoD antiterrorism policy."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Tips for the family at home",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Keys",
+     "text": "Restrict who holds house keys. Change locks if keys are lost or stolen, and when you move into a previously occupied home.",
+     "icon": "tool"
+    },
+    {
+     "title": "Locks",
+     "text": "Lock all entrances at night, including the garage, and keep the house locked even when you are home.",
+     "icon": "shield"
+    },
+    {
+     "title": "Mail",
+     "text": "Destroy envelopes that show your name, rank or personal information. Remove names and rank from mailboxes.",
+     "icon": "info"
+    },
+    {
+     "title": "Visitors",
+     "text": "Check workers through a peephole or with their company before you let them in.",
+     "icon": "eye"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Household security checklist (selected)",
+   "icon": "check",
+   "columns": [
+    "Area",
+    "What the guide asks"
+   ],
+   "rows": [
+    [
+     "Doors",
+     "Metal or solid wood, heavy-duty dead bolts, an optical viewer"
+    ],
+    [
+     "Windows",
+     "Locked when shut; sliding doors secured with a charlie bar or patio lock"
+    ],
+    [
+     "Exterior",
+     "Lights on all sides; a camera or dummy camera as a deterrent"
+    ],
+    [
+     "Alarm",
+     "Does your residence have an alarm system?"
+    ],
+    [
+     "People",
+     "References of domestic help verified; family briefed on security"
+    ],
+    [
+     "Keys",
+     "Number of keys restricted; you know where all of them are"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "When you are away",
+   "icon": "moon",
+   "left": {
+    "title": "Do",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Leave a lived-in look",
+     "Stop or hold mail and newspapers",
+     "Use timers on lights",
+     "Tell police or a trusted neighbor"
+    ]
+   },
+   "right": {
+    "title": "Don't",
+    "icon": "alert",
+    "tone": "red",
+    "points": [
+     "Hide keys outside the house",
+     "Leave notes on doors",
+     "Say how long you will be gone on voicemail or e-mail"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "The answer, in the guide's words",
+   "text": "Under security precautions when you are away, the guide says: do not hide keys outside the house. Its household checklist also asks whether you have restricted the number of house keys and know where all of them are."
+  }
+ ],
+ "sources": [
+  "CJCS Guide 5260, A Self-Help Guide to Antiterrorism (10 June 2013)"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/if-heated-water-is-used-to-sanitize-it-must-be-at/diagram-render.webp",
+  "slug": "study-guides/food-safety/if-heated-water-is-used-to-sanitize-it-must-be-at",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: sanitizing",
+  "title": "Manual hot-water sanitizing: 171°F for 30 seconds",
+  "subtitle": "FDA Food Code 2022 §§4-501.111, 4-501.112 and 4-703.11; the same numbers in 2017 and 2026",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Hot-water sanitizing temperatures",
+      "unit": "°F",
+      "max": 200,
+      "items": [
+        {
+          "label": "Manual sink: immerse at least 30 seconds",
+          "value": 171,
+          "tone": "teal",
+          "text": "171°F or above"
+        },
+        {
+          "label": "Machine rinse: stationary-rack, single-temperature",
+          "value": 165,
+          "tone": "gray",
+          "text": "165°F or above"
+        },
+        {
+          "label": "Machine rinse: all other dish machines",
+          "value": 180,
+          "tone": "gray",
+          "text": "180°F or above"
+        },
+        {
+          "label": "Machine rinse: upper limit at the manifold",
+          "value": 194,
+          "tone": "warn",
+          "text": "194°F or below"
+        },
+        {
+          "label": "Utensil surface reached in a hot-water machine",
+          "value": 160,
+          "tone": "ok",
+          "text": "160°F"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Common wrong answers:",
+      "tone": "bad",
+      "text": "135°F is the hot-holding minimum for food; 145°F, 155°F and 165°F are cooking temperatures (§3-401.11)."
+    }
+  ],
+  "source": "FDA Food Code 2022 §§4-501.111, 4-501.112, 4-703.11, 3-501.16, 3-401.11"
+}

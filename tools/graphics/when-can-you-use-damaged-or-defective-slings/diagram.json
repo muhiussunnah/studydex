@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-can-you-use-damaged-or-defective-slings/diagram-render.webp",
+  "slug": "study-guides/osha-safety/when-can-you-use-damaged-or-defective-slings",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA rigging: slings",
+  "title": "Never: damaged slings leave service immediately",
+  "subtitle": "29 CFR 1910.184(d) and 1926.251(a)(6): inspect each day before use; remove damaged or defective slings at once",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Sling type", "Examples that force removal", "Way back to service"],
+     "rows": [
+       ["Alloy steel chain", "Cracked or deformed master links; wear past Table N-184-1", "Repair by maker or equivalent; proof test if welded or heat tested"],
+       ["Wire rope", "10 broken wires in one lay; kinking, crushing, bird caging; heat damage", "No repair rule in 1910.184(f)"],
+       ["Synthetic web", "Acid or caustic burns; melting; cuts; broken stitches", "Repair by maker, proof test to 2x rated capacity"],
+       ["Fiber rope", "Abnormal wear; powdered fiber; broken or cut fibers; rot", "None: repaired fiber rope slings are prohibited"]
+     ]},
+    {"type": "callout", "label": "Never acceptable:", "tone": "bad",
+     "text": "Temporary repairs, a lighter load, or a supervisor's okay. 1910.184(c)(1): damaged or defective slings shall not be used."}
+  ],
+  "source": "29 CFR 1910.184(c), (d), (e), (f), (h), (i); 29 CFR 1926.251(a)(6)"
+}

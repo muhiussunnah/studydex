@@ -1,0 +1,54 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/why-was-china-so-easily-defeated-by-the-british-in-the-first-opium/diagram-render.webp",
+ "slug": "study-guides/history/why-was-china-so-easily-defeated-by-the-british-in-the-first-opium",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "First Opium War, 1839-1842",
+ "title": "Why Britain won so easily: steam, guns and command",
+ "subtitle": "The British expedition against the Qing defenders, with combat losses for the whole war",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "69",
+     "label": "British killed in combat (1847 report)",
+     "tone": "ok"
+    },
+    {
+     "value": "451",
+     "label": "British wounded in combat",
+     "tone": "ok"
+    },
+    {
+     "value": "18,000-20,000",
+     "label": "Chinese casualties (estimate)",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "British expedition",
+    "tone": "ok",
+    "points": [
+     "48 ships by June 1840: 16 warships with 540 guns, 4 armed steamers",
+     "Iron steamer Nemesis: 660 tons, about 6 ft draught, fired shells and rockets",
+     "About 4,000 fighting men in 1840, about 12,000 by the end"
+    ]
+   },
+   "right": {
+    "title": "Qing defenders",
+    "tone": "bad",
+    "points": [
+     "Wooden war junks and fire-boats, beaten at Chuanbi in 1839 and 1841",
+     "Forts and iron cables across channels failed to stop British ships",
+     "Shifting command: Lin Zexu removed, Qishan jailed, false victory reports"
+    ]
+   }
+  }
+ ],
+ "source": "MIT Visualizing Cultures, The First Opium War; National Army Museum; Treaty of Nanking (1842)"
+}

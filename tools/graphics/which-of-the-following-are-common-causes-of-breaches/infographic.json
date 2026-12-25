@@ -1,0 +1,43 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-common-causes-of-breaches/infographic-render.webp",
+ "slug": "study-guides/health-medicine/which-of-the-following-are-common-causes-of-breaches",
+ "kicker": "HIPAA breaches in 2022",
+ "title": "What causes HIPAA breaches: the HHS numbers",
+ "subtitle": "Large and small breaches reported to HHS for calendar year 2022, by type and by where the PHI was.",
+ "hero": {"value": "63,966", "label": "Breach reports affecting fewer than 500 people in 2022, next to 626 reports of 500 or more", "note": "HHS OCR report to Congress, CY 2022"},
+ "sections": [
+  {"type": "bars", "title": "Large breaches (500+) by type, share of reports", "icon": "percent",
+   "items": [
+    {"label": "Hacking/IT incident", "value": 74, "text": "74%", "tone": "red"},
+    {"label": "Unauthorized access or disclosure", "value": 19, "text": "19%", "tone": "amber"},
+    {"label": "Theft", "value": 4, "text": "4%", "tone": "blue"},
+    {"label": "Loss", "value": 2, "text": "2%", "tone": "blue"},
+    {"label": "Improper disposal", "value": 0.5, "text": "<1%", "tone": "navy"}
+   ],
+   "note": "626 reports affecting about 41.7 million people"},
+  {"type": "bars", "title": "Small breaches (under 500) by type, share of reports", "icon": "percent",
+   "items": [
+    {"label": "Unauthorized access or disclosure", "value": 93, "text": "93%", "tone": "amber"},
+    {"label": "Loss", "value": 4, "text": "4%", "tone": "blue"},
+    {"label": "Theft", "value": 1, "text": "1%", "tone": "blue"},
+    {"label": "Hacking/IT incident", "value": 1, "text": "1%", "tone": "red"},
+    {"label": "Improper disposal", "value": 0.5, "text": "<1%", "tone": "navy"}
+   ],
+   "note": "63,966 reports affecting 257,105 people"},
+  {"type": "compare", "title": "Where the PHI was", "icon": "layers",
+   "left": {"title": "Large breaches", "icon": "shield", "tone": "red", "value": "Servers", "caption": "58% network server, 22% email",
+    "points": ["Paper 6%", "Electronic medical record 6%", "Laptop 2%"]},
+   "right": {"title": "Small breaches", "icon": "info", "tone": "navy", "value": "Paper", "caption": "62% of reports",
+    "points": ["Electronic medical record 17%", "Email 6%", "Network server 1%"]}},
+  {"type": "steps", "title": "Misdirected communications HHS sees every year", "icon": "alert",
+   "items": [
+    {"title": "Wrong recipient", "text": "Clinical or claims records mailed or faxed to another person.", "icon": "alert"},
+    {"title": "Wrong patient", "text": "Test results sent to the wrong patient; files attached to the wrong chart.", "icon": "alert"},
+    {"title": "Wrong inbox", "text": "Emails sent to the wrong people; member ID cards mailed to the wrong people.", "icon": "alert"}
+   ]},
+  {"type": "fact", "icon": "law", "tone": "amber", "title": "Enforcement in 2022",
+   "text": "OCR opened investigations into all 626 large breaches and completed 799 breach investigations. Three ended in resolution agreements with payments totaling $2,425,640."}
+ ],
+ "sources": ["HHS OCR, Annual Report to Congress on Breaches of Unsecured Protected Health Information for Calendar Year 2022 (Feb. 13, 2024)"]
+}

@@ -1,0 +1,182 @@
+{
+ "kicker": "FOIA in numbers",
+ "title": "FOIA in fiscal year 2025: who gets asked and what comes out",
+ "subtitle": "Government-wide figures from the Justice Department's July 2026 summary of agency reports.",
+ "hero": {
+  "value": "1,707,197",
+  "label": "requests received by 117 agencies",
+  "note": "Up 13.7% from the year before"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Where the requests went",
+   "icon": "layers",
+   "unit": "%",
+   "max": 60,
+   "items": [
+    {
+     "label": "Homeland Security",
+     "value": 60,
+     "text": "60%",
+     "tone": "blue"
+    },
+    {
+     "label": "Justice",
+     "value": 9,
+     "text": "9%",
+     "tone": "blue"
+    },
+    {
+     "label": "Veterans Affairs",
+     "value": 7,
+     "text": "7%",
+     "tone": "blue"
+    },
+    {
+     "label": "Defense (Dept. of War)",
+     "value": 5,
+     "text": "5%",
+     "tone": "blue"
+    },
+    {
+     "label": "Health and Human Services",
+     "value": 3,
+     "text": "3%",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "What came back after a full review",
+   "icon": "check",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Released in part",
+     "value": 74.82,
+     "text": "74.82%",
+     "tone": "amber"
+    },
+    {
+     "label": "Released in full",
+     "value": 18.9,
+     "text": "18.9%",
+     "tone": "green"
+    },
+    {
+     "label": "Denied in full",
+     "value": 6.28,
+     "text": "6.28%",
+     "tone": "red"
+    }
+   ],
+   "note": "Of 824,767 requests decided on the exemptions."
+  },
+  {
+   "type": "bars",
+   "title": "Exemptions used most",
+   "icon": "shield",
+   "unit": "%",
+   "max": 40,
+   "items": [
+    {
+     "label": "6: personal privacy",
+     "value": 36.02,
+     "text": "36.02%",
+     "tone": "blue"
+    },
+    {
+     "label": "7(C): privacy, law enforcement",
+     "value": 25.07,
+     "text": "25.07%",
+     "tone": "blue"
+    },
+    {
+     "label": "7(E): investigation techniques",
+     "value": 23.45,
+     "text": "23.45%",
+     "tone": "blue"
+    },
+    {
+     "label": "3: barred by another law",
+     "value": 7.11,
+     "text": "7.11%",
+     "tone": "blue"
+    },
+    {
+     "label": "5: internal drafts and advice",
+     "value": 6.03,
+     "text": "6.03%",
+     "tone": "blue"
+    }
+   ],
+   "note": "All others together: under 3%."
+  },
+  {
+   "type": "stats",
+   "title": "The wait",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "49 days",
+     "label": "average for simple requests",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "58",
+     "label": "agencies averaged 20 days or less",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "339,671",
+     "label": "requests in the backlog, up 27%",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What each requester pays for",
+   "icon": "dollar",
+   "columns": [
+    "Requester",
+    "Search",
+    "Review",
+    "Copies"
+   ],
+   "rows": [
+    [
+     "Commercial",
+     "Pays",
+     "Pays",
+     "Pays"
+    ],
+    [
+     "Media, schools, science",
+     "Free",
+     "Free",
+     "After 100 pages"
+    ],
+    [
+     "Everyone else",
+     "After 2 hours",
+     "Free",
+     "After 100 pages"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "DOJ OIP, 2025 Annual FOIA Report Summary (July 1, 2026)",
+  "5 U.S.C. 552(a)(4)(A)"
+ ],
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-foia/infographic-render.webp",
+ "slug": "study-guides/government-civics/what-is-foia"
+}

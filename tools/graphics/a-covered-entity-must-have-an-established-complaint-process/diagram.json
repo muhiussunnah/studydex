@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/a-covered-entity-must-have-an-established-complaint-process/diagram-render.webp",
+ "slug": "study-guides/health-medicine/a-covered-entity-must-have-an-established-complaint-process",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "HIPAA complaints",
+ "title": "True: every covered entity needs a complaint process",
+ "subtitle": "The entity's own process and the separate right to complain to HHS, side by side",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "6 years",
+     "label": "complaint records are kept (164.530(j)(2))",
+     "tone": "ok"
+    },
+    {
+     "value": "180 days",
+     "label": "to file with HHS OCR (160.306(b)(3))",
+     "tone": "teal"
+    },
+    {
+     "value": "1 contact",
+     "label": "named in the Notice of Privacy Practices (164.520)",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Complaint to the covered entity",
+    "tone": "ok",
+    "points": [
+     "Goes to the named contact person or office (164.530(a)(1)(ii))",
+     "Each complaint and its disposition is documented (164.530(d)(2))",
+     "The record is kept 6 years (164.530(j)(2))",
+     "No retaliation and no forced waiver (164.530(g)-(h))"
+    ]
+   },
+   "right": {
+    "title": "Complaint to HHS OCR",
+    "tone": "teal",
+    "points": [
+     "Anyone who believes a covered entity or business associate is out of compliance",
+     "In writing, on paper or electronically, naming the entity",
+     "Within 180 days of when you knew or should have known (160.306)",
+     "Adds to the entity's process; it does not replace it"
+    ]
+   }
+  }
+ ],
+ "source": "45 CFR 164.530, 164.520 and 160.306 (eCFR, current Dec 2026)"
+}

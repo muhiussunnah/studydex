@@ -1,0 +1,26 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-general-staff-member-negotiates-and-monitors-contracts",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-100.C: ICS General Staff",
+  "title": "Contracts: the Finance/Administration Section Chief",
+  "subtitle": "The Procurement Unit administers leases and vendor contracts; Logistics orders, Finance/Admin pays",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "The four General Staff sections", "columns": ["Section", "Main job (NIMS)", "Contracts?"], "rows": [
+        ["Operations", "Directs tactical activities", "No"],
+        ["Planning", "Information, resource status, the IAP", "No"],
+        ["Logistics", "Orders resources, facilities, supplies", "No"],
+        ["Finance/Admin", "Contracts, costs, time, claims", "Yes"]
+      ], "highlight": [3]},
+      {"type": "steps", "title": "Finance/Administration units", "items": [
+        {"title": "Procurement Unit", "text": "Leases, vendor contracts, rental agreements."},
+        {"title": "Cost Unit", "text": "Tracks and estimates incident costs."},
+        {"title": "Time Unit", "text": "Records personnel and equipment time."},
+        {"title": "Compensation and Claims Unit", "text": "Injuries, fatalities, property damage."}
+      ]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, 2017), pp. 28-30 and Appendix A, ICS Tab 5, pp. 97-98"
+}

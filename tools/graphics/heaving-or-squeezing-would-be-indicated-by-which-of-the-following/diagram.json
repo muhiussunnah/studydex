@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/heaving-or-squeezing-would-be-indicated-by-which-of-the-following/diagram.png",
+  "slug": "study-guides/osha-safety/heaving-or-squeezing-would-be-indicated-by-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA trenching",
+  "title": "Heaving or squeezing: a bulge in the bottom of the cut",
+  "subtitle": "Match the warning sign to where it appears and the failure it signals",
+  "blocks": [
+    {"type": "table", "columns": ["Warning sign", "Where", "Failure it signals"], "rows": [
+      ["Bulge in the bottom of the cut", "Trench floor", "Heaving or squeezing"],
+      ["Water flowing up into the bottom", "Trench floor", "Boiling"],
+      ["Cracks 0.5 to 0.75 x depth back from the edge", "Ground beside trench", "Tension cracks"],
+      ["Soil sloughing in after cracking", "Wall", "Sliding"],
+      ["Wall face shears along the crack and falls", "Wall", "Toppling"],
+      ["Surface sinks while the wall face bulges", "Surface and wall", "Subsidence and bulging"]
+    ], "highlight": [0]},
+    {"type": "callout", "label": "Shoring is not a guarantee:", "tone": "warn", "text": "Heaving can occur even with shoring or shielding properly installed, so the competent person still watches the floor."}
+  ],
+  "source": "OSHA Technical Manual, Section V Chapter 2, Section III; 29 CFR 1926.651(k)"
+}

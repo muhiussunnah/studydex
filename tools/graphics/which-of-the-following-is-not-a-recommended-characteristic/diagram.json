@@ -1,0 +1,31 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-not-a-recommended-characteristic/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-is-not-a-recommended-characteristic",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C / incident objectives",
+  "title": "Not recommended: stated in broad terms",
+  "subtitle": "Each answer option checked against FEMA's five criteria for effective incident objectives",
+  "blocks": [
+    {"row": [
+      {"type": "table", "title": "The four answer options",
+       "columns": ["Option", "Verdict"],
+       "rows": [
+         ["Measurable and attainable", "Recommended"],
+         ["Includes a standard and timeframe", "Recommended"],
+         ["Within the IC's authority", "Recommended"],
+         ["Stated in broad terms for flexibility", "NOT recommended"]
+       ], "highlight": [3]},
+      {"type": "steps", "title": "IS-200.C: objectives must be", "items": [
+         {"title": "Specific", "text": "State what is to be accomplished"},
+         {"title": "Measurable", "text": "Include a standard and timeframe"},
+         {"title": "Attainable", "text": "Attainable and reasonable"},
+         {"title": "Within authority", "text": "In line with the IC's authorities"},
+         {"title": "Evaluated", "text": "To judge strategies and tactics"}
+      ]}
+    ], "widths": [1, 1]},
+    {"type": "callout", "label": "IS-200.C example:", "tone": "teal", "text": "Establish a controlled perimeter around the incident within 45 minutes (by 6 p.m.)."}
+  ],
+  "source": "FEMA EMI IS-200.C, Effective Incident Objectives; NIMS 3rd edition (2017), pp. 21 and 65"
+}

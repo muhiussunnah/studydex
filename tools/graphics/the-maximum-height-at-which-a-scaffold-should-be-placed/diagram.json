@@ -1,0 +1,83 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-maximum-height-at-which-a-scaffold-should-be-placed/diagram-render.webp",
+  "slug": "study-guides/osha-safety/the-maximum-height-at-which-a-scaffold-should-be-placed",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA scaffolds: the 4:1 rule",
+  "title": "Maximum height: 4 times the minimum base width",
+  "subtitle": "Above 4:1, guy, tie or brace the scaffold, or widen the base with outriggers",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Height limit before restraint (our arithmetic, 4:1)",
+          "type": "bars",
+          "unit": " ft",
+          "max": 32,
+          "items": [
+            {
+              "label": "3 ft base",
+              "value": 12,
+              "tone": "teal",
+              "text": "12 ft"
+            },
+            {
+              "label": "4 ft base",
+              "value": 16,
+              "tone": "teal",
+              "text": "16 ft"
+            },
+            {
+              "label": "5 ft base",
+              "value": 20,
+              "tone": "teal",
+              "text": "20 ft"
+            },
+            {
+              "label": "6 ft base",
+              "value": 24,
+              "tone": "teal",
+              "text": "24 ft"
+            },
+            {
+              "label": "8 ft base",
+              "value": 32,
+              "tone": "teal",
+              "text": "32 ft"
+            }
+          ]
+        },
+        {
+          "title": "Once restraint is needed",
+          "type": "steps",
+          "items": [
+            {
+              "title": "First tie at 4:1",
+              "text": "At the closest horizontal member."
+            },
+            {
+              "title": "Repeat vertically",
+              "text": "Every 20 ft (3 ft wide or less) or 26 ft (wider)."
+            },
+            {
+              "title": "Top tie",
+              "text": "No further than the 4:1 height from the top."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not the rule:",
+      "tone": "bad",
+      "text": "A fixed 20-foot limit. 20 ft is only the 4:1 height of a 5-foot base."
+    }
+  ],
+  "source": "29 CFR 1926.451(c)(1); former 29 CFR 1910.29(a)(3)(i); 29 CFR 1910.23(e)(1)(vi)"
+}

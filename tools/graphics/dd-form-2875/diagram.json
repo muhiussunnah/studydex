@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/dd-form-2875/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/dd-form-2875",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "DoD system access",
+ "title": "DD Form 2875: who fills in which part",
+ "subtitle": "Block numbers are from the May 2022 edition of the System Authorization Access Request",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "You",
+     "text": "Blocks 1 to 12: your details, training date and signature."
+    },
+    {
+     "title": "Supervisor",
+     "text": "Blocks 13 to 17e: why you need it, and need to know."
+    },
+    {
+     "title": "Security manager",
+     "text": "Blocks 22 to 26: investigation, access level, signature."
+    },
+    {
+     "title": "Owner and ISSO",
+     "text": "Blocks 18 to 19c: approval by the people behind the system."
+    },
+    {
+     "title": "Account staff",
+     "text": "Part IV: account codes, date processed and signature."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Reading an older guide? The numbers moved",
+   "columns": [
+    "What it is",
+    "2009 edition",
+    "May 2022 edition"
+   ],
+   "rows": [
+    [
+     "Supervisor's signature",
+     "18",
+     "17d"
+    ],
+    [
+     "Optional information",
+     "27",
+     "21"
+    ],
+    [
+     "Security manager's signature",
+     "31",
+     "25"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "DD Form 2875 (May 2022) and its instructions page; DPAS instructions for the earlier edition. Signing order varies by system"
+}

@@ -1,0 +1,68 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-should-you-do-when-anchoring/diagram-render.webp",
+  "slug": "study-guides/boating-license/which-of-the-following-should-you-do-when-anchoring",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Anchoring",
+  "title": "Anchor from the bow and let out enough scope",
+  "subtitle": "Never anchor from the stern: the Coast Guard warns it could swamp the boat",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "How much line to let out",
+          "columns": [
+            "Source",
+            "Scope rule"
+          ],
+          "rows": [
+            [
+              "U.S. Coast Guard",
+              "5 to 7 x (depth + bow height)"
+            ],
+            [
+              "New York, calm or moderate seas",
+              "5 to 7 x depth"
+            ],
+            [
+              "New York, heavy weather",
+              "7 to 10 x depth"
+            ],
+            [
+              "Texas Parks and Wildlife",
+              "About 7 x depth"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Coast Guard worked example",
+          "items": [
+            {
+              "title": "Water depth: 8 ft",
+              "text": "Measure where you will anchor."
+            },
+            {
+              "title": "Add bow height: 2 ft",
+              "text": "Water surface to the bow cleat."
+            },
+            {
+              "title": "Multiply 10 ft by 5 to 7",
+              "text": "Let out 50 to 70 ft of line."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "USCG Boater's Guide to the Federal Requirements (rev. Nov. 2023), p. 40; NY Public Vessel Operator's Guide 2026; TPWD"
+}

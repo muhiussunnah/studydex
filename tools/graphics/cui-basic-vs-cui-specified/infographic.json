@@ -1,0 +1,158 @@
+{
+  "brand": "studydex",
+  "file": "F:/ubersuggest/studydex/tools/graphics/cui-basic-vs-cui-specified/infographic-render.webp",
+  "slug": "study-guides/dod-security-training/cui-basic-vs-cui-specified",
+  "kicker": "CUI marking guide",
+  "title": "CUI Basic vs CUI Specified: how to build the marking",
+  "subtitle": "The banner anatomy, the decision path, and how DoD marks the same document differently",
+  "hero": {
+    "value": "56",
+    "label": "of 115 CUI Registry categories have a Specified authority",
+    "note": "29 Specified only plus 27 with both Basic and Specified authorities. Our count of the NARA CUI Registry, Dec 15, 2026."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Anatomy of a federal CUI banner",
+      "icon": "layers",
+      "columns": [
+        "Part",
+        "Example",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "Control marking",
+          "CUI",
+          "Always first: CUI or CONTROLLED"
+        ],
+        [
+          "Specified categories",
+          "//SP-EXPT",
+          "Required, SP- prefix, A to Z"
+        ],
+        [
+          "Basic categories",
+          "/PRVCY",
+          "Optional by agency policy, after Specified"
+        ],
+        [
+          "Dissemination controls",
+          "//NOFORN",
+          "Only if the designating agency approves, A to Z"
+        ]
+      ],
+      "note": "Use // between parts and / between items in the same part. Source: CUI Marking Handbook; 32 CFR 2002.20(b)."
+    },
+    {
+      "type": "steps",
+      "title": "Basic or Specified? The decision path",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Is it CUI?",
+          "text": "Unclassified information that a law, regulation or government-wide policy requires or permits you to protect.",
+          "icon": "info"
+        },
+        {
+          "title": "Find the category",
+          "text": "Look it up in the NARA CUI Registry category list.",
+          "icon": "eye"
+        },
+        {
+          "title": "Find the authority",
+          "text": "Read the authority table: each law or policy is labeled Basic or Specified.",
+          "icon": "law"
+        },
+        {
+          "title": "Mark it",
+          "text": "Specified: add SP- and the category to the banner. Basic: CUI alone unless agency policy wants the category.",
+          "icon": "shield"
+        },
+        {
+          "title": "Limit only if approved",
+          "text": "Add an LDC such as NOFORN or FEDCON only with the designating agency's approval.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The same export-controlled memo, federal vs DoD",
+      "icon": "shield",
+      "columns": [
+        "Element",
+        "Federal (ISOO rules)",
+        "DoD (DoDI 5200.48)"
+      ],
+      "rows": [
+        [
+          "Banner and footer",
+          "CUI//SP-EXPT//NOFORN",
+          "CUI"
+        ],
+        [
+          "Category",
+          "In the banner: SP-EXPT",
+          "CUI Category line: EXPT"
+        ],
+        [
+          "NOFORN",
+          "In the banner after //",
+          "Distribution/LDC line"
+        ],
+        [
+          "Portion mark",
+          "(CUI//SP-EXPT//NF)",
+          "(CUI)"
+        ],
+        [
+          "Who designated it",
+          "Letterhead or a Controlled by line",
+          "Designation indicator block, first page"
+        ]
+      ],
+      "note": "DoD makes no required Basic or Specified distinction during its phased rollout (DoDI 5200.48, para 3.4.g); dodcui.mil says to keep categories and LDCs out of DoD banners."
+    },
+    {
+      "type": "table",
+      "title": "Worked federal banners",
+      "icon": "layers",
+      "columns": [
+        "What the document holds",
+        "Banner"
+      ],
+      "rows": [
+        [
+          "Privacy Act data only (Basic)",
+          "CUI"
+        ],
+        [
+          "Controlled Technical Information",
+          "CUI//SP-CTI"
+        ],
+        [
+          "Tax data plus privacy data, agency shows Basic",
+          "CUI//SP-TAX/PRVCY"
+        ],
+        [
+          "Specified health and privacy data, federal staff only",
+          "CUI//SP-HLTH/SP-PRVCY//FED ONLY"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "info",
+      "tone": "amber",
+      "text": "Specified is not a higher level of CUI. Its law sets its own rules, and the Basic rules fill whatever that law leaves out (32 CFR 2002.14(b)(2)).",
+      "title": "The one idea to remember"
+    }
+  ],
+  "sources": [
+    "NARA CUI Registry, category pages and markings list",
+    "ISOO CUI Marking Handbook v1.1",
+    "32 CFR 2002.4, 2002.14 and 2002.20",
+    "DoDI 5200.48 (March 6, 2020) and dodcui.mil marking tips"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/information-may-be-cui-in-accordance-with/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/information-may-be-cui-in-accordance-with",
+ "kicker": "The legal basis of CUI",
+ "title": "The laws, regulations and policies that make information CUI",
+ "subtitle": "Real authorities from the CUI Registry, the three ways an authority creates CUI, and the cases that are not CUI.",
+ "hero": {
+  "value": "3",
+  "label": "kinds of authority can make information CUI: a law, a regulation or a Government-wide policy",
+  "note": "32 CFR 2002.4(h). ISOO Notice 2026-07 gives the U.S. Code, the CFR and an OMB memorandum as examples."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Where each kind of authority is found",
+   "icon": "law",
+   "items": [
+    {
+     "value": "Law",
+     "label": "For example, a section of the U.S. Code",
+     "icon": "law",
+     "tone": "navy"
+    },
+    {
+     "value": "Regulation",
+     "label": "For example, a section of the Code of Federal Regulations (CFR)",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "Policy",
+     "label": "Government-wide policy, for example an OMB memorandum",
+     "icon": "shield",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Examples of each type from ISOO Notice 2026-07 (September 2, 2026)."
+  },
+  {
+   "type": "table",
+   "title": "Real authorities behind CUI categories",
+   "icon": "tool",
+   "columns": [
+    "Type",
+    "Authority",
+    "Registry category",
+    "Level"
+   ],
+   "rows": [
+    [
+     "Law",
+     "26 USC 6103",
+     "Federal Taxpayer Information",
+     "Specified"
+    ],
+    [
+     "Law",
+     "5 USC 552a(b)",
+     "General Privacy",
+     "Basic"
+    ],
+    [
+     "Law",
+     "10 USC 130e",
+     "DoD Critical Infrastructure Security Information",
+     "Basic"
+    ],
+    [
+     "Regulation",
+     "48 CFR 252.204-7012 (DFARS)",
+     "Controlled Technical Information",
+     "Specified"
+    ],
+    [
+     "Regulation",
+     "45 CFR 164.502(a) (HIPAA)",
+     "Health Information",
+     "Basic"
+    ],
+    [
+     "Regulation",
+     "48 CFR 3.104-4 (FAR)",
+     "Source Selection",
+     "Specified"
+    ],
+    [
+     "Policy",
+     "OMB A-11, sec. 22.1",
+     "Budget",
+     "Specified"
+    ],
+    [
+     "Policy",
+     "NSPM 28",
+     "Operations Security",
+     "Basic"
+    ],
+    [
+     "Policy",
+     "OMB M-17-12",
+     "General Privacy",
+     "Specified"
+    ]
+   ],
+   "note": "From NARA CUI Registry category pages, checked December 15, 2026. Many categories list several authorities; these are examples."
+  },
+  {
+   "type": "steps",
+   "title": "Three ways an authority makes information CUI",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Requires or permits protection, sets no controls",
+     "text": "The information is CUI Basic and follows the uniform rules in 32 CFR 2002 and the Registry.",
+     "icon": "check"
+    },
+    {
+     "title": "Requires or permits protection and sets the controls",
+     "text": "The information is CUI Specified: follow that authority's own rules.",
+     "icon": "shield"
+    },
+    {
+     "title": "Sets only some of the controls",
+     "text": "It is CUI Specified, with CUI Basic controls wherever the authority is silent.",
+     "icon": "layers"
+    }
+   ],
+   "note": "32 CFR 2002.4(h)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "What \"specifically permits\" means",
+   "text": "An authority can permit controls without saying \"protect\". 32 CFR 2002.4(nn) counts wording such as \"is exempt from\" release, \"may\" release, \"may not be required to\" release, and \"is responsible for protecting\" the information. General agency or agency-head discretion does not count."
+  },
+  {
+   "type": "table",
+   "title": "Not CUI, and the rule that says so",
+   "icon": "alert",
+   "columns": [
+    "Case",
+    "Why it is not CUI",
+    "32 CFR"
+   ],
+   "rows": [
+    [
+     "Classified information",
+     "Governed by E.O. 13526 or the Atomic Energy Act, so it is excluded",
+     "2002.4(e), (h)"
+    ],
+    [
+     "A contractor's own information",
+     "Kept in its own systems, never received from or created for an agency",
+     "2002.4(h)"
+    ],
+    [
+     "Sensitive, but no law, regulation or policy",
+     "General agency discretion is not a basis; only Registry categories count",
+     "2002.4(nn), 2002.12(b)"
+    ],
+    [
+     "Publicly released by the agency",
+     "Official public release decontrols it",
+     "2002.18(b)(2)"
+    ],
+    [
+     "Protected only because FOIA could withhold it",
+     "FOIA may not be cited as a CUI authority",
+     "2002.44(b)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "In doubt? Do not designate it",
+   "text": "E.O. 13556 Sec. 3(b): if there is significant doubt about whether information should be designated as CUI, it shall not be so designated. Marking information CUI when it does not qualify is misuse of CUI under 32 CFR 2002.4(ee)."
+  }
+ ],
+ "sources": [
+  "E.O. 13556, Controlled Unclassified Information (Nov 4, 2010), Secs. 1-4",
+  "32 CFR Part 2002 (eCFR, current): 2002.4, 2002.12, 2002.18, 2002.44",
+  "NARA CUI Registry category pages",
+  "ISOO Notice 2026-07 (Sept 2, 2026)"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-breach-prevention-best-practices/infographic-render.webp",
+ "slug": "study-guides/health-medicine/which-of-the-following-are-breach-prevention-best-practices",
+ "kicker": "Breach prevention",
+ "title": "Breach prevention habits for paper, spoken and electronic PHI",
+ "subtitle": "The safeguards VHA requires of every employee, the HHS destruction standard, and what happens when prevention fails.",
+ "hero": {
+  "value": "60",
+  "label": "Calendar days, at most, to notify people after a breach of unsecured PHI is discovered",
+  "note": "45 CFR 164.404(b)"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "VHA's safeguard list for every employee",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Lock or log off",
+     "text": "Whenever you walk away or the computer is unattended.",
+     "icon": "check"
+    },
+    {
+     "title": "Lock up paper PHI",
+     "text": "In a cabinet or drawer, unless the office is locked and only authorized people hold keys.",
+     "icon": "check"
+    },
+    {
+     "title": "Destroy when done",
+     "text": "Per VA Directive 6371 and the records control schedules.",
+     "icon": "check"
+    },
+    {
+     "title": "Follow the Rules of Behavior",
+     "text": "The VA Information Security Rules of Behavior.",
+     "icon": "check"
+    },
+    {
+     "title": "Mind your voice",
+     "text": "Speak quietly in waiting rooms and open wards; avoid PHI in hallways and elevators.",
+     "icon": "check"
+    }
+   ],
+   "note": "VHA Directive 1605.01, paragraph 4"
+  },
+  {
+   "type": "compare",
+   "title": "Destroying PHI so it is secured",
+   "icon": "layers",
+   "left": {
+    "title": "Paper, film, hard copy",
+    "icon": "tool",
+    "tone": "blue",
+    "value": "Shred",
+    "caption": "or destroy so it cannot be read or reconstructed",
+    "points": [
+     "Redaction alone does not count",
+     "Use designated shred bins",
+     "Never ordinary trash"
+    ]
+   },
+   "right": {
+    "title": "Electronic media",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Sanitize",
+    "caption": "clear, purge or destroy per NIST SP 800-88",
+    "points": [
+     "Disposal is a required specification",
+     "Remove ePHI before re-use",
+     "164.310(d)(2)(i)-(ii)"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Who gets notified after a breach",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "People",
+     "label": "each affected individual, within 60 days of discovery",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "Media",
+     "label": "if more than 500 residents of a state or jurisdiction",
+     "icon": "info",
+     "tone": "cyan"
+    },
+    {
+     "value": "HHS",
+     "label": "500 or more at once; smaller breaches in an annual log",
+     "icon": "law",
+     "tone": "navy"
+    }
+   ],
+   "note": "45 CFR 164.404, 164.406 and 164.408"
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "The four-factor test",
+   "text": "An impermissible use or disclosure is presumed to be a breach unless a risk assessment shows low probability of compromise, weighing the PHI involved, who received it, whether it was actually viewed, and how far the risk was mitigated (164.402)."
+  }
+ ],
+ "sources": [
+  "45 CFR 164.310 and 164.400-164.414 (eCFR, current to Dec 11, 2026)",
+  "HHS guidance, 74 FR 42740 (Aug. 24, 2009)",
+  "VHA Directive 1605.01 (July 24, 2023)"
+ ]
+}

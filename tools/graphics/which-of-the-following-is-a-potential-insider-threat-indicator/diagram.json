@@ -1,0 +1,55 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-potential-insider-threat-indicator/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/which-of-the-following-is-a-potential-insider-threat-indicator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Insider threat indicators",
+ "title": "One word decides if it is an indicator",
+ "subtitle": "The same subject can sit on either side of the line",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Subject",
+    "An indicator when it is...",
+    "Not an indicator by itself"
+   ],
+   "rows": [
+    [
+     "Money",
+     "UNEXPLAINED: sudden wealth, living beyond one's means",
+     "An inheritance, or a used car"
+    ],
+    [
+     "Travel",
+     "UNREPORTED: hidden trips or foreign contacts",
+     "Reported travel, or travel for work"
+    ],
+    [
+     "Health and alcohol",
+     "UNTREATED: misuse, dependence or mental health issues",
+     "Counseling, or a drink at a social event"
+    ],
+    [
+     "Information",
+     "UNAUTHORIZED: interest or access with no need-to-know",
+     "Handling that the job authorizes"
+    ],
+    [
+     "Work grievances",
+     "Disgruntled to the point of wanting to retaliate",
+     "A complaint about pay"
+    ]
+   ],
+   "highlight": []
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Also on the list",
+   "text": "Hard life events, such as the death of a spouse or a divorce. The first response is support."
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2024, 2025 and 2026; CDSE Insider Threat Awareness; SEAD 4"
+}

@@ -1,0 +1,63 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/all-of-the-following-are-ways-to-promote-the-sharing-of-information/infographic-render.webp",
+ "slug": "study-guides/government-civics/all-of-the-following-are-ways-to-promote-the-sharing-of-information",
+ "kicker": "Information sharing",
+ "title": "Share more, classify less, declassify only on purpose",
+ "subtitle": "What the rules say promotes sharing of classified information, and why automatic declassification is the exception.",
+ "hero": {
+  "value": "25 years",
+  "label": "Automatic declassification is real, but it runs on a calendar, not on sharing: historical records are declassified 25 years after origin unless exempted",
+  "note": "E.O. 13526 Sec. 3.3(a): records of permanent historical value, on December 31 of the 25th year."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Rules that push information to the widest proper audience",
+   "icon": "layers",
+   "columns": ["Tool", "What it does", "Rule"],
+   "rows": [
+    ["Avoid over-classification", "Classify only what meets the standard, at the right level", "Pub. L. 111-258; 32 CFR 2001.70(d)"],
+    ["Classified addendum", "Moves a small classified part out of an otherwise unclassified document", "E.O. 13526 Sec. 2.1(c)"],
+    ["Lowest-level product", "Prepares a version that can go out at a lower level or unclassified", "E.O. 13526 Sec. 2.1(c)"],
+    ["Portion marking", "Shows which parts are unclassified and can be reused", "32 CFR 2001.21(c)"],
+    ["Maximum access", "Makes information available to every person who meets the access rules", "E.O. 13526 Sec. 4.2(a)"]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The three conditions for access (sharing does not change them)",
+   "icon": "shield",
+   "items": [
+    {"title": "Eligibility", "text": "A favorable eligibility determination by the agency head or designee.", "icon": "check"},
+    {"title": "Nondisclosure agreement", "text": "A signed approved NDA, such as the SF 312.", "icon": "file"},
+    {"title": "Need-to-know", "text": "A need to know that specific information.", "icon": "eye"}
+   ],
+   "note": "E.O. 13526 Sec. 4.1(a)."
+  },
+  {
+   "type": "stats",
+   "title": "Over-classification, by the numbers in the rules",
+   "icon": "alert",
+   "items": [
+    {"value": "Oct 7, 2010", "label": "Reducing Over-Classification Act signed (Pub. L. 111-258)", "icon": "law", "tone": "navy"},
+    {"value": "2 years", "label": "Derivative classifiers retrain at least this often, emphasizing avoiding over-classification", "icon": "clock", "tone": "blue"},
+    {"value": "4", "label": "Forbidden reasons to classify: hide lawbreaking, avoid embarrassment, restrain competition, delay release", "icon": "alert", "tone": "red"}
+   ],
+   "note": "E.O. 13526 Secs. 1.7(a) and 2.1(d)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Even emergency sharing does not declassify",
+   "text": "To respond to an imminent threat to life or defend the homeland, an agency head may let people without eligibility receive classified information. That information shall not be deemed declassified as a result (E.O. 13526 Sec. 4.2(b))."
+  }
+ ],
+ "sources": [
+  "Executive Order 13526, Secs. 1.7, 2.1, 3.3, 4.1, 4.2",
+  "Reducing Over-Classification Act, Pub. L. 111-258 (Oct 7, 2010)",
+  "32 CFR 2001.21 and 2001.70",
+  "ISOO Derivative Classification Training (2017)"
+ ]
+}

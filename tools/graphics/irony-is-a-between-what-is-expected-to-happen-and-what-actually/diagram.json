@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/irony-is-a-between-what-is-expected-to-happen-and-what-actually/diagram-render.webp",
+  "slug": "study-guides/literature-writing/irony-is-a-between-what-is-expected-to-happen-and-what-actually",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Literary terms: irony",
+  "title": "Irony is a contrast between expectation and reality",
+  "subtitle": "The blank is contrast: what is expected to happen vs. what actually happens. Three types, with real examples",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Type", "The contrast is between", "Example from a real text"],
+     "rows": [
+       ["Verbal", "What is said and what is meant", "Antony keeps calling Brutus \"an honourable man\" (Julius Caesar, 3.2)"],
+       ["Situational", "What is expected and what happens", "Della sells her hair for a watch chain; Jim sold the watch (The Gift of the Magi)"],
+       ["Dramatic", "What a character knows and what the audience knows", "Suitors mock a beggar the reader knows is Odysseus (Odyssey, Books 17-18)"]
+     ], "highlight": [1]},
+    {"type": "callout", "label": "Quick test:", "tone": "teal", "text": "Words mean the opposite? Verbal. The outcome surprises everyone? Situational. You know what the character does not? Dramatic."}
+  ],
+  "source": "Shakespeare, Julius Caesar; O. Henry, The Gift of the Magi; Homer, Odyssey (Butcher and Lang), all Project Gutenberg"
+}

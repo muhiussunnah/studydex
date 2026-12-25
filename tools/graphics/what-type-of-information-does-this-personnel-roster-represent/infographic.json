@@ -1,0 +1,117 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-type-of-information-does-this-personnel-roster-represent/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/what-type-of-information-does-this-personnel-roster-represent",
+ "kicker": "Controlled Unclassified Information",
+ "title": "Handling a roster as CUI, from marking to disposal",
+ "subtitle": "The DoD rules that apply once a list of names and identifiers is treated as CUI.",
+ "hero": {
+  "value": "CUI",
+  "label": "The minimum banner marking at the top and bottom of every page of a document that contains CUI",
+  "note": "DoDI 5200.48 (March 6, 2020). Portion marks use (CUI)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The CUI designation indicator on the first page",
+   "icon": "layers",
+   "columns": [
+    "Line",
+    "What it shows"
+   ],
+   "rows": [
+    [
+     "Controlled by",
+     "DoD Component (omit if on letterhead)"
+    ],
+    [
+     "Controlled by",
+     "The office making the determination"
+    ],
+    [
+     "CUI Category",
+     "Every type of CUI in the document, such as PRVCY"
+    ],
+    [
+     "Distribution/Dissemination Control",
+     "The distribution statement or dissemination controls"
+    ],
+    [
+     "POC",
+     "Phone number or office mailbox"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Cyber Awareness Challenge rules that fit a roster",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Keep it from public view",
+     "text": "Do not post access rosters on bulletin boards or take them home.",
+     "icon": "eye"
+    },
+    {
+     "title": "E-mail it safely",
+     "text": "Encrypted, digitally signed Government e-mail. A 2026 question uses a passport roster.",
+     "icon": "check"
+    },
+    {
+     "title": "Use Government equipment",
+     "text": "Not a home computer, even when teleworking.",
+     "icon": "tool"
+    },
+    {
+     "title": "Lock it up",
+     "text": "Store CUI in a locked container after hours if the area has no security.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "PII types the course lists",
+   "icon": "info",
+   "items": [
+    {
+     "value": "SSN",
+     "label": "Social Security number",
+     "icon": "info",
+     "tone": "navy"
+    },
+    {
+     "value": "DOB",
+     "label": "Date and place of birth",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "Passport",
+     "label": "Passport number",
+     "icon": "layers",
+     "tone": "cyan"
+    },
+    {
+     "value": "Biometrics",
+     "label": "Biometric records",
+     "icon": "eye",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "red",
+   "title": "Disposal",
+   "text": "When you dispose of a roster, destroy it so it is unreadable, indecipherable and irrecoverable. DoDI 5200.48 allows methods approved for classified information or NIST SP 800-88 methods."
+  }
+ ],
+ "sources": [
+  "DoDI 5200.48 (March 6, 2020)",
+  "NARA CUI Registry, Privacy and Personnel categories",
+  "DISA Cyber Awareness Challenge 2026, Information Security and Physical Security",
+  "DISA Cyber Awareness Challenge 2025 and 2026 knowledge checks"
+ ]
+}

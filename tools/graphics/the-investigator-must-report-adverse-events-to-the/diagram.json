@@ -1,0 +1,76 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-investigator-must-report-adverse-events-to-the/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/the-investigator-must-report-adverse-events-to-the",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI GCP: safety reporting",
+ "title": "Adverse events go to the sponsor first",
+ "subtitle": "The investigator reports to the sponsor; the sponsor reports to FDA",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Who reports",
+    "What",
+    "To whom",
+    "Deadline",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Investigator",
+     "Serious adverse event",
+     "Sponsor",
+     "Immediately",
+     "312.64(b)"
+    ],
+    [
+     "Investigator",
+     "Nonserious adverse event",
+     "Sponsor",
+     "Protocol timetable",
+     "312.64(b)"
+    ],
+    [
+     "Investigator",
+     "Unanticipated problem",
+     "IRB",
+     "Promptly",
+     "312.66"
+    ],
+    [
+     "Sponsor",
+     "Serious, unexpected suspected reaction",
+     "FDA, all investigators",
+     "15 calendar days",
+     "312.32(c)(1)"
+    ],
+    [
+     "Sponsor",
+     "Unexpected fatal or life-threatening",
+     "FDA",
+     "7 calendar days",
+     "312.32(c)(2)"
+    ],
+    [
+     "Device investigator",
+     "Unanticipated adverse device effect",
+     "Sponsor and IRB",
+     "10 working days",
+     "812.150(a)(1)"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "IRB reports:",
+   "text": "Only unanticipated problems, which OHRP says are a small subset of adverse events.",
+   "tone": "gray"
+  }
+ ],
+ "source": "21 CFR 312.32, 312.64, 312.66 and 812.150; OHRP guidance on unanticipated problems (2007)"
+}

@@ -1,0 +1,71 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/eating-soup-that-has-been-time-temperature-abused-can-result-in/diagram-render.webp",
+  "slug": "study-guides/food-safety/eating-soup-that-has-been-time-temperature-abused-can-result-in",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: time and temperature",
+  "title": "Time-temperature abused soup: foodborne illness",
+  "subtitle": "Bacteria multiply between 41°F and 135°F, and some of their toxins survive reheating",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Temperature rules for soup (Food Code 2022)",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Cold holding",
+              "41°F or below (§3-501.16)"
+            ],
+            [
+              "Danger zone",
+              "Above 41°F and below 135°F"
+            ],
+            [
+              "Hot holding",
+              "135°F or above (§3-501.16)"
+            ],
+            [
+              "Reheat to hot hold",
+              "165°F for 15 s, within 2 h (§3-403.11)"
+            ]
+          ],
+          "highlight": [
+            1
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Cooling cooked soup (§3-501.14)",
+          "start": 0,
+          "end": 6,
+          "format": "{v} h",
+          "items": [
+            {
+              "at": 0,
+              "to": 2,
+              "label": "135°F to 70°F",
+              "tone": "warn"
+            },
+            {
+              "at": 2,
+              "to": 6,
+              "label": "70°F to 41°F",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2022 §§3-501.16, 3-501.14, 3-403.11 and Annex 4; CDC"
+}

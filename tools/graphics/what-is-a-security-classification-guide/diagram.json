@@ -1,0 +1,20 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-a-security-classification-guide/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-a-security-classification-guide",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "Security classification guides",
+ "title": "One guide entry fills in most of your markings",
+ "subtitle": "Invented, unclassified sample entry: maximum range of the fictional Project Paper Kite",
+ "blocks": [
+  {"type": "table", "columns": ["In the guide", "Sample entry", "On your document", "Rule"],
+   "rows": [
+    ["Element", "Maximum range of the kite", "Not copied; it tells you the entry applies", "32 CFR 2001.15(b)(5)"],
+    ["Level", "S", "(S) on the portion, SECRET in the banner", "2001.22(f) and (g)"],
+    ["Reason", "1.4(a)", "Not carried over", "2001.22(d)"],
+    ["Duration", "25 years", "Declassify On: date as YYYYMMDD", "2001.22(e)"],
+    ["Title and date", "Paper Kite Guide, 20260105", "Derived From: guide, office, date", "2001.22(c)"]
+   ], "highlight": [1, 3, 4]},
+  {"type": "callout", "label": "You add one line yourself:", "tone": "teal", "text": "Classified By, with your name and position or your personal identifier."}
+ ],
+ "source": "32 CFR 2001.15 and 2001.22; ISOO Notice 2017-04. Sample data invented for training."
+}

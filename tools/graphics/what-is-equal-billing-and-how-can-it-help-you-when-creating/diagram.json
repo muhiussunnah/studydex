@@ -1,0 +1,55 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-equal-billing-and-how-can-it-help-you-when-creating/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-is-equal-billing-and-how-can-it-help-you-when-creating",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Budgeting: utility bills",
+  "title": "Equal billing turns a seasonal bill into a fixed one",
+  "subtitle": "Same payment every month, based on your last 12 months of charges",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Add up 12 months",
+          "text": "The utility totals your past year of charges."
+        },
+        {
+          "title": "Divide by 12",
+          "text": "That average becomes your monthly amount."
+        },
+        {
+          "title": "Pay the same each month",
+          "text": "Low months build a credit, peak months use it."
+        },
+        {
+          "title": "Review and settle up",
+          "text": "Overpaid: credit. Underpaid: you owe the difference."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "Regular billing",
+        "tone": "gray",
+        "points": [
+          "Bill follows each month's use",
+          "Peaks in hot or cold months",
+          "Hard to plan in a budget"
+        ]
+      },
+      "right": {
+        "title": "Equal billing",
+        "tone": "ok",
+        "points": [
+          "Same amount each month",
+          "One fixed line in your budget",
+          "Same yearly total, no discount"
+        ]
+      }
+    }
+  ],
+  "source": "City of Mesa, AZ, City of Raleigh, NC and City of Columbia, SC utility billing pages"
+}

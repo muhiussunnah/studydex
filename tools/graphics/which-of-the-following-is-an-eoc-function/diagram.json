@@ -1,0 +1,28 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-eoc-function/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-is-an-eoc-function",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NIMS: Emergency Operations Centers",
+  "title": "Every NIMS EOC function: all of the above",
+  "subtitle": "The four primary functions of EOC staff, and how an EOC differs from the Incident Command Post",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Share information", "text": "Collect, analyze and share information"},
+      {"title": "Support resources", "text": "Needs and requests, incl. allocation and tracking"},
+      {"title": "Coordinate plans", "text": "Determine current and future needs"},
+      {"title": "Policy direction", "text": "In some cases, coordination and policy direction"}
+    ]},
+    {"type": "compare",
+     "left": {"title": "Incident Command Post", "tone": "gray", "points": [
+       "Typically near the incident site",
+       "On-scene tactical command by the IC or Unified Command"
+     ]},
+     "right": {"title": "Emergency Operations Center", "tone": "ok", "points": [
+       "Fixed, temporary or virtual location",
+       "Multiagency support to incident command and other EOCs"
+     ]}}
+  ],
+  "source": "NIMS 3rd ed. (Oct 2017) pp. 31, 35-36; FEMA IS-700.B SM-116 to SM-117"
+}

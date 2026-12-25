@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-stress-level-is-limit-setting-the-correct-staff-response/diagram-render.webp",
+ "slug": "study-guides/health-medicine/which-stress-level-is-limit-setting-the-correct-staff-response",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "PMDB de-escalation",
+ "title": "Limit setting is the response for severe stress",
+ "subtitle": "Each PMDB stress level has one matched staff response; capacity to process words shrinks as stress rises",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Stress level, what you see, and the matched staff response",
+   "columns": [
+    "Stress level",
+    "What you see",
+    "Staff response"
+   ],
+   "rows": [
+    [
+     "Normal / mild",
+     "Calm, taking in information",
+     "Customer service"
+    ],
+    [
+     "Moderate",
+     "Anxious, faster speech, nervous habits",
+     "Verbal intervention"
+    ],
+    [
+     "Severe",
+     "Tunnel vision, threats, pacing, breaking rules",
+     "LIMIT SETTING"
+    ],
+    [
+     "Panic",
+     "Cannot process words: fight, flight or freeze",
+     "Personal safety skills or containment"
+    ],
+    [
+     "Tension reduction",
+     "Returning to normal, which takes time",
+     "Therapeutic rapport"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Limits are:",
+   "text": "simple and direct, give options, state consequences if needed, progressive and enforceable.",
+   "tone": "ok"
+  }
+ ],
+ "source": "PMDB Stress Levels and Interventions slides; VHA Directive 1160.08(1) App. B; CDC/NIOSH WPVHC Unit 7"
+}

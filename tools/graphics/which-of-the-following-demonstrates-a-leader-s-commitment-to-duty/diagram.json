@@ -1,0 +1,24 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-demonstrates-a-leader-s-commitment-to-duty",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C: leadership",
+  "title": "Commitment to duty: six IS-200.C behaviors",
+  "subtitle": "The exam answer is one of these; the distractors usually come from leadership and respect",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Commitment to duty (answers)", "tone": "ok", "points": [
+       "Take charge within your scope of authority",
+       "Be prepared to step out of a tactical role to lead",
+       "Be proficient in your job",
+       "Make sound and timely decisions",
+       "Ensure tasks are understood",
+       "Develop subordinates for future events"]},
+     "right": {"title": "Leadership and respect (distractors)", "tone": "bad", "points": [
+       "Know your subordinates; look out for their well-being",
+       "Keep subordinates and supervisor informed",
+       "Build the team with briefings and debriefings"]}}
+  ],
+  "source": "FEMA IS-200.C Basic ICS for Initial Response, leadership and management material"
+}

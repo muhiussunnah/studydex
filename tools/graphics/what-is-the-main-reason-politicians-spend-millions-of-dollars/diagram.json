@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-main-reason-politicians-spend-millions-of-dollars/diagram-render.webp",
+  "slug": "study-guides/marketing/what-is-the-main-reason-politicians-spend-millions-of-dollars",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Marketing: political advertising",
+  "title": "Politicians advertise to persuade voters",
+  "subtitle": "What campaign ads do, and what federal campaigns spent in the 2023-2024 cycle",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "What campaign ads do", "items": [
+        {"title": "Build name recognition", "text": "Voters are unlikely to back an unknown."},
+        {"title": "Persuade the undecided", "text": "Reach independent and undecided voters."},
+        {"title": "Turn out supporters", "text": "Remind party loyalists why voting matters."}
+      ]},
+      {"type": "bars", "title": "FEC-reported spending, 2023-2024, $ billions", "unit": "", "max": 5, "items": [
+        {"label": "Independent expenditures", "value": 4.4, "tone": "teal", "text": "$4.4B"},
+        {"label": "House and Senate candidates", "value": 3.7, "tone": "teal", "text": "$3.7B"},
+        {"label": "Party committees", "value": 2.6, "tone": "teal", "text": "$2.6B"},
+        {"label": "Presidential candidates", "value": 1.8, "tone": "teal", "text": "$1.8B"}
+      ]}
+    ], "widths": [1, 1]},
+    {"type": "callout", "label": "Read the bars carefully:", "text": "FEC totals cover all spending, not only ads, and the groups overlap, so do not add them.", "tone": "gray"}
+  ],
+  "source": "OpenStax American Government 3e, 7.4; FEC Statistical Summary of 24-Month Campaign Activity, 2023-2024 cycle"
+}

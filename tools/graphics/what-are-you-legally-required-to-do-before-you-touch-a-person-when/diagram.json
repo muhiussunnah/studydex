@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-are-you-legally-required-to-do-before-you-touch-a-person-when/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-are-you-legally-required-to-do-before-you-touch-a-person-when",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "First aid and the law",
+  "title": "Before you touch a person: obtain consent",
+  "subtitle": "Ask when the person can answer; consent is implied only when they cannot",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Situation",
+        "Consent",
+        "What you do"
+      ],
+      "rows": [
+        [
+          "Responsive adult",
+          "Expressed",
+          "Introduce yourself, say what you will do, ask"
+        ],
+        [
+          "Child with a parent or guardian present",
+          "From the parent or guardian",
+          "Ask the parent or guardian"
+        ],
+        [
+          "Unresponsive person",
+          "Implied",
+          "Call 911 and give care within your training"
+        ],
+        [
+          "Minor with no parent or guardian present",
+          "Implied",
+          "Give care within your training"
+        ],
+        [
+          "Competent adult who refuses",
+          "None",
+          "Do not touch; you can still call 911"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Good Samaritan laws",
+      "tone": "gray",
+      "text": "They vary by state and do not replace consent. This chart shows the general rule taught in first aid courses, not legal advice."
+    }
+  ],
+  "source": "2024 AHA and American Red Cross Guidelines for First Aid, section 4.2; StatPearls, Good Samaritan Laws"
+}

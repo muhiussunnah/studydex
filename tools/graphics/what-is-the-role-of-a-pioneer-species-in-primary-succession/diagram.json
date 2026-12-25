@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-role-of-a-pioneer-species-in-primary-succession/diagram-render.webp",
+  "slug": "study-guides/biology/what-is-the-role-of-a-pioneer-species-in-primary-succession",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: ecology",
+  "title": "Pioneer species start the soil in primary succession",
+  "subtitle": "Lichens and hardy plants colonize bare rock or new lava, help break it down and add organic matter",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Bare rock or new lava", "text": "New land or exposed rock with no soil and no life."},
+      {"title": "Pioneer species", "text": "Lichens and hardy plants break rock down and add organic matter."},
+      {"title": "Less hardy species", "text": "They grow in the new soil and replace the pioneers."},
+      {"title": "Climax community", "text": "An equilibrium that stays stable until the next disturbance."}
+    ]},
+    {"type": "table", "title": "Primary and secondary succession",
+     "columns": ["", "Primary succession", "Secondary succession"],
+     "rows": [
+       ["Starts on", "New land or exposed rock, no soil", "Soil left after a disturbance such as wildfire"],
+       ["First arrivals", "Lichens and hardy plants", "Annual plants, then grasses"],
+       ["Example", "Lava flows on the Big Island of Hawaii", "Oak and hickory forest: about 150 years"]
+     ], "highlight": [1]}
+  ],
+  "source": "OpenStax Biology 2e 45.6; Concepts of Biology 13.4 and 19.4; National Park Service, Rocky Mountain NP"
+}

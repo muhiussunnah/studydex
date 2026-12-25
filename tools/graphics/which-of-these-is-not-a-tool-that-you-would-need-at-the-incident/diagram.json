@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-these-is-not-a-tool-that-you-would-need-at-the-incident/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-these-is-not-a-tool-that-you-would-need-at-the-incident",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.c: ICS tools",
+  "title": "An exercise plan is not an incident tool",
+  "subtitle": "FEMA lists three tools to have at the incident; an exercise plan belongs to a practice event",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Tools to have at the incident (IS-200.c)", "items": [
+        {"title": "Emergency Operations Plan", "text": "From the affected jurisdiction(s)"},
+        {"title": "Policies and procedures manuals", "text": "For the responding agencies"},
+        {"title": "Maps", "text": "Of the affected area"}
+      ]},
+      {"type": "table", "title": "Which document fits a real incident?",
+       "columns": ["Document", "Used for"],
+       "rows": [
+         ["Emergency Operations Plan", "Response to many hazards"],
+         ["Incident Action Plan", "One operational period, 12-24 h"],
+         ["Exercise Plan (ExPlan)", "Players in an exercise"]
+       ], "highlight": [2]}
+    ], "widths": [2, 3]}
+  ],
+  "source": "FEMA IS-200.c ICS Tools; NIMS 3rd ed. (2017) glossary, pp. 63-64; HSEEP (January 2020), Glossary"
+}

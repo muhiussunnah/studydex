@@ -1,0 +1,90 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-spillage/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+ "kicker": "Spillage",
+ "title": "What happens after classified data spills",
+ "subtitle": "What counts as a spill, who must be told, what becomes of the media, and how to stop it happening.",
+ "hero": {
+  "value": "5",
+  "label": "Offices a classified spill must be reported to at a minimum: the OCA, the information owner, the IAM, the activity security manager and the incident response center",
+  "note": "CNSS Policy 18, as set out in DoDM 5200.01 Vol. 3, Enclosure 7. Your part is to tell your security POC at once."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What counts as spillage",
+   "icon": "layers",
+   "items": [
+    {"value": "Unclassified", "label": "Classified data introduced onto an unclassified information system", "icon": "alert", "tone": "red"},
+    {"value": "Lower level", "label": "Classified data on a system accredited for a lower classification", "icon": "layers", "tone": "amber"},
+    {"value": "Wrong category", "label": "A system not accredited for that category, such as SCI moved onto SIPRNet", "icon": "shield", "tone": "blue"},
+    {"value": "CUI", "label": "CNSSI 4009 also counts CUI moved onto a system not authorized to hold it", "icon": "info", "tone": "cyan"}
+   ],
+   "note": "Until an inquiry decides otherwise, a spill is handled as a possible compromise of classified information."
+  },
+  {
+   "type": "compare",
+   "title": "What becomes of the spilled-on media",
+   "icon": "tool",
+   "left": {
+    "title": "Secret and below",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Sanitize",
+    "caption": "approved overwriting is possible",
+    "points": [
+     "Media can be overwritten and sanitized",
+     "It can then go back into service",
+     "Until then it is treated as classified at the spilled level"
+    ]
+   },
+   "right": {
+    "title": "Top Secret, SAP or SCI",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "Destroy",
+    "caption": "no approved overwriting procedure",
+    "points": [
+     "No sanitization short of physical destruction",
+     "Or the media is reclassified at the higher level",
+     "Spills to PEDs at these levels may mean destroying the device"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "How to prevent spillage",
+   "icon": "shield",
+   "items": [
+    {"title": "Check the network", "text": "Make sure you are on the right network for the level of the data before you save, send or print.", "icon": "check"},
+    {"title": "Keep unclassified work off classified networks", "text": "Moving that work back to unclassified media later creates a danger of spillage.", "icon": "alert"},
+    {"title": "Label everything", "text": "Mark files, removable media and e-mail subject headers with the right classification.", "icon": "layers"},
+    {"title": "Never cross classification boundaries", "text": "Do not move a device between networks of different levels, even after its memory is purged.", "icon": "shield"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "E-mail is the most common route",
+   "text": "DoDM 5200.01 Vol. 3 names e-mail, in the body or an attachment, as the most common way spills occur. Backups that run overnight can copy a spill to more systems, so report it fast."
+  },
+  {
+   "type": "steps",
+   "title": "Found leaked classified information online?",
+   "icon": "eye",
+   "items": [
+    {"title": "It is still classified", "text": "Leaked information stays classified or controlled even after it has been compromised.", "icon": "law"},
+    {"title": "Do not download it", "text": "Downloading it can create a new case of spillage on your computer.", "icon": "alert"},
+    {"title": "Note the URL and report", "text": "Write down identifying details and the website address, then tell your security POC.", "icon": "check"},
+    {"title": "Do not comment", "text": "Refer questions to public affairs. A comment could be taken as official confirmation.", "icon": "info"}
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Information Security module",
+  "DoDM 5200.01 Vol. 3, Enclosure 7, Data spills and SCI processing",
+  "CNSSI 4009-2022 glossary, spillage (via NIST CSRC)"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/fpcon-levels/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/fpcon-levels",
+ "kicker": "Force Protection Condition",
+ "title": "When the FPCON level goes up: what changes for you",
+ "subtitle": "What bases have said in public, who makes the decision, and which other systems sound alike.",
+ "hero": {
+  "value": "Charlie",
+  "label": "is the second-highest level. An incident has occurred, or terrorist action is considered likely.",
+  "note": "Navy and Army public definitions"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "At the gate",
+   "columns": [
+    "You are",
+    "At Charlie",
+    "At Delta"
+   ],
+   "rows": [
+    [
+     "Visitor",
+     "Visits may be suspended",
+     "Expect no entry"
+    ],
+    [
+     "Family on base",
+     "Access, fewer services",
+     "Access, little movement"
+    ],
+    [
+     "Employee",
+     "Ask your supervisor",
+     "Only if told to come"
+    ],
+    [
+     "Delivery driver",
+     "Call first",
+     "Expect no entry"
+    ],
+    [
+     "Event guest",
+     "May be canceled",
+     "Do not travel"
+    ]
+   ],
+   "icon": "shield",
+   "note": "Compiled from public notices and news reports. Each base sets its own rules."
+  },
+  {
+   "type": "compare",
+   "title": "Who can change the level?",
+   "icon": "law",
+   "left": {
+    "title": "Regional commander",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "Sets it",
+    "caption": "U.S. Northern Command for bases in the United States",
+    "points": [
+     "Sets the minimum for the region",
+     "Can also order extra measures"
+    ]
+   },
+   "right": {
+    "title": "Local commander",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Raises it",
+    "caption": "for one base or facility",
+    "points": [
+     "Can go higher, or add single measures",
+     "Cannot go below the regional level"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Public announcements since 2015",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "May 2015",
+     "text": "All U.S. facilities go from Alpha to Bravo.",
+     "icon": "info"
+    },
+    {
+     "title": "December 2019",
+     "text": "Northern Command calls Bravo the baseline.",
+     "icon": "info"
+    },
+    {
+     "title": "March 2026",
+     "text": "IDs checked for everyone. MacDill AFB goes to Charlie.",
+     "icon": "alert"
+    },
+    {
+     "title": "November 2026",
+     "text": "News reports put two U.S. bases in England at Charlie.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Systems that sound alike",
+   "columns": [
+    "System",
+    "About",
+    "Worst level"
+   ],
+   "rows": [
+    [
+     "FPCON",
+     "Terrorism",
+     "Delta"
+    ],
+    [
+     "HPCON",
+     "Disease",
+     "Delta"
+    ],
+    [
+     "CPCON",
+     "Military networks",
+     "1"
+    ],
+    [
+     "DEFCON",
+     "Readiness for war",
+     "1"
+    ],
+    [
+     "NTAS",
+     "Public terrorism warnings",
+     "Alert"
+    ]
+   ],
+   "icon": "layers"
+  },
+  {
+   "type": "fact",
+   "icon": "eye",
+   "tone": "amber",
+   "title": "Do not post the gate",
+   "text": "Bases keep their measures private for a reason. Leave barriers, guard positions and new procedures out of your photos and posts."
+  }
+ ],
+ "sources": [
+  "Navy news (2013)",
+  "Army Garrison Wiesbaden (2020)",
+  "DoD News (2015)",
+  "Military Times (2019)",
+  "Stars and Stripes (2026)",
+  "DHS NTAS",
+  "Army Public Health Center (2020)",
+  "Military.com (2025)",
+  "arXiv paper on CPCON (2025)"
+ ]
+}

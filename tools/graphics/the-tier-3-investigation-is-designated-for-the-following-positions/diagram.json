@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-tier-3-investigation-is-designated-for-the-following-positions/diagram-render.webp",
+  "slug": "study-guides/government-civics/the-tier-3-investigation-is-designated-for-the-following-positions",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Federal investigative tiers",
+  "title": "Tier 3 covers non-critical sensitive positions",
+  "subtitle": "Including any position that needs Confidential, Secret, L or R eligibility",
+  "blocks": [
+    {"type": "table", "title": "The five investigative tiers (2012 Federal Investigative Standards)",
+     "columns": ["Tier", "Position designation", "Form", "Trusted Workforce 2.0 tier"],
+     "rows": [
+       ["Tier 1", "Non-sensitive, low risk", "SF 85", "Low Tier"],
+       ["Tier 2", "Non-sensitive, moderate risk (public trust)", "SF 85P", "Moderate Tier"],
+       ["Tier 3", "Non-critical sensitive: Confidential, Secret, L, R", "SF 86", "Moderate Tier"],
+       ["Tier 4", "Non-sensitive, high risk (public trust)", "SF 85P", "High Tier"],
+       ["Tier 5", "Critical or special sensitive: Top Secret, SCI, Q, U", "SF 86", "High Tier"]
+     ], "highlight": [2]},
+    {"type": "callout", "label": "Reinvestigation:", "tone": "teal", "text": "T3R (formerly NACLC) was the Tier 3 reinvestigation. Continuous vetting now replaces it."}
+  ],
+  "source": "NRC final rule, 87 FR 45237 (citing OPM FINs 16-02 and 16-07); OPM Suitability and Fitness Processing Manual (2026)"
+}

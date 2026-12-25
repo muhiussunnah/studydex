@@ -1,0 +1,52 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-are-breach-prevention-best-practices/diagram-render.webp",
+ "slug": "study-guides/health-medicine/which-of-the-following-are-breach-prevention-best-practices",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Breach prevention",
+ "title": "All of the above: three habits, three HIPAA rules",
+ "subtitle": "Each option on the DHA HIPAA training is a safeguard the regulations already require",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Minimum necessary",
+     "text": "Open and share only the PHI/PII the task needs. 164.502(b), 164.514(d)"
+    },
+    {
+     "title": "Lock or log off",
+     "text": "Every time you leave the workstation. 164.310(b)-(c), 164.312(a)(2)(iii)"
+    },
+    {
+     "title": "Collect printouts",
+     "text": "Do not leave PHI in a shared tray. 164.530(c)(2) reasonable safeguards"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Patterns in HHS's 2022 breach report that these habits address",
+   "columns": [
+    "Seen in breach reports",
+    "Habit that helps"
+   ],
+   "rows": [
+    [
+     "Employees opening records outside their job duties",
+     "Minimum necessary access"
+    ],
+    [
+     "Laptop thefts where access controls were missing",
+     "Lock, log off and access controls"
+    ],
+    [
+     "Paper PHI put in trash bins instead of shred bins",
+     "Secure disposal, collecting printouts"
+    ]
+   ]
+  }
+ ],
+ "source": "45 CFR 164.310-164.312 and 164.502-164.530 (eCFR, Dec 2026); HHS OCR breach report to Congress, CY 2022; DHA-US001"
+}

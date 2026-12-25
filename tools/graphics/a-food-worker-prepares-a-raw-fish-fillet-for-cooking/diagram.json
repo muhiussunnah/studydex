@@ -1,0 +1,53 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-food-worker-prepares-a-raw-fish-fillet-for-cooking/diagram-render.webp",
+  "slug": "study-guides/food-safety/a-food-worker-prepares-a-raw-fish-fillet-for-cooking",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: hazards",
+  "title": "Raw fish fillet: bones are the hazard you remove",
+  "subtitle": "The three hazard types in a fish fillet and how each one is controlled",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Hazards in a raw fish fillet",
+      "columns": [
+        "Hazard type",
+        "Example",
+        "Control"
+      ],
+      "rows": [
+        [
+          "Physical",
+          "Bones",
+          "Inspect and remove during prep (Annex 4, Table 3)"
+        ],
+        [
+          "Biological",
+          "Parasites",
+          "Freeze before raw service, or cook (§§3-402.11, 3-401.11)"
+        ],
+        [
+          "Biological",
+          "Bacteria",
+          "Cook to 145°F for 15 seconds (§3-401.11(A)(1))"
+        ],
+        [
+          "Chemical",
+          "Scombrotoxin (histamine)",
+          "Keep fish cold from receiving on (Annex 4)"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why bones:",
+      "tone": "ok",
+      "text": "Bone is listed as a physical hazard that can cause choking or trauma. You take it out by hand; cooking does not remove it."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§1-201.10, 3-401.11, 3-402.11; Annex 4 Table 3"
+}

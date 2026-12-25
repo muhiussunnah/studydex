@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-food-item-is-ideal-for-bacterial-growth/diagram-render.webp",
+  "slug": "study-guides/food-safety/which-food-item-is-ideal-for-bacterial-growth",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: TCS foods",
+  "title": "Sour cream is the only TCS food of the four",
+  "subtitle": "How the FDA Food Code TCS definition sorts the usual answer choices",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Food", "TCS food?", "Reason"],
+     "rows": [
+       ["Tortilla chips", "No", "Dry, shelf-stable; water activity too low for growth (Table B)"],
+       ["Canned chili peppers", "No, while unopened", "Sealed, commercially processed, shelf-stable: exclusion (3)(b)"],
+       ["Jar of salsa", "No, while unopened", "Same exclusion; fresh salsa with cut tomatoes would be TCS"],
+       ["Sour cream", "Yes", "Moist dairy food that must be held at 41°F or below"]
+     ], "highlight": [3]},
+    {"type": "callout", "label": "Correction:", "tone": "warn",
+     "text": "Sour cream is often low-pH (lactic acid fermentation, Annex 3), not near-neutral. It is still kept at 41°F or below."}
+  ],
+  "source": "FDA Food Code 2026 §1-201.10 (TCS food definition, Table B), §§3-501.16, 3-501.17(G)(4); Annex 3"
+}

@@ -1,0 +1,44 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/standard-precautions-vs-universal-precautions/diagram-render.webp",
+ "slug": "study-guides/osha-safety/standard-precautions-vs-universal-precautions",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Infection control",
+ "title": "Universal vs standard precautions: what each covers",
+ "subtitle": "Standard precautions keep everything on the left and add the rest",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Universal precautions",
+    "points": [
+     "Blood",
+     "Semen and vaginal secretions",
+     "Internal fluids, such as spinal and amniotic fluid",
+     "Saliva in dental work",
+     "Other fluids only if visibly bloody"
+    ],
+    "tone": "warn"
+   },
+   "right": {
+    "title": "Standard precautions",
+    "points": [
+     "Everything on the left",
+     "Urine, feces and vomit, bloody or not",
+     "Saliva, sputum and nasal secretions",
+     "Broken skin and mucous membranes",
+     "Sweat is the only exception"
+    ],
+    "tone": "teal"
+   }
+  },
+  {
+   "type": "callout",
+   "label": "OSHA:",
+   "text": "The rule says universal precautions. OSHA accepts standard precautions if you meet the rest of the standard.",
+   "tone": "gray"
+  }
+ ],
+ "source": "CDC, 2007 Guideline for Isolation Precautions; 29 CFR 1910.1030(b), (d)(1); OSHA CPL 02-02-069"
+}

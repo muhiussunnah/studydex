@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/steps-in-derivative-classification/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/steps-in-derivative-classification",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Derivative classification",
+  "title": "3 CDSE steps, then you mark the document yourself",
+  "subtitle": "How a cleared person classifies new material built from information that is already classified",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Analyze the material", "text": "What does it contain or reveal? Test it for contained in, revealed by and compilation."},
+      {"title": "Use authorized sources", "text": "A security classification guide (the primary source) or a properly marked source document."},
+      {"title": "Seek guidance if unsure", "text": "Ask your security manager or the OCA. Never guess. Challenge a marking that looks wrong."},
+      {"title": "Mark the new document", "text": "Portion marks, overall level, then Classified By, Derived From and Declassify On."}
+    ]},
+    {"type": "table", "title": "The option that is NOT a step, by exam version",
+     "columns": ["Exam version (its three real steps)", "Correct EXCEPT answer"],
+     "rows": [
+       ["CDSE IF103: analyze, use authorized sources, seek guidance", "Make recommendations for others to mark the new document"],
+       ["Older version: check prior classification, carry forward, mark", "Make the initial determination that information requires protection"]
+     ], "highlight": [0]}
+  ],
+  "source": "CDSE IF103.16 student guide; E.O. 13526 Secs. 2.1 and 6.1(ff); 32 CFR 2001.22"
+}

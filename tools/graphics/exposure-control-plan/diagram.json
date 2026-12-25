@@ -1,0 +1,58 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/exposure-control-plan/diagram-render.webp",
+ "slug": "study-guides/osha-safety/exposure-control-plan",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Exposure control plan",
+ "title": "What the written plan has to answer",
+ "subtitle": "The parts of a bloodborne pathogens exposure control plan, by OSHA paragraph",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Part of the plan",
+    "The question it answers",
+    "1910.1030"
+   ],
+   "rows": [
+    [
+     "Exposure determination",
+     "Which jobs and tasks bring contact with blood?",
+     "(c)(2)"
+    ],
+    [
+     "Controls, PPE, cleaning",
+     "What stops the contact, and who keeps it working?",
+     "(d)"
+    ],
+    [
+     "Hepatitis B vaccine",
+     "Who offers it, where and by when?",
+     "(f)(2)"
+    ],
+    [
+     "After an exposure",
+     "Who do we call, and where do we go?",
+     "(f)(3)"
+    ],
+    [
+     "Labels and training",
+     "How do people learn about the hazard?",
+     "(g)"
+    ],
+    [
+     "Records",
+     "What do we keep, and for how long?",
+     "(h)"
+    ],
+    [
+     "Yearly review",
+     "Which safer devices did we look at, and who gave input?",
+     "(c)(1)(iv), (v)"
+    ]
+   ]
+  }
+ ],
+ "source": "29 CFR 1910.1030, eCFR current to December 21, 2026"
+}

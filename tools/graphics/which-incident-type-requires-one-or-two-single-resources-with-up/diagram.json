@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-incident-type-requires-one-or-two-single-resources-with-up/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-incident-type-requires-one-or-two-single-resources-with-up",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS incident complexity",
+  "title": "Type 5: one or two single resources, up to six people",
+  "subtitle": "Incident types run from Type 5 (least complex) to Type 1 (most complex)",
+  "blocks": [
+    {"type": "table", "columns": ["Type", "Command and General Staff", "Written IAP", "Typical duration"], "rows": [
+      ["Type 5", "IC only", "Unnecessary", "Done within 1-2 hours of arrival"],
+      ["Type 4", "Typically not necessary", "Unnecessary", "Several hours to 24 hours"],
+      ["Type 3", "Command Staff + at least one General Staff", "May be necessary", "Several days to over a week"],
+      ["Type 2", "All positions filled", "Each operational period", "Several days to two weeks"],
+      ["Type 1", "All filled, many with deputies", "Each operational period", "Two weeks to over a month"]
+    ], "highlight": [0]}
+  ],
+  "source": "FEMA IS-200.C (Type 5 headcount); NIMS Incident Complexity Guide (June 2021) pp. 6-13"
+}

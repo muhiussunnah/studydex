@@ -1,0 +1,58 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-chemical-sanitizing-solution-s-effectiveness-depends-on-the/diagram-render.webp",
+  "slug": "study-guides/food-safety/a-chemical-sanitizing-solution-s-effectiveness-depends-on-the",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: sanitizing",
+  "title": "Five things decide whether a chemical sanitizer works",
+  "subtitle": "Each factor and the FDA Food Code 2026 rule behind it (same numbers in 2022)",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Factor, rule and example",
+      "columns": [
+        "Factor",
+        "Food Code rule",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Concentration",
+          "§4-501.114; test kit §4-302.14",
+          "Chlorine 25 to 100 mg/L; iodine 12.5 to 25 mg/L"
+        ],
+        [
+          "Water temperature",
+          "§4-501.114",
+          "Quats and iodine: 75°F and 68°F minimum"
+        ],
+        [
+          "Contact time",
+          "§4-703.11(C)",
+          "Chlorine 10 s (7 s in some cases); others 30 s"
+        ],
+        [
+          "pH",
+          "§4-501.114(A), (B)",
+          "Chlorine pH 8 or 10 or less; iodine pH 5.0 or less"
+        ],
+        [
+          "Water hardness",
+          "§4-501.114(C)",
+          "Quats: 500 mg/L or less, or per label"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "First:",
+      "tone": "warn",
+      "text": "Sanitizing counts only on a cleaned surface (§1-201.10). Food residue can neutralize a sanitizer (Food Code Annex 3)."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§1-201.10, 4-302.14, 4-501.114, 4-703.11 and Annex 3"
+}

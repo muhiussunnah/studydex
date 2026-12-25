@@ -1,0 +1,64 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-not-an-example-of-pii",
+ "kicker": "Personally identifiable information",
+ "title": "Not PII: the item that cannot identify anyone",
+ "subtitle": "Cyber Awareness Challenge versions of the question, and where NIST draws the line",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The correct option, by course version",
+   "columns": [
+    "Version",
+    "Correct option",
+    "The other options"
+   ],
+   "rows": [
+    [
+     "2025: NOT PII?",
+     "Smartphone brand and model",
+     "Fingerprint records, payment for healthcare, mother's maiden name"
+    ],
+    [
+     "2024: NOT PII?",
+     "Automobile make and model",
+     "Passport number, payment for healthcare, fingerprint records"
+    ],
+    [
+     "2026: IS PII?",
+     "Mother's maiden name",
+     "Number of siblings, pet's name, favorite movie"
+    ]
+   ],
+   "highlight": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Not PII by itself",
+    "tone": "gray",
+    "points": [
+     "A car's make and model",
+     "A phone's brand and model",
+     "A list of credit scores with no other data"
+    ]
+   },
+   "right": {
+    "title": "PII (NIST SP 800-122 examples)",
+    "tone": "ok",
+    "points": [
+     "Vehicle registration or title number",
+     "IP or MAC address that links to a person",
+     "Name, SSN, passport number, biometrics"
+    ]
+   }
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2024, 2025, 2026; NIST SP 800-122; OMB M-17-12",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-not-an-example-of-pii/diagram-render.webp"
+}

@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/goods-in-transit-are-included-in-a-purchaser-s-inventory/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/goods-in-transit-are-included-in-a-purchaser-s-inventory",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Inventory ownership",
+  "title": "FOB shipping point: the buyer counts goods in transit",
+  "subtitle": "Ownership, not possession, decides whose inventory includes goods on the road",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "FOB shipping point",
+        "tone": "ok",
+        "points": [
+          "Title passes when goods leave the seller",
+          "Goods in transit belong to the buyer",
+          "Buyer includes them in ending inventory",
+          "Buyer pays freight-in, added to inventory cost"
+        ]
+      },
+      "right": {
+        "title": "FOB destination",
+        "tone": "teal",
+        "points": [
+          "Title passes when goods reach the buyer",
+          "Goods in transit belong to the seller",
+          "Seller keeps them in its inventory",
+          "Seller pays freight-out, a delivery expense"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "gray",
+      "label": "UCC 2-401(2)",
+      "text": "If the seller only has to ship, title passes at the time and place of shipment. If delivery at destination is required, title passes on tender there."
+    }
+  ],
+  "source": "OpenStax Principles of Accounting Vol. 1, sec. 6.5 and 10.1; UCC 2-319 and 2-401(2)"
+}

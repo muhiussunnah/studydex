@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-is-part-of-the-integrated-ethics-model/diagram-render.webp",
+  "slug": "study-guides/health-medicine/which-is-part-of-the-integrated-ethics-model",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "VHA IntegratedEthics",
+  "title": "Three levels of ethics quality, three core functions",
+  "subtitle": "The IE model in VHA Directive 1004.06; the exam answer is domain 9, the everyday workplace",
+  "blocks": [
+    {"type": "table", "columns": ["Level of ethics quality", "Core function", "What it does"], "rows": [
+      ["Decisions and actions", "Ethics consultation", "Helps resolve ethical concerns in care"],
+      ["Systems and processes", "Preventive ethics", "Closes ethics quality gaps with ISSUES"],
+      ["Environment and culture", "Ethical leadership", "Leaders make ethics a clear priority"]]},
+    {"type": "compare",
+     "left": {"title": "Part of the IE model", "tone": "ok", "points": ["Supports ethical behavior in everyday workplace interactions (domain 9)", "Collaborative decision-making with patients (domain 1)"]},
+     "right": {"title": "Not part of it", "tone": "bad", "points": ["Siloed decision-making", "Advertising ethics to the public", "Punishing misconduct (handled by other offices)"]}}
+  ],
+  "source": "VHA Directive 1004.06, IntegratedEthics (Oct. 2018), paras 2, 4.c and 5; VA TMS option set"
+}

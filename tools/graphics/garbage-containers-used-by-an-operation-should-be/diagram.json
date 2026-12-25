@@ -1,0 +1,62 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/garbage-containers-used-by-an-operation-should-be/diagram-render.webp",
+  "slug": "study-guides/food-safety/garbage-containers-used-by-an-operation-should-be",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: garbage",
+  "title": "Garbage containers: leakproof, nonabsorbent, pest-resistant",
+  "subtitle": "FDA Food Code 2026 rules for refuse receptacles, inside and outside",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "What the Food Code requires",
+      "columns": [
+        "Rule",
+        "Requirement",
+        "Section"
+      ],
+      "rows": [
+        [
+          "Container build",
+          "Durable, cleanable, insect- and rodent-resistant, leakproof, nonabsorbent",
+          "§5-501.13(A)"
+        ],
+        [
+          "Covers inside",
+          "Covered if holding food waste and not in continuous use, or once full",
+          "§5-501.113(A)"
+        ],
+        [
+          "Covers outside",
+          "Tight-fitting lids, doors or covers",
+          "§5-501.15(A)"
+        ],
+        [
+          "Outdoor surface",
+          "Concrete, asphalt or similar: smooth, durable, sloped to drain",
+          "§5-501.11"
+        ],
+        [
+          "Drain plugs",
+          "Kept in place",
+          "§5-501.114"
+        ],
+        [
+          "Cleaning",
+          "Often enough to stop soil buildup and pest attraction",
+          "§5-501.116(B)"
+        ],
+        [
+          "Removal",
+          "Often enough to minimize odors and pests",
+          "§5-502.11"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2026 §§5-501.11, 5-501.13, 5-501.15, 5-501.113, 5-501.114, 5-501.116, 5-502.11"
+}

@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-is-the-endpoint-of-a-ray/diagram-render.webp",
+  "slug": "study-guides/math/which-is-the-endpoint-of-a-ray",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Geometry: points, lines and rays",
+  "title": "A ray's endpoint is the point where it starts",
+  "subtitle": "In ray AB, A is the endpoint and B only shows the direction the ray travels",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Find the start", "text": "It is the end with no arrowhead."},
+      {"title": "Read the name", "text": "The endpoint is always written first: ray AB starts at A."},
+      {"title": "Second letter", "text": "B is any point the ray passes through on its way."},
+      {"title": "Order matters", "text": "Ray BA starts at B and points the other way."}
+    ]},
+    {"type": "table", "title": "Line, ray and segment compared",
+     "columns": ["Figure", "Endpoints", "Extends without end", "Symbol over AB"],
+     "rows": [
+       ["Line AB", "0", "Both directions", "Arrows on both ends"],
+       ["Ray AB", "1 (point A)", "One direction, through B", "A one-headed arrow"],
+       ["Segment AB", "2 (A and B)", "No: it has a length", "A plain bar"]
+     ], "highlight": [1]}
+  ],
+  "source": "OpenStax Contemporary Mathematics, sections 10.1 and 10.2"
+}

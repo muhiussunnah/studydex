@@ -1,0 +1,90 @@
+{
+ "file": "haccp-plan-diagram",
+ "kicker": "Food safety",
+ "title": "The seven HACCP principles and one worked dish",
+ "subtitle": "HACCP stands for Hazard Analysis and Critical Control Point (CCP). Each CCP gets a limit you can measure.",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "steps",
+     "title": "The seven principles, in order",
+     "items": [
+      {
+       "title": "Do a hazard analysis"
+      },
+      {
+       "title": "Find the critical control points (CCPs)"
+      },
+      {
+       "title": "Set critical limits"
+      },
+      {
+       "title": "Set up monitoring"
+      },
+      {
+       "title": "Plan corrective actions"
+      },
+      {
+       "title": "Verify that the plan works"
+      },
+      {
+       "title": "Keep records"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Example: chicken soup cooked today, served tomorrow",
+     "columns": [
+      "CCP",
+      "Hazard",
+      "Critical limit",
+      "If the limit is missed"
+     ],
+     "rows": [
+      [
+       "Cook",
+       "Salmonella survives",
+       "165°F",
+       "Keep cooking"
+      ],
+      [
+       "Hot hold",
+       "Bacteria grow",
+       "135°F or above",
+       "Discard if the time is unknown"
+      ],
+      [
+       "Cool",
+       "Surviving spores grow",
+       "135°F to 70°F in 2 h, then 41°F by 6 h in total",
+       "Discard"
+      ],
+      [
+       "Cold hold",
+       "Listeria grows",
+       "41°F or below, 7 days at most",
+       "Discard if the time is unknown"
+      ],
+      [
+       "Reheat",
+       "Growth during storage",
+       "165°F for 15 seconds, reached within 2 h",
+       "Keep heating; discard after 2 h"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    2
+   ]
+  }
+ ],
+ "source": "FDA HACCP Principles & Application Guidelines (1997); FDA Food Code 2026, 3-401.11, 3-403.11 and 3-501.14 to 3-501.17",
+ "slug": "study-guides/food-safety/haccp-plan",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

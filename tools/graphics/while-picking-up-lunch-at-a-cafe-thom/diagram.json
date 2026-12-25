@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/while-picking-up-lunch-at-a-cafe-thom/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/while-picking-up-lunch-at-a-cafe-thom",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: devices in public",
+  "title": "Thom's phone on the table: Yes, it is a risk",
+  "subtitle": "Someone could have taken off with his phone. What the course says to do instead",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "What Thom did", "tone": "bad", "points": ["Left his phone to hold the table", "Walked to the counter, attention elsewhere", "Device out of his control for that moment"]},
+     "right": {"title": "What the course says", "tone": "ok", "points": ["Keep visual or physical control at all times", "Keep possession of Government equipment in public", "If lost or stolen, report it immediately"]}},
+    {"type": "table", "title": "Other public-place rules in the same course",
+     "columns": ["Item", "Rule"],
+     "rows": [
+       ["CAC", "Keep it with you; never use it in public card readers"],
+       ["Wi-Fi", "Public or free Wi-Fi only with the Government VPN"],
+       ["Screen", "Watch what is visible; consider screen protection"]
+     ]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Removable Media and Mobile Devices; Government Facilities and Resources"
+}

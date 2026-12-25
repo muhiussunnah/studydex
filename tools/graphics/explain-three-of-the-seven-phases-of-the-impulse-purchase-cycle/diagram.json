@@ -1,0 +1,66 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/explain-three-of-the-seven-phases-of-the-impulse-purchase-cycle/diagram-render.webp",
+ "slug": "study-guides/marketing/explain-three-of-the-seven-phases-of-the-impulse-purchase-cycle",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Marketing: impulse buying",
+ "title": "Awareness, desire, decision: three documented stages",
+ "subtitle": "Three stages from Kacen, Hess and Walker (2012), plus the post-purchase stage from OpenStax",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "1. Awareness",
+     "text": "A stimulus, such as a display, draws attention to the item."
+    },
+    {
+     "title": "2. Desire",
+     "text": "A sudden urge to have it now, strongest for pleasure items."
+    },
+    {
+     "title": "3. Decision",
+     "text": "Buy with little or no deliberation. It can happen at once."
+    },
+    {
+     "title": "4. Post-purchase",
+     "text": "Satisfaction, or doubt and buyer's remorse."
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Chance of an impulse buy: pleasure item, ready to use, low price (study model)",
+   "unit": "%",
+   "max": 30,
+   "items": [
+    {
+     "label": "Everyday-low-price store, no sale or display",
+     "value": 13.3,
+     "tone": "gray",
+     "text": "13.3%"
+    },
+    {
+     "label": "Put on sale",
+     "value": 17.6,
+     "tone": "teal",
+     "text": "17.6%"
+    },
+    {
+     "label": "Put on special display",
+     "value": 20.0,
+     "tone": "teal",
+     "text": "20.0%"
+    },
+    {
+     "label": "HiLo store (more music, lighting, service)",
+     "value": 27.0,
+     "tone": "warn",
+     "text": "27.0%"
+    }
+   ]
+  }
+ ],
+ "source": "Kacen, Hess and Walker, J. Retailing and Consumer Services 19 (2012) 578-588; OpenStax Principles of Marketing 3.3"
+}

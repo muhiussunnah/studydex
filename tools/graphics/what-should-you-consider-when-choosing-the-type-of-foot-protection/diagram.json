@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-should-you-consider-when-choosing-the-type-of-foot-protection/diagram-render.webp",
+  "slug": "study-guides/osha-safety/what-should-you-consider-when-choosing-the-type-of-foot-protection",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA PPE: foot protection",
+  "title": "Choose foot protection by the hazard you expect",
+  "subtitle": "Match the footwear to the hazard first, then check standard, fit and condition",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Hazard you expect", "Footwear that matches", "Source"],
+     "rows": [
+       ["Falling or rolling objects", "Safety-toe shoes or boots (impact and compression)", "1910.136(a)"],
+       ["Objects that can pierce the sole", "Puncture-resistant sole", "1910.136(a)"],
+       ["Electrical hazards", "Electrical hazard (non-conductive) safety-toe shoes", "OSHA 3151"],
+       ["Static in explosive or hazardous locations", "Conductive shoes, never for electrical work", "OSHA 3151"],
+       ["Molten metal splash", "Foundry shoes with safety toes, leggings", "OSHA 3151"],
+       ["Impact to the instep", "Metatarsal guards", "OSHA 3151"]
+     ]},
+    {"type": "callout", "label": "Not a criterion:", "tone": "gray",
+     "text": "Cost to the worker. The employer pays for required PPE except non-specialty safety-toe footwear worn off the job, 1910.132(h)(2)."}
+  ],
+  "source": "29 CFR 1910.132(d), (h); 29 CFR 1910.136; OSHA 3151-02R (2023)"
+}

@@ -1,0 +1,55 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/an-example-of-an-institutional-coi-is/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/an-example-of-an-institutional-coi-is",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI conflicts of interest",
+ "title": "Institutional COI: the university holds the stake",
+ "subtitle": "Example: the university owns equity in, or earns royalties from, a company whose product it tests",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Individual COI",
+    "Institutional COI"
+   ],
+   "rows": [
+    [
+     "Whose interest",
+     "Investigator, spouse, dependent children",
+     "The institution and its senior officials"
+    ],
+    [
+     "Examples",
+     "Stock in the sponsor, consulting fees",
+     "Institutional equity, royalties, license income"
+    ],
+    [
+     "Federal rule",
+     "42 CFR 50 Subpart F (2011)",
+     "No specific PHS regulation"
+    ],
+    [
+     "Threshold",
+     "Over $5,000, publicly traded entity",
+     "Set by institutional policy"
+    ],
+    [
+     "Managed by",
+     "Institution's review of disclosures",
+     "Separate oversight, such as a COI committee"
+    ]
+   ],
+   "highlight": []
+  },
+  {
+   "type": "callout",
+   "label": "2011 PHS rule:",
+   "tone": "gray",
+   "text": "limited to investigators; HHS said institutional COI needed further consideration."
+  }
+ ],
+ "source": "42 CFR 50 Subpart F; 76 FR 53256 (2011), section IV; HHS guidance, 69 FR 26393 (2004)"
+}

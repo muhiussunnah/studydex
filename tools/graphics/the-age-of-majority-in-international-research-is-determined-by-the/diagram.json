@@ -1,0 +1,40 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-age-of-majority-in-international-research-is-determined-by-the/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/the-age-of-majority-in-international-research-is-determined-by-the",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI international research",
+ "title": "Local law sets the age of majority",
+ "subtitle": "Who counts as a child depends on the jurisdiction where the research is conducted",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Where is the study?",
+     "text": "List every country, and state or province, where people enroll."
+    },
+    {
+     "title": "Find the local age",
+     "text": "Legal age to consent to the study's procedures there (46.402(a))."
+    },
+    {
+     "title": "At or above it?",
+     "text": "The person consents for themselves as an adult."
+    },
+    {
+     "title": "Below it?",
+     "text": "Parent or guardian permission plus the child's assent (46.408)."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Same test at FDA:",
+   "tone": "teal",
+   "text": "21 CFR 50.3(o) defines children by the law of the jurisdiction where the clinical investigation is conducted."
+  }
+ ],
+ "source": "45 CFR 46.402 and 46.408; 21 CFR 50.3(o)"
+}

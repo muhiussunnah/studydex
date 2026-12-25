@@ -1,0 +1,146 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-identify-the-separation-of-sensitive-compartmented-information/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/how-can-you-identify-the-separation-of-sensitive-compartmented-information",
+ "kicker": "SCI markings",
+ "title": "SCI separation on one page: levels, rules and look-alikes",
+ "subtitle": "What sits under a control system, the rules tied to each public marking, and who keeps the list.",
+ "hero": {
+  "value": "3 levels",
+  "label": "SCI is separated into control systems, compartments and sub-compartments, and no lower level without top approval",
+  "note": "ICD 906, signed December 17, 2024"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The three levels of SCI",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Control system",
+     "text": "The top level. Public examples: SI, TK and HCS.",
+     "icon": "shield"
+    },
+    {
+     "title": "Compartment",
+     "text": "Sits under one control system. Needs its own indoctrination.",
+     "icon": "layers"
+    },
+    {
+     "title": "Sub-compartment",
+     "text": "The lowest level. Anything below it needs approval from the DNI or the principal deputy.",
+     "icon": "eye"
+    }
+   ],
+   "note": "ICD 906 (2024) and DISA Cyber Awareness Challenge 2026."
+  },
+  {
+   "type": "table",
+   "title": "Rules tied to each public marking",
+   "icon": "law",
+   "columns": [
+    "Marking",
+    "Used with",
+    "Goes with"
+   ],
+   "rows": [
+    [
+     "SI",
+     "Top Secret, Secret, Confidential",
+     "Nothing extra listed"
+    ],
+    [
+     "SI-G (GAMMA)",
+     "Top Secret only",
+     "SI and ORCON required"
+    ],
+    [
+     "SI-ECI + 3 letters",
+     "Top Secret only",
+     "SI required"
+    ],
+    [
+     "TK",
+     "Top Secret, Secret",
+     "Extra control for some imagery"
+    ],
+    [
+     "HCS",
+     "Top Secret, Secret, Confidential",
+     "NOFORN required"
+    ]
+   ],
+   "note": "CAPCO Register, 2008 public release. Use it to learn the format, not to mark documents."
+  },
+  {
+   "type": "compare",
+   "title": "SCI or SAP?",
+   "icon": "info",
+   "left": {
+    "title": "SCI",
+    "icon": "eye",
+    "tone": "navy",
+    "value": "Intelligence",
+    "caption": "sources, methods and analytical processes",
+    "points": [
+     "Control systems set up by the DNI",
+     "First block after the level",
+     "Used only in an accredited SCIF"
+    ]
+   },
+   "right": {
+    "title": "SAP",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Other programs",
+    "caption": "set up under E.O. 13526, section 4.3",
+    "points": [
+     "For example by the Secretary of Defense",
+     "Next block, starts with SAR",
+     "Outside ICD 906"
+    ]
+   },
+   "note": "ICD 703, ICD 705, ICD 906 and the 2008 register."
+  },
+  {
+   "type": "table",
+   "title": "Who controls what",
+   "icon": "check",
+   "columns": [
+    "Job",
+    "Who, what or when"
+   ],
+   "rows": [
+    [
+     "Creates, changes or ends a control system",
+     "The DNI or the principal deputy only"
+    ],
+    [
+     "Keeps the registry of all compartments",
+     "ODNI's Controlled Access Program Coordination Office (CAPCO)"
+    ],
+    [
+     "Records who has access",
+     "Scattered Castles database"
+    ],
+    [
+     "Reviews every program",
+     "ODNI review group, at least once a year"
+    ]
+   ],
+   "note": "ICD 906 (2024)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Not read into it?",
+   "text": "Stop reading, keep control of the material and tell your security office. Give no details until you are on a secure line."
+  }
+ ],
+ "sources": [
+  "ICD 906, Controlled Access Programs (Dec 17, 2024); ICD 703 (2013); ICD 705",
+  "CAPCO Register, Volume 1, Edition 2 (May 12, 2008), released by ODNI under FOIA",
+  "DISA, Cyber Awareness Challenge 2026: Information Security"
+ ]
+}

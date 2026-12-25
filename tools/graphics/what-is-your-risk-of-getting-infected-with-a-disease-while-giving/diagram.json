@@ -1,0 +1,72 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-your-risk-of-getting-infected-with-a-disease-while-giving/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-your-risk-of-getting-infected-with-a-disease-while-giving",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Infection risk in first aid",
+  "title": "Your risk of infection while giving first aid is low",
+  "subtitle": "The AHA says disease transmission during CPR is uncommon. Exposure needs a route in.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Which contacts count as an exposure",
+          "columns": [
+            "Contact",
+            "Exposure?"
+          ],
+          "rows": [
+            [
+              "Blood on intact skin",
+              "No: wash it off"
+            ],
+            [
+              "Blood splash in eyes or mouth",
+              "Yes"
+            ],
+            [
+              "Blood on broken skin or a cut",
+              "Yes"
+            ],
+            [
+              "Needlestick or sharp",
+              "Yes"
+            ],
+            [
+              "Saliva (for HIV)",
+              "HIV is not spread by saliva"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "If blood reaches you",
+          "items": [
+            {
+              "title": "Wash or flush",
+              "text": "Soap and water for cuts; water for mouth, nose, skin."
+            },
+            {
+              "title": "Irrigate the eyes",
+              "text": "Clean water, saline or sterile irrigants."
+            },
+            {
+              "title": "Report and get care",
+              "text": "Tell your supervisor; get medical evaluation right away."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 7, section 6.2; OSHA 29 CFR 1910.1030(b); CDC"
+}

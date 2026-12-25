@@ -1,0 +1,72 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/short-segments-of-newly-synthesized-dna-are-joined-into-a-continuous/diagram-render.webp",
+  "slug": "study-guides/biology/short-segments-of-newly-synthesized-dna-are-joined-into-a-continuous",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: DNA replication",
+  "title": "DNA ligase joins Okazaki fragments into one strand",
+  "subtitle": "Ligase seals each nick with a phosphodiester bond between a 3'-OH end and the next fragment's 5' phosphate",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Helicase unwinds",
+          "text": "Breaks base-pair hydrogen bonds to open the fork."
+        },
+        {
+          "title": "Primase primes",
+          "text": "Lays down an RNA primer of 5 to 10 nucleotides."
+        },
+        {
+          "title": "Polymerase extends",
+          "text": "Adds nucleotides 5' to 3', away from the fork on the lagging strand."
+        },
+        {
+          "title": "Primers replaced",
+          "text": "Pol I or RNase H removes the RNA; DNA fills in."
+        },
+        {
+          "title": "Ligase seals",
+          "text": "Closes each nick: one continuous strand."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which enzyme joins the short segments?",
+      "columns": [
+        "Enzyme",
+        "Job at the replication fork",
+        "Joins fragments?"
+      ],
+      "rows": [
+        [
+          "DNA ligase",
+          "Seals the nick between fragments",
+          "YES: the answer"
+        ],
+        [
+          "DNA polymerase",
+          "Adds nucleotides to a growing strand",
+          "No: leaves a nick"
+        ],
+        [
+          "Helicase",
+          "Unwinds and separates the two strands",
+          "No"
+        ],
+        [
+          "Primase",
+          "Makes the RNA primers",
+          "No"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "OpenStax Biology 2e, sections 14.4 and 14.5 (Table 14.1)"
+}

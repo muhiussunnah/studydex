@@ -1,0 +1,144 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-opsec/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-opsec",
+ "kicker": "Operations security",
+ "title": "OPSEC on one page: CALI, indicators and countermeasures",
+ "subtitle": "What critical information is, what gives it away, what protects it, and where OPSEC sits in the CUI Registry.",
+ "hero": {
+  "value": "30 days",
+  "label": "Executive branch agencies must give every employee OPSEC awareness training within 30 days of starting, then every year",
+  "note": "National OPSEC Program advisory, July 21, 2022 (NSPM-28)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "CALI: the four kinds of critical information",
+   "icon": "layers",
+   "columns": [
+    "Letter",
+    "What it covers",
+    "Examples from official guidance"
+   ],
+   "rows": [
+    [
+     "Capabilities",
+     "Skills and resources that give an advantage",
+     "Equipment, unit numbers, a unit's mission, a service member's job"
+    ],
+    [
+     "Activities",
+     "Operations underway",
+     "Locations, routes, check-ins, work and school schedules"
+    ],
+    [
+     "Limitations",
+     "Weak spots an adversary could exploit",
+     "Damaged gear, morale problems, an empty house during deployment"
+    ],
+    [
+     "Intentions",
+     "Future plans",
+     "Deployment and return dates, travel plans"
+    ]
+   ],
+   "note": "CALI meanings: Army Materiel Command (April 2026). Examples: U.S. Army, Military OneSource and IOSS guidance."
+  },
+  {
+   "type": "compare",
+   "title": "Critical information vs an indicator",
+   "icon": "eye",
+   "left": {
+    "title": "Critical information",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "The secret",
+    "caption": "facts about intentions, capabilities and activities an adversary needs",
+    "points": [
+     "Often unclassified",
+     "Listed on your organization's critical information list (CIL)",
+     "May be protected as CUI under the OPSEC category"
+    ]
+   },
+   "right": {
+    "title": "Indicator",
+    "icon": "eye",
+    "tone": "blue",
+    "value": "The clue",
+    "caption": "detectable actions and open-source information that can be pieced together",
+    "points": [
+     "Sudden changes in procedures",
+     "Staging of cargo or vehicles",
+     "Specialized equipment or extra security measures"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Three kinds of countermeasure",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Education",
+     "text": "Learn the threats and vulnerabilities, and take the yearly awareness training.",
+     "icon": "info"
+    },
+    {
+     "title": "Security precautions",
+     "text": "Physical, personal and cyber: encrypt files with personal data, use multifactor authentication, turn off location tags.",
+     "icon": "shield"
+    },
+    {
+     "title": "Enforcing policy",
+     "text": "Follow the critical information list and review posts before they go out.",
+     "icon": "check"
+    }
+   ],
+   "note": "Grouping from IOSS OPSEC for All (2021); examples from NCSC (2023), IOSS and the U.S. Army."
+  },
+  {
+   "type": "table",
+   "title": "OPSEC in the NARA CUI Registry",
+   "icon": "law",
+   "columns": [
+    "Field",
+    "Operations Security"
+   ],
+   "rows": [
+    [
+     "Type",
+     "CUI category, not a limited dissemination control"
+    ],
+    [
+     "Index group",
+     "Intelligence"
+    ],
+    [
+     "Category marking",
+     "OPSEC"
+    ],
+    [
+     "Basic or Specified",
+     "Basic (banner CUI, or CUI//OPSEC)"
+    ],
+    [
+     "Authority",
+     "NSPM-28, the National OPSEC Program (Jan 13, 2021)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Who to tell",
+   "text": "Report OPSEC concerns to your unit OPSEC officer or the installation OPSEC office. Army Materiel Command also names your security manager."
+  }
+ ],
+ "sources": [
+  "NSPM-28 requirements (Appendix A) and NCSC National OPSEC Program advisory 2022-001",
+  "NCSC, Understanding OPSEC: The OPSEC Cycle (Jan 2023); IOSS, OPSEC for All (2021)",
+  "JP 3-13.3 (2016); DoDD 5205.02E via CNSSI 4009-2022",
+  "NARA CUI Registry; U.S. Army (2025, 2026); Military OneSource"
+ ]
+}

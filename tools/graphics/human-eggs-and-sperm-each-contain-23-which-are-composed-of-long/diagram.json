@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/human-eggs-and-sperm-each-contain-23-which-are-composed-of-long/diagram-render.webp",
+  "slug": "study-guides/biology/human-eggs-and-sperm-each-contain-23-which-are-composed-of-long",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Biology: gametes and chromosomes",
+  "title": "Eggs and sperm: 23 chromosomes made of DNA",
+  "subtitle": "Gametes are haploid, with one copy of each chromosome; fertilization makes 23 + 23 = 46",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Gamete", "text": "Egg or sperm: 23 chromosomes."},
+      {"title": "Chromosome", "text": "Protein plus a single DNA molecule."},
+      {"title": "Nucleosome", "text": "DNA wound on 8 histone proteins, about 10 nm across."},
+      {"title": "DNA", "text": "A double helix held by A-T and C-G base pairs."}
+    ]},
+    {"type": "table", "title": "Chromosome number by human cell type",
+     "columns": ["Cell", "Chromosomes", "Sets", "Sex chromosomes"],
+     "rows": [
+       ["Egg", "23 (22 autosomes + 1)", "Haploid", "X"],
+       ["Sperm", "23 (22 autosomes + 1)", "Haploid", "X or Y"],
+       ["Body cell", "46 (23 pairs)", "Diploid", "XX or XY"],
+       ["Zygote", "46 (23 + 23)", "Diploid", "XX or XY"]
+     ], "highlight": [0, 1]}
+  ],
+  "source": "NHGRI Talking Glossary and fact sheets; OpenStax Biology 2e, 10.1 and 13.2"
+}

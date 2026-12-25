@@ -1,0 +1,84 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/to-whom-would-you-forward-a-request-for-an-advance-decision-when/infographic-render.webp",
+ "slug": "study-guides/accounting-finance/to-whom-would-you-forward-a-request-for-an-advance-decision-when",
+ "kicker": "Certifying officers",
+ "title": "Advance decisions: ask first, certify after",
+ "subtitle": "Who decides each kind of payment question, what the request needs, and why it protects you.",
+ "hero": {
+  "value": "3529",
+  "label": "31 U.S.C. 3529 lets a certifying officer, disbursing officer or agency head ask for a ruling before a questionable payment is made",
+  "note": "Not for payments already made or hypothetical cases (FMR 120103)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Who decides which payment question",
+   "icon": "law",
+   "columns": ["Payment question", "Decided by"],
+   "rows": [
+    ["Military pay, allowances, travel, retired pay, survivor benefits", "Secretary of Defense, through the DoD General Counsel"],
+    ["Civilian employees' compensation and leave", "Director, OPM"],
+    ["Civilian employees' travel, transportation, relocation", "Administrator of General Services"],
+    ["DoD-category claims of $250 or less", "May go to the DFAS General Counsel (not precedent)"]
+   ],
+   "note": "32 CFR Part 282, Appendix F(b) and (e)."
+  },
+  {
+   "type": "steps",
+   "title": "What the request must contain",
+   "icon": "tool",
+   "items": [
+    {"title": "Ask under 31 U.S.C. 3529", "text": "State that you request an advance decision under the statute.", "icon": "check"},
+    {"title": "All relevant facts", "text": "Describe the payment, the payee and the circumstances.", "icon": "check"},
+    {"title": "Why it is questionable", "text": "Give the factual and legal reasons for your doubt.", "icon": "check"},
+    {"title": "Vouchers and documents", "text": "Attach the voucher and supporting papers, if any.", "icon": "check"},
+    {"title": "Legal memorandum", "text": "Your Component's General Counsel adds an opinion on the payment's legality.", "icon": "law"}
+   ],
+   "note": "32 CFR Part 282, Appendix F(d); DoD FMR Vol. 5, par. 120301."
+  },
+  {
+   "type": "compare",
+   "title": "Why older study sets say GAO",
+   "icon": "clock",
+   "left": {
+    "title": "The statute's wording",
+    "icon": "law",
+    "tone": "navy",
+    "value": "GAO",
+    "caption": "31 U.S.C. 3529(a) still names the Comptroller General",
+    "points": ["Officials may request a decision from the Comptroller General", "The basis for older answers and courses"]
+   },
+   "right": {
+    "title": "How it works for DoD",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "DoD GC",
+    "caption": "3529(b)(2): transferred functions go to OMB or its delegate",
+    "points": ["Covers functions moved under the Legislative Branch Appropriations Act, 1996", "DoD requests route to the DoD General Counsel"]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "What the decision does",
+   "icon": "shield",
+   "items": [
+    {"value": "Controls", "label": "Conclusive for the specific payment and question presented", "icon": "check", "tone": "blue"},
+    {"value": "Protects", "label": "Relying on it counts as due diligence for the certifying or disbursing official", "icon": "shield", "tone": "cyan"},
+    {"value": "Precedent", "label": "A DoD General Counsel decision guides similar claims unless it says otherwise", "icon": "layers", "tone": "blue"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Why certifying officers ask",
+   "text": "Under 31 U.S.C. 3528 a certifying official answers for the facts on the voucher and the legality of the payment, and must repay an illegal, improper or incorrect payment caused by an inaccurate or misleading certificate."
+  }
+ ],
+ "sources": [
+  "31 U.S.C. 3528 and 3529",
+  "32 CFR Part 282, Appendix F",
+  "DoD FMR (DoD 7000.14-R) Vol. 5, Ch. 5 and Ch. 12"
+ ]
+}

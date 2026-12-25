@@ -1,0 +1,57 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-about-the-management-of-conflicts/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-is-true-about-the-management-of-conflicts",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Conflicts of interest: PHS rule",
+  "title": "True: most conflicts of interest can be managed",
+  "subtitle": "From disclosure to a management plan under 42 CFR 50.604 and 50.605",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Investigator discloses",
+          "text": "At application, at least annually, and within 30 days of a new interest"
+        },
+        {
+          "title": "Institution reviews",
+          "text": "Decides if the interest is a financial conflict (60 days for new disclosures)"
+        },
+        {
+          "title": "Institution manages",
+          "text": "Develops and implements a management plan"
+        },
+        {
+          "title": "Institution reports",
+          "text": "To the PHS awarding component before spending funds, then yearly"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Example conditions in 42 CFR 50.605(a)(1)",
+      "left": {
+        "title": "Keep the interest, add safeguards",
+        "tone": "ok",
+        "points": [
+          "Public disclosure of the conflict",
+          "Disclosure directly to participants",
+          "An independent monitor",
+          "Modifying the research plan"
+        ]
+      },
+      "right": {
+        "title": "Change people or remove the interest",
+        "tone": "warn",
+        "points": [
+          "Change personnel or their responsibilities",
+          "Reduce or eliminate the financial interest",
+          "Sever the relationship that creates the conflict"
+        ]
+      }
+    }
+  ],
+  "source": "42 CFR 50.603, 50.604 and 50.605 (PHS financial conflict of interest rule)"
+}

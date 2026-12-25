@@ -1,0 +1,63 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-goal-of-a-market-economy-is-to/diagram-render.webp",
+  "slug": "study-guides/economics/the-goal-of-a-market-economy-is-to",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: economic systems",
+  "title": "Market economy goal: freedom of economic choice",
+  "subtitle": "Private buyers and sellers decide, and businesses supply what consumers demand",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Market economy",
+        "points": [
+          "Decision-making is decentralized",
+          "Private owners run the means of production",
+          "Businesses supply based on demand"
+        ],
+        "tone": "ok"
+      },
+      "right": {
+        "title": "Command economy",
+        "points": [
+          "Goals passed down from a ruler or ruling class",
+          "Government decides what is produced and how",
+          "Government sets prices and wages"
+        ],
+        "tone": "bad"
+      }
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Answer wording",
+        "Verdict"
+      ],
+      "rows": [
+        [
+          "Promote freedom of economic choice",
+          "Correct: the defining principle"
+        ],
+        [
+          "Satisfy what consumers demand",
+          "Correct when worded around consumers"
+        ],
+        [
+          "Let the government plan production",
+          "Wrong: that is a command economy"
+        ],
+        [
+          "Keep producing the way it always has",
+          "Wrong: that is a traditional economy"
+        ]
+      ],
+      "highlight": [
+        0,
+        1
+      ]
+    }
+  ],
+  "source": "OpenStax Principles of Economics 3e, 1.4; Federal Reserve Bank of Dallas, Free Enterprise Primer"
+}

@@ -1,0 +1,38 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/security-clearance-levels/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/security-clearance-levels",
+ "kicker": "Security clearance",
+ "title": "Polygraphs, Q and L, public trust and old names decoded",
+ "subtitle": "What the extra words around a clearance level mean, from the rules that define them.",
+ "hero": {"value": "3", "label": "levels exist: Confidential, Secret and Top Secret. No other terms may be used for US classified information", "note": "Executive Order 13526, section 1.2"},
+ "sections": [
+  {"type": "compare", "title": "The two polygraph exams", "icon": "eye",
+   "left": {"title": "CI poly", "icon": "shield", "tone": "blue", "value": "CSP", "caption": "counterintelligence scope",
+    "points": ["Spying, sabotage, terrorism", "Leaking or removing classified files", "Unreported foreign contacts", "Damage to government systems"]},
+   "right": {"title": "Full scope poly", "icon": "layers", "tone": "navy", "value": "ESP", "caption": "expanded scope",
+    "points": ["Everything in the CI exam", "Criminal conduct", "Drug involvement", "False statements on security forms"]}},
+  {"type": "table", "title": "What Q and L open", "icon": "layers",
+   "columns": ["Access", "Restricted Data", "National security information"],
+   "rows": [
+    ["Q at DOE", "Top Secret, Secret, Confidential", "Top Secret, Secret, Confidential"],
+    ["Q at NRC", "Secret, Confidential", "Secret, Confidential"],
+    ["L at DOE and NRC", "Confidential", "Secret, Confidential"]
+   ], "note": "10 CFR 1016.3 (DOE) and 10 CFR 25.15 (NRC). A need to know is always required."},
+  {"type": "compare", "title": "Public trust is not a Secret clearance", "icon": "check",
+   "left": {"title": "Public trust", "icon": "check", "tone": "blue", "value": "SF 85P", "caption": "is the usual form",
+    "points": ["Tier 2 or Tier 4 investigation", "Decides suitability or fitness", "No classified access"]},
+   "right": {"title": "Secret", "icon": "shield", "tone": "navy", "value": "SF 86", "caption": "is the usual form",
+    "points": ["Tier 3 investigation", "Decides national security eligibility", "Access up to Secret, with a need to know"]}},
+  {"type": "table", "title": "Old investigation names in job ads", "icon": "info",
+   "columns": ["Old name", "Became", "Next"],
+   "rows": [
+    ["SSBI", "Tier 5", "High Tier"],
+    ["ANACI", "Tier 3", "Moderate Tier"],
+    ["NACLC", "Tier 3 reinvestigation", "Continuous vetting"]
+   ], "note": "NRC final rule, 87 FR 45235; Trusted Workforce 2.0 progress report, FY2026-Q3."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "What an interim Secret does not cover",
+   "text": "Restricted Data, COMSEC and NATO information need a final Secret. An interim also ends after one year unless the agency approves longer."}
+ ],
+ "sources": ["Executive Order 13526, section 1.2; SEAD 2 (2020)", "10 CFR 25.15 and 1016.3; 5 CFR 731.106 and 1400.201; 32 CFR 117.10", "Personnel Vetting Basics fact sheet; NRC, 87 FR 45235 (2022)"]
+}

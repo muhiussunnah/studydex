@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/conveyors-should-be-equipped-with-which-of-the-following/diagram.png",
+  "slug": "study-guides/osha-safety/conveyors-should-be-equipped-with-which-of-the-following",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA conveyors",
+  "title": "Equipped with: an audible warning before start-up",
+  "subtitle": "29 CFR 1926.555(a), paragraph by paragraph",
+  "blocks": [
+    {"type": "table", "columns": ["Paragraph", "Requirement"], "rows": [
+      ["(a)(1)", "Audible warning sounded immediately before start-up; stop at the operator's station"],
+      ["(a)(2)", "Remote operator station: stopping provisions at the motor or engine too"],
+      ["(a)(3)", "Emergency stop must be reset before the conveyor can restart"],
+      ["(a)(4)", "Screw conveyors guarded against contact with turning flights"],
+      ["(a)(5)", "Guards where the conveyor passes over work areas, aisles, thoroughfares"],
+      ["(a)(6)", "Crossovers, aisles and passageways marked with signs"],
+      ["(a)(7)", "Locked out and tagged Do Not Operate during repairs"],
+      ["(a)(8)", "Built, inspected and run per ANSI B20.1-1957"]
+    ], "highlight": [0]}
+  ],
+  "source": "29 CFR 1926.555, Conveyors (Subpart N)"
+}

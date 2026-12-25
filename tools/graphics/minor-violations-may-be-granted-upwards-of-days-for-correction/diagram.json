@@ -1,0 +1,67 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/minor-violations-may-be-granted-upwards-of-days-for-correction/diagram-render.webp",
+  "slug": "study-guides/food-safety/minor-violations-may-be-granted-upwards-of-days-for-correction",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: inspections",
+  "title": "Minor (core) violations: up to 90 days to correct",
+  "subtitle": "The FDA Food Code model; your state or local code sets the exact days",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Longest correction window the inspector can allow",
+      "unit": " days",
+      "max": 90,
+      "items": [
+        {
+          "label": "Priority item (§8-405.11(B)(1))",
+          "value": 3,
+          "tone": "bad",
+          "text": "72 hours"
+        },
+        {
+          "label": "Priority foundation item (§8-405.11(B)(2))",
+          "value": 10,
+          "tone": "warn",
+          "text": "10 days"
+        },
+        {
+          "label": "Core item, the minor violation (§8-406.11)",
+          "value": 90,
+          "tone": "ok",
+          "text": "90 days"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Violation type",
+        "What it covers",
+        "Correct by"
+      ],
+      "rows": [
+        [
+          "Priority item",
+          "Directly prevents illness or injury",
+          "At inspection, or up to 72 hours"
+        ],
+        [
+          "Priority foundation item",
+          "Supports a priority item",
+          "At inspection, or up to 10 days"
+        ],
+        [
+          "Core item",
+          "Sanitation, facilities, maintenance",
+          "Agreed date, up to 90 days"
+        ]
+      ],
+      "highlight": [
+        2
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2022 §§8-405.11, 8-406.11 (same in 2017 and 2026); Virginia 12VAC5-421-3950"
+}

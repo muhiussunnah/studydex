@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-section-organizes-assigns-and-supervises-tactical-response/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-section-organizes-assigns-and-supervises-tactical-response",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "ICS General Staff",
+  "title": "Operations directs the tactical resources",
+  "subtitle": "What each General Staff section does with the resources working the incident",
+  "blocks": [
+    {"type": "table", "columns": ["Section", "Role with tactical resources", "Directs them?"], "rows": [
+      ["Operations", "Organizes, assigns and supervises them; develops tactics", "Yes"],
+      ["Planning", "Tracks status (assigned, available, out of service); writes the IAP", "No"],
+      ["Logistics", "Orders, receives, stores and supports them", "No"],
+      ["Finance/Administration", "Records time, tracks costs, handles contracts", "No"]
+    ], "highlight": [0]},
+    {"type": "steps", "title": "How Operations groups resources as an incident grows", "items": [
+      {"title": "Single resources", "text": "One person or one piece of equipment with operators"},
+      {"title": "Task forces, strike teams", "text": "Mixed or same-type resources under one leader"},
+      {"title": "Divisions, groups", "text": "Geographic or functional areas"},
+      {"title": "Branches", "text": "Added when divisions and groups exceed span of control"}
+    ]}
+  ],
+  "source": "FEMA IS-100.C; NIMS 3rd ed. (Oct 2017) pp. 28-29, 87-89, 92"
+}

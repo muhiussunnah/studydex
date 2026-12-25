@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-food-handler-must-wear-single-use-gloves-when/diagram-render.webp",
+  "slug": "study-guides/food-safety/a-food-handler-must-wear-single-use-gloves-when",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: hand contact",
+  "title": "Gloves or a utensil for exposed ready-to-eat food",
+  "subtitle": "No bare-hand contact with ready-to-eat food: FDA Food Code 2026 §3-301.11",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Gloves or a utensil required",
+        "tone": "ok",
+        "points": [
+          "Touching exposed ready-to-eat food (§3-301.11(B))",
+          "Utensils that count: deli tissue, tongs, spatulas, dispensers",
+          "Wash hands before putting gloves on (§2-301.14(H))",
+          "One task per pair of single-use gloves (§3-304.15(A))"
+        ]
+      },
+      "right": {
+        "title": "Bare-hand rule does not apply",
+        "tone": "gray",
+        "points": [
+          "Washing fruits and vegetables (§3-302.15)",
+          "Adding it to a dish then cooked to the required temperature (§3-301.11(D))",
+          "An approved bare-hand procedure, not for highly susceptible groups (§3-301.11(E))",
+          "Raw food: keep bare-hand contact to a minimum (§3-301.11(C))"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "Discard gloves:",
+      "tone": "warn",
+      "text": "When they are damaged or soiled, or when the work is interrupted (§3-304.15(C) in 2026; §3-304.15(A) in 2022)."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§2-301.14, 3-301.11, 3-304.15; FDA Food Code 2022 §3-304.15"
+}

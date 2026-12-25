@@ -1,0 +1,52 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-is-part-of-the-integrated-ethics-model/infographic-render.webp",
+ "slug": "study-guides/health-medicine/which-is-part-of-the-integrated-ethics-model",
+ "kicker": "VHA IntegratedEthics",
+ "title": "The IntegratedEthics model on one page",
+ "subtitle": "Its ten domains, the ISSUES steps, what ethical leadership means, and how VHA policy on IE changed after 2018.",
+ "hero": {"value": "10", "label": "Domains of ethics in health care, each defined as how well the organization does something", "note": "VHA Directive 1004.06, para 4.c"},
+ "sections": [
+  {"type": "table", "title": "The ten domains", "icon": "layers",
+   "columns": ["#", "Domain"],
+   "rows": [
+    ["1", "Shared decision-making with patients"],
+    ["2", "Ethical practices in end-of-life care"],
+    ["3", "Ethical practices at the beginning of life"],
+    ["4", "Patient privacy and confidentiality"],
+    ["5", "Professionalism in patient care"],
+    ["6", "Ethical practices in resource allocation"],
+    ["7", "Ethical practices in business and management"],
+    ["8", "Ethical practices in research"],
+    ["9", "Ethical practices in the everyday workplace (exam answer)"],
+    ["10", "Ethical practices in government service"]
+   ]},
+  {"type": "steps", "title": "Preventive ethics: the ISSUES steps", "icon": "check",
+   "items": [
+    {"title": "Identify an issue", "text": "Find an ethics quality gap.", "icon": "eye"},
+    {"title": "Study the issue", "text": "Understand what causes the gap.", "icon": "info"},
+    {"title": "Select a strategy", "text": "Choose how to close it.", "icon": "check"},
+    {"title": "Undertake a plan", "text": "Put the change in place.", "icon": "tool"},
+    {"title": "Evaluate and adjust", "text": "Measure and refine.", "icon": "percent"},
+    {"title": "Sustain and spread", "text": "Keep the gain and extend it.", "icon": "spark"}
+   ],
+   "note": "VHA Directive 1004.06, para 4.q"},
+  {"type": "stats", "title": "Ethical leadership: four behaviors", "icon": "shield",
+   "items": [
+    {"value": "Priority", "label": "make clear through words and actions that ethics matters", "icon": "spark", "tone": "blue"},
+    {"value": "Expect", "label": "communicate clear expectations for ethical practice", "icon": "info", "tone": "cyan"},
+    {"value": "Decide", "label": "practice ethical decision-making", "icon": "check", "tone": "navy"},
+    {"value": "Support", "label": "support the organization's ethics program", "icon": "shield", "tone": "green"}
+   ],
+   "note": "VHA Directive 1004.06, para 4.g"},
+  {"type": "table", "title": "How IE policy changed", "icon": "clock",
+   "columns": ["Date", "Document", "Effect"],
+   "rows": [
+    ["Oct 2018", "VHA Directive 1004.06", "IE program with three core functions"],
+    ["Oct 20, 2021", "VHA Notice 2021-20", "Rescinded 1004.06; interim IE policy"],
+    ["Nov 16, 2022", "VHA Notice 2022-12", "Health care ethics program during transition"],
+    ["Feb 12, 2024", "VHA Directive 1004", "Competency-based model; IE roles removed"]
+   ]}
+ ],
+ "sources": ["VHA Directive 1004.06, IntegratedEthics (Oct. 2018)", "VHA Notices 2021-20 and 2022-12", "VHA Directive 1004, VHA Health Care Ethics (Feb. 12, 2024)"]
+}

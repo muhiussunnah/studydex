@@ -1,0 +1,446 @@
+{
+  "lastChecked": "2026-12-15",
+  "sources": [
+    {
+      "label": "NARA CUI Registry: Category list",
+      "url": "https://www.archives.gov/cui/registry/category-list"
+    },
+    {
+      "label": "NARA CUI Registry: CUI markings (banner and category markings for every category)",
+      "url": "https://www.archives.gov/cui/registry/category-marking-list"
+    },
+    {
+      "label": "NARA CUI Registry: Limited Dissemination Controls",
+      "url": "https://www.archives.gov/cui/registry/limited-dissemination"
+    },
+    {
+      "label": "ISOO CUI Marking Handbook v1.1 (Dec 6, 2016, posted rev. May 24, 2019)",
+      "url": "https://www.archives.gov/files/cui/documents/20161206-cui-marking-handbook-v1-1-20190524.pdf"
+    },
+    {
+      "label": "32 CFR 2002.4 and 2002.20 (definitions and marking rules)",
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002"
+    },
+    {
+      "label": "DoDI 5200.48, Controlled Unclassified Information (CUI), March 6, 2020, paras 1.2.e and 3.4",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/520048p.PDF"
+    },
+    {
+      "label": "DoD CUI Program: Banner Lines",
+      "url": "https://www.dodcui.mil/Home/Marking-Tips-for-CUI-Documents/Banner-Line/"
+    },
+    {
+      "label": "DoD CUI Program: CUI Designation Indicator Block",
+      "url": "https://www.dodcui.mil/Home/Marking-Tips-for-CUI-Documents/CUI-designation-indicator-block/"
+    },
+    {
+      "label": "DoD CUI Program: Limited Dissemination Controls (marking tip)",
+      "url": "https://www.dodcui.mil/Home/Marking-Tips-for-CUI-Documents/Limited-Dissemination-Controls/"
+    },
+    {
+      "label": "DoD CUI Program: Portion Marking",
+      "url": "https://www.dodcui.mil/Home/Marking-Tips-for-CUI-Documents/Portion-Marking/"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Controlled Technical Information",
+      "marking": "CTI",
+      "basic": false,
+      "specified": true,
+      "group": "Defense",
+      "url": "https://www.archives.gov/cui/registry/category-detail/controlled-technical-info"
+    },
+    {
+      "name": "DoD Critical Infrastructure Security Information",
+      "marking": "DCRIT",
+      "basic": true,
+      "specified": false,
+      "group": "Defense",
+      "url": "https://www.archives.gov/cui/registry/category-detail/dod-critical-infrastructure-security-information"
+    },
+    {
+      "name": "Naval Nuclear Propulsion Information",
+      "marking": "NNPI",
+      "basic": true,
+      "specified": true,
+      "group": "Defense",
+      "url": "https://www.archives.gov/cui/registry/category-detail/naval-nuclear-propulsion-info"
+    },
+    {
+      "name": "Unclassified Controlled Nuclear Information - Defense",
+      "marking": "DCNI",
+      "basic": true,
+      "specified": true,
+      "group": "Defense",
+      "url": "https://www.archives.gov/cui/registry/category-detail/ucni-dod"
+    },
+    {
+      "name": "Privileged Safety Information",
+      "marking": "PSI",
+      "basic": true,
+      "specified": false,
+      "group": "Defense",
+      "url": "https://www.archives.gov/cui/registry/category-detail/cui/registry/category-detail/privileged-safety-info"
+    },
+    {
+      "name": "Export Controlled",
+      "marking": "EXPT",
+      "basic": true,
+      "specified": true,
+      "group": "Export Control",
+      "url": "https://www.archives.gov/cui/registry/category-detail/export-control"
+    },
+    {
+      "name": "Export Controlled Research",
+      "marking": "EXPTR",
+      "basic": true,
+      "specified": false,
+      "group": "Export Control",
+      "url": "https://www.archives.gov/cui/registry/category-detail/export-controlled-research"
+    },
+    {
+      "name": "General Privacy",
+      "marking": "PRVCY",
+      "basic": true,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/privacy"
+    },
+    {
+      "name": "Health Information",
+      "marking": "HLTH",
+      "basic": true,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/health-info"
+    },
+    {
+      "name": "Personnel Records",
+      "marking": "PERS",
+      "basic": true,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/personnel-records"
+    },
+    {
+      "name": "Military Personnel Records",
+      "marking": "MIL",
+      "basic": true,
+      "specified": false,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/military-personnel-records"
+    },
+    {
+      "name": "Contract Use",
+      "marking": "CONTRACT",
+      "basic": false,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/contract-use"
+    },
+    {
+      "name": "Student Records",
+      "marking": "STUD",
+      "basic": true,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/student-records"
+    },
+    {
+      "name": "Inspector General Protected",
+      "marking": "PRIIG",
+      "basic": true,
+      "specified": true,
+      "group": "Privacy",
+      "url": "https://www.archives.gov/cui/registry/category-detail/inspector-general-protected"
+    },
+    {
+      "name": "General Proprietary Business Information",
+      "marking": "PROPIN",
+      "basic": true,
+      "specified": true,
+      "group": "Proprietary Business Information",
+      "url": "https://www.archives.gov/cui/registry/category-detail/proprietary-business-info"
+    },
+    {
+      "name": "Proprietary Manufacturer",
+      "marking": "MFC",
+      "basic": false,
+      "specified": true,
+      "group": "Proprietary Business Information",
+      "url": "https://www.archives.gov/cui/registry/category-detail/proprietary-manufacturer"
+    },
+    {
+      "name": "General Procurement and Acquisition",
+      "marking": "PROCURE",
+      "basic": true,
+      "specified": true,
+      "group": "Procurement and Acquisition",
+      "url": "https://www.archives.gov/cui/registry/category-detail/procurement-acquisition",
+      "note": "The category page (reviewed July 30, 2025) lists two Specified authorities (48 CFR 3.104-4 and 48 CFR 52.215-1(e)) and one Basic authority (10 USC 4021(i)(2)(B)); the older summary marking list (reviewed April 9, 2024) shows it as Specified only."
+    },
+    {
+      "name": "Source Selection",
+      "marking": "SSEL",
+      "basic": true,
+      "specified": true,
+      "group": "Procurement and Acquisition",
+      "url": "https://www.archives.gov/cui/registry/category-detail/source-selection"
+    },
+    {
+      "name": "Small Business Research and Technology",
+      "marking": "SBIZ",
+      "basic": true,
+      "specified": false,
+      "group": "Procurement and Acquisition",
+      "url": "https://www.archives.gov/cui/registry/category-detail/small-business-research-and-technology"
+    },
+    {
+      "name": "Legal Privilege",
+      "marking": "PRIVILEGE",
+      "basic": true,
+      "specified": false,
+      "group": "Legal",
+      "url": "https://www.archives.gov/cui/registry/category-detail/legal-privilege"
+    },
+    {
+      "name": "Administrative Proceedings",
+      "marking": "ADPO",
+      "basic": true,
+      "specified": true,
+      "group": "Legal",
+      "url": "https://www.archives.gov/cui/registry/category-detail/admin-proceedings"
+    },
+    {
+      "name": "General Law Enforcement",
+      "marking": "LEI",
+      "basic": true,
+      "specified": false,
+      "group": "Law Enforcement",
+      "url": "https://www.archives.gov/cui/registry/category-detail/general-law-enforcement"
+    },
+    {
+      "name": "Investigation",
+      "marking": "INV",
+      "basic": true,
+      "specified": true,
+      "group": "Law Enforcement",
+      "url": "https://www.archives.gov/cui/registry/category-detail/investigation"
+    },
+    {
+      "name": "Criminal History Records Information",
+      "marking": "CHRI",
+      "basic": false,
+      "specified": true,
+      "group": "Law Enforcement",
+      "url": "https://www.archives.gov/cui/registry/category-detail/criminal-history-records-info"
+    },
+    {
+      "name": "Whistleblower Identity",
+      "marking": "WHSTL",
+      "basic": true,
+      "specified": true,
+      "group": "Law Enforcement",
+      "url": "https://www.archives.gov/cui/registry/category-detail/whistleblower-identity"
+    },
+    {
+      "name": "General Critical Infrastructure Information",
+      "marking": "CRIT",
+      "basic": true,
+      "specified": false,
+      "group": "Critical Infrastructure",
+      "url": "https://www.archives.gov/cui/registry/category-detail/critical-infrastructure"
+    },
+    {
+      "name": "Information Systems Vulnerability Information",
+      "marking": "ISVI",
+      "basic": true,
+      "specified": false,
+      "group": "Critical Infrastructure",
+      "url": "https://www.archives.gov/cui/registry/category-detail/info-systems-vulnerability-info"
+    },
+    {
+      "name": "Physical Security",
+      "marking": "PHYS",
+      "basic": true,
+      "specified": false,
+      "group": "Critical Infrastructure",
+      "url": "https://www.archives.gov/cui/registry/category-detail/physical-security"
+    },
+    {
+      "name": "Protected Critical Infrastructure Information",
+      "marking": "PCII",
+      "basic": false,
+      "specified": true,
+      "group": "Critical Infrastructure",
+      "url": "https://www.archives.gov/cui/registry/category-detail/protected-critical-infrastructure-information"
+    },
+    {
+      "name": "Operations Security",
+      "marking": "OPSEC",
+      "basic": true,
+      "specified": false,
+      "group": "Intelligence",
+      "url": "https://www.archives.gov/cui/registry/category-detail/opsec"
+    },
+    {
+      "name": "General Intelligence",
+      "marking": "INTEL",
+      "basic": true,
+      "specified": true,
+      "group": "Intelligence",
+      "url": "https://www.archives.gov/cui/registry/category-detail/intelligence"
+    },
+    {
+      "name": "Budget",
+      "marking": "BUDG",
+      "basic": false,
+      "specified": true,
+      "group": "Financial",
+      "url": "https://www.archives.gov/cui/registry/category-detail/budget"
+    },
+    {
+      "name": "International Agreement Information",
+      "marking": "INTL",
+      "basic": false,
+      "specified": true,
+      "group": "International Agreements",
+      "url": "https://www.archives.gov/cui/registry/category-detail/international-agreements"
+    },
+    {
+      "name": "Federal Taxpayer Information",
+      "marking": "TAX",
+      "basic": false,
+      "specified": true,
+      "group": "Tax",
+      "url": "https://www.archives.gov/cui/registry/category-detail/federal-taxpayer-info"
+    },
+    {
+      "name": "Sensitive Security Information",
+      "marking": "SSI",
+      "basic": false,
+      "specified": true,
+      "group": "Transportation",
+      "url": "https://www.archives.gov/cui/registry/category-detail/sensitive-security-info"
+    }
+  ],
+  "ldcs": [
+    {
+      "code": "NOFORN",
+      "portion": "NF",
+      "name": "No foreign dissemination",
+      "note": "Not to foreign governments, foreign nationals, foreign or international organizations, or non-US citizens."
+    },
+    {
+      "code": "FED ONLY",
+      "portion": "FED ONLY",
+      "name": "Federal employees only",
+      "note": "Executive branch employees and US armed forces (incl. Active Guard and Reserve) only; no contractors."
+    },
+    {
+      "code": "FEDCON",
+      "portion": "FEDCON",
+      "name": "Federal employees and contractors only",
+      "note": "Federal employees, US armed forces, and contractors acting in furtherance of their contract."
+    },
+    {
+      "code": "NOCON",
+      "portion": "NOCON",
+      "name": "No dissemination to contractors",
+      "note": "Bars federal contractors but still allows state, local, or tribal employees."
+    },
+    {
+      "code": "DL ONLY",
+      "portion": "DL ONLY",
+      "name": "Dissemination list controlled",
+      "note": "Only to those on an accompanying dissemination list; supersedes other LDCs but not law or regulation."
+    },
+    {
+      "code": "RELIDO",
+      "portion": "RELIDO",
+      "name": "Releasable by information disclosure official",
+      "note": "Only agencies eligible to use RELIDO in the intelligence community may apply it to CUI."
+    },
+    {
+      "code": "REL TO",
+      "portion": "REL TO",
+      "name": "Authorized for release to certain nationals only",
+      "format": "REL TO [USA, LIST]",
+      "note": "USA always first, then trigraph country codes A-Z, then tetragraph organization codes A-Z."
+    },
+    {
+      "code": "DISPLAY ONLY",
+      "portion": "DISPLAY ONLY",
+      "name": "Display only",
+      "format": "DISPLAY ONLY [USA, LIST]",
+      "note": "May be shown to the listed foreign recipients, but no copy may be left with them; same USA-first list rule."
+    },
+    {
+      "code": "ATTORNEY-CLIENT",
+      "portion": "AC",
+      "name": "Attorney-client",
+      "note": "Registry spells the marking Attorney-Client; for use only with the Legal Privilege (PRIVILEGE) category."
+    },
+    {
+      "code": "ATTORNEY-WP",
+      "portion": "AWP",
+      "name": "Attorney work product",
+      "note": "Registry spells the marking Attorney-WP; for use only with the Legal Privilege (PRIVILEGE) category."
+    }
+  ],
+  "rules": {
+    "bannerOrder": "CUI (or CONTROLLED), then // and the category markings with every Specified one first (prefixed SP-, alphabetized) followed by any Basic ones your agency uses (alphabetized), each separated by a single /, then // and the limited dissemination controls, alphabetized and separated by a single /; nothing is shown for a missing element (CUI Marking Handbook pp. 6, 9, 11-12; 32 CFR 2002.20(b)). The ldcOrder list is a plain A-Z sort of the codes because the Handbook says only that LDCs must be alphabetized.",
+    "basicInBanner": "Optional: 32 CFR 2002.20(b)(2)(ii) does not require Basic category markings, but an agency's CUI Senior Agency Official may make them mandatory, and where agency policy uses them all Basic markings in the document go in the banner; Specified markings are always required.",
+    "dod": "DoD puts only the generic \"CUI\" at the top and bottom of each page (DoDI 5200.48 paras 3.4.a and 3.4.f) and tells users not to add categories or LDCs to the banner; all categories go on the \"CUI Category\" line of the CUI designation indicator block on the first page, with the distribution statement or LDC on the next line (dodcui.mil Banner Lines and Designation Indicator Block pages). DoDI 5200.48 para 3.4.g says DoD makes no required distinction between Basic and Specified during its phased implementation.",
+    "portion": "Portion marks go in parentheses at the start of each portion: (CUI), then optionally //category markings (SP- for Specified, / between several) and //LDC portion markings such as NF, e.g. (CUI//SP-EXPT//NF), with (U) on uncontrolled portions; portion marking is optional unless agency policy requires it, but once used every portion is marked, and DoD portion marks are simply (CUI) and (U).",
+    "federalBanner": {
+      "specified": true,
+      "basic": "optional"
+    },
+    "dodBanner": {
+      "specified": false,
+      "basic": false,
+      "categoriesInDesignationIndicator": true,
+      "ldcs": false
+    },
+    "ldcOrder": [
+      "ATTORNEY-CLIENT",
+      "ATTORNEY-WP",
+      "DISPLAY ONLY",
+      "DL ONLY",
+      "FED ONLY",
+      "FEDCON",
+      "NOCON",
+      "NOFORN",
+      "REL TO",
+      "RELIDO"
+    ],
+    "examples": [
+      {
+        "banner": "CUI",
+        "meaning": "CUI Basic only, no LDC, in an agency that does not use Basic category markings. It is also the whole DoD banner for any unclassified CUI document."
+      },
+      {
+        "banner": "CUI//SP-CTI",
+        "meaning": "Federal format for Controlled Technical Information, a Specified-only category. A DoD document shows just CUI and lists CTI on the CUI Category line."
+      },
+      {
+        "banner": "CUI//SP-EXPT//NOFORN",
+        "meaning": "Export Controlled information under a Specified authority that may not go to foreign persons. Portion mark: (CUI//SP-EXPT//NF)."
+      },
+      {
+        "banner": "CUI//SP-HLTH/SP-PRVCY//FED ONLY",
+        "meaning": "Two Specified categories, alphabetized and split by one slash, limited to federal employees (no contractors)."
+      },
+      {
+        "banner": "CUI//SP-TAX/PRVCY",
+        "meaning": "Specified taxpayer data plus Basic privacy data, in an agency whose policy uses Basic markings: Specified first, then Basic."
+      },
+      {
+        "banner": "CUI//PRIVILEGE//ATTORNEY-CLIENT",
+        "meaning": "Legal Privilege (Basic) with the attorney-client LDC, in an agency that shows Basic markings; that LDC is only for this category."
+      }
+    ]
+  }
+}

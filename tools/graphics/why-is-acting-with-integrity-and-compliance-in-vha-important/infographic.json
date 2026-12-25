@@ -1,0 +1,161 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/why-is-acting-with-integrity-and-compliance-in-vha-important/infographic-render.webp",
+ "slug": "study-guides/health-medicine/why-is-acting-with-integrity-and-compliance-in-vha-important",
+ "kicker": "VHA integrity and compliance",
+ "title": "VHA's integrity and compliance program at a glance",
+ "subtitle": "The OIC mission, the ten program elements, the Code of Integrity, and how the office came to be.",
+ "hero": {
+  "value": "Trust",
+  "label": "OIC's core mission is to enhance and preserve Veterans' trust",
+  "note": "VHA Directive 1030, para 2.d"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "The mission has three parts",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "Culture",
+     "label": "promote a culture of integrity",
+     "icon": "spark",
+     "tone": "blue"
+    },
+    {
+     "value": "Risk",
+     "label": "help VHA assess, manage and mitigate legal and regulatory risk",
+     "icon": "alert",
+     "tone": "cyan"
+    },
+    {
+     "value": "Framework",
+     "label": "provide compliance framework, leadership and oversight",
+     "icon": "layers",
+     "tone": "navy"
+    }
+   ],
+   "note": "VHA Directive 1030, para 2.d"
+  },
+  {
+   "type": "table",
+   "title": "Ten required program elements",
+   "icon": "check",
+   "columns": [
+    "#",
+    "Element"
+   ],
+   "rows": [
+    [
+     "1",
+     "Policies and procedures"
+    ],
+    [
+     "2",
+     "Compliance resources, officer and committee"
+    ],
+    [
+     "3",
+     "Compliance risk assessment and management"
+    ],
+    [
+     "4",
+     "Integrity and compliance training and education"
+    ],
+    [
+     "5",
+     "Communications"
+    ],
+    [
+     "6",
+     "Compliance auditing and monitoring"
+    ],
+    [
+     "7",
+     "Investigation and response"
+    ],
+    [
+     "8",
+     "Resolution, enforcement and discipline"
+    ],
+    [
+     "9",
+     "Compliance program review"
+    ],
+    [
+     "10",
+     "Culture of integrity"
+    ]
+   ],
+   "note": "VHA Directive 1030, para 6"
+  },
+  {
+   "type": "steps",
+   "title": "The five sections of the VHA Code of Integrity",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Care for Veterans and caregivers",
+     "text": "I CARE values; zero harm as a High Reliability Organization.",
+     "icon": "check"
+    },
+    {
+     "title": "The workplace",
+     "text": "Follow the law; disclose conflicts of interest; no retaliation.",
+     "icon": "check"
+    },
+    {
+     "title": "Financial matters and asset protection",
+     "text": "Disclose potential fraud and waste; protect property and information.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Conduct of research",
+     "text": "Protect the rights and safety of Veterans who volunteer.",
+     "icon": "check"
+    },
+    {
+     "title": "Education and training",
+     "text": "Learning and development for every employee.",
+     "icon": "check"
+    }
+   ],
+   "note": "VHA Code of Integrity"
+  },
+  {
+   "type": "table",
+   "title": "How the office developed",
+   "icon": "clock",
+   "columns": [
+    "Year",
+    "Change"
+   ],
+   "rows": [
+    [
+     "1999",
+     "Office of Compliance and Business Integrity created, aligned with the Sentencing Guidelines and HHS OIG model"
+    ],
+    [
+     "2018",
+     "Focus widened from revenue cycle to the top non-clinical, non-research risks; hub for fraud, waste and abuse"
+    ],
+    [
+     "2020",
+     "Name change to Office of Integrity and Compliance begins; Directive 1030 issued Dec. 29"
+    ]
+   ],
+   "note": "VHA Directive 1030, para 2"
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Need to report something?",
+   "text": "Call 866-842-4357 (VHA-HELP), the VHA Compliance Helpline listed on the VHA Code of Integrity. Directive 1030 has OIC run reporting mechanisms that can be used anonymously if desired."
+  }
+ ],
+ "sources": [
+  "VHA Directive 1030(2), VHA Integrity and Compliance Program (Dec. 29, 2020, amended 2022)",
+  "VHA Code of Integrity"
+ ]
+}

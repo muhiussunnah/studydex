@@ -1,0 +1,111 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-army-s-file-plan-is-better-known-as/infographic-render.webp",
+ "slug": "study-guides/business-management/the-army-s-file-plan-is-better-known-as",
+ "kicker": "Army records management",
+ "title": "The Office Records List: the Army's file plan",
+ "subtitle": "What an ORL holds, where it lives and what happens to the records on it.",
+ "hero": {
+  "value": "ORL",
+  "label": "Office Records List: the RRS-A record titles and numbers for the records one office creates",
+  "note": "Built in ARIMS and coordinated with your records official"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Five names in the Army records program",
+   "icon": "layers",
+   "columns": [
+    "Name",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "ORL",
+     "Your office's file plan: the record numbers it uses"
+    ],
+    [
+     "RRS-A",
+     "NARA-approved schedule; only legal authority to destroy non-permanent Army records"
+    ],
+    [
+     "ARIMS",
+     "Web system and official repository for all Army records"
+    ],
+    [
+     "ACRS",
+     "Framework that groups RRS-A record numbers"
+    ],
+    [
+     "AEA",
+     "Army Electronic Archive for records kept over 1 year"
+    ]
+   ],
+   "note": "AR 25-400-2, pars. 4-2, 5-2 and 5-3, and glossary."
+  },
+  {
+   "type": "steps",
+   "title": "Where records go at disposition",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Army Electronic Archive",
+     "text": "Electronic temporary (1+ year) and permanent records, as soon as complete.",
+     "icon": "layers"
+    },
+    {
+     "title": "Federal Records Center",
+     "text": "Inactive temporary paper records, now that records holding areas are closed.",
+     "icon": "info"
+    },
+    {
+     "title": "Destruction",
+     "text": "Temporary records, only when the RRS-A retention ends and no hold applies.",
+     "icon": "alert"
+    },
+    {
+     "title": "National Archives",
+     "text": "Permanent records are accessioned to NARA.",
+     "icon": "check"
+    }
+   ],
+   "note": "AR 25-400-2, pars. 6-1 and 6-2."
+  },
+  {
+   "type": "stats",
+   "title": "Dates and deadlines",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2005",
+     "label": "ARIMS use mandatory across the Army (NARA 2023)",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "31 Dec 2022",
+     "label": "Deadline for closing Army records holding areas",
+     "icon": "alert",
+     "tone": "cyan"
+    },
+    {
+     "value": "60 days",
+     "label": "To finish records management training after you start, then yearly",
+     "icon": "check",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "When a record has no schedule",
+   "text": "AR 25-400-2 treats unscheduled records as permanent until NARA approves a disposition. Keep them and ask your records management official."
+  }
+ ],
+ "sources": [
+  "AR 25-400-2, Army Records Management Program, 18 October 2022",
+  "NARA, Department of the Army Records Management Inspection Report, September 2023"
+ ]
+}

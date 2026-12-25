@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-spillage/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-spillage",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Cyber Awareness: spillage",
+  "title": "True: spillage can be inadvertent or intentional",
+  "subtitle": "Spillage moves information from a higher classification or protection level to a lower one",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Notify your security POC", "text": "Do it immediately, by a secure means if you can."},
+      {"title": "Do not delete the files", "text": "The inquiry needs the evidence where it is."},
+      {"title": "Do not forward or read on", "text": "Do not open, copy or manipulate the file further."},
+      {"title": "Secure the area", "text": "Keep others away from the screen and the system."}
+    ]},
+    {"type": "table", "title": "The four options on the exam and the verdict",
+     "columns": ["Option", "Verdict and reason"],
+     "rows": [
+       ["It can be either inadvertent or intentional", "TRUE: the course says it can be either"],
+       ["Authorization was granted, then later revoked", "False: that is not how spillage is defined"],
+       ["Only classified information that becomes public", "False: it covers any move to a lower level"],
+       ["Spilled to either a lower or higher level", "False: spillage goes higher to lower"]
+     ], "highlight": [0]}
+  ],
+  "source": "DISA Cyber Awareness Challenge 2026, Information Security; DoDM 5200.01 Vol. 3, Encl. 7"
+}

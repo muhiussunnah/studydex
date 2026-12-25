@@ -1,0 +1,44 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/when-required-what-information-must-be-provided-to-the-data-subject/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/when-required-what-information-must-be-provided-to-the-data-subject",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI HIPAA and research",
+ "title": "More detail when fewer than 50 records were disclosed",
+ "subtitle": "Two formats for a HIPAA accounting of research disclosures, 45 CFR 164.528(b)",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Fewer than 50 people: 164.528(b)(2)",
+    "tone": "teal",
+    "points": [
+     "One entry for every disclosure",
+     "Date of the disclosure",
+     "Recipient's name, and address if known",
+     "Brief description of the PHI",
+     "Brief statement of the purpose"
+    ]
+   },
+   "right": {
+    "title": "50 or more people, one protocol: (b)(4)",
+    "tone": "gray",
+    "points": [
+     "Protocol name and plain-language description",
+     "Type of PHI and the dates or period",
+     "Sponsor and researcher name, address, phone",
+     "Statement: PHI may or may not have been disclosed",
+     "Help contacting them, on request"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Every accounting:",
+   "tone": "teal",
+   "text": "six-year lookback, 60 days to respond plus one 30-day extension, first one in 12 months free."
+  }
+ ],
+ "source": "45 CFR 164.528, HIPAA Privacy Rule"
+}

@@ -1,0 +1,67 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/if-all-proper-hand-washing-steps-are-followed/diagram-render.webp",
+  "slug": "study-guides/food-safety/if-all-proper-hand-washing-steps-are-followed",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: handwashing",
+  "title": "Proper handwashing takes at least 20 seconds",
+  "subtitle": "FDA Food Code 2022 §2-301.12: 10 to 15 seconds of that is vigorous scrubbing",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "The Food Code order",
+          "items": [
+            {
+              "title": "Rinse",
+              "text": "Clean, running warm water"
+            },
+            {
+              "title": "Soap",
+              "text": "The amount the maker recommends"
+            },
+            {
+              "title": "Scrub 10-15 s",
+              "text": "Under nails, fingertips, between fingers"
+            },
+            {
+              "title": "Rinse",
+              "text": "Clean, running warm water"
+            },
+            {
+              "title": "Dry",
+              "text": "Disposable towel or approved dryer"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "20 s",
+              "label": "The whole wash, at least",
+              "tone": "ok"
+            },
+            {
+              "value": "10-15 s",
+              "label": "Vigorous scrubbing",
+              "tone": "teal"
+            },
+            {
+              "value": "85°F",
+              "label": "Sink water, 2022 code (100°F in 2017)",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "FDA Food Code 2022 §§2-301.12, 5-202.12, 6-301.12; Food Code 2017 §5-202.12; CDC"
+}

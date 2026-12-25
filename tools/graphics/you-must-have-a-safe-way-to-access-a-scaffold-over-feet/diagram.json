@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/you-must-have-a-safe-way-to-access-a-scaffold-over-feet/diagram.png",
+  "slug": "study-guides/osha-safety/you-must-have-a-safe-way-to-access-a-scaffold-over-feet",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA scaffolds",
+  "title": "Safe access is required above 2 feet",
+  "subtitle": "29 CFR 1926.451(e): when access is required, what counts, and the numbers that go with it",
+  "blocks": [
+    {"type": "bars", "unit": " ft", "max": 42, "title": "Scaffold numbers that are easy to confuse", "items": [
+      {"label": "Safe access required (more than)", "value": 2, "tone": "warn", "text": "2 ft, (e)(1)"},
+      {"label": "Ramp or walkway guardrails", "value": 6, "tone": "gray", "text": "6 ft, (e)(5)"},
+      {"label": "Fall protection (more than)", "value": 10, "tone": "bad", "text": "10 ft, (g)(1)"},
+      {"label": "Rest platforms, stairway-type ladders", "value": 12, "tone": "teal", "text": "every 12 ft, (e)(3)"},
+      {"label": "Rest platforms, hook-on and attachable", "value": 35, "tone": "teal", "text": "every 35 ft, (e)(2)"}
+    ]},
+    {"type": "callout", "label": "Never:", "tone": "bad", "text": "Crossbraces shall not be used as a means of access, 1926.451(e)(1)."}
+  ],
+  "source": "29 CFR 1926.451(e)(1)-(e)(5), (g)(1); 1910.27(a) applies Subpart L to general industry"
+}

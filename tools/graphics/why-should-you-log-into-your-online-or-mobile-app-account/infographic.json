@@ -1,0 +1,73 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/why-should-you-log-into-your-online-or-mobile-app-account/infographic-render.webp",
+ "slug": "study-guides/accounting-finance/why-should-you-log-into-your-online-or-mobile-app-account",
+ "kicker": "DoD travel card",
+ "title": "Your travel card account, handled from your phone",
+ "subtitle": "Why the vendor login matters: the bill is yours, the due date does not wait for your voucher, and the clock is fixed.",
+ "hero": {
+  "value": "5",
+  "label": "ways to get a payment to the bank on time, according to GSA SmartPay",
+  "note": "Pay on or before the statement due date, whatever your voucher status (FTR 301-52.24)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Five ways to pay Citibank",
+   "icon": "dollar",
+   "columns": ["Method", "How"],
+   "rows": [
+    ["Split disbursement", "Part of your voucher reimbursement goes straight to the bank"],
+    ["Online", "CitiManager at citimanager.com/login, 24 hours a day"],
+    ["Mobile app", "CitiManager Mobile for Apple and Android"],
+    ["Phone", "(800) 790-7206, any time in the billing cycle"],
+    ["Mail", "Citibank Government Card Services, P.O. Box 78025, Phoenix, AZ 85062-8025"]
+   ],
+   "note": "GSA SmartPay Travel Card/Account Troubleshooting Guide."
+  },
+  {
+   "type": "stats",
+   "title": "What the login gives you",
+   "icon": "eye",
+   "items": [
+    {"value": "Statements", "label": "Statements and balances online, or paperless", "icon": "layers", "tone": "blue"},
+    {"value": "Payments", "label": "Pay from your own checking or savings account", "icon": "dollar", "tone": "cyan"},
+    {"value": "Alerts", "label": "Email or text alerts, set in account settings", "icon": "alert", "tone": "blue"}
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The clock on an unpaid balance",
+   "icon": "clock",
+   "items": [
+    {"title": "Day 31: past due", "text": "Counted from the billing date (DD Form 3120).", "icon": "clock"},
+    {"title": "Day 45: pre-suspension notice", "text": "Notification under the DoD GTCC Regulations.", "icon": "info"},
+    {"title": "Day 61: delinquent and suspended", "text": "Undisputed balance still unpaid (GTCC Regulations sec. 041302).", "icon": "alert"},
+    {"title": "Day 91: delinquency notification", "text": "A further notice under the DoD GTCC Regulations.", "icon": "alert"},
+    {"title": "Day 121: account cancelled", "text": "DoD rule. GSA SmartPay training lists 126 days for the bank.", "icon": "alert"}
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Deadlines in the Statement of Understanding",
+   "icon": "law",
+   "items": [
+    {"value": "5 days", "label": "Working days after you return to file your travel voucher", "icon": "clock", "tone": "blue"},
+    {"value": "60 days", "label": "Calendar days from the statement date to dispute a charge", "icon": "check", "tone": "cyan"},
+    {"value": "3 years", "label": "Sign a new SOU every three years or at each new duty assignment", "icon": "shield", "tone": "blue"}
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Why a paid-up card gets declined",
+   "text": "GSA says the most common cause is a temporary suspension after activity that suggests fraud. The bank tries to reach you or your A/OPC first. If fraud occurred, you get a new account number."
+  }
+ ],
+ "sources": [
+  "GSA SmartPay Travel Card/Account Troubleshooting Guide",
+  "DD Form 3120, DoD GTCC Statement of Understanding",
+  "DTMO GTCC cardholder page and GTCC Regulations"
+ ]
+}

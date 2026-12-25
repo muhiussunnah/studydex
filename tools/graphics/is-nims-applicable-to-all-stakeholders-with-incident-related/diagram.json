@@ -1,0 +1,45 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/is-nims-applicable-to-all-stakeholders-with-incident-related/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/is-nims-applicable-to-all-stakeholders-with-incident-related",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "NIMS 3rd edition (2017)",
+ "title": "True: NIMS applies to all stakeholders",
+ "subtitle": "NIMS is applicable to all stakeholders with incident management and support responsibilities (p. 2)",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Who and what NIMS covers",
+    "tone": "ok",
+    "points": [
+     "All levels of government (p. 1)",
+     "Emergency responders and emergency management staff (p. 2)",
+     "NGOs, such as faith-based and community groups (p. 2)",
+     "The private sector (p. 2)",
+     "Elected and appointed officials (p. 2)",
+     "All incidents of any size, plus planned events (pp. 1-2)"
+    ]
+   },
+   "right": {
+    "title": "Why False fails: NIMS is not...",
+    "tone": "bad",
+    "points": [
+     "Only applicable to certain response personnel",
+     "Used only during large-scale incidents",
+     "Only the Incident Command System",
+     "A static system or a response plan",
+     "Each line above is from NIMS 2017, Table 1 (p. 2)"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "label": "Wording check:",
+   "tone": "teal",
+   "text": "The exam says incident-related responsibilities; NIMS says incident management and support responsibilities. Same scope, so the answer is True."
+  }
+ ],
+ "source": "FEMA, National Incident Management System, 3rd edition (2017), pp. 1-2 and Table 1"
+}

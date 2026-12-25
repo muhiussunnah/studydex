@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-phrase-expressing-the-aim-of-a-group-or-party/diagram-render.webp",
+  "slug": "study-guides/language-vocab/a-phrase-expressing-the-aim-of-a-group-or-party",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Vocabulary: word meaning",
+  "title": "A phrase expressing a group's aim is a slogan",
+  "subtitle": "From a Scottish clan's war cry to a party's goal in a few words",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "sluagh + gairm", "text": "Scottish Gaelic: army, host + cry"},
+      {"title": "slogorn", "text": "Earlier English form of the word"},
+      {"title": "slogan, 1513", "text": "First sense: a war cry, especially of a Scottish clan"},
+      {"title": "slogan today", "text": "A phrase for a group's stand or a goal to be achieved"}
+    ]},
+    {"type": "table", "title": "Which word fits \"the aim of a group or party\"?",
+     "columns": ["Word", "Merriam-Webster sense (paraphrased)", "Fit"],
+     "rows": [
+       ["Slogan", "Word or phrase for a position, stand or goal", "Best answer"],
+       ["Motto", "Short expression of a guiding principle", "Close; stresses a principle"],
+       ["Tagline", "Repeated phrase tied to a person, group or product", "Near synonym; often a product"],
+       ["Mission statement", "States the purpose or goal of an organization", "A statement, not a phrase"]
+     ], "highlight": [0]}
+  ],
+  "source": "Merriam-Webster entries: slogan, motto, tagline, mission statement"
+}

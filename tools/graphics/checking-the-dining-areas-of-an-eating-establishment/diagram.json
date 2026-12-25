@@ -1,0 +1,22 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/checking-the-dining-areas-of-an-eating-establishment/diagram-render.webp",
+  "slug": "study-guides/food-safety/checking-the-dining-areas-of-an-eating-establishment",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: dining-area check",
+  "title": "The dining-area check targets physical contamination",
+  "subtitle": "What each dining-room finding can drop into food, and the FDA Food Code 2026 rule behind it",
+  "blocks": [
+    {"type": "table", "title": "The checks in this question",
+     "columns": ["Finding", "Foreign object", "Hazard type", "Food Code rule"],
+     "rows": [
+       ["Flaking or peeling paint", "Paint chips", "Physical", "Good repair, §6-501.11"],
+       ["Broken or unshielded light bulb", "Glass fragments", "Physical", "Shatter-resistant bulbs, §6-202.11"],
+       ["Damaged wood trim or furniture", "Splinters", "Physical", "Easily cleanable surfaces, §6-101.11"]
+     ], "highlight": [0, 1, 2]},
+    {"type": "callout", "label": "Separate check:", "tone": "warn",
+     "text": "Droppings, gnaw marks and gaps under doors point to pests, a biological hazard (§§6-501.111, 6-202.15)."}
+  ],
+  "source": "FDA Food Code 2026 §§6-101.11, 6-202.11, 6-202.15, 6-501.11, 6-501.111; Annex 4 Table 3"
+}

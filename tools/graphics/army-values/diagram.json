@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/army-values/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/army-values",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Army Values",
+  "title": "LDRSHIP: the seven Army Values",
+  "subtitle": "Each letter, the value it stands for and the official one-line meaning",
+  "blocks": [
+    {"type": "table", "columns": ["Letter", "Value", "Official meaning"],
+     "rows": [
+       ["L", "Loyalty", "Bear true faith and allegiance to the Constitution, the Army, your unit and other Soldiers"],
+       ["D", "Duty", "Fulfill your obligations"],
+       ["R", "Respect", "Treat people as they should be treated"],
+       ["S", "Selfless Service", "Put the welfare of the nation, the Army and your subordinates before your own"],
+       ["H", "Honor", "Live up to the Army Values"],
+       ["I", "Integrity", "Do what is right, legally and morally"],
+       ["P", "Personal Courage", "Face fear, danger or adversity"]
+     ]}
+  ],
+  "source": "ADP 6-22, Army Leadership and the Profession, paragraph 1-71 (July 31, 2019, including Change 2, February 6, 2025)."
+}

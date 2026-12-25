@@ -1,0 +1,21 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-mission-area/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/which-of-the-following-is-a-mission-area",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "National Preparedness Goal",
+  "title": "Five mission areas, 32 core capabilities",
+  "subtitle": "Any of the five is a correct answer; Preparedness and Planning are not mission areas",
+  "blocks": [
+    {"type": "bars", "title": "Core capabilities in each mission area (shared ones counted in each)", "unit": "", "max": 16, "items": [
+      {"label": "Prevention", "value": 7, "text": "7", "tone": "teal"},
+      {"label": "Protection", "value": 11, "text": "11", "tone": "teal"},
+      {"label": "Mitigation", "value": 7, "text": "7", "tone": "teal"},
+      {"label": "Response", "value": 15, "text": "15", "tone": "teal"},
+      {"label": "Recovery", "value": 8, "text": "8", "tone": "teal"}
+    ]},
+    {"type": "callout", "label": "Not mission areas:", "text": "Planning, Public Information and Warning, and Operational Coordination are core capabilities shared by all five. Preparedness is the overall effort.", "tone": "warn"}
+  ],
+  "source": "FEMA, Mission Areas and Core Capabilities; National Preparedness Goal, 2nd ed. (2015), Table 1"
+}

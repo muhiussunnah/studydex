@@ -1,0 +1,173 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-to-get-a-security-clearance/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/how-to-get-a-security-clearance",
+ "kicker": "Security clearance",
+ "title": "Getting a security clearance: sponsors, interim checks and what is weighed",
+ "subtitle": "What it costs, who can sponsor you, what an interim clearance needs, and what adjudicators look at.",
+ "hero": {
+  "value": "$0",
+  "label": "is what an applicant pays. The government funds clearance processing, and agencies pay DCSA for the investigation",
+  "note": "U.S. Department of State, Facility Security Clearance FAQ"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What the investigation costs the agency",
+   "icon": "law",
+   "items": [
+    {
+     "value": "$455",
+     "label": "standard Tier 3 (Secret), FY2027",
+     "tone": "blue"
+    },
+    {
+     "value": "$5,890",
+     "label": "standard Tier 5 (Top Secret), FY2027",
+     "tone": "navy"
+    }
+   ],
+   "note": "DCSA rates for non-DoD customers, Federal Investigations Notice 25-03."
+  },
+  {
+   "type": "table",
+   "title": "Who can sponsor you",
+   "icon": "layers",
+   "columns": [
+    "Your route",
+    "Sponsor",
+    "What must exist first"
+   ],
+   "rows": [
+    [
+     "Federal job",
+     "The hiring agency",
+     "A conditional offer you accept"
+    ],
+    [
+     "Contractor job",
+     "A cleared company, through its FSO",
+     "A written offer, accepted in writing"
+    ],
+    [
+     "Consultant",
+     "The cleared company using you",
+     "Classified work that needs you"
+    ],
+    [
+     "Military",
+     "Your service",
+     "An application to join"
+    ],
+    [
+     "On your own",
+     "Nobody",
+     "Not possible"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Checks before temporary (interim) access",
+   "icon": "check",
+   "left": {
+    "title": "Secret",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "4 checks",
+    "caption": "before the full investigation ends",
+    "points": [
+     "Favorable review of the SF 86",
+     "US citizenship verified",
+     "Investigation opened",
+     "Favorable FBI fingerprint check"
+    ]
+   },
+   "right": {
+    "title": "Top Secret",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "6 checks",
+    "caption": "before the full investigation ends",
+    "points": [
+     "The same four checks",
+     "FBI name check",
+     "National Crime Information Center check"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The 13 things adjudicators weigh",
+   "icon": "eye",
+   "columns": [
+    "Group",
+    "SEAD 4 guidelines"
+   ],
+   "rows": [
+    [
+     "Loyalty and foreign ties",
+     "A Allegiance, B Foreign influence, C Foreign preference, L Outside activities"
+    ],
+    [
+     "Conduct",
+     "D Sexual behavior, E Personal conduct, J Criminal conduct"
+    ],
+    [
+     "Money",
+     "F Financial considerations"
+    ],
+    [
+     "Alcohol, drugs, health",
+     "G Alcohol, H Drug involvement, I Psychological conditions"
+    ],
+    [
+     "Handling information",
+     "K Protected information, M Use of IT"
+    ]
+   ],
+   "note": "Grouping by StudyDex. Letters and topics from SEAD 4, effective June 8, 2017."
+  },
+  {
+   "type": "steps",
+   "title": "If the answer is no",
+   "icon": "law",
+   "items": [
+    {
+     "title": "Get the reasons",
+     "text": "You are entitled to a written explanation.",
+     "icon": "info"
+    },
+    {
+     "title": "Reply",
+     "text": "You may reply in writing, with a lawyer at your own expense.",
+     "icon": "check"
+    },
+    {
+     "title": "Appeal",
+     "text": "A panel of at least three people hears the written appeal.",
+     "icon": "law"
+    },
+    {
+     "title": "Wait",
+     "text": "Expect at least one year before you can be considered again.",
+     "icon": "alert"
+    }
+   ],
+   "note": "E.O. 12968, section 5.2; SEAD 7, paragraph E.2.g."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Nobody can sell you one",
+   "text": "A real sponsor is an employer and never charges you for the clearance."
+  }
+ ],
+ "sources": [
+  "E.O. 12968 (60 FR 40245, August 7, 1995); 32 CFR 117.10 and 66.6",
+  "SEAD 4 (2017), SEAD 7 (2018), SEAD 8 (2020)",
+  "DCSA Federal Investigations Notice 25-03, FY2027 billing rates",
+  "U.S. Department of State, Security Clearance and FCL FAQs"
+ ]
+}

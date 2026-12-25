@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-would-indicate-cardiac-arrest-select-2/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/which-of-the-following-would-indicate-cardiac-arrest-select-2",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Recognizing cardiac arrest",
+  "title": "Unresponsive + not breathing normally = cardiac arrest",
+  "subtitle": "Gasping counts as no normal breathing. Symptoms an awake person reports point elsewhere.",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Cardiac arrest: start CPR", "tone": "bad", "points": [
+       "Does not respond to tapping and shouting",
+       "Not breathing, or only gasping (agonal breathing)",
+       "Healthcare providers: no definite pulse in 10 s",
+       "Call 911, get an AED, start compressions"]},
+     "right": {"title": "Awake with symptoms: call 911", "tone": "warn", "points": [
+       "Chest or upper body pain",
+       "Shortness of breath, dizziness",
+       "Sweatiness, nausea",
+       "Possible heart attack, which can lead to arrest"]}},
+    {"type": "callout", "label": "Agonal breathing:", "tone": "gray", "text": "Slow, irregular gasps in about 40% to 60% of out-of-hospital arrests. Treat as not breathing."}
+  ],
+  "source": "AHA 2025 Guidelines Part 7; AHA BLS Lesson Plans (2020); NHLBI Cardiac Arrest and Heart Attack"
+}

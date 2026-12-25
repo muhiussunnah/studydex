@@ -1,0 +1,90 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-percentage-of-your-gross-salary-does-the-consumer-financial/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/what-percentage-of-your-gross-salary-does-the-consumer-financial",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Personal finance: student loans",
+  "title": "CFPB: student loan payments at or under 8% of salary",
+  "subtitle": "Monthly ceiling = gross annual salary x 0.08, divided by 12 (our arithmetic)",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Monthly payment ceiling by salary",
+          "unit": "$",
+          "max": 700,
+          "items": [
+            {
+              "label": "$30,000 salary",
+              "value": 200,
+              "text": "$200/mo",
+              "tone": "teal"
+            },
+            {
+              "label": "$40,000 salary",
+              "value": 267,
+              "text": "$267/mo",
+              "tone": "teal"
+            },
+            {
+              "label": "$50,000 salary",
+              "value": 333,
+              "text": "$333/mo",
+              "tone": "teal"
+            },
+            {
+              "label": "$60,000 salary",
+              "value": 400,
+              "text": "$400/mo",
+              "tone": "teal"
+            },
+            {
+              "label": "$75,000 salary",
+              "value": 500,
+              "text": "$500/mo",
+              "tone": "teal"
+            },
+            {
+              "label": "$100,000 salary",
+              "value": 667,
+              "text": "$667/mo",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Three CFPB student debt benchmarks",
+          "columns": [
+            "What it limits",
+            "Benchmark"
+          ],
+          "rows": [
+            [
+              "Monthly payment (aid offer tool)",
+              "8% of salary"
+            ],
+            [
+              "Total debt at repayment",
+              "Under first-year salary"
+            ],
+            [
+              "High school worksheet budget",
+              "10% of gross monthly pay"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "CFPB Understanding Your Financial Aid Offer; Your Financial Path to Graduation; CFPB youth activity"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "study-guides/fema-ics-nims/which-statement-accurately-describes-one-reason-a-delegation",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "IS-200.C: delegation of authority",
+  "title": "When a delegation of authority is needed",
+  "subtitle": "Three reasons from IS-200.C, and the one case where a delegation may not be required",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Needed (any one is enough)", "tone": "ok", "points": [
+       "Incident is outside the IC's jurisdiction",
+       "Incident scope is complex or beyond existing authorities",
+       "Required by law or procedures"]},
+     "right": {"title": "May not be required", "tone": "bad", "points": [
+       "IC is acting within existing authorities (laws, agency policies, procedures)"]}},
+    {"type": "callout", "label": "NIMS 3rd ed., p. 32:", "tone": "teal", "text": "A delegation assigns the IC specific responsibilities and authorities and typically describes priorities, expectations, constraints and other considerations or guidelines."}
+  ],
+  "source": "FEMA IS-200.C Basic ICS for Initial Response; NIMS 3rd ed. (FEMA, October 2017), p. 32"
+}

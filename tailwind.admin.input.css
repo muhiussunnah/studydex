@@ -1,0 +1,81 @@
+@tailwind components;
+@tailwind utilities;
+
+/* Tailwind 3 defaults the admin classes assume, on top of the site's Tailwind 4 reset. */
+.admin-root,
+.admin-root *,
+.admin-root ::before,
+.admin-root ::after {
+  border-color: #ededec;
+}
+
+.admin-root button:not(:disabled),
+.admin-root [role='button']:not(:disabled) {
+  cursor: pointer;
+}
+
+.admin-root {
+  color-scheme: light;
+  color: #1a1a19;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* The site's global heading fonts stay out of the admin. */
+.admin-root h1,
+.admin-root h2,
+.admin-root h3,
+.admin-root h4 {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Rich editor body: the article styles the site uses, inside the admin. */
+.admin-root .sd-rte h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 1.25em 0 0.5em;
+}
+
+.admin-root .sd-rte h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 1.1em 0 0.4em;
+}
+
+.admin-root .sd-rte p {
+  margin: 0.75em 0;
+}
+
+.admin-root .sd-rte ul {
+  list-style: disc;
+  padding-left: 1.4em;
+  margin: 0.75em 0;
+}
+
+.admin-root .sd-rte ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+  margin: 0.75em 0;
+}
+
+.admin-root .sd-rte a {
+  color: #b84f06;
+  text-decoration: underline;
+}
+
+.admin-root .sd-rte blockquote {
+  border-left: 3px solid #fb9005;
+  padding-left: 1em;
+  color: #5c5c56;
+}
+
+.admin-root .sd-rte table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-root .sd-rte td,
+.admin-root .sd-rte th {
+  border: 1px solid #d9d9d6;
+  padding: 0.4em 0.6em;
+}

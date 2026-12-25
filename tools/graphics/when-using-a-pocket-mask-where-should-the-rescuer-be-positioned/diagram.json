@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-using-a-pocket-mask-where-should-the-rescuer-be-positioned/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/when-using-a-pocket-mask-where-should-the-rescuer-be-positioned",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "AHA BLS: rescue breaths",
+  "title": "One rescuer with a pocket mask kneels at the victim's side",
+  "subtitle": "The spot directly above the head is the bag-mask position, used by the second rescuer",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Pocket mask, 1 rescuer: at the side", "tone": "ok", "points": [
+       "Same spot for 30 compressions and 2 breaths",
+       "Hand nearer the head: finger and thumb on the nose edge",
+       "Other thumb on the chin edge, fingers lift the jaw",
+       "Head tilt-chin lift, press the rim, breathe over 1 s"]},
+     "right": {"title": "Bag-mask device: above the head", "tone": "gray", "points": [
+       "Rescuer directly above the victim's head",
+       "E-C clamp: C presses the mask, E lifts the jaw",
+       "In 2-rescuer CPR the compressor stays at the side",
+       "Each breath over 1 s with visible chest rise"]}},
+    {"type": "callout", "label": "Exam trap:", "tone": "bad", "text": "\"At the top of the head\" describes the bag-mask device, not the pocket mask."}
+  ],
+  "source": "AHA BLS Lesson Plans (2020), lessons 2-4; AHA 2025 Interim BLS Provider Manual Changes"
+}

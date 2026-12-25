@@ -1,0 +1,27 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/sf-50/diagram-render.webp",
+ "slug": "study-guides/government-civics/sf-50",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Notification of Personnel Action",
+ "title": "How to read an SF 50 in five looks",
+ "subtitle": "Left side: the position you came from. Right side: where you are now.",
+ "blocks": [
+  {"type": "steps", "items": [
+   {"title": "Block 5-B", "text": "What happened: hire, promotion, raise, move or exit."},
+   {"title": "Block 4", "text": "The day it took effect."},
+   {"title": "Blocks 15 to 20", "text": "Title, pay plan, series, grade, step and salary."},
+   {"title": "Blocks 24 and 34", "text": "Tenure, and competitive or excepted service."},
+   {"title": "Block 45", "text": "Remarks: probation, benefits and service credit."}
+  ]},
+  {"type": "table", "title": "Which SF 50 do you need?",
+   "columns": ["You want to...", "Use this one"],
+   "rows": [
+    ["Apply on USAJOBS as an employee", "The latest one that is not an award"],
+    ["Prove one year at your grade", "One at that grade, at least a year old"],
+    ["Come back to federal work", "Your separation SF 50, code 3xx"]
+   ]}
+ ],
+ "source": "SF 50 (Rev. 7/91); OPM processing guide, December 2026; four 2026 USAJOBS announcements"
+}

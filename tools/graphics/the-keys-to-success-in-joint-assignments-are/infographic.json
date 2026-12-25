@@ -1,0 +1,61 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/the-keys-to-success-in-joint-assignments-are/infographic-render.webp",
+ "slug": "study-guides/government-civics/the-keys-to-success-in-joint-assignments-are",
+ "kicker": "Joint duty",
+ "title": "Succeeding in a joint assignment",
+ "subtitle": "The three keys from SEJPME, what the law means by joint matters and why joint duty exists.",
+ "hero": {
+  "value": "3",
+  "label": "keys: be competent, know the people around you, know how to solve problems",
+  "note": "SEJPME Introduction to Joint Duty"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Joint matters under 10 U.S.C. 668(a)",
+   "icon": "law",
+   "items": [
+    {"title": "National military strategy", "text": "How forces support national goals.", "icon": "check"},
+    {"title": "Strategic and contingency planning", "text": "Plans for crises before they happen.", "icon": "check"},
+    {"title": "Operations under unified command", "text": "Command and control, intelligence, fires, movement and maneuver, protection or sustainment.", "icon": "check"},
+    {"title": "Planning with other agencies", "text": "National security planning with other U.S. departments and agencies.", "icon": "check"},
+    {"title": "Combined operations", "text": "Working with military forces of allied nations.", "icon": "check"}
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Goldwater-Nichols Act",
+   "icon": "shield",
+   "items": [
+    {"value": "1986", "label": "Enacted October 1, 1986, as Public Law 99-433", "icon": "clock", "tone": "blue"},
+    {"value": "8", "label": "Purposes listed in section 3 of the Act", "icon": "layers", "tone": "cyan"},
+    {"value": "Joint", "label": "One purpose: improve joint officer management policies", "icon": "check", "tone": "blue"}
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The enlisted joint courses",
+   "icon": "layers",
+   "columns": ["Course", "Role"],
+   "rows": [
+    ["New Student Orientation", "Prerequisite for both courses"],
+    ["SEJPME I (now EJPME I)", "Take first"],
+    ["SEJPME II (now EJPME II)", "Take after course I"]
+   ],
+   "note": "Renamed EJPME in May 2022; delivered on Joint Knowledge Online. Policy: CJCSI 1805.01D."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The trap option",
+   "text": "Checking the work of members from other Services is not a key to success. Each member brings their own Service's expertise to the joint team."
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 668",
+  "Pub. L. 99-433, sec. 3",
+  "Joint Staff EJPME course information; CJCSI 1805.01D"
+ ]
+}

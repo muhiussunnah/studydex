@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/stabilizing-community-lifelines-is-the-primary-effort-during/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/stabilizing-community-lifelines-is-the-primary-effort-during",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "NRF 4th edition (2019), p. 8",
+  "title": "Lifeline stabilization is the primary effort of Response",
+  "subtitle": "Stabilize first; recovery begins as lifelines stabilize",
+  "blocks": [
+    {"row": [
+      {"type": "steps", "title": "Two routes to a stable lifeline (Toolkit 2.1)", "items": [
+        {"title": "Contingency response solution", "text": "Temporary: debris clearing, mobile comms, tent hospital"},
+        {"title": "Re-establish lifeline services", "text": "Emergency repairs, generators, supply chain resumes"},
+        {"title": "Stabilized", "text": "Threats managed; basic services reach survivors"}
+      ]},
+      {"type": "table", "title": "How many lifelines?",
+       "columns": ["Version", "Count", "Food lifeline name"],
+       "rows": [
+         ["NRF 4th ed. (2019)", "7", "Food, Water, Shelter"],
+         ["Toolkit 2.1 (2023)", "8", "Food, Hydration, Shelter"]
+       ], "highlight": [0]}
+    ], "widths": [3, 2]}
+  ],
+  "source": "FEMA, NRF 4th ed. (2019), pp. 1 and 8; Community Lifelines Implementation Toolkit 2.1 (July 2023), slides 5 and 39"
+}

@@ -1,0 +1,87 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-coversheet-is-attached-to-help-protect-a-secret-document/infographic-render.webp",
+ "slug": "study-guides/government-civics/what-coversheet-is-attached-to-help-protect-a-secret-document",
+ "kicker": "Classified cover sheets",
+ "title": "SF 704: the cover sheet for a Secret document",
+ "subtitle": "What each classified cover sheet and label is for, how long the SF 704 stays on, and what it does not replace.",
+ "hero": {
+  "value": "SF 704",
+  "label": "The red SECRET cover sheet: a shield against inadvertent disclosure and a warning that Secret information is underneath",
+  "note": "32 CFR 2001.80(d)(7). National stock number 7540-01-213-7902."
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "One cover sheet per classification level",
+   "icon": "layers",
+   "items": [
+    {"value": "SF 703", "label": "Top Secret. Orange. Exceptionally grave damage if disclosed", "icon": "alert", "tone": "amber"},
+    {"value": "SF 704", "label": "Secret. Red. Serious damage if disclosed", "icon": "shield", "tone": "red"},
+    {"value": "SF 705", "label": "Confidential. Blue. Damage if disclosed", "icon": "info", "tone": "navy"}
+   ],
+   "note": "Damage levels: E.O. 13526 Sec. 1.2. Colours: NRC Announcement No. 034 (2003)."
+  },
+  {
+   "type": "steps",
+   "title": "The life of an SF 704",
+   "icon": "clock",
+   "items": [
+    {"title": "Affix it", "text": "Put it on the top of the Secret document.", "icon": "check"},
+    {"title": "Leave it on", "text": "It remains attached while the document is Secret, including when the document goes back into the container.", "icon": "shield"},
+    {"title": "Downgraded to Confidential", "text": "Replace it with the SF 705, the cover sheet for the new level.", "icon": "layers"},
+    {"title": "Declassified or destroyed", "text": "Remove it. If it is still in good condition, it may be reused.", "icon": "tool"}
+   ],
+   "note": "32 CFR 2001.80(d)(7)."
+  },
+  {
+   "type": "compare",
+   "title": "Paper gets a cover sheet, media get a label",
+   "icon": "file",
+   "left": {
+    "title": "Secret document",
+    "icon": "file",
+    "tone": "red",
+    "value": "SF 704",
+    "caption": "cover sheet on the top page",
+    "points": ["Can be removed and reused", "Comes off when the document is declassified or destroyed"]
+   },
+   "right": {
+    "title": "Secret media",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "SF 707",
+    "caption": "label on the CD, drive or other medium",
+    "points": ["Used instead of the SF 704 for media other than documents", "Once applied, it cannot be removed"]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The security standard forms in 32 CFR 2001.80",
+   "icon": "tool",
+   "columns": ["Form", "Name", "What it is for"],
+   "rows": [
+    ["SF 700", "Security Container Information", "Who to call if the container is found open; combination record"],
+    ["SF 701", "Activity Security Checklist", "End-of-day security check of a work area"],
+    ["SF 702", "Security Container Check Sheet", "Who opened, closed or checked a container, and when"],
+    ["SF 703-705", "Cover sheets", "Top Secret / Secret / Confidential documents"],
+    ["SF 706-708", "Labels", "Top Secret / Secret / Confidential media"],
+    ["SF 709", "CLASSIFIED label", "Media whose exact level is not yet decided"]
+   ],
+   "note": "The SF 901 is the cover sheet for Controlled Unclassified Information (ISOO security forms page)."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "A cover sheet is not a marking",
+   "text": "The Secret document still needs its banner, portion marks and classification authority block. Only a person with an eligibility determination, a signed SF 312 and a need-to-know may read it (E.O. 13526 Sec. 4.1(a))."
+  }
+ ],
+ "sources": [
+  "32 CFR 2001.80, Prescribed standard forms",
+  "E.O. 13526 (Dec 29, 2009), Secs. 1.2 and 4.1",
+  "NRC Announcement No. 034, May 12, 2003 (cover sheet colours)",
+  "ISOO security forms page; CDSE IF142 student guide (2024)"
+ ]
+}

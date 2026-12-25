@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/incident-objectives-that-drive-incident-operations-are-established/diagram-render.webp",
+  "slug": "study-guides/fema-ics-nims/incident-objectives-that-drive-incident-operations-are-established",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Management by objectives",
+  "title": "The IC or Unified Command sets incident objectives",
+  "subtitle": "How objectives move through each operational period of the planning cycle (NIMS 2017, Appendix A, Tab 8)",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Objectives", "text": "IC or UC develops or updates them (ICS 202)."},
+      {"title": "Strategy meeting", "text": "IC or UC gives direction to Command and General Staff."},
+      {"title": "Tactics meeting", "text": "Operations Section Chief leads; tactics and resources."},
+      {"title": "Planning meeting", "text": "Command and General Staff confirm they can support it."},
+      {"title": "IAP approval", "text": "IC or UC approves; Planning assembles the plan."}
+    ]},
+    {"type": "table", "title": "Who does what with objectives",
+     "columns": ["Role", "Part in the objectives"],
+     "rows": [
+       ["Incident Commander or Unified Command", "Establishes the objectives that drive operations"],
+       ["Operations Section", "Develops and implements strategies and tactics to meet them"],
+       ["Agency Administrator", "Briefs priorities and constraints; delegates authority"]
+     ], "highlight": [0]}
+  ],
+  "source": "NIMS 3rd ed. (FEMA, October 2017) pp. 21, 28, 107-109"
+}

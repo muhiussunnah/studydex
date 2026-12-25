@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/who-is-responsible-for-training-workers-on-the-use-of-ppe/diagram-render.webp",
+  "slug": "study-guides/osha-safety/who-is-responsible-for-training-workers-on-the-use-of-ppe",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA PPE: 29 CFR 1910.132",
+  "title": "The employer trains workers on PPE",
+  "subtitle": "Who does what under OSHA's general PPE standard",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Duty", "Who", "Rule"],
+     "rows": [
+       ["Assess hazards and certify the assessment in writing", "Employer", "1910.132(d)(1), (d)(2)"],
+       ["Select PPE that fits and tell each worker the choice", "Employer", "1910.132(d)(1)(i)-(iii)"],
+       ["Train each worker before PPE work starts", "Employer", "1910.132(f)(1)"],
+       ["Show understanding and ability to use PPE", "Worker shows, employer confirms", "1910.132(f)(2)"],
+       ["Retrain when workplace, PPE or skills change", "Employer", "1910.132(f)(3)"],
+       ["Pay for required PPE (with listed exceptions)", "Employer", "1910.132(h)"],
+       ["Wear, care for and report damaged PPE", "Worker", "OSHA 3151"]
+     ], "highlight": [2]}
+  ],
+  "source": "29 CFR 1910.132 (eCFR); OSHA 3151-02R (2023)"
+}

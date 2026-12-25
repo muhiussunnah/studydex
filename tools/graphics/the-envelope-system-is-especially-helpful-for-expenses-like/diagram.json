@@ -1,0 +1,59 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/the-envelope-system-is-especially-helpful-for-expenses-like/diagram-render.webp",
+  "slug": "study-guides/accounting-finance/the-envelope-system-is-especially-helpful-for-expenses-like",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Envelope budgeting",
+  "title": "Envelopes are for variable, everyday spending",
+  "subtitle": "Fixed bills come out of your account first; cash envelopes cap the spending that is left",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Good fit: variable, everyday",
+        "tone": "ok",
+        "points": [
+          "Groceries",
+          "Gas",
+          "Eating out",
+          "Entertainment",
+          "Clothing"
+        ]
+      },
+      "right": {
+        "title": "Poor fit: fixed bills",
+        "tone": "bad",
+        "points": [
+          "Rent or mortgage",
+          "Car or loan payments",
+          "Insurance premiums",
+          "Subscriptions and autopay",
+          "Pay these by check, debit card or online"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Make the budget",
+          "text": "Income minus bills and expenses"
+        },
+        {
+          "title": "Pay fixed bills",
+          "text": "From your account, first"
+        },
+        {
+          "title": "Fill the envelopes",
+          "text": "Cash for each variable category"
+        },
+        {
+          "title": "Spend only that cash",
+          "text": "Empty envelope means stop"
+        }
+      ]
+    }
+  ],
+  "source": "Capital One envelope budgeting guides (2026); consumer.gov Making a Budget"
+}

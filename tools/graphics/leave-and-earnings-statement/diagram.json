@@ -1,0 +1,27 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/leave-and-earnings-statement/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/leave-and-earnings-statement",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military LES",
+ "title": "The two sums on every military LES",
+ "subtitle": "Sample figures are invented. Check that your own lines add up the same way.",
+ "blocks": [
+  {"type": "steps", "items": [
+   {"title": "Add TOT ENT", "text": "$5,000: basic pay, housing, food"},
+   {"title": "Subtract TOT DED", "text": "$3,050: taxes, insurance, savings and mid-month pay"},
+   {"title": "Subtract TOT ALMT", "text": "$100: money you chose to send"},
+   {"title": "Result: EOM PAY", "text": "$1,850: your end-of-month deposit"}
+  ]},
+  {"type": "table", "title": "The leave sum, in days",
+   "columns": ["Line", "Meaning", "Sample"],
+   "rows": [
+    ["BF BAL", "Balance on October 1", "52"],
+    ["ERND minus USED", "2.5 a month, minus days taken", "+10 and -4"],
+    ["CR BAL", "What you have now", "58"],
+    ["USE/LOSE", "Forecast for Sept 30, minus 60", "18"]
+   ]}
+ ],
+ "source": "DFAS, Guide to Understanding Your LES (May 2026); 10 U.S.C. 701"
+}

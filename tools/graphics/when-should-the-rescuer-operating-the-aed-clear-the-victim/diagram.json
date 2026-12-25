@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-should-the-rescuer-operating-the-aed-clear-the-victim/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/when-should-the-rescuer-operating-the-aed-clear-the-victim",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "AHA BLS: AED use",
+  "title": "Clear the victim twice: for analysis and before the shock",
+  "subtitle": "Compressions continue until the AED analyzes and restart right after the shock",
+  "blocks": [
+    {"type": "table", "columns": ["AED step", "Clear?", "What the operator does"], "rows": [
+      ["1. Power on, attach pads", "No", "Keep compressions going until the AED is ready to analyze"],
+      ["2. Rhythm analysis", "YES", "No one touches the victim, not even the rescuer giving breaths"],
+      ["3. Shock advised", "YES", "Say \"Everybody clear,\" look, then press the shock button"],
+      ["4. After shock or no shock", "No", "Resume CPR at once, starting with compressions"]
+    ], "highlight": [1, 2]},
+    {"type": "callout", "label": "Why:", "tone": "gray", "text": "Touching the person can interfere with the AED's reading (NHLBI). The shock causes a sudden muscle contraction."}
+  ],
+  "source": "AHA BLS Lesson Plans (2020), lesson 3; NHLBI, Using an AED to save a life"
+}

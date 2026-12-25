@@ -1,0 +1,27 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-these-is-true-about-social-identity-groups/diagram-render.webp",
+  "slug": "study-guides/sociology/which-of-these-is-true-about-social-identity-groups",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Sociology: social identity",
+  "title": "What is true about social identity groups",
+  "subtitle": "They are based on the physical, social and mental characteristics of individuals",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Obvious or not", "text": "Some are visible, many are not."},
+      {"title": "Claimed or ascribed", "text": "Self-claimed and often ascribed."},
+      {"title": "Multiple", "text": "Everyone holds many at once."},
+      {"title": "Some change", "text": "Some stay fixed for life, some change."}
+    ]},
+    {"type": "table",
+     "columns": ["Statement", "Verdict"],
+     "rows": [
+       ["Based on physical, social and mental characteristics", "TRUE"],
+       ["Each person belongs to only one group", "False"],
+       ["You can always tell by looking", "False"],
+       ["Social identities never change", "False"]
+     ], "highlight": [0]}
+  ],
+  "source": "University of Michigan Program on Intergroup Relations, Social Identity Groups handout; TCNJ, Social Identity Group Categories & Characteristics"
+}

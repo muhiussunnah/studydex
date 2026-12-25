@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/cranes-and-derricks-installed-on-floating-surfaces-must-have-a/diagram.png",
+  "slug": "study-guides/osha-safety/cranes-and-derricks-installed-on-floating-surfaces-must-have-a",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA floating cranes",
+  "title": "Floating cranes must have a list and trim device",
+  "subtitle": "29 CFR 1926.1437(e): devices added for cranes and derricks on barges and other flotation",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "List and trim device", "text": "In the cab, or at the operator's station if there is no cab. (e)(1)"},
+      {"title": "Positive house lock", "text": "A positive equipment house lock. (e)(2)"},
+      {"title": "Wind indicator", "text": "Speed and direction, if a competent person finds wind is a factor. (e)(3)"}
+    ]},
+    {"type": "bars", "unit": " deg", "max": 12, "title": "Maximum list and trim, permanently attached marine equipment (Table M1)", "items": [
+      {"label": "Rated 25 tons or less", "value": 5, "tone": "teal", "text": "5 degrees"},
+      {"label": "Rated over 25 tons", "value": 7, "tone": "warn", "text": "7 degrees"},
+      {"label": "Derricks, any capacity", "value": 10, "tone": "gray", "text": "10 degrees"}
+    ]}
+  ],
+  "source": "29 CFR 1926.1437(e) and (m)(2) Table M1; land cranes on barges: (n)(3), 5 degrees or less"
+}

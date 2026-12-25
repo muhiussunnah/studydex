@@ -1,0 +1,73 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-contaminants-is-a-physical-contaminant/diagram-render.webp",
+  "slug": "study-guides/food-safety/which-of-the-following-contaminants-is-a-physical-contaminant",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: contamination",
+  "title": "A physical contaminant is a foreign object in food",
+  "subtitle": "Glass, metal, stones, bone, plastic and personal items; not chemicals and not microbes",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Physical hazards, FDA Food Code 2022 Annex 4, Table 3",
+          "columns": [
+            "Material",
+            "Injury it can cause"
+          ],
+          "rows": [
+            [
+              "Glass",
+              "Cuts, bleeding"
+            ],
+            [
+              "Metal fragments, stones",
+              "Choking, broken teeth, cuts"
+            ],
+            [
+              "Bone",
+              "Choking, trauma"
+            ],
+            [
+              "Plastic, wood",
+              "Choking, cuts, infection"
+            ],
+            [
+              "Personal effects",
+              "Choking, cuts, broken teeth"
+            ]
+          ],
+          "highlight": []
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "7-25 mm",
+              "label": "Hard or sharp object FDA treats as a hazard in ready-to-eat food",
+              "tone": "bad"
+            },
+            {
+              "value": "3 types",
+              "label": "Biological, chemical and physical hazards",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not physical:",
+      "tone": "gray",
+      "text": "Sanitizer or pesticide residue is chemical. Salmonella, norovirus and parasites are biological."
+    }
+  ],
+  "source": "FDA Food Code 2022 §1-201.10 and Annex 4; FDA CPG Sec. 555.425"
+}

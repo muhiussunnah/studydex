@@ -1,0 +1,26 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-an-arc-flash/diagram-render.webp",
+  "slug": "study-guides/osha-safety/which-of-the-following-is-true-of-an-arc-flash",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "OSHA electrical safety: arc flash",
+  "title": "An arc flash is an electrical explosion",
+  "subtitle": "Key numbers from OSHA's 2024 arc flash guidance (OSHA 4472 and 4474)",
+  "blocks": [
+    {"type": "stats", "items": [
+      {"value": "35,000 °F+", "label": "Arc temperature can exceed this", "tone": "bad"},
+      {"value": "3 ft", "label": "Most items this close burn, melt or vaporize", "tone": "warn"},
+      {"value": "1.2 cal/cm²", "label": "Incident energy at the arc flash boundary", "tone": "teal"},
+      {"value": "240 V", "label": "Equipment at or under this can still arc", "tone": "warn"}
+    ]},
+    {"type": "bars", "title": "Minimum arc rating of PPE by NFPA 70E category (2021 table in OSHA 4472)", "unit": " cal/cm²", "max": 40,
+     "items": [
+       {"label": "Category 1", "value": 4, "text": "4 cal/cm²", "tone": "teal"},
+       {"label": "Category 2", "value": 8, "text": "8 cal/cm²", "tone": "teal"},
+       {"label": "Category 3", "value": 25, "text": "25 cal/cm²", "tone": "warn"},
+       {"label": "Category 4", "value": 40, "text": "40 cal/cm²", "tone": "bad"}
+     ]}
+  ],
+  "source": "OSHA 4472-11 2024; OSHA FS-4474; 29 CFR 1910.269(l)(8); 29 CFR 1910.335"
+}

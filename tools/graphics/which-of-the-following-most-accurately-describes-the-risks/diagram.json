@@ -1,0 +1,51 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-most-accurately-describes-the-risks/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/which-of-the-following-most-accurately-describes-the-risks",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI social and behavioral research",
+ "title": "SBR risk is mostly informational, not physical",
+ "subtitle": "Three sources of risk in social and behavioral research, and where the Common Rule addresses each",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Source of risk",
+    "What goes wrong",
+    "Resulting harm",
+    "Common Rule"
+   ],
+   "rows": [
+    [
+     "Invasion of privacy",
+     "Asking about or observing private matters",
+     "Embarrassment, distress, loss of control",
+     "46.111(a)(7)"
+    ],
+    [
+     "Breach of confidentiality",
+     "Identifiable data lost, shared or compelled",
+     "Legal, financial, job, school or reputation damage",
+     "46.104(d)(2)(ii); 46.111(a)(7)"
+    ],
+    [
+     "Study procedures",
+     "Deception, stressful tasks, upsetting questions",
+     "Psychological distress",
+     "46.111(a)(1)-(2)"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "2011 Common Rule ANPRM:",
+   "tone": "teal",
+   "text": "social and behavioral studies rarely pose physical risk but may pose psychological or informational risks."
+  }
+ ],
+ "source": "45 CFR 46; Human Subjects Research Protections ANPRM, 76 FR 44512 (2011)"
+}

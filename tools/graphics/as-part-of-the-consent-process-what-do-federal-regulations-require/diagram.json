@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/as-part-of-the-consent-process-what-do-federal-regulations-require/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/as-part-of-the-consent-process-what-do-federal-regulations-require",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI: informed consent",
+ "title": "Consent must be in language subjects understand",
+ "subtitle": "45 CFR 46.116(a) sets six rules for every consent, written or oral",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "6",
+     "label": "general rules an IRB cannot alter, 46.116(a)",
+     "tone": "teal"
+    },
+    {
+     "value": "9",
+     "label": "basic elements, 46.116(b)",
+     "tone": "teal"
+    },
+    {
+     "value": "9",
+     "label": "additional elements, 46.116(c)",
+     "tone": "gray"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Rule",
+    "What it requires"
+   ],
+   "rows": [
+    [
+     "(a)(1)",
+     "Legally effective consent before involving the person"
+    ],
+    [
+     "(a)(2)",
+     "Time to consider; minimize coercion or undue influence"
+    ],
+    [
+     "(a)(3)",
+     "Information in language understandable to the subject"
+    ],
+    [
+     "(a)(4)",
+     "What a reasonable person would want to know"
+    ],
+    [
+     "(a)(5)",
+     "Key information first, organized to aid understanding"
+    ],
+    [
+     "(a)(6)",
+     "No exculpatory language waiving rights"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  }
+ ],
+ "source": "45 CFR 46.116 (2018 Requirements, general compliance date January 21, 2019)"
+}

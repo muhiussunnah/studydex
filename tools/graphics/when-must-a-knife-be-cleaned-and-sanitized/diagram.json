@@ -1,0 +1,35 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/when-must-a-knife-be-cleaned-and-sanitized/diagram-render.webp",
+  "slug": "study-guides/food-safety/when-must-a-knife-be-cleaned-and-sanitized",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: utensils",
+  "title": "When a knife must be cleaned and sanitized",
+  "subtitle": "The task triggers and time limits in FDA Food Code 2026 §4-602.11",
+  "blocks": [
+    {"type": "row", "widths": [1.15, 1], "row": [
+      {"type": "table", "title": "Clean and sanitize before...",
+       "columns": ["Trigger", "Rule"],
+       "rows": [
+         ["A different type of raw animal food", "(A)(1)"],
+         ["Switching from raw to ready-to-eat food", "(A)(2)"],
+         ["Switching from raw produce to TCS food", "(A)(3)"],
+         ["Using or storing a thermometer", "(A)(4)"],
+         ["Any use after possible contamination", "(A)(5)"],
+         ["Passing 4 hours of use with TCS food", "(C)"]
+       ], "highlight": [5]},
+      {"type": "table", "title": "Refrigerated prep room limit",
+       "columns": ["Room temperature", "Clean every"],
+       "rows": [
+         ["41°F or less", "24 hours"],
+         ["Above 41°F to 45°F", "20 hours"],
+         ["Above 45°F to 50°F", "16 hours"],
+         ["Above 50°F to 55°F", "10 hours"]
+       ]}
+    ]},
+    {"type": "callout", "label": "Every time:", "tone": "teal",
+     "text": "Cleaning means wash and rinse; sanitize after each cleaning, before the knife touches food again (§4-702.11)."}
+  ],
+  "source": "FDA Food Code 2026 §§4-602.11(A), (C), (D)(2) and 4-702.11; same rules in the 2022 edition"
+}

@@ -1,0 +1,130 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-materials-listed-are-subject-to-prepublication-review/infographic-render.webp",
+ "slug": "study-guides/government-civics/which-of-the-materials-listed-are-subject-to-prepublication-review",
+ "kicker": "Prepublication review",
+ "title": "Prepublication review, from rule to release",
+ "subtitle": "The DoD issuances behind it, who must submit, how other agencies compare, and the one narrow exemption.",
+ "hero": {
+  "value": "Lifelong",
+  "label": "DOPSR's FAQ calls prepublication review a lifelong responsibility for people who had access to DoD information",
+  "note": "Covers current, former and retired DoD employees, contractors and service members (DoDI 5230.09)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The DoD rules behind it",
+   "icon": "law",
+   "columns": [
+    "Issuance",
+    "Date",
+    "Role"
+   ],
+   "rows": [
+    [
+     "DoDI 5230.09",
+     "2019 (Change 1, 2022)",
+     "Clearance policy for public release"
+    ],
+    [
+     "DoDI 5230.29",
+     "2014 (Change 1, 2017)",
+     "Review procedures, time limits, appeals"
+    ],
+    [
+     "DTM 24-005",
+     "2024 (Change 1, 2025)",
+     "Private works by current and former staff"
+    ]
+   ],
+   "note": "DOPSR, the Defense Office of Prepublication and Security Review, performs DoD reviews."
+  },
+  {
+   "type": "stats",
+   "title": "What DOPSR looks for",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "Classified",
+     "label": "Any classified national security information",
+     "icon": "shield",
+     "tone": "red"
+    },
+    {
+     "value": "CUI",
+     "label": "Controlled Unclassified Information",
+     "icon": "layers",
+     "tone": "amber"
+    },
+    {
+     "value": "Aggregate",
+     "label": "Details that combine into a security risk",
+     "icon": "alert",
+     "tone": "blue"
+    }
+   ],
+   "note": "From CDSE's IF142 description of DOPSR's review."
+  },
+  {
+   "type": "table",
+   "title": "How other agencies scope review",
+   "icon": "info",
+   "columns": [
+    "Agency",
+    "What must be submitted"
+   ],
+   "rows": [
+    [
+     "NSA",
+     "Articles, books, book reviews, briefings, internet postings, research papers"
+    ],
+    [
+     "NRO",
+     "Material meant for unrestricted public release that relates to its mission"
+    ],
+    [
+     "ODNI",
+     "Public release about ODNI, the IC or national security, in any medium"
+    ],
+    [
+     "DOJ",
+     "Required when a nondisclosure agreement expressly provides for it (28 CFR 17.18)"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Submitting without surprises",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Send the final version",
+     "text": "A complete draft, not excerpts. NSA accepts only full, final versions.",
+     "icon": "check"
+    },
+    {
+     "title": "Include your plan",
+     "text": "Former staff can use a cover letter or email with contact details and the publication plan (DTM 24-005).",
+     "icon": "info"
+    },
+    {
+     "title": "Build in time",
+     "text": "DOPSR advises several months for long works and does not work to publishing dates.",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The narrow exemption",
+   "text": "Gardening, cooking, sports or crafts writing is exempt only when it has no link to your DoD affiliation. Mention your DoD role and it is back in scope."
+  }
+ ],
+ "sources": [
+  "CDSE, DOD Annual Security Awareness Refresher (IF142) student guide, 2024",
+  "DoDI 5230.09; DoDI 5230.29; DTM 24-005; DOPSR FAQ",
+  "NSA, NRO and ODNI prepublication review pages; 28 CFR 17.18"
+ ]
+}

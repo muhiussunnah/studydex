@@ -1,0 +1,155 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-true-of-transmitting-sensitive/infographic-render.webp",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-true-of-transmitting-sensitive",
+ "kicker": "SCI handling",
+ "title": "How SCI may and may not travel",
+ "subtitle": "Access, channels, printing, couriers and what to do when SCI is compromised.",
+ "hero": {
+  "value": "TS",
+  "label": "SCI access starts with a Top Secret clearance, plus indoctrination into the SCI program, with a separate indoctrination for each compartment",
+  "note": "DISA Cyber Awareness Challenge 2026. The Director of National Intelligence has overarching authority over SCI policy."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Which channels can carry SCI",
+   "icon": "shield",
+   "columns": [
+    "Channel",
+    "For SCI?",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "System accredited for SCI (e.g. JWICS)",
+     "Yes",
+     "DoDM 5200.01 Vol. 3, Encl. 7"
+    ],
+    [
+     "SIPRNet, even for SECRET-level SCI",
+     "No: a spill",
+     "DoDM 5200.01 Vol. 3, Encl. 7"
+    ],
+    [
+     "Approved SCI fax machine",
+     "Yes",
+     "DISA course"
+    ],
+    [
+     "Commercial overnight carrier",
+     "No",
+     "DoDM 5200.01 Vol. 3, Encl. 4"
+    ],
+    [
+     "Certified mail",
+     "No: a Confidential-level method",
+     "DoDM 5200.01 Vol. 3, Encl. 4"
+    ],
+    [
+     "Hand-carry",
+     "Only if courier-briefed and authorized",
+     "DISA course; agency policy"
+    ]
+   ],
+   "note": "Ask your Special Security Office (SSO) before you move SCI by any means."
+  },
+  {
+   "type": "steps",
+   "title": "Printing SCI",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Retrieve it promptly",
+     "text": "Collect classified pages from the printer as soon as they print.",
+     "icon": "clock"
+    },
+    {
+     "title": "Add the cover sheet",
+     "text": "Use the appropriate classification cover sheet on every document.",
+     "icon": "layers"
+    },
+    {
+     "title": "Keep it separate",
+     "text": "Make sure classified pages are not mixed with unclassified material leaving the SCIF.",
+     "icon": "eye"
+    },
+    {
+     "title": "Cover it even in open storage",
+     "text": "Cover classified documents or put them in a container, even where open storage is approved.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "navy",
+   "title": "Courier cards for classified material",
+   "text": "DD Form 2501, Courier Authorization, can identify cleared DoD personnel approved to hand-carry classified material. It is issued for no more than 2 years at a time. Authorization to courier SCI follows the DoD SCI security manual and your agency's rules."
+  },
+  {
+   "type": "steps",
+   "title": "If SCI is compromised",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Report it to your security POC",
+     "text": "A compromise is anyone without the clearance or access coming into possession of SCI, by any means.",
+     "icon": "alert"
+    },
+    {
+     "title": "Hold the details",
+     "text": "Do not describe the people, file location, system or URL until secure two-way communication is available.",
+     "icon": "eye"
+    },
+    {
+     "title": "Expect a media check",
+     "text": "After a SCIF incident, the media and the other workstations in the SCIF are analyzed for malicious code.",
+     "icon": "tool"
+    },
+    {
+     "title": "Possible refresher training",
+     "text": "If the incident was unintentional, the person may have to attend refresher security awareness training.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Inside the SCIF",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "Badge in",
+     "label": "Everyone badges in; no piggybacking; badge above the waist",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "No personal PEDs",
+     "label": "Government PEDs only when your agency expressly authorizes them",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "Blinds",
+     "label": "Monitors facing windows are turned or the blinds are closed",
+     "icon": "eye",
+     "tone": "cyan"
+    },
+    {
+     "value": "Need-to-know",
+     "label": "Check clearance and need-to-know before you share anything",
+     "icon": "shield",
+     "tone": "amber"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "DISA Cyber Awareness Challenge 2026, Information Security and Government Facilities and Resources modules",
+  "DoDM 5200.01 Vol. 3, Enclosures 4 and 7",
+  "CNSSI 4009-2022 glossary, sensitive compartmented information (via NIST CSRC)"
+ ]
+}

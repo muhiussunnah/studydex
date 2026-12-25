@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-dod-instruction-implements-the-dod-cui-program/diagram-render.webp",
+  "slug": "study-guides/dod-security-training/what-dod-instruction-implements-the-dod-cui-program",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CUI authority chain",
+  "title": "How CUI rules flow from the President to you",
+  "subtitle": "Each level implements the one above it. DoDI 5200.48 is the step that turns the federal rules into DoD duties.",
+  "blocks": [
+    {"type": "steps", "title": "From executive order to the person holding the document", "items": [
+      {"title": "EO 13556 (2010)", "text": "Creates one CUI program for the executive branch; NARA is Executive Agent"},
+      {"title": "32 CFR Part 2002 (2016)", "text": "Federal rules for marking, safeguarding, decontrol and training"},
+      {"title": "CUI Registry and Marking Handbook (2016)", "text": "NARA/ISOO list of categories, markings and how-to"},
+      {"title": "DoDI 5200.48 (2020)", "text": "The DoD CUI Program, led by USD(I&S); cancelled DoDM 5200.01 Vol. 4"},
+      {"title": "DoD Component programs", "text": "Each Component names a senior official and a program manager"}
+    ]},
+    {"row": [
+      {"type": "callout", "tone": "warn", "label": "Last link: the authorized holder", "text": "Decides at creation whether information is CUI and applies the markings (DoDI 5200.48 para. 3.6.a)."},
+      {"type": "callout", "tone": "gray", "label": "Contractors join by contract", "text": "DFARS 252.204-7012 (May 2024), NIST SP 800-171, and CMMC under 32 CFR Part 170 (Dec 2024)."}
+    ], "widths": [1, 1]}
+  ],
+  "source": "EO 13556 (75 FR 68675); 32 CFR 2002; NARA CUI Registry; CUI Marking Handbook v1.1; DoDI 5200.48; DoD IG DODIG-2021-135 and DODIG-2023-078; DFARS 252.204-7012; 32 CFR 170"
+}

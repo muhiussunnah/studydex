@@ -1,0 +1,52 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-most-accurately-describes-a-conflict/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-most-accurately-describes-a-conflict",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Responsible conduct of research",
+  "title": "Conflict of commitment: competing outside duties",
+  "subtitle": "It is about time, effort and loyalty, not money",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Conflict of commitment",
+        "tone": "ok",
+        "points": [
+          "Competing demands on time, effort and loyalty",
+          "Can exist with no money involved",
+          "Handled by institutional time and disclosure rules"
+        ]
+      },
+      "right": {
+        "title": "Conflict of interest",
+        "tone": "warn",
+        "points": [
+          "A financial interest that could bias research",
+          "Needs a financial interest or relationship",
+          "Handled by a management plan (42 CFR 50)"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "ORI's minimum time rules",
+      "items": [
+        {
+          "title": "Honor commitments",
+          "text": "Give a grant the effort you promised it"
+        },
+        {
+          "title": "No double charging",
+          "text": "Never bill two funding sources for the same time"
+        },
+        {
+          "title": "Ask first",
+          "text": "Seek advice when unsure a commitment is allowed"
+        }
+      ]
+    }
+  ],
+  "source": "NSTC research security recommended practices (January 2021); ORI Introduction to the Responsible Conduct of Research"
+}

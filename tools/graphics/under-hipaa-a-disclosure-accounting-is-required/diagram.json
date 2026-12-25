@@ -1,0 +1,20 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/under-hipaa-a-disclosure-accounting-is-required/diagram-render.webp",
+  "slug": "study-guides/health-medicine/under-hipaa-a-disclosure-accounting-is-required",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "HIPAA accounting of disclosures",
+  "title": "Research without authorization goes in the accounting",
+  "subtitle": "How each research path is treated under 45 CFR 164.528, the basis for the CITI answer",
+  "blocks": [
+    {"type": "table", "columns": ["Research path", "In the accounting?", "Rule"], "rows": [
+      ["Subject signed a HIPAA authorization", "No", "164.528(a)(1)(iv)"],
+      ["Limited data set with a data use agreement", "No", "164.528(a)(1)(viii)"],
+      ["De-identified data", "No: not PHI", "164.514(a)-(b)"],
+      ["IRB or privacy board waiver of authorization", "Yes", "164.512(i)(1)(i)"],
+      ["Review preparatory to research; decedents' data", "Yes", "164.512(i)(1)(ii)-(iii)"]], "highlight": [3, 4]},
+    {"type": "callout", "tone": "teal", "label": "50 or more people in one protocol:", "text": "the entity may list protocols instead of single disclosures (164.528(b)(4))."}
+  ],
+  "source": "45 CFR 164.512(i), 164.514 and 164.528 (eCFR, current Dec 2026); CITI research HIPAA module"
+}

@@ -1,0 +1,42 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/your-latest-shipment-of-chicken-has-some-items-with-usda/diagram-render.webp",
+  "slug": "study-guides/food-safety/your-latest-shipment-of-chicken-has-some-items-with-usda",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: receiving",
+  "title": "USDA inspection mark vs. USDA grade shield on chicken",
+  "subtitle": "Two different USDA marks: one is about wholesomeness, the other about quality",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Mark of inspection (circle)",
+        "tone": "ok",
+        "points": [
+          "Reads \"Inspected for wholesomeness by U.S. Department of Agriculture\"",
+          "Shows the plant's establishment number (9 CFR 381.96)",
+          "Means the poultry was inspected and passed",
+          "What you check to confirm an approved source"
+        ]
+      },
+      "right": {
+        "title": "Grade shield (shield)",
+        "tone": "gray",
+        "points": [
+          "Shows \"USDA\" and a grade such as A (7 CFR 70.51)",
+          "Voluntary: the applicant pays for grading (7 CFR 70.70)",
+          "Rates class, quality, quantity or condition (7 CFR 70.10)",
+          "Only given to product already inspected (7 CFR 70.13)"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "At the back door:",
+      "tone": "warn",
+      "text": "Reject items with no inspection mark. Stamped chicken must still be 41°F or below and in intact packages (Food Code §§3-202.11, 3-202.15)."
+    }
+  ],
+  "source": "9 CFR 381.96; 7 CFR 70.10, 70.13, 70.51, 70.70; FDA Food Code 2026 §§3-201.11, 3-202.11, 3-202.15"
+}

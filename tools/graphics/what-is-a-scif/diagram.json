@@ -1,0 +1,73 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-a-scif/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-a-scif",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "SCIF basics",
+ "title": "How a room becomes a SCIF",
+ "subtitle": "Accreditation, not thick walls, makes the difference. The main types then set what may stay in the room.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Sponsor",
+     "text": "Planning starts with sponsorship by an accrediting official (AO)."
+    },
+    {
+     "title": "Plan",
+     "text": "A construction security plan covers design, workers and materials."
+    },
+    {
+     "title": "Build",
+     "text": "Solid perimeter, sound protection, alarm, controlled entry."
+    },
+    {
+     "title": "Inspect",
+     "text": "The AO or a designee checks the finished site."
+    },
+    {
+     "title": "Accredit",
+     "text": "A letter sets type and storage. Review at least every 5 years."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "May SCI be stored there?",
+    "Condition"
+   ],
+   "rows": [
+    [
+     "Closed storage",
+     "Yes, in GSA-approved containers",
+     "15-minute alarm response"
+    ],
+    [
+     "Open storage",
+     "Yes, outside containers",
+     "15 minutes, or 5 without security in depth"
+    ],
+    [
+     "Secure work area",
+     "No",
+     "Cleared out when the room is empty"
+    ],
+    [
+     "Temporary secure working area",
+     "No",
+     "Under 40 hours a month, 12 months or less"
+    ],
+    [
+     "Temporary SCIF",
+     "Limited amounts",
+     "One year unless the mission justifies more"
+    ]
+   ]
+  }
+ ],
+ "source": "ICD 705; ICS 705-1; ICS 705-2; IC Tech Spec for ICD/ICS 705, version 1.5.1 (July 2021)"
+}

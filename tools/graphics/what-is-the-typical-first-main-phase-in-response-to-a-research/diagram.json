@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-typical-first-main-phase-in-response-to-a-research/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/what-is-the-typical-first-main-phase-in-response-to-a-research",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CITI research misconduct",
+ "title": "The inquiry is the first main phase",
+ "subtitle": "Phases under 42 CFR Part 93, for allegations received on or after January 1, 2026",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Assessment",
+       "text": "Promptly screen scope and credibility (93.306)."
+      },
+      {
+       "title": "Inquiry",
+       "text": "Decides if an investigation is warranted (93.307)."
+      },
+      {
+       "title": "Investigation",
+       "text": "Start within 30 days; finish in 180 (93.310-.311)."
+      },
+      {
+       "title": "Decision",
+       "text": "Institutional Deciding Official (93.314), then ORI."
+      }
+     ]
+    }
+   ],
+   "widths": [
+    1
+   ]
+  },
+  {
+   "type": "table",
+   "title": "2005 rule vs 2024 rule",
+   "columns": [
+    "Time limit",
+    "2005 rule",
+    "2024 rule"
+   ],
+   "rows": [
+    [
+     "Inquiry",
+     "60 calendar days",
+     "90 days"
+    ],
+    [
+     "Investigation start",
+     "Within 30 days",
+     "Within 30 days"
+    ],
+    [
+     "Investigation",
+     "120 days",
+     "180 days"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "42 CFR Part 93 (89 FR 76295, 2024; 70 FR 28384, 2005)"
+}

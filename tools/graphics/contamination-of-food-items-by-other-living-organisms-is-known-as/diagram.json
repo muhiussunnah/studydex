@@ -1,0 +1,23 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/contamination-of-food-items-by-other-living-organisms-is-known-as/diagram-render.webp",
+  "slug": "study-guides/food-safety/contamination-of-food-items-by-other-living-organisms-is-known-as",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: hazard types",
+  "title": "Living organisms in food = biological contamination",
+  "subtitle": "The four groups of living organisms, whether they multiply in food, and the main control for each",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Group", "Multiplies in food?", "Examples", "Main control"],
+     "rows": [
+       ["Bacteria", "Yes; some form spores or toxins", "Salmonella, Listeria, C. perfringens", "Cook, cool fast, hold at 41°F or 135°F"],
+       ["Viruses", "No; only inside a living cell", "Norovirus, hepatitis A", "Handwashing, no bare hands, exclude ill workers"],
+       ["Parasites", "No; they do not grow in food", "Anisakis, Trichinella", "Cooking; freezing fish served raw"],
+       ["Molds (fungi)", "Yes; even in the refrigerator", "Molds on fruit, jams, cured meats", "Cleanliness; discard moldy food"]
+     ], "highlight": [0, 3]},
+    {"type": "callout", "label": "Not biological:", "tone": "gray",
+     "text": "Chemical hazards are substances such as cleaners and pesticides; physical hazards are objects such as glass and metal."}
+  ],
+  "source": "FDA Food Code 2026 §1-201.10 and Annex 4 Tables 1a-1c; USDA FSIS, Molds on Food"
+}

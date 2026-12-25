@@ -1,0 +1,45 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/a-person-in-charge-pic-must-be-an/diagram-render.webp",
+  "slug": "study-guides/food-safety/a-person-in-charge-pic-must-be-an",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Food safety: management",
+  "title": "The person in charge: present, certified and able to show knowledge",
+  "subtitle": "What FDA Food Code 2026 requires of the PIC (the same core rules since 2017)",
+  "blocks": [
+    {
+      "type": "steps",
+      "title": "Five tests for a person in charge",
+      "items": [
+        {
+          "title": "Assigned",
+          "text": "Permit holder is the PIC or names one (§2-101.11(A))"
+        },
+        {
+          "title": "Present",
+          "text": "On site during all hours of operation (§2-101.11(A))"
+        },
+        {
+          "title": "Certified",
+          "text": "Certified food protection manager (§2-102.12(A))"
+        },
+        {
+          "title": "Knowledgeable",
+          "text": "Shows knowledge 1 of 3 ways (§2-102.11)"
+        },
+        {
+          "title": "In control",
+          "text": "Keeps active managerial control (§2-103.11)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Exception:",
+      "tone": "warn",
+      "text": "The regulatory authority can exempt minimal-risk establishments from the assignment and certification rules (§§2-101.11(C), 2-102.12(B))."
+    }
+  ],
+  "source": "FDA Food Code 2026 §§1-201.10, 2-101.11, 2-102.11, 2-102.12, 2-103.11"
+}

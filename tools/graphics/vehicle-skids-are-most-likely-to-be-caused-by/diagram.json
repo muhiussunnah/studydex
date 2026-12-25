@@ -1,0 +1,70 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/vehicle-skids-are-most-likely-to-be-caused-by/diagram-render.webp",
+  "slug": "study-guides/driving-dmv/vehicle-skids-are-most-likely-to-be-caused-by",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Skids",
+  "title": "Most skids start with driving too fast for conditions",
+  "subtitle": "Slow down before the surface takes your grip away; a locked wheel skid usually comes from braking too hard at too high a speed",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Handbook speed cuts on slippery roads",
+          "columns": [
+            "Condition",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Wet road",
+              "Drive 5 to 10 mph slower"
+            ],
+            [
+              "Packed snow",
+              "Cut your speed by half"
+            ],
+            [
+              "Ice",
+              "No faster than 5 mph"
+            ],
+            [
+              "Under 100 ft visibility",
+              "No faster than 30 mph"
+            ]
+          ],
+          "highlight": []
+        },
+        {
+          "type": "steps",
+          "title": "If you start to skid on ice or snow",
+          "items": [
+            {
+              "title": "Lift off slowly",
+              "text": "Ease your foot off the accelerator."
+            },
+            {
+              "title": "Stay off the brakes",
+              "text": "The handbook says do not use the brakes."
+            },
+            {
+              "title": "Steer with the skid",
+              "text": "Turn the wheel in the direction of the skid."
+            },
+            {
+              "title": "Find dry pavement",
+              "text": "Try to get a wheel onto dry road."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "California Driver's Handbook, Section 8: Safe Driving (Skids; Slippery Roads)"
+}

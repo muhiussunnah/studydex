@@ -1,0 +1,171 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/9-line-medevac/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/9-line-medevac",
+ "kicker": "9-line MEDEVAC",
+ "title": "The 9-line codes on one page",
+ "subtitle": "Brevity letters, evacuation time limits, what changes in peacetime, and the MIST report that follows.",
+ "hero": {
+  "value": "25 sec",
+  "label": "is the limit for sending lines 1 through 5 on first contact with the evacuation unit",
+  "note": "ATP 4-02.11, para 3-62 (March 2026)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "One letter, four meanings: say the line number",
+   "icon": "layers",
+   "columns": [
+    "Code",
+    "Line 3: precedence",
+    "Line 4: equipment",
+    "Line 7: marking",
+    "Line 8: nationality"
+   ],
+   "rows": [
+    [
+     "A",
+     "Urgent",
+     "None",
+     "Panels",
+     "U.S. military"
+    ],
+    [
+     "B",
+     "Urgent-Surgical",
+     "Hoist",
+     "Pyrotechnic signal",
+     "U.S. citizen"
+    ],
+    [
+     "C",
+     "Priority",
+     "Extraction equipment",
+     "Smoke signal",
+     "Non-U.S. military"
+    ],
+    [
+     "D",
+     "Routine",
+     "Ventilator",
+     "None",
+     "Non-U.S. citizen"
+    ],
+    [
+     "E",
+     "Convenience",
+     "Not used",
+     "Other",
+     "Enemy prisoner of war"
+    ]
+   ],
+   "note": "Line 5 uses L plus a number for litter patients and A plus a number for ambulatory patients."
+  },
+  {
+   "type": "bars",
+   "title": "How soon each patient should be evacuated",
+   "icon": "clock",
+   "unit": " h",
+   "max": 24,
+   "items": [
+    {
+     "label": "Urgent",
+     "value": 1,
+     "text": "1 hour",
+     "tone": "red"
+    },
+    {
+     "label": "Urgent-Surgical",
+     "value": 1,
+     "text": "1 hour",
+     "tone": "red"
+    },
+    {
+     "label": "Priority",
+     "value": 4,
+     "text": "4 hours",
+     "tone": "amber"
+    },
+    {
+     "label": "Routine",
+     "value": 24,
+     "text": "24 hours",
+     "tone": "blue"
+    }
+   ],
+   "note": "Upper limits in ATP 4-02.2, Table 2-1. Convenience has no time limit. Bars drawn to scale."
+  },
+  {
+   "type": "table",
+   "title": "Line 6 in wartime: is the pickup site safe?",
+   "icon": "shield",
+   "columns": [
+    "Code",
+    "Enemy troops",
+    "What the code tells the crew"
+   ],
+   "rows": [
+    [
+     "N",
+     "None in the area",
+     "No special warning"
+    ],
+    [
+     "P",
+     "Possibly in the area",
+     "Approach with caution"
+    ],
+    [
+     "E",
+     "In the area",
+     "Approach with caution"
+    ],
+    [
+     "X",
+     "In the area",
+     "Armed escort required"
+    ]
+   ],
+   "note": "In peacetime, line 6 gives the number and type of wounds, injuries or illnesses instead."
+  },
+  {
+   "type": "steps",
+   "title": "MIST: sent as soon as possible after the nine lines",
+   "icon": "info",
+   "items": [
+    {
+     "title": "M: mechanism of injury",
+     "text": "What caused it, such as a fall or a vehicle crash.",
+     "icon": "alert"
+    },
+    {
+     "title": "I: injury type",
+     "text": "What is wrong and where on the body.",
+     "icon": "info"
+    },
+    {
+     "title": "S: signs and symptoms",
+     "text": "Pulse, breathing, alertness and pain.",
+     "icon": "eye"
+    },
+    {
+     "title": "T: treatments given",
+     "text": "What you did, and the time a tourniquet went on.",
+     "icon": "check"
+    }
+   ],
+   "note": "A completed DD Form 1380 (TCCC Card) serves as the MIST report. Never hold the 9-line back to wait for it."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Keep the color to yourself",
+   "text": "On line 7 send only the marking method. Give or confirm the smoke or panel color when the crew contacts you, just before arrival."
+  }
+ ],
+ "sources": [
+  "ATP 4-02.2, Medical Evacuation, Table 2-1 and Appendix C (July 12, 2019)",
+  "ATP 4-02.11, Casualty Response, TCCC, and First Aid (March 23, 2026)"
+ ]
+}

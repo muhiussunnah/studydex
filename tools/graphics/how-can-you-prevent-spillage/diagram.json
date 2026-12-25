@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-can-you-prevent-spillage/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/how-can-you-prevent-spillage",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyber Awareness: prevention",
+ "title": "Prevent spillage: label it, then check before you send",
+ "subtitle": "Five checks before the send button, and the 2026 course options",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Network",
+     "text": "Approved for the level of the data?"
+    },
+    {
+     "title": "Content",
+     "text": "Attachments and hidden parts read?"
+    },
+    {
+     "title": "Marking",
+     "text": "Banner and file labels in place?"
+    },
+    {
+     "title": "Thread",
+     "text": "Older messages below checked?"
+    },
+    {
+     "title": "Recipients",
+     "text": "Official account and need-to-know?"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How can you prevent spillage? The 2026 options",
+   "columns": [
+    "Option",
+    "Verdict and reason"
+   ],
+   "rows": [
+    [
+     "Label all files with classification markings",
+     "CORRECT: on the course's prevention list"
+    ],
+    [
+     "Clear the memory of a transfer device",
+     "Wrong: purging does not lift the boundary"
+    ],
+    [
+     "Use a temporary Internet connection",
+     "Wrong: unauthorized connections risk a spill"
+    ],
+    [
+     "Do unclassified work on a classified network",
+     "Wrong: moving it off later risks a spill"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2026, Information Security; 32 CFR 2001.23"
+}

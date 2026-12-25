@@ -1,0 +1,54 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/all-information-recorded-on-the-pcr-must-be/diagram-render.webp",
+  "slug": "study-guides/health-medicine/all-information-recorded-on-the-pcr-must-be",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "EMS documentation",
+  "title": "Everything on the PCR is confidential",
+  "subtitle": "When can a HIPAA-covered EMS agency share a patient care report?",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Who asks",
+        "Allowed?",
+        "HIPAA rule"
+      ],
+      "rows": [
+        [
+          "Receiving hospital staff",
+          "Yes, for treatment",
+          "45 CFR 164.506(c)"
+        ],
+        [
+          "Billing for the transport",
+          "Yes, for payment",
+          "45 CFR 164.506(c)(1)"
+        ],
+        [
+          "Court with a court order",
+          "Only what the order authorizes",
+          "45 CFR 164.512(e)(1)(i)"
+        ],
+        [
+          "Police officer",
+          "Only if a 164.512(f) condition is met",
+          "45 CFR 164.512(f)"
+        ],
+        [
+          "Friends, media, social media",
+          "No",
+          "45 CFR 164.502(a)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Minimum necessary:",
+      "tone": "gray",
+      "text": "limit each disclosure to what the purpose needs. Disclosures to a provider for treatment are exempt (164.502(b))."
+    }
+  ],
+  "source": "45 CFR 160.103, 164.502, 164.506, 164.512 (eCFR, Dec. 2026)"
+}

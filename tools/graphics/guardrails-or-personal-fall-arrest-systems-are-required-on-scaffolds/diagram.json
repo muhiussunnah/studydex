@@ -1,0 +1,78 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/guardrails-or-personal-fall-arrest-systems-are-required-on-scaffolds/diagram-render.webp",
+  "slug": "study-guides/osha-safety/guardrails-or-personal-fall-arrest-systems-are-required-on-scaffolds",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Scaffold fall protection",
+  "title": "Scaffolds: protection above 10 feet",
+  "subtitle": "29 CFR 1926.451(g)(1) compared with other OSHA fall protection triggers",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Height that triggers fall protection",
+          "type": "bars",
+          "unit": " ft",
+          "max": 10,
+          "items": [
+            {
+              "label": "General industry, 1910.28",
+              "value": 4,
+              "tone": "gray",
+              "text": "4 ft"
+            },
+            {
+              "label": "Construction, 1926.501",
+              "value": 6,
+              "tone": "gray",
+              "text": "6 ft"
+            },
+            {
+              "label": "Scaffolds, 1926.451",
+              "value": 10,
+              "tone": "teal",
+              "text": "Over 10 ft"
+            }
+          ]
+        },
+        {
+          "title": "Which system above 10 ft",
+          "type": "table",
+          "columns": [
+            "Scaffold",
+            "System"
+          ],
+          "rows": [
+            [
+              "1- or 2-point swing stage",
+              "Both"
+            ],
+            [
+              "Boatswains' chair, float, needle beam, catenary, ladder jack",
+              "PFAS"
+            ],
+            [
+              "Frame, tube and coupler, mobile, interior hung",
+              "Either one"
+            ]
+          ],
+          "highlight": [
+            0
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Guardrail:",
+      "tone": "ok",
+      "text": "Toprail 38 to 45 in on supported scaffolds placed in service after Jan 1, 2000, 1926.451(g)(4)(ii)."
+    }
+  ],
+  "source": "29 CFR 1926.451(g); 1926.501(b)(1); 1910.28(b)(1)"
+}

@@ -1,0 +1,66 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-long-does-a-security-clearance-last/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/how-long-does-a-security-clearance-last",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Security clearance",
+ "title": "A clearance has no fixed expiry date",
+ "subtitle": "While you hold the job, continuous vetting applies. Once you leave, a clock starts.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "While you are in the job",
+   "columns": [
+    "Level",
+    "Old reinvestigation deadline",
+    "Today"
+   ],
+   "rows": [
+    [
+     "Top Secret, SCI",
+     "5 years",
+     "Continuous vetting"
+    ],
+    [
+     "Secret",
+     "10 years",
+     "Continuous vetting"
+    ],
+    [
+     "Confidential",
+     "15 years",
+     "Continuous vetting"
+    ]
+   ]
+  },
+  {
+   "type": "ranges",
+   "title": "After you leave: months away",
+   "unit": " mo",
+   "min": 0,
+   "max": 60,
+   "items": [
+    {
+     "label": "Re-approval, current rules",
+     "lo": 0,
+     "hi": 24,
+     "tone": "ok"
+    },
+    {
+     "label": "Lighter check, incoming rules",
+     "lo": 0,
+     "hi": 36,
+     "tone": "teal"
+    },
+    {
+     "label": "More checks, incoming rules",
+     "lo": 36,
+     "hi": 60,
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "32 CFR 147 (1998); E.O. 12968 s. 3.3(d); 32 CFR 156.5; CDSE IF142 (2024); DCSA FIN 26-02; GAO-25-107325. Over 60 months: start again."
+}

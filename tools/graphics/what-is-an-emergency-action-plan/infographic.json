@@ -1,0 +1,137 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-an-emergency-action-plan/infographic-render.webp",
+ "slug": "study-guides/osha-safety/what-is-an-emergency-action-plan",
+ "kicker": "Emergency action plan",
+ "title": "What an emergency action plan must cover",
+ "subtitle": "The six required elements of 29 CFR 1910.38(c), the duties around them, and how an EAP differs from its neighbors.",
+ "hero": {
+  "value": "6",
+  "label": "elements are the minimum in every emergency action plan an OSHA standard requires",
+  "note": "29 CFR 1910.38(c)(1) to (c)(6)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The six required elements",
+   "icon": "check",
+   "columns": [
+    "Paragraph",
+    "Your plan must say"
+   ],
+   "rows": [
+    [
+     "(c)(1)",
+     "How to report a fire or other emergency"
+    ],
+    [
+     "(c)(2)",
+     "How to evacuate: type of evacuation and exit routes"
+    ],
+    [
+     "(c)(3)",
+     "What employees do who stay for critical operations"
+    ],
+    [
+     "(c)(4)",
+     "How everyone is accounted for afterward"
+    ],
+    [
+     "(c)(5)",
+     "What employees with rescue or medical duties do"
+    ],
+    [
+     "(c)(6)",
+     "Who to ask about the plan, by name or job title"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "When to review the plan with each employee",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "At the start",
+     "text": "When the plan is developed, or when the employee is first assigned to a job.",
+     "icon": "check"
+    },
+    {
+     "title": "When duties change",
+     "text": "When the employee's responsibilities under the plan change.",
+     "icon": "check"
+    },
+    {
+     "title": "When the plan changes",
+     "text": "Every time the plan itself is changed.",
+     "icon": "check"
+    }
+   ],
+   "note": "29 CFR 1910.38(f). OSHA's eTool also recommends yearly retraining."
+  },
+  {
+   "type": "stats",
+   "title": "Numbers worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "value": "10",
+     "label": "employees or fewer: the plan may be oral",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "1 per 20",
+     "label": "evacuation warden to employees, OSHA's suggested ratio",
+     "icon": "shield",
+     "tone": "navy"
+    },
+    {
+     "value": "2 months",
+     "label": "between tests of an unsupervised employee alarm",
+     "icon": "clock",
+     "tone": "cyan"
+    }
+   ],
+   "note": "29 CFR 1910.38(b); Appendix to Subpart E (nonmandatory); 1910.165(d)(2)."
+  },
+  {
+   "type": "table",
+   "title": "Three plans people mix up",
+   "icon": "layers",
+   "columns": [
+    "Plan",
+    "Purpose",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Emergency action plan",
+     "Get people out and account for them",
+     "29 CFR 1910.38"
+    ],
+    [
+     "Fire prevention plan",
+     "Control fuel and ignition sources",
+     "29 CFR 1910.39"
+    ],
+    [
+     "Emergency response plan",
+     "Guide employees who respond to a release",
+     "29 CFR 1910.120(q)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Decide how you will count heads",
+   "text": "OSHA's eTool says to report the names and last known locations of anyone missing to the person in charge, and to count visitors too."
+  }
+ ],
+ "sources": [
+  "29 CFR 1910.38, 1910.39, 1910.120, 1910.165 and Appendix to Subpart E, eCFR current to December 21, 2026",
+  "OSHA Evacuation Plans and Procedures eTool"
+ ]
+}

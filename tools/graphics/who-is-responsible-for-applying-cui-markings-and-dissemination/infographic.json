@@ -1,0 +1,122 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/who-is-responsible-for-applying-cui-markings-and-dissemination/infographic-render.webp",
+ "slug": "study-guides/government-civics/who-is-responsible-for-applying-cui-markings-and-dissemination",
+ "kicker": "CUI marking responsibility",
+ "title": "Marking CUI is the creator's job, and it is often skipped",
+ "subtitle": "Who applies CUI markings and dissemination instructions, what the DoD block contains, and what the DoD Inspector General found.",
+ "hero": {
+  "value": "48%",
+  "label": "of 300 sampled DoD documents containing CUI had no designation indicator, a marking the authorized holder applies",
+  "note": "DoD Inspector General, DODIG-2023-078 (June 1, 2023), nonstatistical sample from 10 DoD Components."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "What the DoD IG found missing",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Documents with no CUI header and footer (139 of 300)",
+     "value": 46,
+     "text": "46%",
+     "tone": "amber"
+    },
+    {
+     "label": "Documents with no designation indicator (145 of 300)",
+     "value": 48,
+     "text": "48%",
+     "tone": "amber"
+    },
+    {
+     "label": "Documents with improper portion marking (26 of 300)",
+     "value": 9,
+     "text": "9%",
+     "tone": "amber"
+    },
+    {
+     "label": "CUI emails with no CUI header and footer (27 of 31)",
+     "value": 87,
+     "text": "87%",
+     "tone": "red"
+    },
+    {
+     "label": "CUI emails with no designation indicator (13 of 31)",
+     "value": 42,
+     "text": "42%",
+     "tone": "red"
+    }
+   ],
+   "note": "DODIG-2023-078. Samples are nonstatistical, so the rates describe the sample, not all of DoD."
+  },
+  {
+   "type": "table",
+   "title": "The DoD designation indicator block",
+   "icon": "file",
+   "columns": [
+    "Line",
+    "What goes on it"
+   ],
+   "rows": [
+    [
+     "Controlled by",
+     "The DoD Component (left off if the letterhead shows it)"
+    ],
+    [
+     "Controlled by",
+     "The office that made the CUI determination"
+    ],
+    [
+     "CUI Category",
+     "Every CUI category in the document"
+    ],
+    [
+     "Dissemination",
+     "A limited dissemination control or a distribution statement"
+    ],
+    [
+     "POC",
+     "A name and phone number, or an office mailbox"
+    ]
+   ],
+   "note": "DoDI 5200.48 para 3.4.f. DoD banners carry only CUI; categories go in this block."
+  },
+  {
+   "type": "steps",
+   "title": "If you receive CUI rather than create it",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Follow the markings",
+     "text": "Safeguard and share it as the banner and dissemination instructions say.",
+     "icon": "check"
+    },
+    {
+     "title": "Report bad markings",
+     "text": "Notify the sender or designating agency and ask for a properly marked copy (32 CFR 2002.20(a)(3)).",
+     "icon": "alert"
+    },
+    {
+     "title": "Mark what you create from it",
+     "text": "A new document built from CUI is your creation, so you mark it.",
+     "icon": "tool"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "law",
+   "tone": "amber",
+   "title": "No OCA for CUI",
+   "text": "Original classification authorities decide what is classified under E.O. 13526. CUI comes from laws, regulations and government-wide policies listed in the CUI Registry, so the person who creates the information is the one who identifies and marks it."
+  }
+ ],
+ "sources": [
+  "DoDI 5200.48 (March 6, 2020), paras 3.4 and 3.6.a",
+  "DoD IG, DODIG-2023-078 (June 1, 2023)",
+  "32 CFR 2002.4 and 2002.20",
+  "NARA CUI Registry"
+ ]
+}

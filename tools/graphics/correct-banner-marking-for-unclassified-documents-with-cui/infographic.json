@@ -1,0 +1,36 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/correct-banner-marking-for-unclassified-documents-with-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/correct-banner-marking-for-unclassified-documents-with-cui",
+ "kicker": "CUI markings",
+ "title": "How to mark a DoD document that contains CUI",
+ "subtitle": "The banner, the designation block, and where the mark goes on emails, slides, drives and photos.",
+ "hero": {"value": "CUI", "label": "is the whole banner on an unclassified DoD document: three letters, top and bottom", "note": "DoDI 5200.48, paragraph 3.4 (March 6, 2020)"},
+ "sections": [
+  {"type": "steps", "title": "The designation block, line by line", "icon": "info", "items": [
+    {"title": "Controlled by", "text": "The DoD Component and the office that decided the information is CUI.", "icon": "shield"},
+    {"title": "CUI Category", "text": "Every category in the document, for example PRVCY or CTI.", "icon": "layers"},
+    {"title": "Distribution or dissemination", "text": "A distribution statement or a limited dissemination control such as NOFORN. One or the other.", "icon": "eye"},
+    {"title": "POC", "text": "A phone number or an office mailbox.", "icon": "check"}],
+   "note": "Four-line layout from the December 2024 DoD CUI Marking Guide. It goes on the first page or cover."},
+  {"type": "table", "title": "Where the mark goes", "icon": "layers", "columns": ["Format", "Position"], "rows": [
+    ["Email", "First line and last line of the message"],
+    ["Slide deck", "Top and bottom of each slide, block on the title slide"],
+    ["Spreadsheet", "Header and/or footer"],
+    ["USB stick", "SF 903 label, about 2.125 x 0.625 in"],
+    ["Hard drive or disc", "SF 902 label, about 2.125 x 1.25 in"],
+    ["Photo", "Watermark, or the back of a print"],
+    ["Video or audio", "Notice at the start of the recording"],
+    ["Envelope", "Nothing on the outside"]],
+   "note": "DoD CUI Marking Guide (Dec 2024), DCSA job aid, NARA media, photo and package guidance."},
+  {"type": "compare", "title": "Banner or designation block?", "icon": "alert",
+   "left": {"title": "In the banner", "icon": "check", "tone": "navy", "value": "CUI", "caption": "and nothing else", "points": ["Same on every page", "No U or UNCLASSIFIED in front", "No SP- category", "No NOFORN or FED ONLY"]},
+   "right": {"title": "In the block", "icon": "info", "tone": "blue", "value": "Details", "caption": "first page or cover only", "points": ["Who controls it", "CUI categories", "Dissemination control", "Point of contact"]}},
+  {"type": "stats", "title": "How often the marks are missing", "icon": "eye", "items": [
+    {"value": "27 of 31", "label": "sampled CUI emails had no CUI header and footer", "icon": "alert", "tone": "amber"},
+    {"value": "145 of 300", "label": "sampled CUI documents had no designation indicator", "icon": "alert", "tone": "blue"}],
+   "note": "DoD Inspector General audit DODIG-2023-078 (June 1, 2023), nonstatistical samples."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "Secret document with CUI inside", "text": "The DoD banner stays SECRET. Mark the CUI-only paragraphs (CUI), add the designation block and note the CUI in the first-page warning box."}
+ ],
+ "sources": ["DoDI 5200.48 (March 6, 2020); DoD CUI Marking Guide (December 2024)", "32 CFR 2002.20; CUI Notice 2019-01; NARA audio, photo and video markings", "DoD Inspector General, DODIG-2023-078 (June 1, 2023)"]
+}

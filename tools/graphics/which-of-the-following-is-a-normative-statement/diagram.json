@@ -1,0 +1,65 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-a-normative-statement/diagram-render.webp",
+  "slug": "study-guides/economics/which-of-the-following-is-a-normative-statement",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Economics: positive vs normative",
+  "title": "A normative statement says how things should be",
+  "subtitle": "Ask: could data, at least in principle, prove it true or false?",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Positive statement",
+        "points": [
+          "Describes the world as it is",
+          "Can be tested, at least in principle",
+          "Still positive even when it is false",
+          "Words: is, was, causes, increases"
+        ],
+        "tone": "ok"
+      },
+      "right": {
+        "title": "Normative statement",
+        "points": [
+          "Describes how the world should be",
+          "Rests on values, not facts",
+          "Cannot be proven true or false",
+          "Words: should, ought, too high, fair"
+        ],
+        "tone": "warn"
+      }
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Statement",
+        "Type"
+      ],
+      "rows": [
+        [
+          "The federal minimum wage should be raised",
+          "Normative"
+        ],
+        [
+          "U.S. unemployment was 4.0% in November 2026 (BLS)",
+          "Positive"
+        ],
+        [
+          "The federal minimum wage is $7.25 an hour (DOL)",
+          "Positive"
+        ],
+        [
+          "Unemployment is too high",
+          "Normative"
+        ]
+      ],
+      "highlight": [
+        0,
+        3
+      ]
+    }
+  ],
+  "source": "OpenStax Principles of Economics 3e, 2.3; BLS Employment Situation, Nov 2026; DOL Wage and Hour Division"
+}

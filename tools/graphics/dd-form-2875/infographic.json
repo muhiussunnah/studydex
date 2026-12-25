@@ -1,0 +1,162 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/dd-form-2875/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/dd-form-2875",
+ "kicker": "DoD system access",
+ "title": "DD Form 2875 on one page",
+ "subtitle": "The form is on its way out. What replaces it, what changed in 2022, and what to check before you send it.",
+ "hero": {
+  "value": "2027",
+  "label": "is the year the Navy and Marine Corps stop using the form: September 30, for unclassified systems.",
+  "note": "MARADMIN 541/26 and ALNAV 037/26. After that, only with a waiver."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Is the form still used?",
+   "icon": "clock",
+   "columns": [
+    "Where",
+    "Status in December 2026"
+   ],
+   "rows": [
+    [
+     "Army systems",
+     "PDF refused since August 25, 2025"
+    ],
+    [
+     "Navy and Marine Corps",
+     "Allowed until each system moves online"
+    ],
+    [
+     "Marine Corps finance (DAI)",
+     "Online requests since September 16, 2026"
+    ],
+    [
+     "Other DoD systems",
+     "Moving online. Ask the system owner"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Where the old blocks went",
+   "icon": "layers",
+   "columns": [
+    "Item",
+    "2009 edition",
+    "May 2022"
+   ],
+   "rows": [
+    [
+     "Supervisor's signature",
+     "18",
+     "17d"
+    ],
+    [
+     "Information owner's signature",
+     "21",
+     "18a"
+    ],
+    [
+     "ISSO's signature",
+     "22",
+     "19b"
+    ],
+    [
+     "Optional information",
+     "27",
+     "21"
+    ],
+    [
+     "Type of investigation",
+     "28",
+     "22"
+    ],
+    [
+     "Clearance, now access level",
+     "28b",
+     "22c"
+    ],
+    [
+     "IT level designation",
+     "28c",
+     "Removed"
+    ],
+    [
+     "Continuous evaluation date",
+     "None",
+     "22b"
+    ]
+   ],
+   "note": "2009 numbers as listed in the DPAS instructions for that edition."
+  },
+  {
+   "type": "compare",
+   "title": "Block 14: which box?",
+   "icon": "shield",
+   "left": {
+    "title": "Authorized",
+    "icon": "check",
+    "value": "User",
+    "points": [
+     "Normal access to do your job in the system",
+     "You cannot change how it is set up"
+    ]
+   },
+   "right": {
+    "title": "Privileged",
+    "icon": "alert",
+    "value": "Admin",
+    "points": [
+     "You can change configuration, parameters or settings",
+     "Expect an extra signed agreement"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Check these before you send it",
+   "icon": "check",
+   "columns": [
+    "Block",
+    "Check"
+   ],
+   "rows": [
+    [
+     "5",
+     "A work email in your own name"
+    ],
+    [
+     "10",
+     "Box ticked and training date filled in"
+    ],
+    [
+     "16",
+     "Need-to-know box ticked"
+    ],
+    [
+     "16a",
+     "Contractors: company, contract number, end date"
+    ],
+    [
+     "22c",
+     "The access you have, not only your eligibility"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Added a password to the PDF?",
+   "text": "Then the form counts as Controlled Unclassified Information. Set the marking at the top to CUI."
+  }
+ ],
+ "sources": [
+  "DD Form 2875, May 2022 edition, with instructions",
+  "MARADMIN 541/26 (October 30, 2026) and MARADMIN 453/26",
+  "Army CIO policy memo CS-SEC-SC-086 (August 25, 2025)",
+  "SPOT form instructions (August 25, 2025); DPAS instructions"
+ ]
+}

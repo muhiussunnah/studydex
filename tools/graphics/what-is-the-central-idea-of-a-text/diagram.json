@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-central-idea-of-a-text/diagram-render.webp",
+  "slug": "study-guides/literature-writing/what-is-the-central-idea-of-a-text",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Reading: central idea",
+  "title": "Central idea: the main point the whole text develops",
+  "subtitle": "How Common Core reading standard 2 grows from grade 3 to grade 12",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Grade", "Standard", "What you are asked to do"],
+     "rows": [
+       ["3-4", "RI.3.2, RI.4.2", "Find the main idea and show how key details support it"],
+       ["5", "RI.5.2", "Find two or more main ideas and their key details"],
+       ["6", "RI.6.2", "Find a central idea, how details convey it; summarize without opinion"],
+       ["7", "RI.7.2", "Find two or more central ideas; analyze their development"],
+       ["8, 9-10", "RI.8.2, RI.9-10.2", "Find a central idea; analyze its development over the text"],
+       ["11-12", "RI.11-12.2", "Find two or more central ideas; show how they interact and build"]
+     ], "highlight": [2]},
+    {"type": "callout", "label": "Formula:", "tone": "teal", "text": "topic + what the author says about it, supported by details from the whole text = central idea"}
+  ],
+  "source": "Common Core State Standards for English Language Arts, Reading: Informational Text, standard 2"
+}

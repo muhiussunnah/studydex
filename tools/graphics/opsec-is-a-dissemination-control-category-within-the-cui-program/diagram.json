@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/opsec-is-a-dissemination-control-category-within-the-cui-program/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/opsec-is-a-dissemination-control-category-within-the-cui-program",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "OPSEC and CUI",
+ "title": "What it is, and who may have it",
+ "subtitle": "A CUI category and a dissemination control answer different questions",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "CUI category: what is it?",
+    "tone": "teal",
+    "points": [
+     "OPSEC, PRVCY, CTI",
+     "Backed by a law, regulation or policy",
+     "Every CUI document has at least one"
+    ]
+   },
+   "right": {
+    "title": "Dissemination control: who may have it?",
+    "tone": "warn",
+    "points": [
+     "NOFORN, FED ONLY, DL ONLY",
+     "Added only when justified",
+     "OPSEC is not on this list"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Both on one DoD block",
+   "columns": [
+    "Line",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Controlled by",
+     "Your Component and office"
+    ],
+    [
+     "CUI Category",
+     "OPSEC"
+    ],
+    [
+     "Distribution/Dissemination Control",
+     "FEDCON"
+    ],
+    [
+     "POC",
+     "Office mailbox"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "NARA CUI Registry, category and dissemination control pages; DoD Mandatory CUI Training"
+}

@@ -1,0 +1,146 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/osha-300-log/infographic-render.webp",
+ "slug": "study-guides/osha-safety/osha-300-log",
+ "kicker": "OSHA 300, 300A and 301",
+ "title": "The OSHA recordkeeping year on one page",
+ "subtitle": "Three forms, every deadline, who files online, and the rate math.",
+ "hero": {
+  "value": "8 hrs",
+  "label": "to report a work-related death to OSHA, even if your business is exempt from keeping the 300 Log",
+  "note": "29 CFR 1904.39. The limit is 24 hours for an in-patient hospitalization, amputation or loss of an eye."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Three forms, three jobs",
+   "icon": "layers",
+   "columns": [
+    "Form",
+    "What it is",
+    "Scope"
+   ],
+   "rows": [
+    [
+     "300",
+     "Log of Work-Related Injuries and Illnesses",
+     "One or two lines per case"
+    ],
+    [
+     "301",
+     "Injury and Illness Incident Report",
+     "One full report per case"
+    ],
+    [
+     "300A",
+     "Summary of Work-Related Injuries and Illnesses",
+     "Yearly totals, certified and posted"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Dates for 2026 records",
+   "icon": "clock",
+   "columns": [
+    "When",
+    "What"
+   ],
+   "rows": [
+    [
+     "Within 7 calendar days",
+     "Enter each recordable case on Forms 300 and 301"
+    ],
+    [
+     "January 2, 2027",
+     "OSHA's Injury Tracking Application opens for 2026 data"
+    ],
+    [
+     "February 1, 2027",
+     "Post the signed 300A by this date"
+    ],
+    [
+     "March 2, 2027",
+     "Electronic filing due, if your establishment is covered"
+    ],
+    [
+     "April 30, 2027",
+     "Keep the 300A posted until this date"
+    ],
+    [
+     "December 31, 2031",
+     "Keep the 2026 forms until this date (five years)"
+    ]
+   ],
+   "note": "29 CFR 1904.29, 1904.32, 1904.33, 1904.41; OSHA ITA FAQs. The 2031 date is our arithmetic."
+  },
+  {
+   "type": "table",
+   "title": "Who files electronically",
+   "icon": "info",
+   "columns": [
+    "Employees at the establishment",
+    "Industry",
+    "Send"
+   ],
+   "rows": [
+    [
+     "20 to 249",
+     "Listed in Appendix A to Subpart E",
+     "300A data"
+    ],
+    [
+     "250 or more",
+     "Any that must keep records",
+     "300A data"
+    ],
+    [
+     "100 or more",
+     "Listed in Appendix B to Subpart E",
+     "300A, 300 and 301 data"
+    ]
+   ],
+   "note": "Count everyone employed at any time in the previous calendar year (29 CFR 1904.41)."
+  },
+  {
+   "type": "compare",
+   "title": "TRIR and DART: an invented example",
+   "icon": "info",
+   "left": {
+    "title": "TRIR",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "5.0",
+    "caption": "3 recordable cases x 200,000 / 120,000 hours",
+    "points": [
+     "Counts every recordable case",
+     "200,000 = 100 people x 40 hours x 50 weeks"
+    ]
+   },
+   "right": {
+    "title": "DART",
+    "icon": "clock",
+    "tone": "blue",
+    "value": "3.3",
+    "caption": "2 cases x 200,000 / 120,000 hours",
+    "points": [
+     "Counts only days away, restricted work or job transfer",
+     "Always equal to or lower than TRIR"
+    ]
+   },
+   "note": "Formulas: Bureau of Labor Statistics. Example numbers are invented; the arithmetic is ours."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Six kinds of case stay nameless",
+   "text": "Write \"privacy case\" instead of the name for injuries to intimate body parts, sexual assault, mental illness, HIV, hepatitis or TB, contaminated needlesticks, and other illnesses when the employee asks."
+  }
+ ],
+ "sources": [
+  "29 CFR Part 1904, eCFR current to December 21, 2026",
+  "OSHA Injury Tracking Application FAQs",
+  "BLS, How to Compute a Firm's Incidence Rate"
+ ]
+}

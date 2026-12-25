@@ -1,0 +1,67 @@
+{
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-maximum-interval-for-pausing-chest-compressions/diagram-render.webp",
+  "slug": "study-guides/first-aid-cpr/what-is-the-maximum-interval-for-pausing-chest-compressions",
+  "kicker": "CPR pause limits",
+  "title": "Keep every pause in compressions under 10 seconds",
+  "subtitle": "Where the 10-second limit and the other pause rules sit in the AHA 2025 Guidelines",
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "Under 10 s",
+          "label": "any pause, infants and children",
+          "tone": "bad"
+        },
+        {
+          "value": "10 s",
+          "label": "longest adult pulse check",
+          "tone": "warn"
+        },
+        {
+          "value": "2 min",
+          "label": "between rhythm checks and swaps",
+          "tone": "teal"
+        },
+        {
+          "value": "60%",
+          "label": "minimum compression fraction",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Each reason to pause and its rule",
+      "columns": [
+        "Reason to pause",
+        "AHA 2025 rule"
+      ],
+      "rows": [
+        [
+          "Pulse or rhythm check",
+          "No more than 10 s; restart if no definite pulse"
+        ],
+        [
+          "2 breaths, adult, no advanced airway",
+          "Pause to give 2 breaths, each over 1 s"
+        ],
+        [
+          "Shock from the AED",
+          "Keep pre- and post-shock pauses as short as possible"
+        ],
+        [
+          "Switching compressors",
+          "About every 2 min when 2 or more rescuers"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    }
+  ],
+  "source": "AHA 2025 Guidelines Part 6, section 7.2; Part 7, section 7.2"
+}

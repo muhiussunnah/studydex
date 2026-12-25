@@ -1,0 +1,69 @@
+{
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/it-cybersecurity/which-of-the-following-is-an-example-of-two-factor-authentication",
+ "kicker": "Two-factor authentication",
+ "title": "Two factors = two different types of credential",
+ "subtitle": "Pick credentials from two different boxes: possess, know, are",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "Possess",
+     "label": "Common Access Card (CAC), security token"
+    },
+    {
+     "value": "Know",
+     "label": "Password or Personal Identification Number (PIN)"
+    },
+    {
+     "value": "Are",
+     "label": "Fingerprint or face"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Option",
+    "Factor types",
+    "Two-factor?"
+   ],
+   "rows": [
+    [
+     "Password and fingerprint (2026 answer)",
+     "Know + are",
+     "Yes"
+    ],
+    [
+     "CAC and PIN (2025 answer)",
+     "Possess + know",
+     "Yes"
+    ],
+    [
+     "Password and PIN",
+     "Know + know",
+     "No"
+    ],
+    [
+     "Fingerprint and face ID",
+     "Are + are",
+     "No"
+    ],
+    [
+     "CAC and security token",
+     "Possess + possess",
+     "No"
+    ]
+   ],
+   "highlight": [
+    0,
+    1
+   ]
+  }
+ ],
+ "source": "DISA Cyber Awareness Challenge 2025 and 2026 knowledge checks and Identity Authentication lesson",
+ "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-is-an-example-of-two-factor-authentication/diagram-render.webp"
+}

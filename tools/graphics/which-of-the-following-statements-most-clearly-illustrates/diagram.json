@@ -1,0 +1,24 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-of-the-following-statements-most-clearly-illustrates/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/which-of-the-following-statements-most-clearly-illustrates",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "CITI: Belmont principles",
+  "title": "Beneficence is the risk-benefit principle",
+  "subtitle": "Each Belmont principle has its own application and its own kind of statement",
+  "blocks": [
+    {"type": "table",
+     "columns": ["Principle", "Applied through", "A statement that fits"],
+     "rows": [
+       ["Respect for persons", "Informed consent", "Each participant decides voluntarily, with adequate information"],
+       ["Beneficence", "Assessment of risks and benefits", "The study's benefits justify its minimized risks"],
+       ["Justice", "Selection of subjects", "No group is recruited just because it is easy to reach"]
+     ], "highlight": [1]},
+    {"row": [
+      {"type": "callout", "label": "Rule 1:", "text": "Do not harm.", "tone": "teal"},
+      {"type": "callout", "label": "Rule 2:", "text": "Maximize possible benefits and minimize possible harms.", "tone": "teal"}
+    ], "widths": [1, 2]}
+  ],
+  "source": "The Belmont Report (April 18, 1979), Part B and Part C; 45 CFR 46.111(a)"
+}

@@ -1,0 +1,25 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/which-physical-security-countermeasures-are-designed-to-prevent/diagram-render.webp",
+  "slug": "study-guides/it-cybersecurity/which-physical-security-countermeasures-are-designed-to-prevent",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Physical security countermeasures",
+  "title": "Active and passive measures, in layers",
+  "subtitle": "Countermeasures deter, delay, detect or prevent, from the perimeter in to the asset",
+  "blocks": [
+    {"type": "steps", "items": [
+      {"title": "Barriers", "text": "Fencing and barriers: usually the first line of defense."},
+      {"title": "Lighting", "text": "Continuous, standby, emergency and movable lighting."},
+      {"title": "Forces and IDS", "text": "Patrols and response forces; IDS deters, detects, documents."},
+      {"title": "Access control", "text": "Only authorized people enter a designated area."}
+    ]},
+    {"type": "table", "title": "How the exam asks it",
+     "columns": ["Exam form", "Answer"],
+     "rows": [
+       ["Concerned with ___ and ___ measures", "Active and passive"],
+       ["Select all countermeasures that prevent access", "Barriers, IDS, security forces (and access controls)"]
+     ], "highlight": [0]}
+  ],
+  "source": "CDSE Introduction to Physical Security (PY011) student guide; CDSE Annual Security Awareness Refresher (IF142)"
+}

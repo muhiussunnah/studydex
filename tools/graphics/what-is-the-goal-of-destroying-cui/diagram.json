@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-the-goal-of-destroying-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-the-goal-of-destroying-cui",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Destroying CUI",
+ "title": "Unreadable, indecipherable, irrecoverable",
+ "subtitle": "Two approved routes for CUI on paper, and why particle size decides",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Single step: done when the machine stops",
+    "tone": "ok",
+    "points": [
+     "Cross-cut to 1 mm x 5 mm or smaller",
+     "Or disintegrate through a 2.4 mm (3/32 in) screen",
+     "Or use a shredder on NSA's evaluated list"
+    ]
+   },
+   "right": {
+    "title": "Multi-step: only as a complete process",
+    "tone": "warn",
+    "points": [
+     "Shred to a larger size first",
+     "Then recycle into new paper, or destroy",
+     "Your organization must verify the process first"
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Largest paper particle allowed",
+   "unit": " sq mm",
+   "max": 160,
+   "items": [
+    {
+     "label": "DIN P-4 shredder",
+     "value": 160,
+     "text": "160 sq mm",
+     "tone": "bad"
+    },
+    {
+     "label": "CUI in a single step",
+     "value": 5,
+     "text": "5 sq mm",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "First:",
+   "text": "A records schedule published or approved by NARA must allow destruction, 32 CFR 2002.14(f)(1)."
+  }
+ ],
+ "source": "32 CFR 2002.14(f); CUI Notice 2019-03, paras. 6-11; DIN 66399 levels via HSM. 1 x 5 mm = 5 sq mm is our arithmetic"
+}

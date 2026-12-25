@@ -1,0 +1,65 @@
+{
+  "file": "F:/ubersuggest/studydex/tools/graphics/form-fda-1572-statement-of-investigator-is-legally-binding-between/diagram-render.webp",
+  "slug": "study-guides/research-ethics-citi/form-fda-1572-statement-of-investigator-is-legally-binding-between",
+  "size": "wide",
+  "brand_name": "StudyDex",
+  "site": "studydex.io",
+  "kicker": "Form FDA 1572, Statement of Investigator",
+  "title": "Legally binding between the investigator and the federal government (FDA)",
+  "subtitle": "A signed, personal commitment to follow FDA regulations; false statements fall under 18 U.S.C. 1001",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Party",
+        "Role with the 1572",
+        "Commitment made to them?"
+      ],
+      "rows": [
+        [
+          "Federal government (FDA)",
+          "Its regulations are what the investigator promises to follow",
+          "Yes"
+        ],
+        [
+          "Sponsor",
+          "Must obtain the signed form before the investigator starts",
+          "No"
+        ],
+        [
+          "IRB",
+          "Named on the form; reviews under 21 CFR Part 56",
+          "No"
+        ],
+        [
+          "Research subjects",
+          "Protected by informed consent under 21 CFR Part 50",
+          "No"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "1572 required",
+        "tone": "ok",
+        "points": [
+          "Drug or biologic study under a US IND",
+          "New protocol or new investigator added"
+        ]
+      },
+      "right": {
+        "title": "1572 not used",
+        "tone": "gray",
+        "points": [
+          "Device studies: investigator agreement (21 CFR 812.43(c))",
+          "Studies not run under an IND"
+        ]
+      }
+    }
+  ],
+  "source": "Form FDA 1572; 21 CFR 312.53(c); FDA Information Sheet Guidance on Form FDA 1572 (2010)"
+}
