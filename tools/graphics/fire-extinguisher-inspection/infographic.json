@@ -1,0 +1,155 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/fire-extinguisher-inspection/infographic-render.webp",
+ "slug": "study-guides/osha-safety/fire-extinguisher-inspection",
+ "kicker": "Fire extinguisher checks",
+ "title": "What to check, when to test, what to keep",
+ "subtitle": "The monthly look, the test years by type and the records.",
+ "hero": {
+  "value": "31",
+  "label": "days is the longest gap between two looks, with at least one in every calendar month",
+  "note": "NFPA 10 Second Draft Report (2025), 7.2.1.2. OSHA says monthly: 29 CFR 1910.157(e)(2)."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The monthly look",
+   "items": [
+    {
+     "title": "In place, visible, reachable",
+     "text": "On its bracket, with nothing in front of it."
+    },
+    {
+     "title": "Pressure",
+     "text": "Needle in the green, or the test button pops back."
+    },
+    {
+     "title": "Full",
+     "text": "CO2 and cartridge units have no gauge. Weight tells you."
+    },
+    {
+     "title": "Pin, seal, hose, nozzle",
+     "text": "Nothing broken, blocked, rusty or leaking."
+    },
+    {
+     "title": "Write it down",
+     "text": "Month, year and your initials."
+    }
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "bars",
+   "title": "Years between pressure tests",
+   "icon": "clock",
+   "unit": " yr",
+   "max": 12,
+   "items": [
+    {
+     "label": "ABC, steel or aluminum shell",
+     "value": 12,
+     "text": "12 years",
+     "tone": "blue"
+    },
+    {
+     "label": "Halon and clean agent",
+     "value": 12,
+     "text": "12 years",
+     "tone": "blue"
+    },
+    {
+     "label": "CO2",
+     "value": 5,
+     "text": "5 years",
+     "tone": "amber"
+    },
+    {
+     "label": "Water and foam",
+     "value": 5,
+     "text": "5 years",
+     "tone": "amber"
+    },
+    {
+     "label": "Wet chemical (Class K)",
+     "value": 5,
+     "text": "5 years",
+     "tone": "amber"
+    },
+    {
+     "label": "Dry chemical, stainless shell",
+     "value": 5,
+     "text": "5 years",
+     "tone": "amber"
+    }
+   ],
+   "note": "OSHA Table L-1. Class K and clean agents other than halon: NFPA 10."
+  },
+  {
+   "type": "compare",
+   "title": "Two records, two jobs",
+   "icon": "layers",
+   "left": {
+    "title": "Monthly record",
+    "icon": "check",
+    "tone": "blue",
+    "points": [
+     "Month and year",
+     "Initials of the person who looked",
+     "On a tag, a list or an app",
+     "Keep the last 12 months"
+    ]
+   },
+   "right": {
+    "title": "Yearly service tag",
+    "icon": "shield",
+    "tone": "navy",
+    "points": [
+     "Month and year",
+     "Person who did the work",
+     "Company name and address",
+     "Keep one year after the last entry"
+    ]
+   },
+   "note": "NFPA 10 Second Draft Report, 7.2.4 and 7.3.4; 29 CFR 1910.157(e)(3)."
+  },
+  {
+   "type": "table",
+   "title": "Who may do it",
+   "columns": [
+    "Job",
+    "Who"
+   ],
+   "rows": [
+    [
+     "Monthly look",
+     "Any employee who knows the list"
+    ],
+    [
+     "Yearly maintenance",
+     "A certified technician"
+    ],
+    [
+     "Six-year service",
+     "A certified technician"
+    ],
+    [
+     "Pressure test",
+     "Trained people with test equipment"
+    ]
+   ],
+   "icon": "info",
+   "note": "Some states also license the company and the technician."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Throw-away units come down at 12 years",
+   "text": "NFPA 10 counts 12 years from the manufacture date. No refill, no six-year service, no pressure test."
+  }
+ ],
+ "sources": [
+  "29 CFR 1910.157, with Table L-1",
+  "NFPA 10 Second Draft Report (2025), chapters 7 and 8"
+ ]
+}

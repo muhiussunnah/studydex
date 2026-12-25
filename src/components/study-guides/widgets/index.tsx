@@ -12,6 +12,12 @@ import { DecisionPath, type DecisionPathProps } from "./decision-path";
 import { DatePlanner, type DatePlannerProps } from "./date-planner";
 import { QuizSet, type QuizSetProps } from "./quiz-set";
 import { FillBuilder, type FillBuilderProps } from "./fill-builder";
+import { ScoreCalculator } from "./score-calculator";
+import type { ScoreCalculatorProps } from "./score-logic";
+import { FormulaCalculator } from "./formula-calculator";
+import type { FormulaCalculatorProps } from "./formula-logic";
+import { TimeConverter } from "./time-converter";
+import type { TimeConverterProps } from "./time-logic";
 
 /**
  * Renders a guide's unique-value widget from its frontmatter spec.
@@ -64,6 +70,15 @@ export function GuideWidgetRenderer({ widget, question }: { widget?: GuideWidget
     case "quiz-set":
       node = <QuizSet {...(props as unknown as QuizSetProps)} />;
       break;
+    case "score-calculator":
+      node = <ScoreCalculator {...(props as unknown as ScoreCalculatorProps)} />;
+      break;
+    case "formula-calculator":
+      node = <FormulaCalculator {...(props as unknown as FormulaCalculatorProps)} />;
+      break;
+    case "time-converter":
+      node = <TimeConverter {...(props as unknown as TimeConverterProps)} />;
+      break;
     default:
       return null;
   }
@@ -92,4 +107,7 @@ export const WIDGET_TYPES = [
   "date-planner",
   "quiz-set",
   "fill-builder",
+  "score-calculator",
+  "formula-calculator",
+  "time-converter",
 ] as const;

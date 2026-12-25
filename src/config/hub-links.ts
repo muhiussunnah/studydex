@@ -97,6 +97,47 @@ export const HUB_LINKS: Record<string, { title: string; groups: HubLinkGroup[] }
           "government-civics/the-navy-enlisted-advancement-system-has-what-primary-objective",
         ],
       },
+      {
+        heading: "Military standards and basic training",
+        intro: "Fitness tests, body composition, ranks and boot camp, with calculators.",
+        guides: [
+          "military-standards/air-force-pft-calculator",
+          "military-standards/army-fitness-test-calculator",
+          "military-standards/navy-prt-calculator",
+          "military-standards/marine-pft-calculator",
+          "military-standards/army-height-and-weight-standards",
+          "military-standards/marine-corps-ranks",
+          "military-standards/military-time-converter",
+          "military-standards/military-alphabet",
+        ],
+      },
+    ],
+  },
+  "military-standards": {
+    title: "More guides for recruits and service members",
+    groups: [
+      {
+        heading: "Guard duty, values and first aid",
+        intro: "What recruits recite, and the casualty care every service teaches.",
+        guides: [
+          "dod-security-training/11-general-orders",
+          "dod-security-training/army-values",
+          "dod-security-training/9-line-medevac",
+          "dod-security-training/tccc",
+          "dod-security-training/sere-training",
+        ],
+      },
+      {
+        heading: "Pay, ID card, orders and career",
+        intro: "The pay statement, the CAC, Article 92, advancement and discharge upgrades.",
+        guides: [
+          "dod-security-training/leave-and-earnings-statement",
+          "dod-security-training/common-access-card",
+          "dod-security-training/ucmj-article-92",
+          "government-civics/the-navy-enlisted-advancement-system-has-what-primary-objective",
+          "government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority",
+        ],
+      },
     ],
   },
   "health-medicine": {

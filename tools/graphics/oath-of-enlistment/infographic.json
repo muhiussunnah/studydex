@@ -1,0 +1,144 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/oath-of-enlistment/infographic-render.webp",
+ "slug": "study-guides/military-standards/oath-of-enlistment",
+ "brand": "studydex",
+ "kicker": "Oath of enlistment",
+ "title": "How the enlistment oath got its words",
+ "subtitle": "What changed in the law, who may give the oath, and which parts are your choice.",
+ "hero": {
+  "value": "1962",
+  "label": "is the year the Constitution moved to the front of the enlisted oath.",
+  "note": "Public Law 87-751, October 5, 1962"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Before and after 1962",
+   "icon": "law",
+   "left": {
+    "title": "Old wording, no longer in force",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "Before",
+    "caption": "allegiance to the United States of America",
+    "points": [
+     "Serve them honestly and faithfully",
+     "Against all their enemies whomsoever"
+    ]
+   },
+   "right": {
+    "title": "Current wording",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Now",
+    "caption": "allegiance to the Constitution",
+    "points": [
+     "Support and defend the Constitution",
+     "Against all enemies, foreign and domestic"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Changes over time",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "1950",
+     "text": "Congress puts one oath for all the armed forces in the act that created the UCMJ.",
+     "icon": "law"
+    },
+    {
+     "title": "1962",
+     "text": "The Constitution is named first, and \"So help me God\" is added.",
+     "icon": "law"
+    },
+    {
+     "title": "1989",
+     "text": "A repeated reference to affirmation is removed.",
+     "icon": "law"
+    },
+    {
+     "title": "2006",
+     "text": "The list of people who may give the oath is rewritten.",
+     "icon": "law"
+    },
+    {
+     "title": "2014",
+     "text": "The DoD General Counsel says a person may leave out \"So help me God\".",
+     "icon": "check"
+    },
+    {
+     "title": "December 2026",
+     "text": "A memo tells officials who give the oath to say those words.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who may give the oath",
+   "icon": "shield",
+   "columns": [
+    "Oath",
+    "Who may give it",
+    "Law"
+   ],
+   "rows": [
+    [
+     "Enlistment",
+     "President, Vice President, Secretary of Defense, any commissioned officer, or a designated person",
+     "10 U.S.C. 502"
+    ],
+    [
+     "Officer appointment",
+     "The same people",
+     "10 U.S.C. 1031"
+    ],
+    [
+     "Civilian appointment",
+     "Anyone authorized by law to administer oaths",
+     "5 U.S.C. 2903"
+    ],
+    [
+     "Guard enlistment",
+     "An officer of that Guard, or a person state law allows",
+     "32 U.S.C. 304"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What you can choose",
+   "icon": "check",
+   "items": [
+    {
+     "value": "Swear or affirm",
+     "label": "Both bind you equally",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "Closing words",
+     "label": "You may affirm without \"So help me God\"",
+     "icon": "check",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "A promotion needs no new oath",
+   "icon": "info",
+   "tone": "amber",
+   "text": "An officer who has served continuously since the first oath does not take it again on promotion under 10 U.S.C. 624."
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 502, 626 and 1031",
+  "5 U.S.C. 2903",
+  "32 U.S.C. 304",
+  "PBS NewsHour (2014)",
+  "Stars and Stripes (Dec. 2026)"
+ ]
+}

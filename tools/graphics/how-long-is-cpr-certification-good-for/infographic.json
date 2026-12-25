@@ -1,0 +1,133 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-long-is-cpr-certification-good-for/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/how-long-is-cpr-certification-good-for",
+ "kicker": "CPR certification",
+ "title": "Two years, and four ways to count them",
+ "subtitle": "How each provider sets the end date, and what to do when you are late.",
+ "hero": {
+  "value": "2",
+  "label": "years is the validity of nearly every CPR card in the United States",
+  "note": "American Heart Association, American Red Cross, HSI, National Safety Council."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "How the end date is set",
+   "columns": [
+    "Provider",
+    "The card ends"
+   ],
+   "rows": [
+    [
+     "American Heart Association",
+     "On the last day of the issue month, two years later"
+    ],
+    [
+     "American Red Cross",
+     "Two years after completion. See the certificate"
+    ],
+    [
+     "HSI (ASHI, MEDIC First Aid)",
+     "At most two years from the issue month"
+    ],
+    [
+     "National Safety Council",
+     "At most two years. See the card"
+    ]
+   ],
+   "icon": "clock"
+  },
+  {
+   "type": "compare",
+   "title": "Renewal class or full class?",
+   "icon": "layers",
+   "left": {
+    "title": "Renewal",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Your card is still current",
+     "Short review and skills test",
+     "Bring your card or eCard"
+    ]
+   },
+   "right": {
+    "title": "Full class",
+    "icon": "info",
+    "tone": "blue",
+    "points": [
+     "First card, or the old one has run out",
+     "Whole course, then the same tests",
+     "Often the only choice after 30 days"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Who can be stricter than the card",
+   "columns": [
+    "Who",
+    "What they may add"
+   ],
+   "rows": [
+    [
+     "Employer",
+     "A yearly skills check"
+    ],
+    [
+     "State licensing office",
+     "Infant CPR, first aid, a named course"
+    ],
+    [
+     "School or clinical site",
+     "One named provider"
+    ],
+    [
+     "OSHA, for logging",
+     "Training that stays current at all times"
+    ]
+   ],
+   "icon": "shield",
+   "note": "29 CFR 1910.266(i)(7) for logging. State rules differ, so ask the office that licenses you."
+  },
+  {
+   "type": "steps",
+   "title": "Your card has run out",
+   "items": [
+    {
+     "title": "Read the date again",
+     "text": "AHA cards last to the end of the month."
+    },
+    {
+     "title": "Tell your supervisor",
+     "text": "A gap you report is easier to fix than one they find."
+    },
+    {
+     "title": "Ask about the 30 days",
+     "text": "Red Cross BLS and HSI have a window for the short class."
+    },
+    {
+     "title": "Book a class with a skills session",
+     "text": "OSHA has said online-only training is not enough."
+    }
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "An expired card does not stop you from helping",
+   "text": "If someone collapses and is not breathing normally, call 911 and start compressions. The card matters to an employer, not to that person."
+  }
+ ],
+ "sources": [
+  "AHA course card information and FAQs",
+  "American Red Cross renewal pages",
+  "HSI Training Center manual, version 28.04",
+  "National Safety Council",
+  "OSHA letters of April 15, 1999 and August 2, 2012",
+  "Study material, not medical advice"
+ ]
+}

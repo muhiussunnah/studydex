@@ -12,7 +12,7 @@ const guides = fs
 
 describe("isWaitingGuide", () => {
   it("agrees with the page for every guide, now and before and after the schedule", () => {
-    for (const day of ["2026-12-26", "2027-01-05", "2027-01-26"]) {
+    for (const day of ["2026-12-26", "2027-01-05", "2027-01-26", "2027-02-05"]) {
       const now = new Date(`${day}T00:00:00Z`);
       const wrong = guides.filter(
         ([s, slug]) => isWaitingGuide(`/study-guides/${s}/${slug}`, now.getTime()) === !!getLiveGuide(s, slug, now),

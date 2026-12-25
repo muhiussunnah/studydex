@@ -1,0 +1,132 @@
+{
+ "kicker": "Navy body composition",
+ "title": "Navy body fat: current tables and the classic formula",
+ "subtitle": "The limits, one person measured three ways, the rounding rules and what the exemption asks for.",
+ "hero": {
+  "value": "0.5499",
+  "label": "Highest ratio that passes step 1. Above it, body fat may be up to 26% for men and 36% for women",
+  "note": "Guide-4, June 2026"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "One man, three methods",
+   "icon": "percent",
+   "unit": "%",
+   "max": 30,
+   "items": [
+    {
+     "label": "Navy, Guide-4 Table-2 (now)",
+     "value": 23,
+     "text": "23%",
+     "tone": "blue"
+    },
+    {
+     "label": "Classic neck and waist formula",
+     "value": 25,
+     "text": "25%",
+     "tone": "navy"
+    },
+    {
+     "label": "Army one-site formula, ended",
+     "value": 27,
+     "text": "27%",
+     "tone": "amber"
+    }
+   ],
+   "note": "70 in tall, 200 lb, waist 39 in, neck 16 in. Our arithmetic with the published tables and equations."
+  },
+  {
+   "type": "table",
+   "title": "How each number is rounded",
+   "icon": "tool",
+   "columns": [
+    "Measurement",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Height",
+     "Down to the half inch from Jan 1, 2027; up before that"
+    ],
+    [
+     "Waist",
+     "Down to the half inch, two readings averaged"
+    ],
+    [
+     "Weight",
+     "Nearest pound, nothing off for clothing"
+    ],
+    [
+     "Ratio",
+     "Cut to four decimals"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Dates around the fitness test",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "45 days",
+     "label": "at most between the assessment and the test",
+     "tone": "navy"
+    },
+    {
+     "value": "24 hours",
+     "label": "at least before the test",
+     "tone": "blue"
+    },
+    {
+     "value": "1",
+     "label": "official assessment per cycle, no retest",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "High-performance exemption",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Overall score",
+     "text": "Outstanding-Low or higher.",
+     "icon": "check"
+    },
+    {
+     "title": "Every event",
+     "text": "Push-ups, plank and cardio each at Excellent-Medium or better.",
+     "icon": "check"
+    },
+    {
+     "title": "No waiver",
+     "text": "A medical waiver for any event rules it out.",
+     "icon": "alert"
+    },
+    {
+     "title": "What stays",
+     "text": "The result remains not within standards, and the enhancement program still applies.",
+     "icon": "info"
+    }
+   ],
+   "note": "Guide-1, August 2026."
+  },
+  {
+   "type": "fact",
+   "title": "Not accepted",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "BMI, skinfold calipers, bioelectrical impedance and underwater weighing cannot replace the two steps."
+  }
+ ],
+ "sources": [
+  "Physical Readiness Program Guide-4 (June 2026) and Guide-1 (August 2026); Navy notice of December 16, 2026 on height rounding",
+  "DoDI 1308.3 (November 5, 2002), classic equations",
+  "British Journal of Nutrition, Army one-site equation"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/navy-body-fat-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/navy-body-fat-calculator",
+ "brand": "studydex"
+}

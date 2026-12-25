@@ -1,0 +1,140 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-cui/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-cui",
+ "kicker": "CUI for beginners",
+ "title": "The first ten minutes with a CUI document",
+ "subtitle": "What to do, which rule applies to you, and what changed in 2026.",
+ "hero": {
+  "value": "100+",
+  "label": "different labels for sensitive unclassified information were in use before one program replaced them",
+  "note": "NARA, CUI frequently asked questions. Executive Order 13556 was signed on November 4, 2010."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Five steps, in this order",
+   "items": [
+    {
+     "title": "Read the top line",
+     "text": "CUI or CONTROLLED means the rules apply. FOUO is an old label."
+    },
+    {
+     "title": "Find who controls it",
+     "text": "The agency is named on the first page, with any limit on sharing."
+    },
+    {
+     "title": "Keep it in your control",
+     "text": "Hold it, lock it up, or keep it in a controlled area."
+    },
+    {
+     "title": "Keep it on the right system",
+     "text": "No personal email, no personal cloud, no public AI tool."
+    },
+    {
+     "title": "Ask before you share or destroy",
+     "text": "Your CUI program office, security manager or contracting officer."
+    }
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "table",
+   "title": "Which rule is yours?",
+   "columns": [
+    "You are",
+    "Your rule",
+    "How it reaches you"
+   ],
+   "rows": [
+    [
+     "DoD civilian or military",
+     "DoDI 5200.48",
+     "Directly"
+    ],
+    [
+     "Another federal agency",
+     "32 CFR Part 2002 and agency policy",
+     "Directly"
+    ],
+    [
+     "Contractor or grantee",
+     "Contract clause and NIST SP 800-171",
+     "Through the agreement"
+    ]
+   ],
+   "icon": "shield",
+   "note": "32 CFR 2002.1(f); DFARS 252.204-7012 for DoD contracts."
+  },
+  {
+   "type": "compare",
+   "title": "Paper: allowed or not?",
+   "icon": "info",
+   "left": {
+    "title": "Allowed",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "USPS or any commercial carrier, with tracking",
+     "Interoffice mail",
+     "Copies for a lawful government purpose",
+     "A locked drawer or cabinet: no GSA safe needed"
+    ]
+   },
+   "right": {
+    "title": "Not allowed",
+    "icon": "shield",
+    "tone": "red",
+    "points": [
+     "A CUI mark on the outside of the envelope",
+     "A copier that keeps the data",
+     "Reading it where others can see or hear",
+     "Destroying it before the records schedule allows"
+    ]
+   },
+   "note": "32 CFR 2002.14 and 2002.20(i); NARA FAQ on storage."
+  },
+  {
+   "type": "table",
+   "title": "What NARA issued in 2026",
+   "columns": [
+    "Date",
+    "Notice",
+    "In one line"
+   ],
+   "rows": [
+    [
+     "March 30",
+     "ISOO 2026-01",
+     "No CUI in AI systems outside agency control"
+    ],
+    [
+     "September 2",
+     "ISOO 2026-07",
+     "What every agency CUI program must have"
+    ],
+    [
+     "September 2",
+     "ISOO 2026-08",
+     "Three kinds of waiver, and no others"
+    ]
+   ],
+   "icon": "clock",
+   "note": "Still only proposed on December 25, 2026: one CUI clause for all federal contracts (91 FR 37550)."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "A mark can be challenged",
+   "text": "If you think a document is marked wrongly, 32 CFR 2002.50 lets you say so, even anonymously. Keep protecting it as marked until the agency answers."
+  }
+ ],
+ "sources": [
+  "32 CFR Part 2002 (Cornell LII)",
+  "NARA CUI FAQs",
+  "ISOO Notices 2026-01, 2026-07 and 2026-08",
+  "DFARS 252.204-7012",
+  "91 FR 37550 (June 23, 2026)"
+ ]
+}

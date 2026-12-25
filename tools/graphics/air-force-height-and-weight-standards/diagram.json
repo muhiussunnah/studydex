@@ -1,0 +1,115 @@
+{
+ "kicker": "Air Force body composition",
+ "title": "Air Force points by waist-to-height ratio",
+ "subtitle": "Up to 20 of the 100 PFRA points, the same for every age and for men and women",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Below 0.55",
+     "unit": "",
+     "max": 22,
+     "items": [
+      {
+       "label": "0.49 or less",
+       "value": 20,
+       "text": "20",
+       "tone": "ok"
+      },
+      {
+       "label": "0.50",
+       "value": 19,
+       "text": "19",
+       "tone": "teal"
+      },
+      {
+       "label": "0.51",
+       "value": 18,
+       "text": "18",
+       "tone": "teal"
+      },
+      {
+       "label": "0.52",
+       "value": 17,
+       "text": "17",
+       "tone": "teal"
+      },
+      {
+       "label": "0.53",
+       "value": 16,
+       "text": "16",
+       "tone": "teal"
+      },
+      {
+       "label": "0.54",
+       "value": 15,
+       "text": "15",
+       "tone": "teal"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "High-risk group",
+     "unit": "",
+     "max": 22,
+     "items": [
+      {
+       "label": "0.55",
+       "value": 12.5,
+       "text": "12.5",
+       "tone": "warn"
+      },
+      {
+       "label": "0.56",
+       "value": 10,
+       "text": "10",
+       "tone": "warn"
+      },
+      {
+       "label": "0.57",
+       "value": 7.5,
+       "text": "7.5",
+       "tone": "warn"
+      },
+      {
+       "label": "0.58",
+       "value": 5,
+       "text": "5",
+       "tone": "warn"
+      },
+      {
+       "label": "0.59",
+       "value": 2.5,
+       "text": "2.5",
+       "tone": "warn"
+      },
+      {
+       "label": "0.60 or more",
+       "value": 0,
+       "text": "0",
+       "tone": "bad"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Cut, not rounded:",
+   "text": "39.5 in / 72 in = 0.5486, which counts as 0.54 and earns 15 points.",
+   "tone": "teal"
+  }
+ ],
+ "source": "USAF PFRA scoring charts effective March 1, 2026; AFMAN 36-2905 (March 24, 2026)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/air-force-height-and-weight-standards/diagram-render.webp",
+ "slug": "study-guides/military-standards/air-force-height-and-weight-standards",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

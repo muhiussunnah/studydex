@@ -1,0 +1,151 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/air-force-pft-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/air-force-pft-calculator",
+ "kicker": "Air Force PFRA",
+ "title": "The Air Force fitness test in numbers",
+ "subtitle": "What each component is worth, what the ratio earns and what a fail leads to.",
+ "hero": {
+  "value": "75",
+  "label": "points out of 100 are the pass mark, with the minimum result in cardio, strength and core",
+  "note": "AFMAN 36-2905, March 24, 2026. A total of 90 or more is Excellent."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two ways to reach the minimums",
+   "icon": "info",
+   "left": {
+    "title": "Every minimum only",
+    "icon": "info",
+    "tone": "red",
+    "value": "60",
+    "caption": "35 + 2.5 + 2.5 + 20",
+    "points": [
+     "Unsatisfactory",
+     "15 points short"
+    ]
+   },
+   "right": {
+    "title": "Full cardio, minimum rest",
+    "icon": "check",
+    "tone": "green",
+    "value": "75",
+    "caption": "50 + 2.5 + 2.5 + 20",
+    "points": [
+     "Satisfactory",
+     "Cardio is half the test"
+    ]
+   },
+   "note": "Both with the full 20 points for the ratio. The sums are our arithmetic."
+  },
+  {
+   "type": "bars",
+   "title": "Points by waist-to-height ratio",
+   "icon": "layers",
+   "unit": "",
+   "max": 20,
+   "items": [
+    {
+     "label": "0.49 or less",
+     "value": 20,
+     "text": "20"
+    },
+    {
+     "label": "0.51",
+     "value": 18,
+     "text": "18"
+    },
+    {
+     "label": "0.53",
+     "value": 16,
+     "text": "16"
+    },
+    {
+     "label": "0.55",
+     "value": 12.5,
+     "text": "12.5"
+    },
+    {
+     "label": "0.57",
+     "value": 7.5,
+     "text": "7.5",
+     "tone": "amber"
+    },
+    {
+     "label": "0.59",
+     "value": 2.5,
+     "text": "2.5",
+     "tone": "amber"
+    }
+   ],
+   "note": "Waist divided by height, digits after the second decimal dropped. The same for every age and both sexes."
+  },
+  {
+   "type": "table",
+   "title": "Minimum run and full-point run",
+   "icon": "clock",
+   "columns": [
+    "Age",
+    "Men: minimum / full",
+    "Women: minimum / full"
+   ],
+   "rows": [
+    [
+     "Under 25",
+     "19:45 / 13:25",
+     "25:23 / 15:30"
+    ],
+    [
+     "30-34",
+     "20:44 / 13:42",
+     "26:15 / 16:10"
+    ],
+    [
+     "40-44",
+     "22:04 / 14:05",
+     "26:52 / 16:45"
+    ],
+    [
+     "50-54",
+     "22:50 / 15:09",
+     "28:05 / 17:10"
+    ]
+   ],
+   "note": "2-mile run. The minimum earns 35 points, the full-point time 50."
+  },
+  {
+   "type": "steps",
+   "title": "After an Unsatisfactory score",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "3 months",
+     "text": "The next test is due within three months.",
+     "icon": "clock"
+    },
+    {
+     "title": "Commander's options",
+     "text": "Counseling, a letter or a delayed promotion are possible, not automatic.",
+     "icon": "info"
+    },
+    {
+     "title": "4 in 24 months",
+     "text": "After a medical records review the commander recommends discharge or retention.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Practice under test conditions",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Up to two diagnostic tests are allowed in 365 days, one in the Air Reserve Component. You may accept the score as official or keep it as practice."
+  }
+ ],
+ "sources": [
+  "AFMAN 36-2905, March 24, 2026",
+  "USAF PFRA scoring charts, effective March 1, 2026"
+ ]
+}

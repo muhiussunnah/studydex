@@ -1,0 +1,140 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/do-osha-10-and-osha-30-cards-expire/infographic-render.webp",
+ "slug": "study-guides/osha-safety/do-osha-10-and-osha-30-cards-expire",
+ "kicker": "OSHA cards on public work",
+ "title": "When you need the card, and what renews it",
+ "subtitle": "Contract sizes, deadlines and refresher hours by place.",
+ "hero": {
+  "value": "5",
+  "label": "years is how long OSHA lets a trainer replace a lost card. After that you take the class again",
+  "note": "OSHA Outreach Training Program FAQ. One replacement per student per class."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Contract size that triggers the rule",
+   "icon": "layers",
+   "unit": "",
+   "max": 1000000,
+   "items": [
+    {
+     "label": "Miami-Dade County",
+     "value": 1000000,
+     "text": "$1M+",
+     "tone": "navy"
+    },
+    {
+     "label": "New York State",
+     "value": 250000,
+     "text": "$250K",
+     "tone": "blue"
+    },
+    {
+     "label": "Rhode Island",
+     "value": 100000,
+     "text": "$100K",
+     "tone": "cyan"
+    },
+    {
+     "label": "West Virginia",
+     "value": 50000,
+     "text": "$50K+",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Miami-Dade and West Virginia: contracts above this amount. County Code 2-11.17; Labor Law 220-h; R.I. Gen. Laws 37-23-1; W. Va. Code 21-3-22."
+  },
+  {
+   "type": "table",
+   "title": "How soon you need it",
+   "columns": [
+    "Place",
+    "Deadline"
+   ],
+   "rows": [
+    [
+     "New York State, Massachusetts, Miami-Dade",
+     "Before or when you start work"
+    ],
+    [
+     "Nevada entertainment work",
+     "Within 15 days of being hired"
+    ],
+    [
+     "West Virginia",
+     "Within 21 calendar days"
+    ],
+    [
+     "Missouri",
+     "Within 60 days of starting on the project"
+    ]
+   ],
+   "icon": "clock"
+  },
+  {
+   "type": "table",
+   "title": "What renews it where five years counts",
+   "columns": [
+    "Place",
+    "Refresher"
+   ],
+   "rows": [
+    [
+     "New York City SST card",
+     "8 hours for workers, in the 12 months before renewal"
+    ],
+    [
+     "Connecticut",
+     "The 10-hour course again"
+    ],
+    [
+     "Connecticut plumbers and electricians",
+     "4 hours with an OSHA-authorized trainer"
+    ],
+    [
+     "Nevada entertainment, OSHA 10",
+     "The course, or 5 hours of continuing education"
+    ],
+    [
+     "Nevada entertainment, OSHA 30",
+     "The course, or 15 hours of continuing education"
+    ]
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "steps",
+   "title": "Lost your card?",
+   "items": [
+    {
+     "title": "Find the trainer",
+     "text": "The trainer or online provider orders it. OSHA has no student list."
+    },
+    {
+     "title": "Check the class date",
+     "text": "It must be within the last five years."
+    },
+    {
+     "title": "Too old? Retake it",
+     "text": "Then photograph both sides of the new card."
+    }
+   ],
+   "icon": "info"
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Two old rules still go around",
+   "text": "Nevada ended its refresher for construction cards on June 10, 2015. Maritime cards have had no end date since April 1, 2019."
+  }
+ ],
+ "sources": [
+  "OSHA Outreach Training Program FAQ",
+  "NYS DOL; Conn. Gen. Stat. 31-53b; RSMo 292.675",
+  "Nevada AB 190 (2017) and SCATS notice (2015)",
+  "M.G.L. c. 30, s. 39S; R.I. Gen. Laws 37-23-1; W. Va. Code 21-3-22",
+  "Miami-Dade forms RFTE 1 and RFTE 3"
+ ]
+}

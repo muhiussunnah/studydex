@@ -1,0 +1,257 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-corps-ranks/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-corps-ranks",
+ "kicker": "Marine Corps ranks",
+ "title": "All 27 Marine Corps rank titles on one page",
+ "subtitle": "Grade, abbreviation, insignia and lowest 2026 basic pay.",
+ "hero": {
+  "value": "27",
+  "label": "rank titles in 24 pay grades: two at E-8, three at E-9.",
+  "note": "9 enlisted, 5 warrant officer and 10 officer grades."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Enlisted: E-1 to E-9",
+   "icon": "shield",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Insignia",
+    "2026 pay from"
+   ],
+   "rows": [
+    [
+     "E-1",
+     "Private (Pvt)",
+     "None",
+     "$2,407.20"
+    ],
+    [
+     "E-2",
+     "Private First Class (PFC)",
+     "1 chevron",
+     "$2,697.90"
+    ],
+    [
+     "E-3",
+     "Lance Corporal (LCpl)",
+     "1 chevron, crossed rifles",
+     "$2,836.80"
+    ],
+    [
+     "E-4",
+     "Corporal (Cpl)",
+     "2 chevrons, crossed rifles",
+     "$3,142.20"
+    ],
+    [
+     "E-5",
+     "Sergeant (Sgt)",
+     "3 chevrons, crossed rifles",
+     "$3,342.90"
+    ],
+    [
+     "E-6",
+     "Staff Sergeant (SSgt)",
+     "Adds 1 rocker",
+     "$3,401.10"
+    ],
+    [
+     "E-7",
+     "Gunnery Sergeant (GySgt)",
+     "2 rockers",
+     "$3,932.10"
+    ],
+    [
+     "E-8",
+     "Master Sergeant (MSgt)",
+     "3 rockers, crossed rifles",
+     "$5,656.50"
+    ],
+    [
+     "E-8",
+     "First Sergeant (1stSgt)",
+     "3 rockers, diamond",
+     "$5,656.50"
+    ],
+    [
+     "E-9",
+     "Master Gunnery Sergeant (MGySgt)",
+     "4 rockers, bursting bomb",
+     "$6,910.20"
+    ],
+    [
+     "E-9",
+     "Sergeant Major (SgtMaj)",
+     "4 rockers, star",
+     "$6,910.20"
+    ],
+    [
+     "E-9",
+     "Sergeant Major of the Marine Corps",
+     "4 rockers, emblem, 2 stars",
+     "$11,166.90"
+    ]
+   ],
+   "note": "Monthly basic pay, 2 years or less. E-1: after 4 months, $2,225.70 before. E-8: over 8 years. E-9: over 10 years."
+  },
+  {
+   "type": "compare",
+   "title": "E-8 and E-9: two tracks, same pay",
+   "icon": "layers",
+   "left": {
+    "title": "Command track",
+    "icon": "shield",
+    "value": "1stSgt, SgtMaj",
+    "points": [
+     "Diamond, then star",
+     "Advises the commander",
+     "Unit welfare and discipline"
+    ]
+   },
+   "right": {
+    "title": "Technical track",
+    "icon": "law",
+    "value": "MSgt, MGySgt",
+    "points": [
+     "Crossed rifles, then bursting bomb",
+     "Expert in one job field",
+     "Knowledge and training"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Warrant officers: W-1 to W-5",
+   "icon": "info",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Bar and scarlet marks",
+    "2026 pay from"
+   ],
+   "rows": [
+    [
+     "W-1",
+     "WO1",
+     "Gold, 2 blocks",
+     "$4,056.60"
+    ],
+    [
+     "W-2",
+     "CWO2",
+     "Gold, 3 blocks",
+     "$4,621.80"
+    ],
+    [
+     "W-3",
+     "CWO3",
+     "Silver, 2 blocks",
+     "$5,223.30"
+    ],
+    [
+     "W-4",
+     "CWO4",
+     "Silver, 3 blocks",
+     "$5,719.80"
+    ],
+    [
+     "W-5",
+     "CWO5",
+     "Silver, 1 long stripe",
+     "$10,169.70"
+    ]
+   ],
+   "note": "W-5: over 20 years of service."
+  },
+  {
+   "type": "table",
+   "title": "Officers: O-1 to O-10",
+   "icon": "shield",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Insignia",
+    "2026 pay from"
+   ],
+   "rows": [
+    [
+     "O-1",
+     "Second Lieutenant (2ndLt)",
+     "1 gold bar",
+     "$4,150.20"
+    ],
+    [
+     "O-2",
+     "First Lieutenant (1stLt)",
+     "1 silver bar",
+     "$4,782.00"
+    ],
+    [
+     "O-3",
+     "Captain (Capt)",
+     "2 silver bars",
+     "$5,534.10"
+    ],
+    [
+     "O-4",
+     "Major (Maj)",
+     "Gold oak leaf",
+     "$6,294.60"
+    ],
+    [
+     "O-5",
+     "Lieutenant Colonel (LtCol)",
+     "Silver oak leaf",
+     "$7,295.40"
+    ],
+    [
+     "O-6",
+     "Colonel (Col)",
+     "Silver eagle",
+     "$8,751.30"
+    ],
+    [
+     "O-7",
+     "Brigadier General (BGen)",
+     "1 star",
+     "$11,540.10"
+    ],
+    [
+     "O-8",
+     "Major General (MajGen)",
+     "2 stars",
+     "$13,888.50"
+    ],
+    [
+     "O-9",
+     "Lieutenant General (LtGen)",
+     "3 stars",
+     "$18,999.90"
+    ],
+    [
+     "O-10",
+     "General (Gen)",
+     "4 stars",
+     "$18,999.90"
+    ]
+   ],
+   "note": "O-9 and O-10: over 20 years, limited by a legal cap."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Three mix-ups to avoid",
+   "text": "A lance corporal is not an NCO. A master gunnery sergeant is not a \"master sergeant\". A Marine captain is O-3, a Navy captain is O-6."
+  }
+ ],
+ "sources": [
+  "marines.com rank list",
+  "Schedule 8, Executive Order 14368 (effective January 1, 2026)",
+  "Armed forces enlisted insignia chart",
+  "MCO P1020.34F, chapter 4 (older edition)"
+ ]
+}

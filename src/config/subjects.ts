@@ -66,6 +66,8 @@ export const SUBJECTS: Subject[] = [
   // ---- Exam prep verticals ----
   { slug: "dod-security-training", label: "DoD Security Training", family: "exam-prep", icon: "ShieldAlert",
     blurb: "CUI, classified information, Cyber Awareness, SERE and other DoD mandatory training, answered from the official rules with tools and practice questions." },
+  { slug: "military-standards", label: "Military Standards & Basic Training", family: "exam-prep", icon: "Medal",
+    blurb: "Fitness tests, body composition, ranks, creeds and boot camp for the US services, checked against the current rules, with calculators and finders." },
   { slug: "fema-ics-nims", label: "FEMA / ICS / NIMS", family: "exam-prep", icon: "Siren",
     blurb: "Incident Command and NIMS answers — with org-chart visuals and the reasoning behind each role." },
   { slug: "first-aid-cpr", label: "First Aid, CPR & EMS", family: "exam-prep", icon: "Cross",

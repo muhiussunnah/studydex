@@ -1,0 +1,70 @@
+{
+ "kicker": "Marine Corps body composition",
+ "title": "Above 0.52: what a Marine does next",
+ "subtitle": "The ratio only sorts. The body fat evaluation decides, by age and sex",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Ratio",
+     "text": "Waist divided by height. The standard is 0.52 or less"
+    },
+    {
+     "title": "First method",
+     "text": "Tape test or bioelectrical impedance (BIA)"
+    },
+    {
+     "title": "Other method",
+     "text": "Only if the first one is failed. One pass is enough"
+    },
+    {
+     "title": "Program",
+     "text": "Body Composition Program, only if both are failed"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Body fat limits, men / women",
+   "columns": [
+    "Age",
+    "Standard limit",
+    "250+ on PFT and CFT",
+    "285+ on PFT and CFT"
+   ],
+   "rows": [
+    [
+     "17 to 25",
+     "18% / 26%",
+     "19% / 27%",
+     "26% / 36%"
+    ],
+    [
+     "26 to 35",
+     "19% / 27%",
+     "20% / 28%",
+     "26% / 36%"
+    ],
+    [
+     "36 to 45",
+     "20% / 28%",
+     "21% / 29%",
+     "26% / 36%"
+    ],
+    [
+     "46 and older",
+     "21% / 29%",
+     "22% / 30%",
+     "26% / 36%"
+    ]
+   ]
+  }
+ ],
+ "source": "HPRC, Body Fat Standards by Service Branch (November 2026); Marine Corps press release (February 27, 2026)",
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-corps-height-and-weight-standards/diagram-render.webp",
+ "slug": "study-guides/military-standards/marine-corps-height-and-weight-standards",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

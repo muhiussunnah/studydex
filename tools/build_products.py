@@ -160,6 +160,7 @@ P = {
 
 SUBJECTS = {
     "dod-security-training": ["cac-reader", "privacy-screen", "cross-cut-shredder", "cac-reader-usbc", "webcam-cover", "fireproof-box"],
+    "military-standards": ["index-cards", "jump-rope", "resistance-bands", "fitbit", "cube-timer", "highlighters"],
     "it-cybersecurity": ["cac-reader", "privacy-screen", "yubikey", "webcam-cover", "security-plus-book", "cross-cut-shredder"],
     "government-civics": ["civics-flashcards", "pocket-constitution", "cross-cut-shredder", "privacy-screen"],
     "fema-ics-nims": ["ics-field-guide", "weather-radio", "go-bag", "first-aid-kit", "crank-radio"],

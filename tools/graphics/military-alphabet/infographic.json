@@ -1,0 +1,181 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/military-alphabet/infographic-render.webp",
+ "slug": "study-guides/military-standards/military-alphabet",
+ "kicker": "Military alphabet",
+ "title": "How to use the military alphabet",
+ "subtitle": "Spell a name, say the odd numbers, and avoid the letters people mishear.",
+ "hero": {
+  "value": "4",
+  "label": "code words are older than 1956: Charlie, Mike, Victor and X-ray. The other 22 were replaced.",
+  "note": "NATO switched on March 1, 1956."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Spell a name in three steps",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Say it",
+     "text": "\"Reyes.\"",
+     "icon": "info"
+    },
+    {
+     "title": "Spell it",
+     "text": "\"I spell: Romeo Echo Yankee Echo Sierra.\"",
+     "icon": "check"
+    },
+    {
+     "title": "Say it again",
+     "text": "\"Reyes.\" Then ask the listener to read it back.",
+     "icon": "check"
+    }
+   ],
+   "note": "Order from ACP 125(G). The name is invented."
+  },
+  {
+   "type": "stats",
+   "title": "The four numbers that sound different",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "3",
+     "label": "say TREE",
+     "tone": "blue"
+    },
+    {
+     "value": "4",
+     "label": "say FOW-er",
+     "tone": "cyan"
+    },
+    {
+     "value": "5",
+     "label": "say FIFE",
+     "tone": "navy"
+    },
+    {
+     "value": "9",
+     "label": "say NINE-er",
+     "tone": "amber"
+    }
+   ],
+   "note": "Zero is always \"zero\", never \"oh\"."
+  },
+  {
+   "type": "table",
+   "title": "Letters that are easy to mishear",
+   "icon": "eye",
+   "columns": [
+    "Group",
+    "What they share"
+   ],
+   "rows": [
+    [
+     "B C D E G P T V Z and 3",
+     "A long \"ee\""
+    ],
+    [
+     "A H J K and 8",
+     "A long \"ay\""
+    ],
+    [
+     "I Y and 5, 9",
+     "A long \"eye\""
+    ],
+    [
+     "M N",
+     "Only the lips differ"
+    ],
+    [
+     "F S X",
+     "\"Eh\" and a hiss"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Before 1956 and now",
+   "icon": "layers",
+   "columns": [
+    "Letters",
+    "Able Baker alphabet",
+    "Today"
+   ],
+   "rows": [
+    [
+     "A B",
+     "Able, Baker",
+     "Alfa, Bravo"
+    ],
+    [
+     "D E F",
+     "Dog, Easy, Fox",
+     "Delta, Echo, Foxtrot"
+    ],
+    [
+     "G H I",
+     "George, How, Item",
+     "Golf, Hotel, India"
+    ],
+    [
+     "J K L",
+     "Jig, King, Love",
+     "Juliett, Kilo, Lima"
+    ],
+    [
+     "N O P",
+     "Nan, Oboe, Peter",
+     "November, Oscar, Papa"
+    ],
+    [
+     "Q R S",
+     "Queen, Roger, Sugar",
+     "Quebec, Romeo, Sierra"
+    ],
+    [
+     "T U",
+     "Tare, Uncle",
+     "Tango, Uniform"
+    ],
+    [
+     "W Y Z",
+     "William, Yoke, Zebra",
+     "Whiskey, Yankee, Zulu"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Phrases you will hear",
+   "icon": "info",
+   "columns": [
+    "Phrase",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Oscar Mike",
+     "On the move (slang)"
+    ],
+    [
+     "Charlie Mike",
+     "Continue the mission (slang)"
+    ],
+    [
+     "Lima Charlie",
+     "Loud and clear (informal)"
+    ],
+    [
+     "Bravo Zulu",
+     "Well done (naval signal)"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "ACP 125(G), November 2016",
+  "NATO history page on the phonetic alphabet",
+  "U.S. Naval Historical Center (National Archives copies)"
+ ]
+}

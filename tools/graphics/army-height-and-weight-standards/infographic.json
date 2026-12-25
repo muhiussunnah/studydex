@@ -1,0 +1,149 @@
+{
+ "kicker": "Army body composition",
+ "title": "Army height and weight standards: one ratio, no weight table",
+ "subtitle": "What counts since July 7, 2026, the largest waist by height, and what follows a high result.",
+ "hero": {
+  "value": "0.549",
+  "label": "The highest ratio that meets the standard. 0.550 does not, and nothing is rounded.",
+  "note": "ABCP and Standards FAQ, July 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Largest waist by height",
+   "icon": "eye",
+   "columns": [
+    "Height",
+    "Waist",
+    "Height",
+    "Waist"
+   ],
+   "rows": [
+    [
+     "5 ft 0 in",
+     "32.5 in",
+     "5 ft 10 in",
+     "38.0 in"
+    ],
+    [
+     "5 ft 2 in",
+     "34.0 in",
+     "6 ft 0 in",
+     "39.5 in"
+    ],
+    [
+     "5 ft 4 in",
+     "35.0 in",
+     "6 ft 2 in",
+     "40.5 in"
+    ],
+    [
+     "5 ft 6 in",
+     "36.0 in",
+     "6 ft 4 in",
+     "41.5 in"
+    ],
+    [
+     "5 ft 8 in",
+     "37.0 in",
+     "6 ft 6 in",
+     "42.5 in"
+    ]
+   ],
+   "note": "EXORD 182-26 Annex A, figure B-1. Same for men and women of any age."
+  },
+  {
+   "type": "stats",
+   "title": "When Soldiers are measured",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2",
+     "label": "checks at least per calendar year",
+     "tone": "blue"
+    },
+    {
+     "value": "7 days",
+     "label": "at least between a fitness test and the check",
+     "tone": "navy"
+    },
+    {
+     "value": "Any time",
+     "label": "a commander may direct another check",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "What ended and what replaced it",
+   "icon": "layers",
+   "left": {
+    "title": "No longer in force",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "Weight",
+    "caption": "by height, age and sex, then a tape test",
+    "points": [
+     "DA Form 5501 for women",
+     "Exemption at 465 AFT points",
+     "Monthly progress requirements"
+    ]
+   },
+   "right": {
+    "title": "In force",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Below 0.55",
+    "caption": "waist at the navel divided by height",
+    "points": [
+     "DA Form 5500 for everyone",
+     "No exemption by score",
+     "Out of the program once 0.55 is met"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "After a result of 0.55 or more",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Second team, same duty day",
+     "text": "No action by the commander before this measurement.",
+     "icon": "check"
+    },
+    {
+     "title": "Flag, code K",
+     "text": "The Soldier is enrolled in the Army Body Composition Program.",
+     "icon": "alert"
+    },
+    {
+     "title": "Medical exam",
+     "text": "Requested by the commander for active and AGR Soldiers. Others may ask for one.",
+     "icon": "info"
+    },
+    {
+     "title": "Out as soon as it is met",
+     "text": "The Soldier leaves the program when the ratio is below 0.55.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Who is covered",
+   "icon": "info",
+   "tone": "blue",
+   "text": "Regular Army, Army National Guard, Army Reserve, West Point and Senior ROTC cadets. Medical exemptions, such as pregnancy and the postpartum period, remain."
+  }
+ ],
+ "sources": [
+  "Army Directive 2026-13 (July 2026)",
+  "EXORD 182-26 Annex A and DA Form 5500 (July 2026)",
+  "ABCP and Standards FAQ (July 2026); AR 600-9 (July 16, 2019)"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-height-and-weight-standards/infographic-render.webp",
+ "slug": "study-guides/military-standards/army-height-and-weight-standards",
+ "brand": "studydex"
+}

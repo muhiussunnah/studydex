@@ -1,0 +1,90 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/air-force-pft-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/air-force-pft-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Air Force PFRA",
+ "title": "75 points pass, but only with every minimum met",
+ "subtitle": "Points per component and the lowest passing row, chart effective March 1, 2026",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Most points per component",
+     "unit": "",
+     "max": 50,
+     "items": [
+      {
+       "label": "Cardio",
+       "value": 50,
+       "text": "50, minimum 35",
+       "tone": "teal"
+      },
+      {
+       "label": "Waist-to-height ratio",
+       "value": 20,
+       "text": "20, no minimum",
+       "tone": "gray"
+      },
+      {
+       "label": "Strength",
+       "value": 15,
+       "text": "15, minimum 2.5",
+       "tone": "teal"
+      },
+      {
+       "label": "Core",
+       "value": 15,
+       "text": "15, minimum 2.5",
+       "tone": "teal"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Lowest pass, under 25",
+     "columns": [
+      "Event",
+      "Men",
+      "Women"
+     ],
+     "rows": [
+      [
+       "2-mile run",
+       "19:45",
+       "25:23"
+      ],
+      [
+       "HAMR shuttles",
+       "42",
+       "21"
+      ],
+      [
+       "Push-ups, 1 min",
+       "30",
+       "15"
+      ],
+      [
+       "Plank",
+       "1:35",
+       "1:30"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Minimums only:",
+   "text": "35 + 2.5 + 2.5 + 20 for the ratio = 60 points, still Unsatisfactory.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AFMAN 36-2905, March 24, 2026, paragraphs 3.6 and 3.7; USAF PFRA scoring charts effective March 1, 2026"
+}

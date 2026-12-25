@@ -1,0 +1,172 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/trir-calculator/infographic-render.webp",
+ "slug": "study-guides/osha-safety/trir-calculator",
+ "kicker": "TRIR and DART",
+ "title": "What the incident rate looks like in 2025",
+ "subtitle": "Industry averages, the small-firm effect and the numbers you need.",
+ "hero": {
+  "value": "2.3",
+  "label": "recordable injuries and illnesses per 100 full-time workers in US private industry in 2025",
+  "note": "Bureau of Labor Statistics, November 18, 2026. The DART rate was 1.3."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "TRIR by industry, 2025",
+   "icon": "layers",
+   "unit": "",
+   "max": 8.5,
+   "items": [
+    {
+     "label": "Couriers and messengers",
+     "value": 8.5,
+     "text": "8.5",
+     "tone": "red"
+    },
+    {
+     "label": "Hospitals, private",
+     "value": 4.9,
+     "text": "4.9",
+     "tone": "amber"
+    },
+    {
+     "label": "Warehousing and storage",
+     "value": 4.5,
+     "text": "4.5",
+     "tone": "amber"
+    },
+    {
+     "label": "Food manufacturing",
+     "value": 3.1,
+     "text": "3.1"
+    },
+    {
+     "label": "Retail trade",
+     "value": 2.8,
+     "text": "2.8"
+    },
+    {
+     "label": "Manufacturing",
+     "value": 2.5,
+     "text": "2.5"
+    },
+    {
+     "label": "Construction",
+     "value": 2.0,
+     "text": "2.0"
+    },
+    {
+     "label": "Utilities",
+     "value": 1.7,
+     "text": "1.7"
+    },
+    {
+     "label": "Finance and insurance",
+     "value": 0.3,
+     "text": "0.3",
+     "tone": "green"
+    }
+   ],
+   "note": "Cases per 100 full-time workers, BLS Table 1."
+  },
+  {
+   "type": "compare",
+   "title": "Same TRIR, different harm",
+   "icon": "info",
+   "left": {
+    "title": "Hospitals, private",
+    "icon": "info",
+    "tone": "blue",
+    "value": "2.0",
+    "caption": "DART rate, TRIR 4.9",
+    "points": [
+     "Fewer than half of the cases cost days or duties"
+    ]
+   },
+   "right": {
+    "title": "Nursing and residential care",
+    "icon": "info",
+    "tone": "amber",
+    "value": "3.0",
+    "caption": "DART rate, TRIR 4.9",
+    "points": [
+     "About six in ten cases cost days or duties"
+    ]
+   },
+   "note": "BLS Table 1, 2025. The shares are our arithmetic."
+  },
+  {
+   "type": "table",
+   "title": "One recordable case in a year",
+   "icon": "layers",
+   "columns": [
+    "Full-time workers",
+    "Hours",
+    "TRIR"
+   ],
+   "rows": [
+    [
+     "5",
+     "10,000",
+     "20.0"
+    ],
+    [
+     "10",
+     "20,000",
+     "10.0"
+    ],
+    [
+     "25",
+     "50,000",
+     "4.0"
+    ],
+    [
+     "100",
+     "200,000",
+     "1.0"
+    ],
+    [
+     "500",
+     "1,000,000",
+     "0.2"
+    ]
+   ],
+   "note": "2,000 hours per worker. Our arithmetic."
+  },
+  {
+   "type": "steps",
+   "title": "Three numbers to collect",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Cases",
+     "text": "Add columns G, H, I and J of Form 300 for TRIR, H and I for DART.",
+     "icon": "layers"
+    },
+    {
+     "title": "Hours",
+     "text": "All hours worked, overtime included, without vacation, sick leave or holidays.",
+     "icon": "clock"
+    },
+    {
+     "title": "Comparison",
+     "text": "The BLS rate for the narrowest industry group that fits.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "There is no legal maximum",
+   "icon": "shield",
+   "tone": "amber",
+   "text": "OSHA sets no limit for TRIR. Clients and contractor databases set their own, and a rate above the average is not a violation."
+  }
+ ],
+ "sources": [
+  "OSHA Form 300 package, incidence rate worksheet",
+  "BLS Table 1, 2025 incidence rates by industry and case type",
+  "OSHA letter of interpretation, August 23, 2016"
+ ]
+}

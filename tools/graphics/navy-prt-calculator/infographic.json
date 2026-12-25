@@ -1,0 +1,161 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/navy-prt-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/navy-prt-calculator",
+ "kicker": "Navy PRT",
+ "title": "What it takes to move up a level on the Navy PRT",
+ "subtitle": "The ladder for one age group, the rules since 2026 and the order of events.",
+ "hero": {
+  "value": "45",
+  "label": "points in every event is the lowest pass, called Probationary",
+  "note": "Physical Readiness Test guide. The overall category is the average of three events."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The ladder for men aged 20-24",
+   "icon": "layers",
+   "columns": [
+    "Points",
+    "Push-ups",
+    "Plank",
+    "1.5-mile run"
+   ],
+   "rows": [
+    [
+     "45",
+     "37",
+     "1:10",
+     "13:30"
+    ],
+    [
+     "60",
+     "47",
+     "1:40",
+     "12:00"
+    ],
+    [
+     "75",
+     "71",
+     "2:40",
+     "10:30"
+    ],
+    [
+     "90",
+     "81",
+     "3:10",
+     "9:15"
+    ],
+    [
+     "100",
+     "87",
+     "3:20",
+     "8:30"
+    ]
+   ],
+   "note": "Table 4-1, below 5,000 feet."
+  },
+  {
+   "type": "table",
+   "title": "The ladder for women aged 20-24",
+   "icon": "layers",
+   "columns": [
+    "Points",
+    "Push-ups",
+    "Plank",
+    "1.5-mile run"
+   ],
+   "rows": [
+    [
+     "45",
+     "16",
+     "1:00",
+     "15:30"
+    ],
+    [
+     "60",
+     "21",
+     "1:30",
+     "14:15"
+    ],
+    [
+     "75",
+     "39",
+     "2:30",
+     "13:15"
+    ],
+    [
+     "90",
+     "44",
+     "3:00",
+     "11:30"
+    ],
+    [
+     "100",
+     "48",
+     "3:10",
+     "9:47"
+    ]
+   ],
+   "note": "Table 4-1, below 5,000 feet."
+  },
+  {
+   "type": "stats",
+   "title": "Since January 1, 2026",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2",
+     "label": "assessments a year for most active-duty Sailors",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "3 in 4",
+     "label": "three failures within four years start separation processing",
+     "icon": "shield",
+     "tone": "amber"
+    },
+    {
+     "value": "0",
+     "label": "failures carried over from before 2026 for career decisions",
+     "icon": "check",
+     "tone": "green"
+    }
+   ],
+   "note": "NAVADMIN 264/25, as reported by Navy Times."
+  },
+  {
+   "type": "steps",
+   "title": "Test day, in this order",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Push-ups",
+     "text": "As many as possible in 2 minutes."
+    },
+    {
+     "title": "Forearm plank",
+     "text": "One hold for time."
+    },
+    {
+     "title": "Cardio",
+     "text": "1.5-mile run, or an alternate the commanding officer allows."
+    }
+   ],
+   "note": "5 to 15 minutes between events, all on the same day."
+  },
+  {
+   "type": "fact",
+   "title": "New guides from January 1, 2027",
+   "icon": "info",
+   "tone": "amber",
+   "text": "The Navy announced 12 updated program guides. The notice names other topics and no new point tables, so compare one row with the current Guide-5A before a record test."
+  }
+ ],
+ "sources": [
+  "Navy PRP Guide 5 and Guide-5A, Table 4-1",
+  "Navy Times, December 30, 2025",
+  "MyNavy HR notice, December 16, 2026"
+ ]
+}

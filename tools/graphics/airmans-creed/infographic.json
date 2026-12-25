@@ -1,0 +1,106 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/airmans-creed/infographic-render.webp",
+ "slug": "study-guides/military-standards/airmans-creed",
+ "kicker": "Airman's Creed",
+ "title": "The Airman's Creed, stanza by stanza",
+ "subtitle": "Four stanzas, one repeated line and the word chains that hold them together.",
+ "hero": {
+  "value": "18",
+  "label": "lines in four stanzas, each opening \"I am an American Airman.\"",
+  "note": "94 words in the official text (our count)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "After \"I am an American Airman\" comes...",
+   "icon": "shield",
+   "columns": [
+    "Time",
+    "Next line",
+    "Theme"
+   ],
+   "rows": [
+    [
+     "1st",
+     "I am a Warrior.",
+     "Identity"
+    ],
+    [
+     "2nd",
+     "My mission is to Fly, Fight, and Win.",
+     "Mission and history"
+    ],
+    [
+     "3rd",
+     "Guardian of Freedom and Justice,",
+     "Defense"
+    ],
+    [
+     "4th",
+     "Wingman, Leader, Warrior.",
+     "Team"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Word chains to remember",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Stanza 2",
+     "text": "Heritage, Tradition, Legacy",
+     "icon": "layers"
+    },
+    {
+     "title": "Stanza 3",
+     "text": "Sword and Shield, Sentry and Avenger",
+     "icon": "shield"
+    },
+    {
+     "title": "Stanza 4",
+     "text": "Behind, falter, fail",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Airman's Creed or NCO Creed?",
+   "icon": "layers",
+   "left": {
+    "title": "Airman's Creed",
+    "icon": "shield",
+    "value": "Air Force",
+    "points": [
+     "Everyone, officers included",
+     "18 short lines",
+     "Since April 2007"
+    ]
+   },
+   "right": {
+    "title": "NCO Creed",
+    "icon": "law",
+    "value": "Army",
+    "points": [
+     "Corporals and sergeants",
+     "Three long paragraphs",
+     "Written in 1973"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "What it replaced",
+   "text": "Four separate Air Force creeds: for NCOs, senior NCOs, chiefs and first sergeants. General T. Michael Moseley introduced the shared creed in April 2007."
+  }
+ ],
+ "sources": [
+  "airforce.com, Vision and creed (official text)",
+  "army.mil, NCO Creed",
+  "Air Force news pages, 2007"
+ ]
+}

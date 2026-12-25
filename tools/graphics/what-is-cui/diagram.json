@@ -1,0 +1,60 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/what-is-cui/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/what-is-cui",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Controlled Unclassified Information",
+ "title": "CUI sits beside classified, not below it",
+ "subtitle": "Three yes answers make it CUI. Then compare it with its two neighbors",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Unclassified?",
+     "text": "Classified information is never CUI."
+    },
+    {
+     "title": "Held for the government?",
+     "text": "By an agency, or by someone else for it."
+    },
+    {
+     "title": "Protected by law?",
+     "text": "A law, regulation or federal policy says so."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": null,
+   "columns": [
+    "",
+    "Released to the public",
+    "CUI",
+    "Classified"
+   ],
+   "rows": [
+    [
+     "Who may see it",
+     "Anyone",
+     "People with a lawful government purpose",
+     "Cleared people with a need to know"
+    ],
+    [
+     "Mark",
+     "None",
+     "CUI or CONTROLLED",
+     "Confidential, Secret or Top Secret"
+    ],
+    [
+     "Rule",
+     "The agency's release decision",
+     "32 CFR Part 2002",
+     "Executive Order 13526"
+    ]
+   ]
+  }
+ ],
+ "source": "32 CFR 2002.1, 2002.4, 2002.16 and 2002.20; Executive Orders 13526 and 13556"
+}

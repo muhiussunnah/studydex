@@ -1,0 +1,68 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-boot-camp-schedule/diagram-render.webp",
+ "slug": "study-guides/military-standards/marine-boot-camp-schedule",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Marine boot camp",
+ "title": "One schedule, two calendars",
+ "subtitle": "Where each depot starts and ends the four phases.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Phase",
+    "Parris Island",
+    "San Diego",
+    "Main events"
+   ],
+   "rows": [
+    [
+     "1 Foundation",
+     "Weeks 1 to 4",
+     "Receiving to week 3",
+     "Drill, martial arts, strength test"
+    ],
+    [
+     "2 Immersion",
+     "Weeks 5 to 8",
+     "Weeks 4 to 6",
+     "Conditioning, first fitness tests, team week"
+    ],
+    [
+     "3 Transformation",
+     "Week 9 to the Crucible",
+     "Weeks 7 to 9",
+     "Field skills, gas chamber, land navigation"
+    ],
+    [
+     "4 Transition",
+     "Emblem to week 12",
+     "Weeks 10 to 12",
+     "Inspections, Family Day, graduation"
+    ]
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "callout",
+     "tone": "teal",
+     "label": "Rifle range:",
+     "text": "phase 2 at Parris Island (weeks 6 to 8), phase 3 at San Diego (weeks 7 to 9)."
+    },
+    {
+     "type": "callout",
+     "tone": "warn",
+     "label": "Crucible:",
+     "text": "week 10 at both depots. It closes phase 3 at Parris Island and opens phase 4 at San Diego."
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "Parris Island matrix, May 13, 2025; San Diego matrix, FY24; Marines.com"
+}

@@ -1,0 +1,132 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/types-of-military-discharge/infographic-render.webp",
+ "slug": "study-guides/military-standards/types-of-military-discharge",
+ "brand": "studydex",
+ "kicker": "Military discharge",
+ "title": "How VA looks at a discharge that is not honorable",
+ "subtitle": "The steps, the bars, and the care that stays open while you wait.",
+ "hero": {
+  "value": "75%",
+  "label": "of these applicants got VA care or benefits over ten years, more than 57,000 people.",
+  "note": "VA press release, April 25, 2024"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How the VA review works",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "You apply for a benefit",
+     "text": "VA then opens a character of discharge review. It can take up to a year.",
+     "icon": "info"
+    },
+    {
+     "title": "VA checks the bars in the law",
+     "text": "For example a general court-martial sentence or desertion.",
+     "icon": "law"
+    },
+    {
+     "title": "VA checks the bars in its regulation",
+     "text": "For example a discharge in place of a general court-martial.",
+     "icon": "law"
+    },
+    {
+     "title": "VA weighs the circumstances",
+     "text": "Health, combat hardship, sexual assault, family duties, age and quality of service.",
+     "icon": "eye"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Can compelling circumstances lift the bar?",
+   "icon": "law",
+   "left": {
+    "title": "It can",
+    "icon": "check",
+    "tone": "green",
+    "value": "Yes",
+    "caption": "VA weighs the reasons",
+    "points": [
+     "AWOL of 180 days or more",
+     "Willful and persistent misconduct",
+     "Offense involving moral turpitude"
+    ]
+   },
+   "right": {
+    "title": "It cannot",
+    "icon": "alert",
+    "tone": "red",
+    "value": "No",
+    "caption": "the bar stays in place",
+    "points": [
+     "Sentence of a general court-martial",
+     "Desertion, mutiny or spying",
+     "Discharge in place of a general court-martial"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What changed on June 25, 2024",
+   "icon": "clock",
+   "columns": [
+    "Point",
+    "Now"
+   ],
+   "rows": [
+    [
+     "Reasons for misconduct",
+     "Can be weighed, not only for AWOL"
+    ],
+    [
+     "Persistent misconduct",
+     "Has time limits: 2 years minor, 5 years serious"
+    ],
+    [
+     "Homosexual acts bar",
+     "Removed"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Care with its own rules",
+   "icon": "shield",
+   "columns": [
+    "Care",
+    "Law"
+   ],
+   "rows": [
+    [
+     "Mental health care",
+     "38 U.S.C. 1720I"
+    ],
+    [
+     "Emergency suicide care",
+     "38 U.S.C. 1720J"
+    ],
+    [
+     "Care after military sexual trauma",
+     "38 U.S.C. 1720D"
+    ]
+   ],
+   "note": "In a crisis, dial 988 and press 1."
+  },
+  {
+   "type": "fact",
+   "title": "Free help",
+   "icon": "info",
+   "tone": "amber",
+   "text": "An accredited Veterans Service Organization representative helps with VA claims at no charge. Attorneys and claims agents may charge."
+  }
+ ],
+ "sources": [
+  "38 CFR 3.12 (89 FR 32361)",
+  "38 U.S.C. 1720D, 1720I, 1720J",
+  "CRS R48907 (2026)",
+  "VA press release (2024)",
+  "VA.gov"
+ ]
+}

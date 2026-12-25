@@ -1,0 +1,219 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/coast-guard-ranks/infographic-render.webp",
+ "slug": "study-guides/military-standards/coast-guard-ranks",
+ "kicker": "Coast Guard ranks",
+ "title": "Coast Guard ranks, from Seaman Recruit to Admiral",
+ "subtitle": "Officer, warrant and enlisted grades, and what the stripe colors mean.",
+ "hero": {
+  "value": "10",
+  "label": "officer grades, from Ensign (O-1) to Admiral (O-10). Captain is O-6, not O-3 as in the Army.",
+  "note": "The Navy uses the same ten officer titles."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Officers: O-1 to O-10",
+   "icon": "shield",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Abbreviation",
+    "Collar insignia"
+   ],
+   "rows": [
+    [
+     "O-1",
+     "Ensign",
+     "ENS",
+     "1 gold bar"
+    ],
+    [
+     "O-2",
+     "Lieutenant (junior grade)",
+     "LTJG",
+     "1 silver bar"
+    ],
+    [
+     "O-3",
+     "Lieutenant",
+     "LT",
+     "2 silver bars"
+    ],
+    [
+     "O-4",
+     "Lieutenant Commander",
+     "LCDR",
+     "Gold oak leaf"
+    ],
+    [
+     "O-5",
+     "Commander",
+     "CDR",
+     "Silver oak leaf"
+    ],
+    [
+     "O-6",
+     "Captain",
+     "CAPT",
+     "Silver eagle"
+    ],
+    [
+     "O-7",
+     "Rear Admiral (lower half)",
+     "RDML",
+     "1 star"
+    ],
+    [
+     "O-8",
+     "Rear Admiral",
+     "RADM",
+     "2 stars"
+    ],
+    [
+     "O-9",
+     "Vice Admiral",
+     "VADM",
+     "3 stars"
+    ],
+    [
+     "O-10",
+     "Admiral",
+     "ADM",
+     "4 stars"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Warrant officers: count the blue breaks in the stripe",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "3",
+     "label": "breaks: CWO2 (W-2)",
+     "tone": "blue"
+    },
+    {
+     "value": "2",
+     "label": "breaks: CWO3 (W-3)",
+     "tone": "cyan"
+    },
+    {
+     "value": "1",
+     "label": "break: CWO4 (W-4)",
+     "tone": "navy"
+    }
+   ],
+   "note": "Five minus the number of breaks gives the grade. Coast Guard Auxiliary guide."
+  },
+  {
+   "type": "table",
+   "title": "Enlisted: E-1 to E-9",
+   "icon": "layers",
+   "columns": [
+    "Grade",
+    "Title",
+    "Abbreviation",
+    "Group"
+   ],
+   "rows": [
+    [
+     "E-1",
+     "Seaman Recruit",
+     "SR",
+     "Non-rate"
+    ],
+    [
+     "E-2",
+     "Seaman Apprentice",
+     "SA",
+     "Non-rate"
+    ],
+    [
+     "E-3",
+     "Seaman",
+     "SN",
+     "Non-rate"
+    ],
+    [
+     "E-4",
+     "Petty Officer Third Class",
+     "PO3",
+     "Petty officer"
+    ],
+    [
+     "E-5",
+     "Petty Officer Second Class",
+     "PO2",
+     "Petty officer"
+    ],
+    [
+     "E-6",
+     "Petty Officer First Class",
+     "PO1",
+     "Petty officer"
+    ],
+    [
+     "E-7",
+     "Chief Petty Officer",
+     "CPO",
+     "Chief"
+    ],
+    [
+     "E-8",
+     "Senior Chief Petty Officer",
+     "SCPO",
+     "Chief"
+    ],
+    [
+     "E-9",
+     "Master Chief Petty Officer",
+     "MCPO",
+     "Chief"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Stripe colors for E-2 and E-3",
+   "icon": "info",
+   "columns": [
+    "Color",
+    "Title",
+    "Work"
+   ],
+   "rows": [
+    [
+     "White",
+     "Seaman",
+     "Deck and administrative"
+    ],
+    [
+     "Red",
+     "Fireman",
+     "Engineering and hull"
+    ],
+    [
+     "Green",
+     "Airman",
+     "Aviation"
+    ]
+   ],
+   "note": "The color shows the work, not the seniority."
+  },
+  {
+   "type": "fact",
+   "icon": "check",
+   "tone": "green",
+   "title": "The newest rating",
+   "text": "Robotics Mission Specialist (RMS) was created on June 22, 2026 by ALCOAST 183/26, next to the 21 ratings on the recruiting site."
+  }
+ ],
+ "sources": [
+  "37 U.S.C. 201 and 10 U.S.C. 741",
+  "Coast Guard Auxiliary Basic Qualification guide (2015)",
+  "ALCOAST 183/26",
+  "Military.com, Coast Guard rates and grades"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/fire-extinguisher-inspection/diagram-render.webp",
+ "slug": "study-guides/osha-safety/fire-extinguisher-inspection",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Inspection and testing",
+ "title": "Twelve years in the life of two extinguishers",
+ "subtitle": "Counted from the manufacture date",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "ABC dry chemical, steel or aluminum shell",
+   "start": 0,
+   "end": 12,
+   "format": "Year {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 12,
+     "label": "Monthly and yearly checks",
+     "tone": "teal"
+    },
+    {
+     "at": 6,
+     "label": "Emptied and serviced",
+     "tone": "warn"
+    },
+    {
+     "at": 12,
+     "label": "Pressure test",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Carbon dioxide (CO2)",
+   "start": 0,
+   "end": 12,
+   "format": "Year {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 12,
+     "label": "Monthly and yearly checks",
+     "tone": "teal"
+    },
+    {
+     "at": 5,
+     "label": "Pressure test",
+     "tone": "bad"
+    },
+    {
+     "at": 10,
+     "label": "Pressure test",
+     "tone": "bad"
+    }
+   ]
+  }
+ ],
+ "source": "29 CFR 1910.157(e) and Table L-1; NFPA 10 Second Draft Report (2025), chapters 7 and 8"
+}

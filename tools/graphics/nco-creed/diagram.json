@@ -1,0 +1,68 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/nco-creed/diagram-render.webp",
+ "slug": "study-guides/military-standards/nco-creed",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "NCO Creed",
+ "title": "Three paragraphs, three letters: N, C, O",
+ "subtitle": "The opening words of each paragraph spell NCO",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Letter",
+    "Paragraph opens with",
+    "What it is about",
+    "Sentences"
+   ],
+   "rows": [
+    [
+     "N",
+     "No one is more professional than I.",
+     "Who you are: identity and conduct",
+     "5"
+    ],
+    [
+     "C",
+     "Competence is my watchword.",
+     "Your mission and your Soldiers",
+     "9"
+    ],
+    [
+     "O",
+     "Officers of my unit will have maximum time...",
+     "Officers, initiative and character",
+     "6"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Near-synonyms to watch for",
+   "columns": [
+    "Paragraph",
+    "Easy slip",
+    "Official wording"
+   ],
+   "rows": [
+    [
+     "1",
+     "personal gain",
+     "personal safety"
+    ],
+    [
+     "2",
+     "always keep them informed",
+     "never leave them uninformed"
+    ],
+    [
+     "3",
+     "personal courage",
+     "my moral courage"
+    ]
+   ]
+  }
+ ],
+ "source": "Official text at army.mil/values/nco.html. Sentence counts are our own."
+}

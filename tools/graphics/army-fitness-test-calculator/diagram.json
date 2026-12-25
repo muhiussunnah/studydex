@@ -1,0 +1,75 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-fitness-test-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/army-fitness-test-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Army Fitness Test",
+ "title": "60 points in each event, then 300 or 350 in total",
+ "subtitle": "Lowest passing results for ages 22-26 on the two standards",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The 60-point row, ages 22-26",
+   "columns": [
+    "Event",
+    "Men, general",
+    "Women, general",
+    "Everyone, combat"
+   ],
+   "rows": [
+    [
+     "3-rep max deadlift",
+     "150 lb",
+     "120 lb",
+     "150 lb"
+    ],
+    [
+     "Hand-release push-ups",
+     "14",
+     "11",
+     "14"
+    ],
+    [
+     "Sprint-drag-carry",
+     "2:31",
+     "3:15",
+     "2:31"
+    ],
+    [
+     "Plank",
+     "1:25",
+     "1:25",
+     "1:25"
+    ],
+    [
+     "2-mile run",
+     "19:45",
+     "22:45",
+     "19:45"
+    ]
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "callout",
+     "label": "General standard:",
+     "text": "five times 60 points make 300, a pass.",
+     "tone": "ok"
+    },
+    {
+     "type": "callout",
+     "label": "Combat standard:",
+     "text": "the same 300 points are 50 short of 350.",
+     "tone": "bad"
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  }
+ ],
+ "source": "Army Fitness Test Score Tables, effective June 1, 2025; Army Directive 2025-06"
+}

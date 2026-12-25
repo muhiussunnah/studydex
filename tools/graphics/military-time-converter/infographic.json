@@ -1,0 +1,174 @@
+{
+ "kicker": "Military time",
+ "title": "Military time on one page",
+ "subtitle": "PM hours, US zone letters, midnight and the date-time group.",
+ "hero": {
+  "value": "1800",
+  "label": "is 6:00 PM. From 1300 on, take 12 off the hour. Morning hours stay as they are.",
+  "note": "Said: eighteen hundred"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "1300 to 2400",
+   "icon": "clock",
+   "columns": [
+    "Military",
+    "12-hour",
+    "Military",
+    "12-hour"
+   ],
+   "rows": [
+    [
+     "1300",
+     "1:00 PM",
+     "1900",
+     "7:00 PM"
+    ],
+    [
+     "1400",
+     "2:00 PM",
+     "2000",
+     "8:00 PM"
+    ],
+    [
+     "1500",
+     "3:00 PM",
+     "2100",
+     "9:00 PM"
+    ],
+    [
+     "1600",
+     "4:00 PM",
+     "2200",
+     "10:00 PM"
+    ],
+    [
+     "1700",
+     "5:00 PM",
+     "2300",
+     "11:00 PM"
+    ],
+    [
+     "1800",
+     "6:00 PM",
+     "2400",
+     "Midnight, end of day"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "1800 local time in Zulu",
+   "icon": "layers",
+   "columns": [
+    "US zone",
+    "Standard time",
+    "Daylight time"
+   ],
+   "rows": [
+    [
+     "Eastern",
+     "R: 2300Z",
+     "Q: 2200Z"
+    ],
+    [
+     "Central",
+     "S: 0000Z next day",
+     "R: 2300Z"
+    ],
+    [
+     "Mountain",
+     "T: 0100Z next day",
+     "S: 0000Z next day"
+    ],
+    [
+     "Pacific",
+     "U: 0200Z next day",
+     "T: 0100Z next day"
+    ],
+    [
+     "Alaska",
+     "V: 0300Z next day",
+     "U: 0200Z next day"
+    ],
+    [
+     "Hawaii",
+     "W: 0400Z next day",
+     "Not used"
+    ]
+   ],
+   "note": "Letters from ACP 121(I), offsets from NIST. Most of Arizona stays on standard time."
+  },
+  {
+   "type": "compare",
+   "title": "Two names for midnight",
+   "icon": "moon",
+   "left": {
+    "title": "Start of the day",
+    "icon": "sun",
+    "tone": "blue",
+    "value": "0000",
+    "caption": "zero hundred",
+    "points": [
+     "First minute of the date",
+     "Used in SECNAV M-5216.5"
+    ]
+   },
+   "right": {
+    "title": "End of the day",
+    "icon": "moon",
+    "tone": "navy",
+    "value": "2400",
+    "caption": "twenty-four hundred",
+    "points": [
+     "Last moment of the date",
+     "Used in AR 25-50"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Reading 141830R FEB 27",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "14",
+     "text": "Day of the month.",
+     "icon": "check"
+    },
+    {
+     "title": "1830",
+     "text": "6:30 PM.",
+     "icon": "clock"
+    },
+    {
+     "title": "R",
+     "text": "Romeo, Eastern standard time, five hours behind Zulu.",
+     "icon": "info"
+    },
+    {
+     "title": "FEB 27",
+     "text": "February 2027. In Zulu: 142330Z FEB 27.",
+     "icon": "check"
+    }
+   ],
+   "note": "A made-up example."
+  },
+  {
+   "type": "fact",
+   "title": "Safest way to write a deadline",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "Use 2359 or 0001 with the date. The allied message rules advise it instead of 2400 or 0000."
+  }
+ ],
+ "sources": [
+  "AR 25-50, para. 1-26 (2020); SECNAV M-5216.5",
+  "ACP 121(I) (October 2010); ATP 6-02.70, appendix E (2015)",
+  "NIST, Times of Day and Local Time FAQs"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/military-time-converter/infographic-render.webp",
+ "slug": "study-guides/military-standards/military-time-converter",
+ "brand": "studydex"
+}

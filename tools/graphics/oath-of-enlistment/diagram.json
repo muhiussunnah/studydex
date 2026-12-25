@@ -1,0 +1,47 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/oath-of-enlistment/diagram-render.webp",
+ "slug": "study-guides/military-standards/oath-of-enlistment",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military oaths",
+ "title": "Two oaths, one shared first half",
+ "subtitle": "What a person enlisting promises, and what an officer promises.",
+ "blocks": [
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Both say:",
+   "text": "support and defend the Constitution against all enemies, foreign and domestic, and bear true faith and allegiance to the same."
+  },
+  {
+   "type": "compare",
+   "title": "Then the oaths split",
+   "left": {
+    "title": "Enlisted: 10 U.S.C. 502",
+    "tone": "teal",
+    "points": [
+     "Obey the orders of the President",
+     "Obey the officers appointed over me",
+     "According to regulations and the UCMJ"
+    ]
+   },
+   "right": {
+    "title": "Officer: 5 U.S.C. 3331",
+    "tone": "warn",
+    "points": [
+     "I take this obligation freely",
+     "No mental reservation or purpose of evasion",
+     "Faithfully discharge the duties of the office"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "tone": "gray",
+   "label": "National Guard:",
+   "text": "the enlisted and the officer oath both add the state constitution and obedience to the governor (32 U.S.C. 304 and 312)."
+  }
+ ],
+ "source": "10 U.S.C. 502; 5 U.S.C. 3331; 32 U.S.C. 304 and 312"
+}

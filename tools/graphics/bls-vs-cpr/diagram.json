@@ -1,0 +1,57 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/bls-vs-cpr/diagram-render.webp",
+ "slug": "study-guides/first-aid-cpr/bls-vs-cpr",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Choosing a class",
+ "title": "The same emergency, two levels of training",
+ "subtitle": "An adult collapses. What each class prepares you to do",
+ "blocks": [
+  {
+   "type": "steps",
+   "title": "CPR/AED class: one person, few tools",
+   "items": [
+    {
+     "title": "Not responding?",
+     "text": "No normal breathing? Then start."
+    },
+    {
+     "title": "Call 911",
+     "text": "Send someone for the AED."
+    },
+    {
+     "title": "30 pushes, 2 breaths",
+     "text": "Through a mask or a face shield."
+    },
+    {
+     "title": "Use the AED",
+     "text": "Follow its voice."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "BLS class: a trained team with equipment",
+   "items": [
+    {
+     "title": "Not responding?",
+     "text": "Check breathing and pulse together, 10 seconds at most."
+    },
+    {
+     "title": "Call the team",
+     "text": "Bring the AED or defibrillator and the bag-mask device."
+    },
+    {
+     "title": "Share the work",
+     "text": "One pushes, one gives breaths with the bag-mask."
+    },
+    {
+     "title": "Switch every 2 minutes",
+     "text": "Keep the pauses short."
+    }
+   ]
+  }
+ ],
+ "source": "AHA 2025 Guidelines, Part 7; AHA BLS and Heartsaver course pages. Study material, not medical advice"
+}

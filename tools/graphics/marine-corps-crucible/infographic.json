@@ -1,0 +1,153 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-corps-crucible/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-corps-crucible",
+ "brand": "studydex",
+ "kicker": "The Crucible",
+ "title": "Why the Crucible numbers never match",
+ "subtitle": "What different sources say, what the events are, and what comes after.",
+ "hero": {
+  "value": "54",
+  "label": "hours is the one number that every source agrees on.",
+  "note": "Marines.com and depot stories from 2009 to 2021"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Who says what",
+   "icon": "eye",
+   "columns": [
+    "Source",
+    "Miles",
+    "Meals",
+    "Sleep"
+   ],
+   "rows": [
+    [
+     "Marines.com (now)",
+     "45",
+     "Little",
+     "Little"
+    ],
+    [
+     "San Diego depot (2021)",
+     "Over 45",
+     "5",
+     "8 hours total"
+    ],
+    [
+     "Parris Island interview (2016)",
+     "About 40",
+     "2 1/2",
+     "3 to 4 hours a night"
+    ],
+    [
+     "Parris Island order (2013)",
+     "Not totaled",
+     "4, or 5 in heat",
+     "8 hours total"
+    ],
+    [
+     "12th District story (2009)",
+     "Not given",
+     "2",
+     "4 hours a night at most"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Parris Island event list",
+   "icon": "layers",
+   "columns": [
+    "Event",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Event 1",
+     "Fire team movement course, team stations"
+    ],
+    [
+     "Event 2",
+     "Pugil sticks and body sparring"
+    ],
+    [
+     "Event 3",
+     "Enhanced obstacle course, forward resupply"
+    ],
+    [
+     "Event 4",
+     "Fire team assault course"
+    ],
+    [
+     "Event 5",
+     "Combat endurance course"
+    ],
+    [
+     "Event 6",
+     "Live fire at unknown distance"
+    ],
+    [
+     "Two nights",
+     "Night march, then night resupply course"
+    ]
+   ],
+   "note": "From Depot Order 1513.8B of January 3, 2013. Each group takes the six events in a different order, and names can change."
+  },
+  {
+   "type": "stats",
+   "title": "The last hike",
+   "icon": "flashlight",
+   "items": [
+    {
+     "value": "15 km",
+     "label": "Parris Island matrix, about 9.3 miles",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "9 miles",
+     "label": "San Diego depot story, up the Reaper",
+     "icon": "check",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "After the hike",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Emblem ceremony",
+     "text": "Each recruit receives the Eagle, Globe and Anchor.",
+     "icon": "shield"
+    },
+    {
+     "title": "Warrior's breakfast",
+     "text": "A big meal with a variety of foods.",
+     "icon": "check"
+    },
+    {
+     "title": "About two more weeks",
+     "text": "Inspections, classes, Family Day and graduation.",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Teams, not individuals",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Leaders change from event to event, so every recruit has to lead and to follow."
+  }
+ ],
+ "sources": [
+  "Marines.com",
+  "DVIDS (2009, 2013, 2021)",
+  "Task & Purpose (2016)",
+  "Depot Order 1513.8B (2013)",
+  "Training matrices FY24 and FY25"
+ ]
+}

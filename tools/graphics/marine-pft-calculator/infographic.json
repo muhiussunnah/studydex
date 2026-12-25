@@ -1,0 +1,146 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-pft-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-pft-calculator",
+ "kicker": "Marine PFT and CFT",
+ "title": "One set of results, two very different PFT scores",
+ "subtitle": "The combat arms line, the push-up cap and the CFT in numbers.",
+ "hero": {
+  "value": "210",
+  "label": "points on the male tables is the PFT line for combat arms specialties since January 1, 2026",
+  "note": "MARADMIN 613/25. All other Marines pass with 150."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "The same woman, aged 26-30",
+   "icon": "info",
+   "left": {
+    "title": "General standard",
+    "icon": "check",
+    "tone": "green",
+    "value": "233",
+    "caption": "80 + 74 + 79",
+    "points": [
+     "Women's table for her age",
+     "2nd class"
+    ]
+   },
+   "right": {
+    "title": "Combat arms standard",
+    "icon": "info",
+    "tone": "amber",
+    "value": "185",
+    "caption": "50 + 74 + 61",
+    "points": [
+     "Male table for her age",
+     "25 points under the line"
+    ]
+   },
+   "note": "8 pull-ups, 2:40 plank, 24:30 run. Example results are invented, the points are from the tables."
+  },
+  {
+   "type": "bars",
+   "title": "The highest PFT total you can reach",
+   "icon": "layers",
+   "unit": "",
+   "max": 300,
+   "items": [
+    {
+     "label": "With pull-ups",
+     "value": 300,
+     "text": "300",
+     "tone": "green"
+    },
+    {
+     "label": "With push-ups",
+     "value": 270,
+     "text": "270",
+     "tone": "amber"
+    }
+   ],
+   "note": "The push-up table ends at 70 points; pull-ups go to 100."
+  },
+  {
+   "type": "table",
+   "title": "Pull-ups for full points",
+   "icon": "layers",
+   "columns": [
+    "Age",
+    "Men",
+    "Women"
+   ],
+   "rows": [
+    [
+     "17-20",
+     "20",
+     "7"
+    ],
+    [
+     "21-25",
+     "23",
+     "11"
+    ],
+    [
+     "26-30",
+     "23",
+     "12"
+    ],
+    [
+     "31-35",
+     "23",
+     "11"
+    ],
+    [
+     "36-40",
+     "21",
+     "10"
+    ],
+    [
+     "41-45",
+     "20",
+     "8"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CFT for men aged 21-25",
+   "icon": "clock",
+   "columns": [
+    "Event",
+    "Minimum",
+    "Full points"
+   ],
+   "rows": [
+    [
+     "Movement to contact, 880 yd",
+     "3:45",
+     "2:38"
+    ],
+    [
+     "Ammunition lift, 2 min",
+     "67",
+     "115"
+    ],
+    [
+     "Maneuver under fire, 300 yd",
+     "3:18",
+     "2:04"
+    ]
+   ],
+   "note": "The CFT runs from July 1 to December 31, the PFT from January 1 to June 30."
+  },
+  {
+   "type": "fact",
+   "title": "Recruits use one column",
+   "icon": "info",
+   "tone": "amber",
+   "text": "The order scores every recruit on the 17-20 tables, whatever the recruit's age. Officer candidates use the column for their own age."
+  }
+ ],
+ "sources": [
+  "MCO 6100.13A, Marine Corps Physical Fitness and Combat Fitness Tests",
+  "Marine Corps announcement on MARADMIN 613/25, December 18, 2025"
+ ]
+}

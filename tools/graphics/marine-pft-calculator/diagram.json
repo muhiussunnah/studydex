@@ -1,0 +1,101 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-pft-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/marine-pft-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Marine PFT and CFT",
+ "title": "Two tests, the same classes, one extra line at 210",
+ "subtitle": "Score lines out of 300 points, and the lowest passing results for ages 21-25",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Score lines",
+     "unit": "",
+     "max": 300,
+     "items": [
+      {
+       "label": "Pass, 3rd class",
+       "value": 150,
+       "text": "150",
+       "tone": "gray"
+      },
+      {
+       "label": "2nd class",
+       "value": 200,
+       "text": "200",
+       "tone": "teal"
+      },
+      {
+       "label": "Combat arms, PFT",
+       "value": 210,
+       "text": "210",
+       "tone": "warn"
+      },
+      {
+       "label": "1st class",
+       "value": 235,
+       "text": "235",
+       "tone": "ok"
+      },
+      {
+       "label": "Best with push-ups",
+       "value": 270,
+       "text": "270",
+       "tone": "gray"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Lowest pass, ages 21-25",
+     "columns": [
+      "Event",
+      "Men",
+      "Women"
+     ],
+     "rows": [
+      [
+       "Pull-ups",
+       "5",
+       "3"
+      ],
+      [
+       "Push-ups",
+       "40",
+       "18"
+      ],
+      [
+       "Plank",
+       "1:10",
+       "1:10"
+      ],
+      [
+       "3-mile run",
+       "27:40",
+       "30:50"
+      ],
+      [
+       "Movement to contact",
+       "3:45",
+       "4:41"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Minimums only:",
+   "text": "40 points per event make 120, or 140 for women with pull-ups. A pass takes 150.",
+   "tone": "bad"
+  }
+ ],
+ "source": "MCO 6100.13A, Chapters 2 and 3; MARADMIN 613/25 for the 210 line"
+}

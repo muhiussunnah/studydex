@@ -1,0 +1,71 @@
+{
+ "kicker": "Army body composition",
+ "title": "How an Army waist-to-height check works",
+ "subtitle": "The standard is a ratio below 0.55, for every Soldier, since July 7, 2026",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Height",
+     "text": "In socks, rounded to the nearest half inch"
+    },
+    {
+     "title": "Waist, three times",
+     "text": "At the navel, each reading down to the half inch"
+    },
+    {
+     "title": "Average and divide",
+     "text": "Average waist / height, cut to three decimals"
+    },
+    {
+     "title": "Second team",
+     "text": "Only at 0.55 or more, the same duty day"
+    },
+    {
+     "title": "Flag and program",
+     "text": "Only if the second result is also 0.55 or more"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three results at a height of 70 inches (5 ft 10 in)",
+   "columns": [
+    "Readings",
+    "Average",
+    "Ratio",
+    "Result"
+   ],
+   "rows": [
+    [
+     "38.0, 38.0, 38.0",
+     "38.000 in",
+     "0.542",
+     "Meets the standard"
+    ],
+    [
+     "38.5, 38.5, 38.0",
+     "38.333 in",
+     "0.547",
+     "Meets the standard"
+    ],
+    [
+     "38.5, 38.5, 38.5",
+     "38.500 in",
+     "0.550",
+     "Does not meet it"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "Army Directive 2026-13; EXORD 182-26 Annex A; DA Form 5500 (July 2026). Example rows are our arithmetic",
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-height-and-weight-standards/diagram-render.webp",
+ "slug": "study-guides/military-standards/army-height-and-weight-standards",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

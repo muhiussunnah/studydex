@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-hair-regulations/diagram-render.webp",
+ "slug": "study-guides/military-standards/army-hair-regulations",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Army hair regulations",
+ "title": "Army hair limits in inches",
+ "subtitle": "Army Directive 2025-18, in force since September 12, 2025.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "What is measured",
+    "Women",
+    "Men"
+   ],
+   "rows": [
+    [
+     "Bulk on top (taper, fade, short cut)",
+     "2 inches",
+     "2 inches"
+    ],
+    [
+     "Bulk at the sides (taper or fade)",
+     "1 inch",
+     "1 inch"
+    ],
+    [
+     "Bun",
+     "3 inches from the scalp",
+     "Not listed"
+    ],
+    [
+     "Ponytail (ACU and APFU)",
+     "1 inch long, up to 6 inches from top of collar",
+     "Not allowed"
+    ],
+    [
+     "Braids (ACU and APFU)",
+     "Up to two, 2 inches wide each",
+     "Not allowed"
+    ],
+    [
+     "Part cut into the hair",
+     "1/8 inch wide",
+     "1/8 inch wide"
+    ],
+    [
+     "Sideburns",
+     "Taper or bulk rule",
+     "Above the ear canal opening"
+    ]
+   ],
+   "highlight": [
+    3,
+    4
+   ]
+  }
+ ],
+ "source": "AD 2025-18, encl. 1, para 1 (Sept 12, 2025); AD 2026-09 for sideburns (May 19, 2026)"
+}

@@ -1,0 +1,164 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-promotion-points/infographic-render.webp",
+ "slug": "study-guides/military-standards/army-promotion-points",
+ "kicker": "AR 600-8-19",
+ "title": "What one more step is worth in promotion points",
+ "subtitle": "Fitness, awards, courses and college at the rates in the current regulation.",
+ "hero": {
+  "value": "800",
+  "label": "points are the most a Soldier can earn in the five areas for promotion to sergeant or staff sergeant",
+  "note": "AR 600-8-19, March 6, 2026. Airborne advantage comes on top."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "From AFT score to promotion points",
+   "icon": "layers",
+   "unit": "",
+   "max": 120,
+   "items": [
+    {
+     "label": "AFT 500",
+     "value": 120,
+     "text": "120"
+    },
+    {
+     "label": "AFT 450",
+     "value": 90,
+     "text": "90"
+    },
+    {
+     "label": "AFT 400",
+     "value": 60,
+     "text": "60"
+    },
+    {
+     "label": "AFT 350",
+     "value": 30,
+     "text": "30"
+    },
+    {
+     "label": "AFT 300",
+     "value": 1,
+     "text": "1",
+     "tone": "amber"
+    }
+   ],
+   "note": "Table 3-4: every 5 AFT points are worth 3 promotion points."
+  },
+  {
+   "type": "table",
+   "title": "Awards and badges",
+   "icon": "shield",
+   "columns": [
+    "Points each",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "60",
+     "Expert Infantryman, Field Medical or Soldier Badge"
+    ],
+    [
+     "30",
+     "Bronze Star, Purple Heart, combat badges"
+    ],
+    [
+     "25",
+     "Meritorious Service Medal"
+    ],
+    [
+     "20",
+     "Army Commendation Medal"
+    ],
+    [
+     "10",
+     "Army Achievement Medal, Good Conduct Medal"
+    ],
+    [
+     "5",
+     "Certificate of Achievement, at most four count"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Limits inside military education",
+   "icon": "info",
+   "items": [
+    {
+     "value": "150",
+     "label": "for finishing BLC (to SGT) or ALC (to SSG)",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "110 / 115",
+     "label": "resident course cap, SGT / SSG, 4 points a week",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "90",
+     "label": "cap for online courses, 1 point per 5 hours",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Rifle hits for SGT and SSG",
+   "icon": "info",
+   "left": {
+    "title": "To sergeant",
+    "icon": "layers",
+    "tone": "navy",
+    "value": "130",
+    "caption": "for 36 of 40 hits",
+    "points": [
+     "40 hits give 160",
+     "23 hits give 33"
+    ]
+   },
+   "right": {
+    "title": "To staff sergeant",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "98",
+    "caption": "for 36 of 40 hits",
+    "points": [
+     "40 hits give 110",
+     "23 hits give 28"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "When a change counts",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "By the 26th",
+     "text": "The new course, award or score is in the record.",
+     "icon": "check"
+    },
+    {
+     "title": "Next month",
+     "text": "The points are fixed for the coming selection.",
+     "icon": "clock"
+    },
+    {
+     "title": "Month after",
+     "text": "They compete against that month's cutoff score.",
+     "icon": "info"
+    }
+   ],
+   "note": "The regulation's example: a change on March 3 counts for the May 1 cutoff."
+  }
+ ],
+ "sources": [
+  "AR 600-8-19, Enlisted Promotions and Demotions, March 6, 2026"
+ ]
+}

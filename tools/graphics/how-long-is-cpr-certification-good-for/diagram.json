@@ -1,0 +1,65 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-long-is-cpr-certification-good-for/diagram-render.webp",
+ "slug": "study-guides/first-aid-cpr/how-long-is-cpr-certification-good-for",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "CPR card dates",
+ "title": "A CPR card lasts two years. Skills fade sooner",
+ "subtitle": "What happens between the class and the end date",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "Months after the class",
+   "start": 0,
+   "end": 26,
+   "format": "Month {v}",
+   "items": [
+    {
+     "at": 1,
+     "to": 6,
+     "label": "Skills start to fade",
+     "tone": "warn"
+    },
+    {
+     "at": 12,
+     "label": "Practice again",
+     "tone": "teal"
+    },
+    {
+     "at": 22,
+     "label": "Book renewal",
+     "tone": "teal"
+    },
+    {
+     "at": 24,
+     "label": "Card ends",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "If you miss the date",
+   "columns": [
+    "Card",
+    "What the provider allows"
+   ],
+   "rows": [
+    [
+     "American Heart Association",
+     "No general grace period. The Training Center decides"
+    ],
+    [
+     "Red Cross BLS",
+     "Recertification class up to 30 days after"
+    ],
+    [
+     "HSI",
+     "30 days to join a renewal class, but you are not certified"
+    ]
+   ]
+  }
+ ],
+ "source": "AHA; American Red Cross; HSI manual (December 4, 2026); OSHA letter of April 15, 1999. Month 22 is our advice"
+}

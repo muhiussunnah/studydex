@@ -1,0 +1,67 @@
+{
+ "kicker": "Navy body composition",
+ "title": "The Navy's two steps, and the step 2 cut-off by weight",
+ "subtitle": "Step 2 only follows when the waist is 55% of the height or more",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Step 1: waist / height",
+    "tone": "ok",
+    "points": [
+     "0.5499 or less: within standards, finished",
+     "0.5500 or more: go to step 2",
+     "Same line for men and women, any age"
+    ]
+   },
+   "right": {
+    "title": "Step 2: height minus waist, with weight",
+    "tone": "warn",
+    "points": [
+     "Men: Table-2, limit 26% body fat",
+     "Women: Table-3, limit 36% body fat",
+     "Over the limit: not within standards"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Smallest height minus waist (inches) that stays within the limit",
+   "columns": [
+    "Body weight",
+    "140 lb",
+    "160 lb",
+    "180 lb",
+    "200 lb",
+    "220 lb",
+    "240 lb"
+   ],
+   "rows": [
+    [
+     "Men, 26%",
+     "24.0",
+     "25.0",
+     "25.5",
+     "26.5",
+     "27.5",
+     "28.5"
+    ],
+    [
+     "Women, 36%",
+     "21.5",
+     "24.5",
+     "27.0",
+     "30.0",
+     "32.5",
+     "35.5"
+    ]
+   ]
+  }
+ ],
+ "source": "Physical Readiness Program Guide-4 (June 2026), Table-1 to Table-3. Cut-offs read from every printed cell",
+ "file": "F:/ubersuggest/studydex/tools/graphics/navy-body-fat-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/navy-body-fat-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

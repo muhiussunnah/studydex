@@ -1,0 +1,103 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-promotion-points/diagram-render.webp",
+ "slug": "study-guides/military-standards/army-promotion-points",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "AR 600-8-19",
+ "title": "Where the 800 promotion points can come from",
+ "subtitle": "The cap in each area for sergeant (SGT) and staff sergeant (SSG)",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "bars",
+     "title": "Promotion to SGT",
+     "unit": "",
+     "max": 245,
+     "items": [
+      {
+       "label": "Military education",
+       "value": 240,
+       "text": "240",
+       "tone": "teal"
+      },
+      {
+       "label": "Weapons",
+       "value": 160,
+       "text": "160",
+       "tone": "teal"
+      },
+      {
+       "label": "Awards, badges",
+       "value": 145,
+       "text": "145",
+       "tone": "teal"
+      },
+      {
+       "label": "Civilian education",
+       "value": 135,
+       "text": "135",
+       "tone": "teal"
+      },
+      {
+       "label": "Fitness test",
+       "value": 120,
+       "text": "120",
+       "tone": "teal"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "title": "Promotion to SSG",
+     "unit": "",
+     "max": 245,
+     "items": [
+      {
+       "label": "Military education",
+       "value": 245,
+       "text": "245",
+       "tone": "warn"
+      },
+      {
+       "label": "Awards, badges",
+       "value": 165,
+       "text": "165",
+       "tone": "warn"
+      },
+      {
+       "label": "Civilian education",
+       "value": 160,
+       "text": "160",
+       "tone": "warn"
+      },
+      {
+       "label": "Fitness test",
+       "value": 120,
+       "text": "120",
+       "tone": "warn"
+      },
+      {
+       "label": "Weapons",
+       "value": 110,
+       "text": "110",
+       "tone": "warn"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Caps are hard:",
+   "text": "points above a cap are lost, so the next step should go into an area with room.",
+   "tone": "bad"
+  }
+ ],
+ "source": "AR 600-8-19, March 6, 2026, paragraphs 3-15 to 3-18"
+}

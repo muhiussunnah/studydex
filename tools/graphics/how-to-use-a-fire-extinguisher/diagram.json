@@ -1,0 +1,65 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-to-use-a-fire-extinguisher/diagram-render.webp",
+ "slug": "study-guides/osha-safety/how-to-use-a-fire-extinguisher",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Before you pull the pin",
+ "title": "Four yes answers, or you leave",
+ "subtitle": "One no, or one not sure, means go and close the door",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Alarm raised?",
+     "text": "911 is called and people are moving."
+    },
+    {
+     "title": "Still small?",
+     "text": "Wastebasket size, not spreading, clear air."
+    },
+    {
+     "title": "Exit behind you?",
+     "text": "The fire is never between you and the door."
+    },
+    {
+     "title": "Right letter?",
+     "text": "The label matches the fire, and you were trained."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Mixes that make it worse",
+   "columns": [
+    "What is burning",
+    "Never use",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Cooking oil or grease",
+     "Water or foam",
+     "It throws burning oil and spreads the fire"
+    ],
+    [
+     "Live electrical equipment",
+     "A unit without a C on the label",
+     "Shock hazard"
+    ],
+    [
+     "Magnesium and other metals",
+     "Water, CO2 or ABC powder",
+     "Only the Class D agent made for that metal works"
+    ],
+    [
+     "Lithium-ion battery",
+     "No portable unit stops it",
+     "Leave: the cells keep reacting and can light again"
+    ]
+   ]
+  }
+ ],
+ "source": "U.S. Fire Administration; 29 CFR 1910.155; NFPA 10 Second Draft Report (2025); EPA lithium-ion response guide"
+}

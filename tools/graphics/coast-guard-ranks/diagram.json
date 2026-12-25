@@ -1,0 +1,84 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/coast-guard-ranks/diagram-render.webp",
+ "slug": "study-guides/military-standards/coast-guard-ranks",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Coast Guard ranks",
+ "title": "How a Coast Guard rate is built",
+ "subtitle": "Rating is the job, the number or letter is the grade, and the two together are the rate",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "BM",
+     "label": "Rating: Boatswain's Mate, the job",
+     "tone": "teal"
+    },
+    {
+     "value": "+ 2",
+     "label": "Grade: Petty Officer Second Class, E-5",
+     "tone": "warn"
+    },
+    {
+     "value": "= BM2",
+     "label": "Rate: job and grade in one label",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The ending changes at chief",
+   "columns": [
+    "Grade",
+    "Title",
+    "Ending",
+    "Boatswain's Mate",
+    "Machinery Technician"
+   ],
+   "rows": [
+    [
+     "E-4",
+     "Petty Officer Third Class",
+     "3",
+     "BM3",
+     "MK3"
+    ],
+    [
+     "E-5",
+     "Petty Officer Second Class",
+     "2",
+     "BM2",
+     "MK2"
+    ],
+    [
+     "E-6",
+     "Petty Officer First Class",
+     "1",
+     "BM1",
+     "MK1"
+    ],
+    [
+     "E-7",
+     "Chief Petty Officer",
+     "C",
+     "BMC",
+     "MKC"
+    ],
+    [
+     "E-8, E-9",
+     "Senior Chief, Master Chief",
+     "CS, CM",
+     "BMCS, BMCM",
+     "MKCS, MKCM"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "Coast Guard Auxiliary Basic Qualification guide (2015); gocoastguard.com enlisted careers"
+}

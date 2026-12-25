@@ -1,0 +1,105 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/navy-prt-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/navy-prt-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Navy PRT",
+ "title": "From Probationary to Outstanding: the 12 point levels",
+ "subtitle": "Three events, each 45 to 100 points; the average sets the category",
+ "blocks": [
+  {
+   "row": [
+    {
+     "type": "table",
+     "title": "Points per level",
+     "columns": [
+      "Category",
+      "High",
+      "Medium",
+      "Low"
+     ],
+     "rows": [
+      [
+       "Outstanding",
+       "100",
+       "95",
+       "90"
+      ],
+      [
+       "Excellent",
+       "85",
+       "80",
+       "75"
+      ],
+      [
+       "Good",
+       "70",
+       "65",
+       "60"
+      ],
+      [
+       "Satisfactory",
+       "55",
+       "50",
+       "-"
+      ],
+      [
+       "Probationary",
+       "45",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Lowest pass, ages 20-24",
+     "columns": [
+      "Event",
+      "Men",
+      "Women"
+     ],
+     "rows": [
+      [
+       "Push-ups, 2 min",
+       "37",
+       "16"
+      ],
+      [
+       "Plank",
+       "1:10",
+       "1:00"
+      ],
+      [
+       "1.5-mile run",
+       "13:30",
+       "15:30"
+      ],
+      [
+       "2-km row",
+       "9:25",
+       "10:45"
+      ],
+      [
+       "500-yd swim",
+       "13:00",
+       "14:30"
+      ]
+     ]
+    }
+   ],
+   "widths": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "One miss fails it:",
+   "text": "an event under 45 points fails the PRT, whatever the other two earn.",
+   "tone": "bad"
+  }
+ ],
+ "source": "Navy Physical Readiness Test guide, Table 4-1 (below 5,000 feet)"
+}

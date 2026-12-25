@@ -1,0 +1,70 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/airmans-creed/diagram-render.webp",
+ "slug": "study-guides/military-standards/airmans-creed",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Airman's Creed",
+ "title": "Same first line, four different second lines",
+ "subtitle": "Learn the second line of each stanza and you will not jump ahead",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stanza",
+    "First line",
+    "Second line",
+    "Last line"
+   ],
+   "rows": [
+    [
+     "1",
+     "I am an American Airman.",
+     "I am a Warrior.",
+     "I have answered my Nation's call."
+    ],
+    [
+     "2",
+     "I am an American Airman.",
+     "My mission is to Fly, Fight, and Win.",
+     "And a Legacy of Valor."
+    ],
+    [
+     "3",
+     "I am an American Airman.",
+     "Guardian of Freedom and Justice,",
+     "I defend my Country with my Life."
+    ],
+    [
+     "4",
+     "I am an American Airman.",
+     "Wingman, Leader, Warrior.",
+     "And I will not fail."
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "One signpost word per stanza",
+   "items": [
+    {
+     "title": "Warrior",
+     "text": "Identity: who I am"
+    },
+    {
+     "title": "Mission",
+     "text": "The job and the people before me"
+    },
+    {
+     "title": "Guardian",
+     "text": "What I protect"
+    },
+    {
+     "title": "Wingman",
+     "text": "Who stands beside me"
+    }
+   ]
+  }
+ ],
+ "source": "Official text at airforce.com/vision. Signpost words and themes are a study aid."
+}

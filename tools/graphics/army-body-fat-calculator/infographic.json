@@ -1,0 +1,150 @@
+{
+ "kicker": "Army body composition",
+ "title": "Army body fat: the old limits and the rule that replaced them",
+ "subtitle": "Body fat percentages stopped counting on July 7, 2026. This is what they were and what counts now.",
+ "hero": {
+  "value": "0.55",
+  "label": "Waist divided by height has to stay below this. It is the only Army body composition standard now",
+  "note": "Army Directive 2026-13, July 7, 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Old body fat limits (ended July 7, 2026)",
+   "icon": "percent",
+   "columns": [
+    "Age group",
+    "Men",
+    "Women"
+   ],
+   "rows": [
+    [
+     "17 to 20",
+     "20%",
+     "30%"
+    ],
+    [
+     "21 to 27",
+     "22%",
+     "32%"
+    ],
+    [
+     "28 to 39",
+     "24%",
+     "34%"
+    ],
+    [
+     "40 and older",
+     "26%",
+     "36%"
+    ]
+   ],
+   "note": "AR 600-9, July 16, 2019, table B-2. No longer in force."
+  },
+  {
+   "type": "compare",
+   "title": "Old rule and rule in force",
+   "icon": "layers",
+   "left": {
+    "title": "Until July 7, 2026",
+    "icon": "clock",
+    "tone": "navy",
+    "value": "Body fat %",
+    "caption": "tape test after a height and weight table",
+    "points": [
+     "Limit rose with age",
+     "Different limits for men and women",
+     "Exemption at 465 AFT points"
+    ]
+   },
+   "right": {
+    "title": "Now",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Ratio",
+    "caption": "waist divided by height, cut to three decimals",
+    "points": [
+     "Same line at every age",
+     "Same line for men and women",
+     "No fitness score exempts anyone"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The waist behind each old limit",
+   "icon": "eye",
+   "columns": [
+    "Limit by age",
+    "Man, 5 ft 10 in, 200 lb",
+    "Woman, 5 ft 4 in, 160 lb"
+   ],
+   "rows": [
+    [
+     "17 to 20",
+     "35.7 in",
+     "32.7 in"
+    ],
+    [
+     "21 to 27",
+     "36.7 in",
+     "34.3 in"
+    ],
+    [
+     "28 to 39",
+     "37.7 in",
+     "35.9 in"
+    ],
+    [
+     "40 and older",
+     "38.7 in",
+     "37.4 in"
+    ],
+    [
+     "Rule now, all ages",
+     "38.0 in",
+     "35.0 in"
+    ]
+   ],
+   "note": "Old rows: our arithmetic with the 2023 one-site equation. Last row: Army waist table."
+  },
+  {
+   "type": "stats",
+   "title": "How exact was a tape percentage?",
+   "icon": "info",
+   "items": [
+    {
+     "value": "+1.3",
+     "label": "points above a laboratory model on average",
+     "tone": "blue"
+    },
+    {
+     "value": "about 9",
+     "label": "points of possible error for one person, either way",
+     "tone": "amber"
+    },
+    {
+     "value": "96",
+     "label": "adults in the study",
+     "tone": "navy"
+    }
+   ],
+   "note": "One-site method against a four-compartment model, British Journal of Nutrition."
+  },
+  {
+   "type": "fact",
+   "title": "What happens at 0.55 or more",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "A different team measures again the same duty day. If the result stands, the Soldier is flagged and enrolled in the Army Body Composition Program."
+  }
+ ],
+ "sources": [
+  "Army Directive 2026-13 and ABCP FAQ (July 2026); EXORD 182-26 Annex A",
+  "AR 600-9, The Army Body Composition Program (July 16, 2019)",
+  "British Journal of Nutrition, evaluation of the US Army one-site method"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-body-fat-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/army-body-fat-calculator",
+ "brand": "studydex"
+}

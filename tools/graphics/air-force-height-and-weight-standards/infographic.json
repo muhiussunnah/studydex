@@ -1,0 +1,160 @@
+{
+ "kicker": "Air Force body composition",
+ "title": "Air Force height and weight: applicants and Airmen",
+ "subtitle": "A weight chart before you join, a waist-to-height ratio once you serve.",
+ "hero": {
+  "value": "20",
+  "label": "of the 100 points on the fitness assessment come from waist divided by height",
+  "note": "AFMAN 36-2905, March 24, 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Two charts, one height",
+   "icon": "layers",
+   "columns": [
+    "Height",
+    "Applicant weight",
+    "Waist, 20 points",
+    "Waist, 15 points"
+   ],
+   "rows": [
+    [
+     "5 ft 2 in",
+     "96 to 150 lb",
+     "30.5 in",
+     "34.0 in"
+    ],
+    [
+     "5 ft 4 in",
+     "102 to 160 lb",
+     "31.5 in",
+     "35.0 in"
+    ],
+    [
+     "5 ft 6 in",
+     "109 to 170 lb",
+     "32.5 in",
+     "36.0 in"
+    ],
+    [
+     "5 ft 8 in",
+     "115 to 180 lb",
+     "33.5 in",
+     "37.0 in"
+    ],
+    [
+     "5 ft 10 in",
+     "122 to 191 lb",
+     "34.5 in",
+     "38.0 in"
+    ],
+    [
+     "6 ft 0 in",
+     "129 to 202 lb",
+     "35.5 in",
+     "39.5 in"
+    ],
+    [
+     "6 ft 2 in",
+     "136 to 214 lb",
+     "36.5 in",
+     "40.5 in"
+    ]
+   ],
+   "note": "Weights: airforce.com. Waists: largest half inch for the score, our arithmetic from the scoring chart."
+  },
+  {
+   "type": "steps",
+   "title": "How the waist is measured",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Find the midpoint",
+     "text": "Between the lowest rib and the top of the hip bone, on bare skin, from the right side.",
+     "icon": "eye"
+    },
+    {
+     "title": "Three readings",
+     "text": "At the end of a normal breath out, each rounded down to the half inch.",
+     "icon": "check"
+    },
+    {
+     "title": "Average",
+     "text": "The three closest, rounded down to the half inch again.",
+     "icon": "tool"
+    },
+    {
+     "title": "Divide and cut",
+     "text": "39.5 / 72 = 0.5486, which counts as 0.54.",
+     "icon": "percent"
+    }
+   ],
+   "note": "The example is the manual's own."
+  },
+  {
+   "type": "compare",
+   "title": "When a body fat assessment follows",
+   "icon": "shield",
+   "left": {
+    "title": "High ratio, PFRA passed",
+    "icon": "check",
+    "tone": "blue",
+    "value": "No check",
+    "caption": "fewer points, nothing more",
+    "points": [
+     "The component has no minimum",
+     "The other three components do"
+    ]
+   },
+   "right": {
+    "title": "High ratio, PFRA failed",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "Check",
+    "caption": "InBody 770 scale, or tape if there is none",
+    "points": [
+     "Men: below 26%",
+     "Women: below 36%"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "How often",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "6 months",
+     "label": "Regular Air Force",
+     "tone": "blue"
+    },
+    {
+     "value": "12 months",
+     "label": "Reserve and Air National Guard",
+     "tone": "navy"
+    },
+    {
+     "value": "1 to 5",
+     "label": "duty days it may come before the other events, if the member chooses",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Applicants outside the weight chart",
+   "icon": "info",
+   "tone": "blue",
+   "text": "Recruiters use a body fat measurement, with a maximum of 26% for men and 36% for women. A recruiter confirms the numbers."
+  }
+ ],
+ "sources": [
+  "AFMAN 36-2905, Air Force Physical Fitness Readiness Program (March 24, 2026)",
+  "USAF PFRA scoring charts, effective March 1, 2026",
+  "airforce.com, height and weight chart for applicants"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/air-force-height-and-weight-standards/infographic-render.webp",
+ "slug": "study-guides/military-standards/air-force-height-and-weight-standards",
+ "brand": "studydex"
+}

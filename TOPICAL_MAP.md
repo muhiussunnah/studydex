@@ -25,6 +25,7 @@ Attributes to cover (EAV): definition, legal basis, categories, Basic vs Specifi
 
 | Node | Type | Status | Main query |
 |---|---|---|---|
+| What is CUI `dod-security-training/what-is-cui` | Pillar page of the cluster (what do I do with this document) | scheduled 2027-01-27 | what is cui (14,800) |
 | CUI Basic vs CUI Specified + Marking Builder | Cluster (tool) | ✅ published | what is cui basic / specified |
 | What DoD instruction implements the DoD CUI program | Cluster (dataset) | ✅ published | what dod instruction implements the dod cui program |
 | Information may be CUI in accordance with (legal basis) + Is it CUI? authority finder | Cluster (tool) | ✅ published 2026-12-15 | information may be cui in accordance with (8,100) |
@@ -102,6 +103,71 @@ Attributes: spillage, insider threat, social engineering and phishing, removable
 | UCMJ Article 92 `dod-security-training/ucmj-article-92` | Supportive: what happens when an order or regulation is not followed (offense finder) | scheduled 2027-01-21 | ucmj article 92 (3,600) |
 | Army Values `dod-security-training/army-values` | Supportive, recruit knowledge (value quiz) | scheduled 2027-01-23 | army values (8,100) |
 
+### Military standards and recruit knowledge (cluster next to Pillar D)
+
+Hub URL: `/study-guides/military-standards`. It grew out of the recruit-knowledge pages of Pillar D (general orders, Army Values, UCMJ Article 92), which stay where they are; the hub links to them.
+
+Why it is core: the same readers (recruits, service members, reservists) meet these rules in the same weeks as SERE 100.2 and the Cyber Awareness Challenge. Source context stays the same: the current regulation first, then a tool that applies it.
+
+Attributes to cover (EAV): service, regulation and date, who it applies to, sex and age scale, minimum, measurement method, consequence of a fail, grade, rate and rating, form of address, insignia, training phase, official wording.
+
+**Rule for this cluster:** one page per service and attribute. A fitness page gives the score, a body composition page gives the measurement; neither repeats the other's table. Every page names the regulation it was checked against, because most of these rules changed in 2026.
+
+#### Fitness tests
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Air Force PFT (PFRA) calculator `military-standards/air-force-pft-calculator` | Cluster (score calculator) | scheduled 2027-01-26 | air force pft calculator (14,800) |
+| Army Fitness Test calculator `military-standards/army-fitness-test-calculator` | Cluster (score calculator) | scheduled 2027-02-02 | army aft calculator (4,400) / army fitness test (40,500) |
+| Navy PRT calculator `military-standards/navy-prt-calculator` | Cluster (score calculator) | scheduled 2027-01-29 | navy prt calculator (12,100) / navy prt standards (6,600) |
+| Marine PFT and CFT calculator `military-standards/marine-pft-calculator` | Cluster (score calculator) | scheduled 2027-01-31 | marine pft calculator (8,100) |
+
+#### Body composition
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Army height and weight standards (waist-to-height rule in force) `military-standards/army-height-and-weight-standards` | Cluster (screening calculator) | scheduled 2027-01-30 | army height and weight standards (14,800) |
+| Army body fat calculator (retired tape test) `military-standards/army-body-fat-calculator` | Supportive to the Army standard (formula calculator) | scheduled 2027-01-27 | army body fat calculator (18,100) |
+| Navy body fat calculator (two-step assessment) `military-standards/navy-body-fat-calculator` | Cluster (formula calculator) | scheduled 2027-02-01 | navy body fat calculator (6,600) |
+| Air Force height and weight standards `military-standards/air-force-height-and-weight-standards` | Cluster (ratio and points calculator) | scheduled 2027-02-07 | air force height and weight standards (2,400) |
+| Marine Corps height and weight standards (compares all services) `military-standards/marine-corps-height-and-weight-standards` | Cluster (screening calculator) | scheduled 2027-02-09 | marine corps height and weight standards (2,900) |
+
+#### Ranks
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Marine Corps ranks `military-standards/marine-corps-ranks` | Cluster (rank and pay finder) | scheduled 2027-01-26 | marine corps ranks (5,400) / usmc rank and pay (2,900) |
+| Coast Guard ranks, rates and ratings `military-standards/coast-guard-ranks` | Cluster (rate decoder) | scheduled 2027-01-30 | officer ranks in coast guard (2,400) |
+| Space Force ranks `military-standards/space-force-ranks` | Cluster (equivalent rank finder) | scheduled 2027-02-08 | space force ranks (12,100) |
+
+#### Basic training
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Marine boot camp schedule `military-standards/marine-boot-camp-schedule` | Cluster (date planner) | scheduled 2027-02-04 | marine recruit boot camp (9,900) / marine boot camp schedule (1,600) |
+| Marine Corps Crucible `military-standards/marine-corps-crucible` | Supportive to the Marine schedule (stage explorer) | scheduled 2027-02-03 | marine corps crucible (4,400) |
+| Coast Guard basic training `military-standards/coast-guard-basic-training` | Cluster (readiness check) | scheduled 2027-02-01 | coast guard basic training (6,600) |
+
+#### Shared knowledge and creeds
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Military alphabet `military-standards/military-alphabet` | Cluster (letter and number finder) | scheduled 2027-02-06 | military alphabet (165,000) |
+| Military time converter `military-standards/military-time-converter` | Cluster (time converter) | scheduled 2027-01-28 | 18 00 military time (40,500) |
+| NCO Creed `military-standards/nco-creed` | Supportive (fill-the-gap quiz) | scheduled 2027-02-05 | nco creed (40,500) |
+| Airman's Creed `military-standards/airmans-creed` | Supportive (next-line finder) | scheduled 2027-02-08 | airmans creed (14,800) |
+
+#### Service rules, oath and career
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| Types of military discharge `military-standards/types-of-military-discharge` | Cluster, bridge to Pillar E benefits and to UCMJ Article 92 (benefit decision path) | scheduled 2027-02-02 | types of military discharge / dishonorable discharge (8,100) |
+| Army hair regulations `military-standards/army-hair-regulations` | Supportive (style finder) | scheduled 2027-02-04 | army hair regulations (2,900) |
+| Oath of enlistment and oath of office `military-standards/oath-of-enlistment` | Supportive (phrase finder) | scheduled 2027-02-06 | oath of enlistment (9,900) |
+| Army promotion points `military-standards/army-promotion-points` | Cluster, career (points estimator) | scheduled 2027-02-09 | army promotion points (8,100) |
+
+Still open: Army and Navy ranks, Air Force ranks, Army basic training, Navy boot camp, Coast Guard fitness test (wait for the published tables), ASVAB scores.
+
 ### Pillar E: Other DoD and federal annual training
 
 GTCC travel card benefit page `dod-security-training/which-item-is-a-benefit-of-using-the-travel-card` (scheduled 2026-12-28), Joint Travel Regulations `dod-security-training/joint-travel-regulations` (scheduled 2027-01-12), reading an LES `dod-security-training/leave-and-earnings-statement` (scheduled 2027-01-19), SF 50 `government-civics/sf-50` (scheduled 2027-01-15), FOIA `government-civics/what-is-foia` (scheduled 2027-01-17). Still open: records management, No FEAR Act, ethics, VHA privacy and integrity (VA TMS, strong Bing demand), HIPAA for federal staff.
@@ -109,7 +175,7 @@ GTCC travel card benefit page `dod-security-training/which-item-is-a-benefit-of-
 ## 3. Outer section
 
 - **FEMA EMI IS courses** (IS-100, 200, 700, 800): low volume per Ubersuggest, but it is a contextual bridge from the core section. Three ICS/NIMS definition pages with real demand: `fema-ics-nims/how-many-nims-management-characteristics-are-there` (scheduled 2027-01-01), `fema-ics-nims/the-incident-command-system-ics-is` (scheduled 2027-01-04), `fema-ics-nims/which-nims-component-includes-the-incident-command-system` (scheduled 2027-01-07). Pillar page `fema-ics-nims/what-is-nims` (scheduled 2027-01-11) and course page `fema-ics-nims/fema-is-100` (scheduled 2027-01-19).
-- **Workplace safety certifications** (OSHA, food handler, first aid and CPR, boating, DMV). New in the January 2027 batch: `osha-safety/osha-300-log` (scheduled 2026-12-29), `osha-safety/what-is-an-emergency-action-plan` (scheduled 2027-01-09), `food-safety/what-is-tcs-food` (scheduled 2027-01-10). Second half of January 2027: `osha-safety/ghs-pictograms` (scheduled 2027-01-12), `osha-safety/what-are-bloodborne-pathogens` (scheduled 2027-01-22), `osha-safety/exposure-control-plan` (scheduled 2027-01-23), `osha-safety/standard-precautions-vs-universal-precautions` (scheduled 2027-01-25), `food-safety/cross-contamination` (scheduled 2027-01-14), `food-safety/haccp-plan` (scheduled 2027-01-20).
+- **Workplace safety certifications** (OSHA, food handler, first aid and CPR, boating, DMV). New in the January 2027 batch: `osha-safety/osha-300-log` (scheduled 2026-12-29), `osha-safety/what-is-an-emergency-action-plan` (scheduled 2027-01-09), `food-safety/what-is-tcs-food` (scheduled 2027-01-10). Second half of January 2027: `osha-safety/ghs-pictograms` (scheduled 2027-01-12), `osha-safety/what-are-bloodborne-pathogens` (scheduled 2027-01-22), `osha-safety/exposure-control-plan` (scheduled 2027-01-23), `osha-safety/standard-precautions-vs-universal-precautions` (scheduled 2027-01-25), `food-safety/cross-contamination` (scheduled 2027-01-14), `food-safety/haccp-plan` (scheduled 2027-01-20). From late January 2027: `osha-safety/how-to-use-a-fire-extinguisher` (scheduled 2027-01-28), `osha-safety/do-osha-10-and-osha-30-cards-expire` (scheduled 2027-01-31), `osha-safety/fire-extinguisher-inspection` (scheduled 2027-02-05), `osha-safety/trir-calculator` (scheduled 2027-02-07, supportive to `osha-300-log`), and for first aid `first-aid-cpr/how-long-is-cpr-certification-good-for` (scheduled 2027-01-29) and `first-aid-cpr/bls-vs-cpr` (scheduled 2027-02-03).
 - **HIPAA**: `health-medicine/hipaa-training-for-medical-couriers` (scheduled 2027-01-06), `health-medicine/hipaa-violation-examples` (scheduled 2027-01-10), `health-medicine/protected-health-information` (scheduled 2027-01-18).
 - **Academic subjects** (math, sciences, finance and so on): no new pages. Update only, and decide on the Google-only noindex test (AUDIT-AND-PLAN section 6.4).
 
@@ -127,6 +193,7 @@ GTCC travel card benefit page `dod-security-training/which-item-is-a-benefit-of-
 2. Pillar C insider threat and spillage: 4 pages (highest volumes after CUI).
 3. Pillar B upgrades: merge the cover sheet duplicates, add the authority block tool.
 4. Pillar D (SERE, AT Level 1, OPSEC): Bing already sends traffic here.
+   Then the military standards cluster next to it (23 pages from 2027-01-26): calculators first, creeds and career last.
 5. Pillar E (VA TMS, GTCC) upgrades.
 
 Pace: 0-3 pages a day at irregular times, each with a non-commodity element, a diagram and an infographic.

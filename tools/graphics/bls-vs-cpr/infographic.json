@@ -1,0 +1,135 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/bls-vs-cpr/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/bls-vs-cpr",
+ "kicker": "BLS or CPR",
+ "title": "Read the notice before you book",
+ "subtitle": "Which class the words mean, what stays the same, and what to ask first.",
+ "hero": {
+  "value": "2",
+  "label": "cards from the same provider: Heartsaver for lay rescuers, BLS for healthcare. A hospital wants the second",
+  "note": "American Heart Association course pages."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What the notice says, and what it means",
+   "columns": [
+    "The words",
+    "Book this"
+   ],
+   "rows": [
+    [
+     "BLS, BLS Provider",
+     "BLS"
+    ],
+    [
+     "Healthcare provider CPR",
+     "BLS (the older name)"
+    ],
+    [
+     "CPR/AED",
+     "CPR/AED with a skills session"
+    ],
+    [
+     "First aid and CPR",
+     "First Aid/CPR/AED in one class"
+    ],
+    [
+     "CPR certified",
+     "Ask which course they mean"
+    ]
+   ],
+   "icon": "layers"
+  },
+  {
+   "type": "stats",
+   "title": "The same in both classes",
+   "icon": "check",
+   "items": [
+    {
+     "value": "100-120",
+     "label": "compressions a minute",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "2 in",
+     "label": "deep at least, in an adult",
+     "icon": "layers",
+     "tone": "navy"
+    },
+    {
+     "value": "30:2",
+     "label": "compressions to breaths, one rescuer",
+     "icon": "check",
+     "tone": "cyan"
+    }
+   ],
+   "note": "AHA 2025 Guidelines."
+  },
+  {
+   "type": "compare",
+   "title": "Child or infant: what BLS adds",
+   "icon": "info",
+   "left": {
+    "title": "One rescuer",
+    "icon": "check",
+    "tone": "blue",
+    "value": "30:2",
+    "caption": "compressions to breaths",
+    "points": [
+     "Taught in both kinds of class"
+    ]
+   },
+   "right": {
+    "title": "Two trained rescuers",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "15:2",
+    "caption": "compressions to breaths",
+    "points": [
+     "Taught in BLS"
+    ]
+   },
+   "note": "For infants and for children up to puberty."
+  },
+  {
+   "type": "steps",
+   "title": "Four questions before you pay",
+   "items": [
+    {
+     "title": "Which course name?",
+     "text": "The exact words that must be on the card."
+    },
+    {
+     "title": "Which providers?",
+     "text": "AHA only, or the Red Cross and others too."
+    },
+    {
+     "title": "Hands-on part included?",
+     "text": "In blended classes it is often booked separately."
+    },
+    {
+     "title": "Do you run it yourselves?",
+     "text": "Many hospitals train new staff in house."
+    }
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "No class is OSHA approved",
+   "text": "OSHA has said it does not certify first aid programs, instructors or trainees. The words on a course page prove nothing. Your employer decides."
+  }
+ ],
+ "sources": [
+  "AHA BLS and Heartsaver course pages",
+  "AHA 2025 Guidelines, Parts 6 and 7",
+  "American Red Cross, BLS and CPR",
+  "OSHA letter of March 25, 1994",
+  "Study material, not medical advice"
+ ]
+}

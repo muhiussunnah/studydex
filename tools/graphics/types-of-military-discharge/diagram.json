@@ -1,0 +1,72 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/types-of-military-discharge/diagram-render.webp",
+ "slug": "study-guides/military-standards/types-of-military-discharge",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military discharges",
+ "title": "Who gives it, and what it opens at VA",
+ "subtitle": "Administrative discharges come from a command. Punitive ones need a court-martial.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Discharge",
+    "Given by",
+    "GI Bill",
+    "Compensation, health care, home loan"
+   ],
+   "rows": [
+    [
+     "Honorable",
+     "Command",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "General",
+     "Command",
+     "No",
+     "Yes"
+    ],
+    [
+     "Other than honorable",
+     "Command",
+     "No",
+     "VA decides"
+    ],
+    [
+     "Entry-level separation",
+     "Command",
+     "Rarely enough service",
+     "Not barred, time in service limits it"
+    ],
+    [
+     "Bad conduct (special court)",
+     "Special court-martial",
+     "No",
+     "VA decides"
+    ],
+    [
+     "Bad conduct (general court)",
+     "General court-martial",
+     "No",
+     "No"
+    ],
+    [
+     "Dishonorable, or dismissal",
+     "General court-martial",
+     "No",
+     "No"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Ask which court:",
+   "text": "a bad conduct discharge from a special court-martial goes to VA for a decision. One from a general court-martial is barred."
+  }
+ ],
+ "source": "CRS R48907 (Apr 2026); 38 U.S.C. 3311, 5303; 38 CFR 3.12"
+}

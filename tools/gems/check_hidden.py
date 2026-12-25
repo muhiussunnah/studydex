@@ -3,12 +3,16 @@ Usage: python -I tools/gems/check_hidden.py [base-url]   (works on the live site
 
 Run it on the normal local server first and check_pages.py on the clock-forward server after it:
 together they replay what happens live when somebody opens a guide too early."""
-import datetime, json, sys, urllib.error, urllib.request
+import datetime, json, os, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 base = (sys.argv[1] if len(sys.argv) > 1 else "http://localhost:3123").rstrip("/")
 now = datetime.datetime.now(datetime.timezone.utc)
 times = json.load(open("tools/gems/schedule.json", encoding="utf8"))
+# schedule.json covers every batch; this also catches a batch 3 page that is missing from it.
+if os.path.exists("tools/gems/batch3.json"):
+    for p in json.load(open("tools/gems/batch3.json", encoding="utf8")):
+        times.setdefault(f"{p['subject']}/{p['slug']}", p["publishAt"])
 waiting = [k for k, t in times.items() if datetime.datetime.fromisoformat(t.replace("Z", "+00:00")) > now]
 
 

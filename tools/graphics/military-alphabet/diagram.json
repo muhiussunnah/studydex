@@ -1,0 +1,78 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/military-alphabet/diagram-render.webp",
+ "slug": "study-guides/military-standards/military-alphabet",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military alphabet",
+ "title": "26 letters and 10 numbers on one chart",
+ "subtitle": "Stress the syllable in capitals",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "A to I",
+    "J to R",
+    "S to Z, then 1",
+    "2 to 0"
+   ],
+   "rows": [
+    [
+     "A  Alfa  (AL-fah)",
+     "J  Juliett  (JEW-lee-ETT)",
+     "S  Sierra  (see-AIR-rah)",
+     "2  two  (TOO)"
+    ],
+    [
+     "B  Bravo  (BRAH-vo)",
+     "K  Kilo  (KEY-loh)",
+     "T  Tango  (TANG-go)",
+     "3  three  (TREE)"
+    ],
+    [
+     "C  Charlie  (CHAR-lee)",
+     "L  Lima  (LEE-mah)",
+     "U  Uniform  (YOU-nee-form)",
+     "4  four  (FOW-er)"
+    ],
+    [
+     "D  Delta  (DELL-tah)",
+     "M  Mike  (MIKE)",
+     "V  Victor  (VIK-tah)",
+     "5  five  (FIFE)"
+    ],
+    [
+     "E  Echo  (ECK-oh)",
+     "N  November  (no-VEM-ber)",
+     "W  Whiskey  (WISS-key)",
+     "6  six  (SIX)"
+    ],
+    [
+     "F  Foxtrot  (FOKS-trot)",
+     "O  Oscar  (OSS-cah)",
+     "X  X-ray  (ECKS-ray)",
+     "7  seven  (SEV-en)"
+    ],
+    [
+     "G  Golf  (GOLF)",
+     "P  Papa  (pah-PAH)",
+     "Y  Yankee  (YANG-key)",
+     "8  eight  (AIT)"
+    ],
+    [
+     "H  Hotel  (hoh-TELL)",
+     "Q  Quebec  (keh-BECK)",
+     "Z  Zulu  (ZOO-loo)",
+     "9  nine  (NINE-er)"
+    ],
+    [
+     "I  India  (IN-dee-ah)",
+     "R  Romeo  (ROW-me-oh)",
+     "1  one  (WUN)",
+     "0  zero  (ZE-ro)"
+    ]
+   ]
+  }
+ ],
+ "source": "ACP 125(G), Tables 3-1 and 3-2, November 2016"
+}

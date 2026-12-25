@@ -1,0 +1,42 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/do-osha-10-and-osha-30-cards-expire/diagram-render.webp",
+ "slug": "study-guides/osha-safety/do-osha-10-and-osha-30-cards-expire",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "OSHA 10 and OSHA 30",
+ "title": "The card never expires. Some sites want a newer one",
+ "subtitle": "Where the age of your OSHA card matters, as of December 25, 2026",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "No end date",
+    "tone": "ok",
+    "points": [
+     "Federal OSHA: all four kinds of card",
+     "New York State public work",
+     "Nevada construction, since June 10, 2015",
+     "Missouri public works"
+    ]
+   },
+   "right": {
+    "title": "Five-year limit",
+    "tone": "bad",
+    "points": [
+     "New York City: Site Safety Training card",
+     "Connecticut public works: under 5 years old at the start",
+     "Nevada theater and event production work",
+     "Any employer or contract that says so"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Not an expiry date:",
+   "text": "A lost card can be replaced only within five years of the class. The card you still hold stays valid."
+  }
+ ],
+ "source": "OSHA Outreach FAQ; NYS DOL; Nevada SCATS and AB 190; Conn. Gen. Stat. 31-53b; RSMo 292.675"
+}

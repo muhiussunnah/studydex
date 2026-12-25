@@ -1,0 +1,142 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/nco-creed/infographic-render.webp",
+ "slug": "study-guides/military-standards/nco-creed",
+ "kicker": "NCO Creed",
+ "title": "Learn the NCO Creed for a board",
+ "subtitle": "The structure, the phrases that are easy to get wrong and a five-day plan.",
+ "hero": {
+  "value": "20",
+  "label": "sentences in three paragraphs: 5, then 9, then 6.",
+  "note": "288 words in the official army.mil text (our count)."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The opening words spell NCO",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "N",
+     "text": "No one is more professional than I. Who you are.",
+     "icon": "shield"
+    },
+    {
+     "title": "C",
+     "text": "Competence is my watchword. Your mission and your Soldiers.",
+     "icon": "check"
+    },
+    {
+     "title": "O",
+     "text": "Officers of my unit will have maximum time to accomplish their duties. Your officers and your character as a leader.",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Say this, not that",
+   "icon": "alert",
+   "columns": [
+    "Official wording",
+    "Easy slip"
+   ],
+   "rows": [
+    [
+     "time honored corps",
+     "proud and honored corps"
+    ],
+    [
+     "personal safety",
+     "personal gain"
+    ],
+    [
+     "technically and tactically",
+     "tactically and technically"
+    ],
+    [
+     "never leave them uninformed",
+     "always keep them informed"
+    ],
+    [
+     "both rewards and punishment",
+     "awards and punishment"
+    ],
+    [
+     "my moral courage",
+     "personal courage"
+    ]
+   ],
+   "note": "Older printings do use \"tactically and technically\"."
+  },
+  {
+   "type": "table",
+   "title": "A five-day plan",
+   "icon": "check",
+   "columns": [
+    "Day",
+    "What to learn",
+    "Sentences"
+   ],
+   "rows": [
+    [
+     "1",
+     "Paragraph 1",
+     "5"
+    ],
+    [
+     "2 and 3",
+     "Paragraph 2, in two halves",
+     "9"
+    ],
+    [
+     "4",
+     "Paragraph 3",
+     "6"
+    ],
+    [
+     "5",
+     "Join the three blocks",
+     "20"
+    ]
+   ],
+   "note": "After day 5, practice standing and out loud."
+  },
+  {
+   "type": "compare",
+   "title": "NCO Creed or Soldier's Creed?",
+   "icon": "layers",
+   "left": {
+    "title": "NCO Creed",
+    "icon": "shield",
+    "value": "NCOs",
+    "points": [
+     "Corporals and sergeants",
+     "How an NCO leads",
+     "Three paragraphs"
+    ]
+   },
+   "right": {
+    "title": "Soldier's Creed",
+    "icon": "check",
+    "value": "All Soldiers",
+    "points": [
+     "Every Soldier",
+     "Contains the Warrior Ethos",
+     "Short single lines"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Where it comes from",
+   "text": "A group of NCOs wrote it in 1973 on the fourth floor of Building 4 at Fort Benning, Georgia."
+  }
+ ],
+ "sources": [
+  "army.mil, NCO Creed (official text)",
+  "2014 Army Green Book, The NCO Creed"
+ ]
+}

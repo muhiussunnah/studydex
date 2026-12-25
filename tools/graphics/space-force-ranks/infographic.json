@@ -1,0 +1,240 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/space-force-ranks/infographic-render.webp",
+ "slug": "study-guides/military-standards/space-force-ranks",
+ "kicker": "Space Force ranks",
+ "title": "Space Force ranks and what they equal elsewhere",
+ "subtitle": "Titles, abbreviations, how to address a Guardian, and the traps between services.",
+ "hero": {
+  "value": "5",
+  "label": "enlisted titles changed on February 1, 2021. E-1 to E-4 became Specialist, E-5 became Sergeant.",
+  "note": "E-6 to E-9 and all officer titles match the Air Force."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Enlisted ranks and how to address them",
+   "icon": "shield",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Short",
+    "Say"
+   ],
+   "rows": [
+    [
+     "E-1",
+     "Specialist 1",
+     "Spc1",
+     "Specialist"
+    ],
+    [
+     "E-2",
+     "Specialist 2",
+     "Spc2",
+     "Specialist"
+    ],
+    [
+     "E-3",
+     "Specialist 3",
+     "Spc3",
+     "Specialist"
+    ],
+    [
+     "E-4",
+     "Specialist 4",
+     "Spc4",
+     "Specialist"
+    ],
+    [
+     "E-5",
+     "Sergeant",
+     "Sgt",
+     "Sergeant"
+    ],
+    [
+     "E-6",
+     "Technical Sergeant",
+     "TSgt",
+     "Sergeant"
+    ],
+    [
+     "E-7",
+     "Master Sergeant",
+     "MSgt",
+     "Sergeant"
+    ],
+    [
+     "E-8",
+     "Senior Master Sergeant",
+     "SMSgt",
+     "Senior"
+    ],
+    [
+     "E-9",
+     "Chief Master Sergeant",
+     "CMSgt",
+     "Chief"
+    ]
+   ],
+   "note": "The full title is always correct too."
+  },
+  {
+   "type": "table",
+   "title": "Officer ranks",
+   "icon": "layers",
+   "columns": [
+    "Grade",
+    "Rank",
+    "Short",
+    "Insignia"
+   ],
+   "rows": [
+    [
+     "O-1",
+     "Second Lieutenant",
+     "2d Lt",
+     "1 gold bar"
+    ],
+    [
+     "O-2",
+     "First Lieutenant",
+     "1st Lt",
+     "1 silver bar"
+    ],
+    [
+     "O-3",
+     "Captain",
+     "Capt",
+     "2 silver bars"
+    ],
+    [
+     "O-4",
+     "Major",
+     "Maj",
+     "Gold oak leaf"
+    ],
+    [
+     "O-5",
+     "Lieutenant Colonel",
+     "Lt Col",
+     "Silver oak leaf"
+    ],
+    [
+     "O-6",
+     "Colonel",
+     "Col",
+     "Silver eagle"
+    ],
+    [
+     "O-7",
+     "Brigadier General",
+     "Brig Gen",
+     "1 star"
+    ],
+    [
+     "O-8",
+     "Major General",
+     "Maj Gen",
+     "2 stars"
+    ],
+    [
+     "O-9",
+     "Lieutenant General",
+     "Lt Gen",
+     "3 stars"
+    ],
+    [
+     "O-10",
+     "General",
+     "Gen",
+     "4 stars"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Same grade, other words",
+   "icon": "info",
+   "columns": [
+    "Grade",
+    "Space Force",
+    "Army",
+    "Navy"
+   ],
+   "rows": [
+    [
+     "E-4",
+     "Specialist 4",
+     "Specialist, Corporal",
+     "Petty Officer 3rd Class"
+    ],
+    [
+     "E-5",
+     "Sergeant",
+     "Sergeant",
+     "Petty Officer 2nd Class"
+    ],
+    [
+     "E-6",
+     "Technical Sergeant",
+     "Staff Sergeant",
+     "Petty Officer 1st Class"
+    ],
+    [
+     "E-7",
+     "Master Sergeant",
+     "Sergeant First Class",
+     "Chief Petty Officer"
+    ],
+    [
+     "O-3",
+     "Captain",
+     "Captain",
+     "Lieutenant"
+    ],
+    [
+     "O-6",
+     "Colonel",
+     "Colonel",
+     "Captain"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Three titles that mislead",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Chief",
+     "text": "E-7 in the Navy, E-9 in the Space Force.",
+     "icon": "alert"
+    },
+    {
+     "title": "Captain",
+     "text": "O-3 in the Space Force, O-6 in the Navy and Coast Guard.",
+     "icon": "alert"
+    },
+    {
+     "title": "Staff sergeant",
+     "text": "E-5 in the Air Force, E-6 in the Army and Marine Corps, and not used in the Space Force.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "navy",
+   "title": "No warrant officers",
+   "text": "Space Force leaders said in 2024 and 2025 that they had no plans to add warrant officers."
+  }
+ ],
+ "sources": [
+  "U.S. Space Force rank chart (2021)",
+  "Air & Space Forces Magazine almanac (June 2026)",
+  "10 U.S.C. 741",
+  "Air & Space Forces Magazine, February 2024 and May 2025"
+ ]
+}

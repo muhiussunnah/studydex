@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/coast-guard-basic-training/diagram-render.webp",
+ "slug": "study-guides/military-standards/coast-guard-basic-training",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Coast Guard basic training",
+ "title": "Eight weeks at Cape May",
+ "subtitle": "The points that the Coast Guard itself has published.",
+ "blocks": [
+  {
+   "type": "steps",
+   "title": "From arrival to graduation",
+   "items": [
+    {
+     "title": "Week 1",
+     "text": "Uniforms, fitness test, company commanders"
+    },
+    {
+     "title": "Week 2",
+     "text": "First visit from mentors"
+    },
+    {
+     "title": "About week 4",
+     "text": "You list assignment preferences"
+    },
+    {
+     "title": "About week 5",
+     "text": "First orders arrive"
+    },
+    {
+     "title": "Week 8",
+     "text": "Graduation"
+    }
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "compare",
+     "left": {
+      "title": "Taught in class",
+      "tone": "teal",
+      "points": [
+       "Military justice",
+       "Ethics",
+       "Coast Guard history"
+      ]
+     },
+     "right": {
+      "title": "Taught hands-on",
+      "tone": "ok",
+      "points": [
+       "Seamanship and firefighting",
+       "Damage control and first aid",
+       "Firearms"
+      ]
+     }
+    }
+   ],
+   "widths": [
+    1
+   ]
+  }
+ ],
+ "source": "gocoastguard.com, Basic Training; ALCOAST 105/26 (April 24, 2026)"
+}

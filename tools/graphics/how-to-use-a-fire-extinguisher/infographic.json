@@ -1,0 +1,155 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/how-to-use-a-fire-extinguisher/infographic-render.webp",
+ "slug": "study-guides/osha-safety/how-to-use-a-fire-extinguisher",
+ "kicker": "Fire extinguishers",
+ "title": "You have seconds, not minutes",
+ "subtitle": "PASS, how long each unit lasts, how far it reaches and what the letters mean.",
+ "hero": {
+  "value": "10",
+  "label": "seconds, sometimes 8, and many units are empty",
+  "note": "NFPA 10 Second Draft Report (2025), annex D."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "PASS",
+   "items": [
+    {
+     "title": "Pull",
+     "text": "Pull the pin with the nozzle pointing away from you."
+    },
+    {
+     "title": "Aim",
+     "text": "Aim low, at the base of the fire, not at the flames."
+    },
+    {
+     "title": "Squeeze",
+     "text": "Squeeze the lever slowly and evenly."
+    },
+    {
+     "title": "Sweep",
+     "text": "Sweep side to side. Then watch the spot and repeat if it lights again."
+    }
+   ],
+   "icon": "check"
+  },
+  {
+   "type": "bars",
+   "title": "Discharge time in seconds",
+   "icon": "clock",
+   "unit": " sec",
+   "max": 60,
+   "items": [
+    {
+     "label": "ABC, 1 to 5 lb",
+     "value": 10,
+     "text": "8-10",
+     "tone": "red"
+    },
+    {
+     "label": "ABC, 9 to 17 lb",
+     "value": 25,
+     "text": "10-25",
+     "tone": "amber"
+    },
+    {
+     "label": "CO2, 2.5 to 15 lb",
+     "value": 30,
+     "text": "8-30",
+     "tone": "amber"
+    },
+    {
+     "label": "Foam, 2.5 gal",
+     "value": 50,
+     "text": "about 50",
+     "tone": "blue"
+    },
+    {
+     "label": "Water, 2.5 gal",
+     "value": 60,
+     "text": "about 60",
+     "tone": "blue"
+    }
+   ],
+   "note": "Bars show the upper end of each range. Annex H, NFPA 10 Second Draft Report (2025)."
+  },
+  {
+   "type": "table",
+   "title": "How far it reaches",
+   "columns": [
+    "Unit",
+    "Reach",
+    "So you stand"
+   ],
+   "rows": [
+    [
+     "CO2",
+     "3 to 8 ft",
+     "Close. Leave the room afterward"
+    ],
+    [
+     "ABC, 1 to 5 lb",
+     "5 to 12 ft",
+     "6 to 8 ft is commonly taught"
+    ],
+    [
+     "Wet chemical (Class K)",
+     "8 to 12 ft",
+     "Back from the hot oil"
+    ],
+    [
+     "Water",
+     "30 to 40 ft",
+     "At the distance on the label"
+    ]
+   ],
+   "icon": "info",
+   "note": "The label on your unit comes first."
+  },
+  {
+   "type": "table",
+   "title": "What the letters mean",
+   "columns": [
+    "Letter",
+    "Fuel"
+   ],
+   "rows": [
+    [
+     "A",
+     "Paper, wood, cloth, many plastics"
+    ],
+    [
+     "B",
+     "Gasoline, solvents, flammable gases"
+    ],
+    [
+     "C",
+     "Live electrical equipment"
+    ],
+    [
+     "D",
+     "Metals such as magnesium and sodium"
+    ],
+    [
+     "K",
+     "Cooking oils and fats in kitchen appliances"
+    ]
+   ],
+   "icon": "layers",
+   "note": "29 CFR 1910.155(c); NFPA 10 for Class K."
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Used it once? Replace it now",
+   "text": "Even a short burst can let the rest of the pressure leak out. Refill or replace the unit the same day, and call the fire department even if it looks out."
+  }
+ ],
+ "sources": [
+  "U.S. Fire Administration, fire extinguishers",
+  "NFPA 10 Second Draft Report (2025), annexes D, F and H",
+  "29 CFR 1910.155"
+ ]
+}

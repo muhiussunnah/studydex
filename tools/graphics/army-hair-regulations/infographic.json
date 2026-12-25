@@ -1,0 +1,154 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-hair-regulations/infographic-render.webp",
+ "slug": "study-guides/military-standards/army-hair-regulations",
+ "brand": "studydex",
+ "kicker": "Army hair regulations",
+ "title": "Is your hair chart out of date?",
+ "subtitle": "What changed, when it changed, and which style goes with which uniform.",
+ "hero": {
+  "value": "6\"",
+  "label": "is as far as a ponytail or braid may reach, measured from the top of the collar.",
+  "note": "Army Directive 2025-18, enclosure 1, paragraph 1b"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Dates to look for",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "February 2021",
+     "text": "AR 670-1 removes the minimum hair length for women.",
+     "icon": "info"
+    },
+    {
+     "title": "April 30, 2021",
+     "text": "A new policy allows ponytails in all uniforms.",
+     "icon": "info"
+    },
+    {
+     "title": "September 12, 2025",
+     "text": "Army Directive 2025-18 sets the current limits in inches.",
+     "icon": "alert"
+    },
+    {
+     "title": "May 19, 2026",
+     "text": "Army Directive 2026-09 shortens sideburns and changes religious accommodation.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The bun and the ponytail",
+   "icon": "layers",
+   "left": {
+    "title": "2021, no longer in force",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "3 1/2 in",
+    "caption": "maximum bun, measured from the scalp",
+    "points": [
+     "Ponytail in every uniform",
+     "Down to the bottom of the shoulder blades"
+    ]
+   },
+   "right": {
+    "title": "In force now",
+    "icon": "check",
+    "tone": "blue",
+    "value": "3 in",
+    "caption": "maximum bun, measured from the scalp",
+    "points": [
+     "Ponytail in ACU and APFU only",
+     "Up to 6 inches from the top of the collar"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Long hair, uniform by uniform",
+   "icon": "shield",
+   "columns": [
+    "Uniform",
+    "Bun",
+    "Ponytail",
+    "Braids"
+   ],
+   "rows": [
+    [
+     "ACU (combat)",
+     "Yes",
+     "One",
+     "Up to two"
+    ],
+    [
+     "APFU (fitness)",
+     "Yes",
+     "One",
+     "Up to two"
+    ],
+    [
+     "Service",
+     "Yes",
+     "No",
+     "Up in a bun"
+    ],
+    [
+     "Dress",
+     "Yes",
+     "No",
+     "Up in a bun"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Color",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "Natural",
+     "label": "Any shade that grows from the scalp, blended",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "Contrast",
+     "label": "No abrupt or extreme difference in shading",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "If you need an exception",
+   "icon": "law",
+   "columns": [
+    "Reason",
+    "Route",
+    "Who decides"
+   ],
+   "rows": [
+    [
+     "Medical",
+     "Temporary medical profile",
+     "Health care provider"
+    ],
+    [
+     "Religious",
+     "Sworn statement and chaplain interview",
+     "Assistant Secretary of the Army"
+    ]
+   ],
+   "note": "Religious requests: Army Directive 2026-09."
+  }
+ ],
+ "sources": [
+  "Army Directive 2025-18",
+  "Army Directive 2026-09",
+  "Army G-1 slides (2021)",
+  "American Legion (2021)"
+ ]
+}

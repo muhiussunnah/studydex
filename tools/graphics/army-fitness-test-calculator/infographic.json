@@ -1,0 +1,178 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex/tools/graphics/army-fitness-test-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/army-fitness-test-calculator",
+ "kicker": "Army Fitness Test",
+ "title": "AFT and Combat Field Test side by side",
+ "subtitle": "Who needs which total, what the field test contains and how often you test.",
+ "hero": {
+  "value": "350",
+  "label": "points, at least 60 in each event, on one scale for men and women: the AFT standard for combat specialties",
+  "note": "Army Directive 2025-06. Every other Soldier needs 60 per event, 300 in total."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "One Soldier, two standards",
+   "icon": "layers",
+   "columns": [
+    "Event and result",
+    "General",
+    "Combat"
+   ],
+   "rows": [
+    [
+     "Deadlift, 170 lb",
+     "86",
+     "65"
+    ],
+    [
+     "Hand-release push-ups, 25",
+     "82",
+     "69"
+    ],
+    [
+     "Sprint-drag-carry, 2:30",
+     "79",
+     "60"
+    ],
+    [
+     "Plank, 2:10",
+     "74",
+     "74"
+    ],
+    [
+     "2-mile run, 19:30",
+     "79",
+     "62"
+    ],
+    [
+     "Total",
+     "400",
+     "330"
+    ]
+   ],
+   "note": "Example results for a woman aged 22-26, invented; the points are from the official tables."
+  },
+  {
+   "type": "bars",
+   "title": "Full points for the deadlift, by age",
+   "icon": "layers",
+   "unit": " lb",
+   "max": 350,
+   "items": [
+    {
+     "label": "17-21, men",
+     "value": 340,
+     "text": "340 lb"
+    },
+    {
+     "label": "17-21, women",
+     "value": 220,
+     "text": "220 lb",
+     "tone": "navy"
+    },
+    {
+     "label": "37-41, men",
+     "value": 350,
+     "text": "350 lb"
+    },
+    {
+     "label": "37-41, women",
+     "value": 220,
+     "text": "220 lb",
+     "tone": "navy"
+    },
+    {
+     "label": "57-61, men",
+     "value": 250,
+     "text": "250 lb"
+    },
+    {
+     "label": "57-61, women",
+     "value": 170,
+     "text": "170 lb",
+     "tone": "navy"
+    }
+   ],
+   "note": "General standard. The combat standard uses the men's column for everyone."
+  },
+  {
+   "type": "table",
+   "title": "The Combat Field Test, in order",
+   "icon": "clock",
+   "columns": [
+    "Step",
+    "Task"
+   ],
+   "rows": [
+    [
+     "1",
+     "1-mile run"
+    ],
+    [
+     "2",
+     "30 dead-stop push-ups"
+    ],
+    [
+     "3",
+     "100-meter sprint"
+    ],
+    [
+     "4",
+     "16 lifts of a 40-lb sandbag onto a platform"
+    ],
+    [
+     "5",
+     "50-meter carry of two 40-lb water cans"
+    ],
+    [
+     "6",
+     "25-meter high crawl and 25-meter rush"
+    ],
+    [
+     "7",
+     "1-mile run"
+    ]
+   ],
+   "note": "30 minutes for everything, pass or fail. For 24 combat specialties only."
+  },
+  {
+   "type": "stats",
+   "title": "How often",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "2",
+     "label": "AFTs a year for active Soldiers outside the combat specialties",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "1 + 1",
+     "label": "one AFT and one field test for active combat specialties",
+     "icon": "shield",
+     "tone": "amber"
+    },
+    {
+     "value": "1",
+     "label": "AFT a year for most Guard and Reserve Soldiers",
+     "icon": "check",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "No more body composition waiver",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Until July 2026 an AFT score of 465 or more excused a Soldier from the body composition standard. That exemption has ended."
+  }
+ ],
+ "sources": [
+  "Army Fitness Test Score Tables, June 1, 2025",
+  "Army Directives 2025-06 and 2026-07",
+  "Army Body Composition Program FAQ, July 2026"
+ ]
+}

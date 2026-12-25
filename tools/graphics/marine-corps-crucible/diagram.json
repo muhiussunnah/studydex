@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-corps-crucible/diagram-render.webp",
+ "slug": "study-guides/military-standards/marine-corps-crucible",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Marine Corps Crucible",
+ "title": "54 hours, from step-off to emblem",
+ "subtitle": "About 45 miles on foot, two short nights and one last hike.",
+ "blocks": [
+  {
+   "type": "steps",
+   "title": "The order of events",
+   "items": [
+    {
+     "title": "Night start",
+     "text": "Up at about 2 a.m., then a six-mile march"
+    },
+    {
+     "title": "Day events",
+     "text": "Courses, team stations, sparring, live fire"
+    },
+    {
+     "title": "Night events",
+     "text": "A march, then resupply in the dark"
+    },
+    {
+     "title": "Final hike",
+     "text": "About nine miles on the last morning"
+    },
+    {
+     "title": "Emblem",
+     "text": "Called a Marine for the first time"
+    }
+   ]
+  },
+  {
+   "row": [
+    {
+     "type": "compare",
+     "left": {
+      "title": "Parris Island",
+      "tone": "teal",
+      "points": [
+       "Thursday to Saturday, week 10",
+       "Page Field, flat ground",
+       "Ends at the Iwo Jima statue"
+      ]
+     },
+     "right": {
+      "title": "San Diego",
+      "tone": "warn",
+      "points": [
+       "Monday to Wednesday, week 10",
+       "Camp Pendleton, steep hills",
+       "Ends on top of the Reaper"
+      ]
+     }
+    }
+   ],
+   "widths": [
+    1
+   ]
+  }
+ ],
+ "source": "Parris Island matrix (May 13, 2025) and Crucible order; San Diego matrix (FY24); DVIDS 2021"
+}

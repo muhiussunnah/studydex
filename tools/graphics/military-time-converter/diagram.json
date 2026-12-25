@@ -1,0 +1,82 @@
+{
+ "kicker": "Military time",
+ "title": "Four stretches of the day, four rules",
+ "subtitle": "How to turn a 24-hour time into a 12-hour time",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": ":00",
+   "min": 0,
+   "max": 24,
+   "items": [
+    {
+     "label": "0000 to 0059",
+     "lo": 0,
+     "hi": 1,
+     "text": "12-something AM",
+     "tone": "warn"
+    },
+    {
+     "label": "0100 to 1159",
+     "lo": 1,
+     "hi": 12,
+     "text": "AM, same hour",
+     "tone": "teal"
+    },
+    {
+     "label": "1200 to 1259",
+     "lo": 12,
+     "hi": 13,
+     "text": "12-something PM",
+     "tone": "warn"
+    },
+    {
+     "label": "1300 to 2359",
+     "lo": 13,
+     "hi": 24,
+     "text": "PM, hour minus 12",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Military time",
+    "What to do",
+    "Example"
+   ],
+   "rows": [
+    [
+     "0000 to 0059",
+     "Write 12 for the hour, AM",
+     "0030 is 12:30 AM"
+    ],
+    [
+     "0100 to 1159",
+     "Keep the hour, AM",
+     "0745 is 7:45 AM"
+    ],
+    [
+     "1200 to 1259",
+     "Keep 12, PM",
+     "1215 is 12:15 PM"
+    ],
+    [
+     "1300 to 2359",
+     "Take 12 off the hour, PM",
+     "1800 is 6:00 PM, 2130 is 9:30 PM"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  }
+ ],
+ "source": "24-hour format as in AR 25-50, para. 1-26, and SECNAV M-5216.5. Examples are ours",
+ "file": "F:/ubersuggest/studydex/tools/graphics/military-time-converter/diagram-render.webp",
+ "slug": "study-guides/military-standards/military-time-converter",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

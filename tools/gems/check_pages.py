@@ -1,10 +1,11 @@
-"""Opens every written gem page (batch.json and batch2.json) on a local server and checks its parts.
+"""Opens every written gem page (batch.json, batch2.json, batch3.json) on a local server and checks its parts.
 Usage: python -I tools/gems/check_pages.py [base-url]"""
 import html, json, os, re, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 base = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:3124"
-pages = [p for f in ("batch.json", "batch2.json") for p in json.load(open("tools/gems/" + f, encoding="utf8"))]
+files = [f for f in ("batch.json", "batch2.json", "batch3.json") if os.path.exists("tools/gems/" + f)]
+pages = [p for f in files for p in json.load(open("tools/gems/" + f, encoding="utf8"))]
 
 
 def status(link):

@@ -1,0 +1,159 @@
+{
+ "kicker": "Marine Corps body composition",
+ "title": "The 0.52 rule, and how six services compare",
+ "subtitle": "The Marine Corps draws the strictest line. The other services start elsewhere or go on differently.",
+ "hero": {
+  "value": "0.52",
+  "label": "Largest waist-to-height ratio that meets the Marine Corps standard, for every age and both sexes",
+  "note": "In effect since January 1, 2026"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Largest waist at 5 ft 10 in",
+   "icon": "eye",
+   "unit": " in",
+   "max": 40,
+   "items": [
+    {
+     "label": "Marine Corps, 0.52 or less",
+     "value": 36,
+     "text": "36.0 in",
+     "tone": "blue"
+    },
+    {
+     "label": "Army, below 0.55",
+     "value": 38,
+     "text": "38.0 in",
+     "tone": "navy"
+    },
+    {
+     "label": "Navy step 1, 0.5499 or less",
+     "value": 38,
+     "text": "38.0 in",
+     "tone": "navy"
+    },
+    {
+     "label": "Air Force, all 20 points",
+     "value": 34.5,
+     "text": "34.5 in",
+     "tone": "cyan"
+    },
+    {
+     "label": "Air Force, 15 points",
+     "value": 38,
+     "text": "38.0 in",
+     "tone": "navy"
+    }
+   ],
+   "note": "Our arithmetic from each rule, in half inches. The Air Force measures between ribs and hip bone, the others at the navel."
+  },
+  {
+   "type": "table",
+   "title": "First check and second check",
+   "icon": "layers",
+   "columns": [
+    "Service",
+    "First check",
+    "If over the line"
+   ],
+   "rows": [
+    [
+     "Marine Corps",
+     "Ratio 0.52 or less",
+     "Tape or BIA, limits by age and sex"
+    ],
+    [
+     "Army",
+     "Ratio below 0.55",
+     "Second team the same day, no body fat test"
+    ],
+    [
+     "Navy",
+     "Ratio 0.5499 or less",
+     "Body fat estimate, 26% men, 36% women"
+    ],
+    [
+     "Air Force",
+     "Points for the ratio",
+     "Body fat check if the test is unsatisfactory"
+    ],
+    [
+     "Space Force",
+     "Ratio below 0.55",
+     "Body fat check, 26.0% men, 36.0% women"
+    ],
+    [
+     "Coast Guard",
+     "Weight, BMI 19.0 to 27.5",
+     "Body fat, abdomen, then fitness test"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How a Marine is measured",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Height",
+     "text": "Rounded down to the half inch.",
+     "icon": "check"
+    },
+    {
+     "title": "Waist, twice",
+     "text": "At the navel, parallel to the deck, by an evaluator of the same sex.",
+     "icon": "eye"
+    },
+    {
+     "title": "Lower reading",
+     "text": "The lower of the two counts, rounded down to the half inch.",
+     "icon": "check"
+    },
+    {
+     "title": "Every half year",
+     "text": "Once in each semiannual period, active and reserve.",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Scores that raise the body fat limit",
+   "icon": "shield",
+   "items": [
+    {
+     "value": "250+",
+     "label": "on both the PFT and the CFT: one point more",
+     "tone": "blue"
+    },
+    {
+     "value": "285+",
+     "label": "on both: up to 26% for men, 36% for women",
+     "tone": "navy"
+    },
+    {
+     "value": "0",
+     "label": "points of change to the 0.52 line itself",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "No longer in force",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "The height and weight chart stopped deciding the first step after December 31, 2025. Weight was recorded in 2026 for data only."
+  }
+ ],
+ "sources": [
+  "HPRC, Body Fat Standards by Service Branch (November 2026)",
+  "Marine Corps press release (February 27, 2026); Military Times (February 27, 2026)",
+  "Army Directive 2026-13; Navy Guide-4 (June 2026); AFMAN 36-2905 (March 24, 2026)",
+  "ALCOAST 272/26 and 319/26 (2026)"
+ ],
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-corps-height-and-weight-standards/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-corps-height-and-weight-standards",
+ "brand": "studydex"
+}

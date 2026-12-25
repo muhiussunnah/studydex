@@ -4,11 +4,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { loadCalculators } from "./gems/load_calculators.mjs";
 
 const ROOT = "src/content/study-guides";
 const products = JSON.parse(fs.readFileSync("src/content/products.json", "utf8"));
 const redirects = JSON.parse(fs.readFileSync("src/config/slug-redirects.json", "utf8")).map((r) => r.source);
-const WIDGETS = new Set(["practice-quiz", "comparison-table", "step-flow", "timeline", "stat-slider", "svg-figure", "cui-marking-builder", "checklist-sorter", "lookup-finder", "decision-path", "date-planner", "quiz-set", "fill-builder"]);
+const WIDGETS = new Set(["practice-quiz", "comparison-table", "step-flow", "timeline", "stat-slider", "svg-figure", "cui-marking-builder", "checklist-sorter", "lookup-finder", "decision-path", "date-planner", "quiz-set", "fill-builder", "score-calculator", "formula-calculator", "time-converter"]);
+const { calculatorProblems } = await loadCalculators();
 const onlyArg = process.argv.indexOf("--only");
 const only = onlyArg > -1 ? new Set(process.argv[onlyArg + 1].split(",")) : null;
 
@@ -28,7 +30,7 @@ for (const ref of all) {
 
 /** Checks the data of the interactive widgets, so a typo cannot ship a dead end. */
 function widgetProblems(w) {
-  const out = [];
+  const out = calculatorProblems(w); // tables, formulas, bands and cut-offs of the three calculators
   const x = w?.props ?? {};
   if (w?.type === "decision-path") {
     const qs = x.questions ?? {};

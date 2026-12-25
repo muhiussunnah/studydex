@@ -1,0 +1,130 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/marine-boot-camp-schedule/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-boot-camp-schedule",
+ "brand": "studydex",
+ "kicker": "Marine boot camp",
+ "title": "Boot camp, counted in days",
+ "subtitle": "Day 0 is the Monday of the week the recruit arrives.",
+ "hero": {
+  "value": "88",
+  "label": "days from the arrival Monday to graduation Friday at both depots.",
+  "note": "Counted from the training matrices of both depots"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "When the big events fall",
+   "icon": "clock",
+   "columns": [
+    "Event",
+    "Parris Island",
+    "San Diego"
+   ],
+   "rows": [
+    [
+     "First training day",
+     "Day 8",
+     "Day 8"
+    ],
+    [
+     "Swim week starts",
+     "Day 28",
+     "Day 28"
+    ],
+    [
+     "Rifle qualification",
+     "Day 53",
+     "Day 60"
+    ],
+    [
+     "Crucible starts",
+     "Day 73",
+     "Day 70"
+    ],
+    [
+     "Emblem ceremony",
+     "Day 75",
+     "Day 72"
+    ],
+    [
+     "Family Day",
+     "Day 87",
+     "Day 87"
+    ],
+    [
+     "Graduation",
+     "Day 88",
+     "Day 88"
+    ]
+   ],
+   "note": "From the FY25 and FY24 matrices. A depot can change any of these days."
+  },
+  {
+   "type": "steps",
+   "title": "Why a date can move",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "Arrival",
+     "text": "Recruits arrive on different days of receiving week.",
+     "icon": "clock"
+    },
+    {
+     "title": "Health",
+     "text": "An injury can mean a recovery platoon first.",
+     "icon": "shield"
+    },
+    {
+     "title": "A missed standard",
+     "text": "Swimming, rifle, fitness or a written test is repeated.",
+     "icon": "check"
+    },
+    {
+     "title": "Calendar",
+     "text": "A depot can move Family Day and graduation for a company.",
+     "icon": "sun"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "After graduation",
+   "icon": "layers",
+   "left": {
+    "title": "Infantry",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "52 to 59",
+    "caption": "days at the Infantry Training Battalion",
+    "points": [
+     "Marines.com says 52",
+     "Military OneSource says 59"
+    ]
+   },
+   "right": {
+    "title": "All other jobs",
+    "icon": "tool",
+    "tone": "green",
+    "value": "29",
+    "caption": "days of Marine Combat Training",
+    "points": [
+     "Then the school for the job",
+     "Length depends on the job"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "Before you book",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Check the date on the depot's own graduation page and in the letter from the recruit."
+  }
+ ],
+ "sources": [
+  "Parris Island matrix (May 13, 2025)",
+  "San Diego matrix (FY24)",
+  "Marines.com",
+  "Military OneSource"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "file": "F:/ubersuggest/studydex/tools/graphics/coast-guard-basic-training/infographic-render.webp",
+ "slug": "study-guides/military-standards/coast-guard-basic-training",
+ "brand": "studydex",
+ "kicker": "Cape May",
+ "title": "Ready to report to Cape May?",
+ "subtitle": "Fitness figures, your bag, and which facts are official.",
+ "hero": {
+  "value": "8",
+  "label": "weeks, at the only place where Coast Guard recruits train.",
+  "note": "gocoastguard.com, read December 25, 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What new members are expected to perform",
+   "icon": "check",
+   "columns": [
+    "Event",
+    "Men",
+    "Women"
+   ],
+   "rows": [
+    [
+     "Push-ups in one minute",
+     "29",
+     "15"
+    ],
+    [
+     "Forearm plank",
+     "1:18",
+     "1:09"
+    ],
+    [
+     "1.5-mile run",
+     "12:29",
+     "15:05"
+    ]
+   ],
+   "note": "From the eligibility page. It does not say if this applies on arrival or at graduation."
+  },
+  {
+   "type": "compare",
+   "title": "Your bag",
+   "icon": "layers",
+   "left": {
+    "title": "Bring",
+    "icon": "check",
+    "tone": "green",
+    "value": "Papers",
+    "caption": "and a few plain things",
+    "points": [
+     "Orders, ID, Social Security card",
+     "Direct deposit form",
+     "Lock, running shoes, toiletries"
+    ]
+   },
+   "right": {
+    "title": "Leave at home",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Extras",
+    "caption": "they are taken or locked away",
+    "points": [
+     "Vitamins, store-bought medicine",
+     "Books and food",
+     "Smartwatch, camera, jewelry"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Can you rely on it?",
+   "icon": "eye",
+   "columns": [
+    "Fact",
+    "Where it comes from"
+   ],
+   "rows": [
+    [
+     "Eight weeks, Cape May only",
+     "Official recruiting site"
+    ],
+    [
+     "Fitness test in week 1",
+     "Official recruiting site"
+    ],
+    [
+     "Orders about a week after the midpoint",
+     "Official recruiting site"
+    ],
+    [
+     "Exact week for firearms or swimming",
+     "Recruit accounts only"
+    ],
+    [
+     "Swim distance for recruits",
+     "No public official figure found"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "After graduation",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "First unit",
+     "text": "You work as a seaman or fireman without a specialty.",
+     "icon": "shield"
+    },
+    {
+     "title": "Choose a rating",
+     "text": "You join the list for its school.",
+     "icon": "check"
+    },
+    {
+     "title": "Specialty school",
+     "text": "You train for the job you chose.",
+     "icon": "tool"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Letters only",
+   "icon": "info",
+   "tone": "amber",
+   "text": "Family can write letters. Care packages are not allowed, and calls are for emergencies."
+  }
+ ],
+ "sources": [
+  "gocoastguard.com",
+  "ALCOAST 105/26",
+  "Military OneSource"
+ ]
+}
