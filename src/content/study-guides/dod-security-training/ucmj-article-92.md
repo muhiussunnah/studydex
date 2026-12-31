@@ -82,7 +82,7 @@ Three more limits matter:
 - **The forum matters.** Nonjudicial punishment under Article 15 cannot include a discharge. Confinement under it is limited to three days and to people attached to or embarked in a vessel; correctional custody is a separate option.
 - **Time limits apply.** The general limit is five years for a court-martial and two years for Article 15.
 
-The 2024 edition is the latest found for this page. Proposed 2025 amendments went out for public comment in October 2025, and no signed order adopting them turned up. For what can be done about a discharge afterward, see [who has the authority to upgrade one](/study-guides/government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority).
+The 2024 edition is the latest found for this page. An order signed in December 2024 amended it, among other things adding a right to talk to a lawyer before an Article 15. Newer amendments were proposed in October 2025 and October 2026, and no signed order adopting them turned up. For what can be done about a discharge afterward, see [who has the authority to upgrade one](/study-guides/government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority).
 
 ## What makes an order lawful?
 
@@ -147,11 +147,12 @@ Article 31 of the UCMJ protects you during questioning. Anyone subject to the UC
 - [The Orders Project, A Sourcebook for Advising Military Personnel, Fifth Edition (December 2025)](https://cdn.b12.io/client_media/5DFEATZJ/66a07096-dc54-11f0-9fd9-0242ac110002-Sourcebook_-_The_Orders_Project.pdf), which reprints those paragraphs
 - [Executive Order 14103, 2023 Amendments to the Manual for Courts-Martial (July 28, 2023)](https://www.govinfo.gov/content/pkg/DCPD-202300670/html/DCPD-202300670.htm)
 - [Gonzalez & Waddington, chart of maximum punishments and sentencing categories after December 27, 2023](https://ucmjdefense.com/maximum-punishments-for-ucmj-offenses-2024-ucmj-punishments-chart.html)
-- [Federal Register, proposed amendments to the Manual for Courts-Martial (October 3, 2025)](https://www.govinfo.gov/content/pkg/FR-2025-10-03/pdf/2025-19397.pdf)
+- [Executive Order 14130 (December 20, 2024)](https://www.govinfo.gov/content/pkg/FR-2024-12-27/pdf/2024-31354.pdf), amendments in force
+- Proposed amendments to the Manual for Courts-Martial, not in force: [October 3, 2025](https://www.govinfo.gov/content/pkg/FR-2025-10-03/pdf/2025-19397.pdf) and [October 14, 2026](https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20893.htm)
 - [10 U.S.C. 815, Article 15](https://www.law.cornell.edu/uscode/text/10/815), [10 U.S.C. 831, Article 31](https://www.law.cornell.edu/uscode/text/10/831) and [10 U.S.C. 843, Article 43](https://www.law.cornell.edu/uscode/text/10/843)
 - [DAFMAN 17-1301, Computer Security (December 9, 2024)](https://static.e-publishing.af.mil/production/1/saf_cn/publication/dafman17-1301/dafman17-1301.pdf)
 - [U.S. Army Trial Defense Service, Fort Carson](https://home.army.mil/carson/support-services/staff-judge-advocate/trial-defense-service)
 - [Marine Corps Defense Services Organization](https://www.dso.marines.mil/)
 - [Coast Guard defense counsel](https://www.uscg.mil/Resources/Legal/LAD/Defense-Counsel/)
 
-Last checked: December 25, 2026.
+Last checked: January 1, 2027.

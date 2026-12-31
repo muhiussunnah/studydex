@@ -4,7 +4,7 @@ slug: "automotive-batteries-are-an-example-of-which-hazard-class"
 subject: "osha-safety"
 volume: 3600
 answer: "Hazard Class 8, corrosive material. A standard lead-acid car battery appears in the DOT Hazardous Materials Table, 49 CFR 172.101, as UN2794, \"Batteries, wet, filled with acid, electric storage,\" in Class 8, because its sulfuric acid electrolyte is corrosive. Non-spillable lead-acid batteries (UN2800) are also Class 8. Lithium-ion batteries are a different case: Class 9, miscellaneous."
-updated: "2026-12-15"
+updated: "2027-01-01"
 metaTitle: "Automotive Batteries Hazard Class: Class 8 Corrosive"
 metaDescription: "Lead-acid automotive batteries are Hazard Class 8, corrosive (UN2794) under 49 CFR 172.101; lithium-ion is Class 9. With a battery table and a quiz."
 publishAt: "2026-07-22T17:01:04.514Z"
@@ -19,7 +19,7 @@ faq:
   - q: "What UN number is a car battery?"
     a: "A conventional flooded lead-acid car battery is UN2794, Batteries, wet, filled with acid, electric storage, Class 8. A lead-acid battery that passes the non-spillable vibration and pressure tests in 49 CFR 173.159(f) can ship as UN2800, Batteries, wet, non-spillable, electric storage, which is also Class 8."
   - q: "Are electric vehicle batteries Class 8 or Class 9?"
-    a: "Lithium-ion traction batteries are Class 9. The Hazardous Materials Table lists Lithium ion batteries as UN3480, and lithium-ion batteries contained in equipment as UN3481, both Class 9 with packaging rules in 49 CFR 173.185. A whole battery-powered vehicle ships as UN3171, also Class 9."
+    a: "Lithium-ion traction batteries are Class 9. The Hazardous Materials Table lists Lithium ion batteries as UN3480, and lithium-ion batteries contained in equipment as UN3481, both Class 9 with packaging rules in 49 CFR 173.185. A whole battery-powered vehicle ships as UN3171, also Class 9. From January 27, 2027 lithium-ion vehicles have their own entry, UN3556."
   - q: "What does DOT Hazard Class 8 mean?"
     a: "Class 8 is corrosive material. Under 49 CFR 173.136, that means a liquid or solid that causes irreversible damage to human skin at the site of contact within a set time, or a liquid with a severe corrosion rate on steel or aluminum. Battery acid falls in this class."
   - q: "Why are lead-acid batteries not listed as poisonous even though they contain lead?"
@@ -56,6 +56,8 @@ Chemistry decides the class. Acid or alkali electrolyte batteries are corrosive 
 | Lithium-ion battery shipped alone | Lithium ion batteries including lithium ion polymer batteries | 9 | UN3480 | 173.185 |
 | Lithium-ion battery inside equipment | Lithium ion batteries contained in equipment | 9 | UN3481 | 173.185 |
 | Whole vehicle or equipment | Battery-powered vehicle or battery-powered equipment | 9 | UN3171 | 173.220 |
+
+From January 27, 2027 a whole vehicle powered by lithium-ion batteries has its own Class 9 entry, UN3556. The older entry may still be used until December 28, 2027 ([91 FR 86744](https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards)).
 
 A battery counts as non-spillable only if it passes the vibration and pressure-differential tests in 49 CFR 173.159(f) without leaking. Under 173.159a(d)(1), it also must hold no unabsorbed free-flowing liquid at 55 °C (131 °F).
 
@@ -105,4 +107,4 @@ The same chemical shows up under two systems: DOT's hazard class for shipping, a
 - [29 CFR 1910.151, Medical services and first aid (eCFR)](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-K/section-1910.151)
 - [29 CFR 1910.133, Eye and face protection (eCFR)](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.133)
 
-Last checked: December 15, 2026.
+Last checked: January 1, 2027.

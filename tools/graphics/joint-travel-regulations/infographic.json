@@ -1,14 +1,14 @@
 {
  "brand": "studydex",
- "file": "F:/ubersuggest/studydex/tools/graphics/joint-travel-regulations/infographic-render.webp",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/joint-travel-regulations/infographic-render.webp",
  "slug": "study-guides/dod-security-training/joint-travel-regulations",
  "kicker": "Joint Travel Regulations",
  "title": "The JTR on one page",
- "subtitle": "What each chapter covers, what gets paid, and the numbers in force in December 2026.",
+ "subtitle": "What each chapter covers, what gets paid, and the numbers in force in January 2027.",
  "hero": {
-  "value": "$0.76",
-  "label": "a mile for your own car on TDY, for travel from July 1, 2026",
-  "note": "It was $0.725 until June 30, 2026. The JTR gives the rule (par. 020210). GSA sets the rate, so check it before you file."
+  "value": "$0.765",
+  "label": "a mile for your own car on TDY, for travel from January 1, 2027",
+  "note": "It was $0.76 in the second half of 2026. The JTR gives the rule (par. 020210). GSA sets the rate, so check it before you file."
  },
  "sections": [
   {
@@ -50,7 +50,7 @@
    "icon": "law",
    "columns": ["Item", "TDY", "PCS"],
    "rows": [
-    ["Driving your car", "$0.76 a mile", "$0.235 a mile"],
+    ["Driving your car", "$0.765 a mile", "$0.225 a mile"],
     ["Hotel", "Actual cost up to the rate", "TLE: up to 21 days, $290 a day cap"],
     ["Per diem on the drive", "Locality rate", "Flat amount per authorized day"],
     ["Dislocation allowance", "None", "One per fiscal year"]
@@ -70,7 +70,7 @@
  ],
  "sources": [
   "Joint Travel Regulations, July 2020 full text and guides to the December 1, 2026 edition",
-  "GSA mileage rates (July 1, 2026); GSA fiscal year 2027 per diem notice",
+  "GSA mileage rates (January 1, 2027); GSA fiscal year 2027 per diem notice",
   "CBCA 8792-TRAV (March 2, 2026)"
  ]
 }

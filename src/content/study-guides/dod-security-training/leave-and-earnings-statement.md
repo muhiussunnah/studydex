@@ -114,7 +114,7 @@ Five checks take about two minutes. Do them before payday, because then you stil
 4. **Leave.** Did last month's leave come off, once and with the right number of days?
 5. **REMARKS.** Read all of it. Changes are explained here.
 
-January needs extra care. New housing rates started on January 1, 2027, up 2.3% on average, and your rate does not fall if you stay at the same station. Year-to-date boxes go back to zero. Both chambers of Congress backed a 2027 basic pay raise of 5% or 6%, depending on rank, but we could not confirm a signed law on December 25, 2026. Compare BASE PAY with the official table.
+January needs extra care. New housing rates started on January 1, 2027, up 2.3% on average, and your rate does not fall if you stay at the same station. Year-to-date boxes go back to zero. The President's 2027 plan raises basic pay by 7%, 6% or 5%, depending on grade. The defense bill with a different raise failed in the House on December 16, 2026, and we found no signed pay order on January 1, 2027. Compare BASE PAY with the official table.
 
 After a trip or a move, look for travel debts too. Travel money is paid outside the LES, under the [Joint Travel Regulations](/study-guides/dod-security-training/joint-travel-regulations), and an unpaid [travel card](/study-guides/dod-security-training/which-item-is-a-benefit-of-using-the-travel-card) or an overpaid voucher can end up as a deduction.
 
@@ -150,7 +150,7 @@ Write down who you spoke to and when, then check the next two statements. More p
 - [37 U.S.C. 1016, pay statement descriptions](https://www.law.cornell.edu/uscode/text/37/1016), added by Public Law 119-60, section 661
 - OPM fact sheets on [annual leave](https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/annual-leave/) and [sick leave](https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/sick-leave-general-information/)
 - [Military Times, 2027 housing allowance, December 10, 2026](https://www.militarytimes.com/news/2026/12/10/troops-will-get-an-average-2-3-boost-in-their-2027-housing-allowance/)
-- [Federal News Network, 2027 military pay raise, December 9, 2026](https://federalnewsnetwork.com/defense-news/2026/12/house-senate-in-agreement-on-5-6-military-pay-raise/)
+- [Military Toolkit, House vote on the defense bill, December 16, 2026](https://www.militarytoolkit.com/guides/ndaa-hr-11244-fails-suspension-vote-205-216-pay-raise-december-16-2026) (unofficial)
 - [SGLI rates](https://fedratecalc.com/sgli-rates/) and [Air Force LES guide](https://foreverwingman.com/courses/af101/pay-and-compensation/leave-and-earnings-statement-les/) (both unofficial)
 
-Last checked: December 25, 2026.
+Last checked: January 1, 2027.

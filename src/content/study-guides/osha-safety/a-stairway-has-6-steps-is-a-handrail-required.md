@@ -4,7 +4,7 @@ slug: "a-stairway-has-6-steps-is-a-handrail-required"
 subject: "osha-safety"
 volume: 6600
 answer: "Yes. In construction, 29 CFR 1926.1052(c)(1) requires at least one handrail on any stairway with four or more risers or rising more than 30 inches. In general industry, 29 CFR 1910.28(b)(11)(ii) covers every flight with at least 3 treads and 4 risers. A 6-step stair passes both triggers, so it needs a handrail, plus stair rails on open sides."
-updated: "2026-12-15"
+updated: "2027-01-01"
 metaTitle: "A Stairway Has 6 Steps. Is a Handrail Required? Yes"
 metaDescription: "Yes. OSHA requires a handrail on stairs with 4 or more risers (construction also over 30 inches), so 6 steps need one. With a 1910 vs 1926 rule table."
 publishAt: "2026-07-18T21:45:26.578Z"
@@ -54,6 +54,8 @@ Both standards agree that a 6-step stair needs a handrail. They differ on the de
 | Hand clearance | At least 2.25 inches, 1910.29(f)(2) | At least 3 inches for temporary handrails, 1926.1052(c)(11) |
 | Landings | Guardrail or stair rail on unprotected landing edges 4 feet or more above a lower level, 1910.28(b)(11)(i) | Guardrail systems on unprotected sides and edges of landings, 1926.1052(c)(12) |
 
+One thing is different in practice since February 26, 2026. In an [enforcement memo](https://www.osha.gov/laws-regs/standardinterpretations/2026-02-26), OSHA said it will not cite general industry stair rails that are 30 inches or higher, even though the written rule asks for 42 inches on newer stairs. The rule itself has not changed.
+
 Older study material sometimes gives 30 to 38 inches for both standards, or cites a 1910.25 paragraph for the trigger. The current general industry trigger is in 1910.28(b)(11)(ii), and the construction handrail ceiling is 37 inches, not 38.
 
 ## One handrail or two?
@@ -84,4 +86,4 @@ Related height and access rules sit on other pages. Scaffolds have their own acc
 - [29 CFR 1926.1051, General requirements for stairways and ladders (OSHA)](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1051)
 - [29 CFR 1926.1052 on eCFR](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-X/section-1926.1052)
 
-Last checked: December 15, 2026.
+Last checked: January 1, 2027.

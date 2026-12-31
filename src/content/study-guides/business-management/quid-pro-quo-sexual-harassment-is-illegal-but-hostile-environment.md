@@ -4,7 +4,7 @@ slug: "quid-pro-quo-sexual-harassment-is-illegal-but-hostile-environment"
 subject: "business-management"
 volume: 4600
 answer: "False. Both are illegal. Title VII of the Civil Rights Act of 1964 bans sex discrimination at work, and the EEOC's rule at 29 CFR 1604.11(a) lists both quid pro quo and hostile environment conduct as sexual harassment. In Meritor Savings Bank v. Vinson (1986), the Supreme Court held that a hostile environment violates Title VII even when no pay or job is lost."
-updated: "2026-12-15"
+updated: "2027-01-01"
 metaTitle: "Quid Pro Quo Is Illegal but Hostile Environment Is Not? False"
 metaDescription: "False. Quid pro quo and hostile environment harassment are both illegal under Title VII and 29 CFR 1604.11. The tests, key cases and a comparison table."
 publishAt: "2026-07-21T12:14:36.256Z"
@@ -79,7 +79,7 @@ It depends on who harassed and what happened. If a supervisor's harassment ends 
 | Coworker | It knew or should have known and did not take immediate, appropriate corrective action | 29 CFR 1604.11(d) |
 | Customer, client or other non-employee | It knew or should have known and did not take immediate, appropriate corrective action | 29 CFR 1604.11(e) |
 
-To report, use your employer's complaint process, then the EEOC if needed. A charge is generally due within 180 calendar days of the last incident, or 300 days where a state or local agency enforces a similar law. Federal employees must contact an agency EEO counselor within 45 days. Retaliation for complaining is illegal too. More workplace answers are in the [business and management study guides](/study-guides/business-management).
+To report, use your employer's complaint process, then the EEOC if needed. A charge is generally due within 180 calendar days of the last incident, or 300 days where a state or local agency enforces a similar law. Federal employees must contact an agency EEO counselor within 45 days; for cases started on or after April 8, 2027, a written request for resolution to the agency's EEO office replaces that step, with the same 45 days ([91 FR 80582](https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity)). Retaliation for complaining is illegal too. More workplace answers are in the [business and management study guides](/study-guides/business-management).
 
 ## Sources
 
@@ -93,4 +93,4 @@ To report, use your employer's complaint process, then the EEOC if needed. A cha
 - [Harris v. Forklift Systems, Inc., 510 U.S. 17 (1993)](https://www.law.cornell.edu/supremecourt/text/510/17)
 - [Burlington Industries, Inc. v. Ellerth, 524 U.S. 742 (1998)](https://www.law.cornell.edu/supremecourt/text/524/742/USSC_PRO_524_742_97-569)
 
-Last checked: December 15, 2026.
+Last checked: January 1, 2027.
