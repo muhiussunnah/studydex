@@ -1,0 +1,79 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/asvab-score-range/diagram-render.webp",
+ "slug": "study-guides/military-standards/asvab-score-range",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "ASVAB",
+ "title": "AFQT 1 to 99: the bands and what they open",
+ "subtitle": "A percentile, not a share of right answers. 50 is the middle of the national sample",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "AFQT categories",
+   "start": 1,
+   "end": 99,
+   "format": "{v}",
+   "items": [
+    {
+     "at": 1,
+     "to": 10,
+     "label": "V: cannot enlist",
+     "tone": "bad"
+    },
+    {
+     "at": 10,
+     "to": 31,
+     "label": "IV: 10 to 30, legal limit",
+     "tone": "warn"
+    },
+    {
+     "at": 31,
+     "to": 50,
+     "label": "IIIB: 31 to 49",
+     "tone": "teal"
+    },
+    {
+     "at": 50,
+     "to": 65,
+     "label": "IIIA: 50 to 64",
+     "tone": "ok"
+    },
+    {
+     "at": 65,
+     "to": 93,
+     "label": "II: 65 to 92",
+     "tone": "ok"
+    },
+    {
+     "at": 93,
+     "to": 99,
+     "label": "I: 93 to 99",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Three numbers to know",
+   "items": [
+    {
+     "value": "31",
+     "label": "Minimum with a diploma: Army, Navy, Marine Corps, Air Force. Coast Guard: 32",
+     "tone": "teal"
+    },
+    {
+     "value": "50",
+     "label": "Average, and the GED minimum of the Navy, Marine Corps and Air Force",
+     "tone": "ok"
+    },
+    {
+     "value": "65",
+     "label": "Start of Category II, and the Air Force minimum without a diploma or GED",
+     "tone": "navy"
+    }
+   ]
+  }
+ ],
+ "source": "officialasvab.com; Navy Recruiting Manual 1130.8S; airforce.com; marines.com; gocoastguard.com; goarmy.com (January 1, 2027)"
+}

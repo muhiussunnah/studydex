@@ -1,0 +1,18 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/order-of-draw/infographic-render.webp", "slug": "study-guides/anatomy-nursing/order-of-draw",
+ "kicker": "Phlebotomy", "title": "Tubes, mixing and the discard tube", "subtitle": "What to do around the order itself, with the source for each number.",
+ "hero": {"value": "2025", "label": "is when CLSI renumbered its venous collection standard: GP41 is now PRE02", "note": "CLSI PRE02, eighth edition, published February 13, 2025"},
+ "sections": [
+  {"type": "bars", "title": "Turn each tube this many times", "icon": "refresh", "columns": ["Tube", "Upper number"], "items": [
+    {"label": "Light blue, citrate", "value": 4, "text": "3 to 4"}, {"label": "Red or gold, plastic serum", "value": 5, "text": "5"},
+    {"label": "Green, heparin", "value": 10, "text": "8 to 10"}, {"label": "Lavender, EDTA", "value": 10, "text": "8 to 10"}, {"label": "Gray, fluoride", "value": 10, "text": "8 to 10"}],
+   "note": "BD tube chart, 2010 copy kept by Texas DSHS. Read the package insert of your brand."},
+  {"type": "steps", "title": "Do you need a discard tube?", "icon": "help", "items": [
+    {"title": "Butterfly set?", "text": "The tubing holds air. Without a butterfly, skip this.", "icon": "check"},
+    {"title": "Light blue tube first?", "text": "The air would leave it short of blood.", "icon": "check"},
+    {"title": "Then fill a discard tube", "text": "Plain or light blue. It need not be full. Throw it away.", "icon": "check"}],
+   "note": "BD, Quest Diagnostics and UF Health tube guides."},
+  {"type": "table", "title": "If EDTA reaches the next tube", "icon": "alert", "columns": ["Result", "What the lab may see"], "rows": [
+    ["Potassium", "Too high"], ["Calcium", "Too low"], ["Magnesium", "Too low"], ["Clotting time", "Too long"]],
+   "note": "Systematic review of 11 studies, 2021. Its newest studies saw this only with open systems, such as a syringe."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Never top up a tube", "text": "Do not pour blood from one tube into another. That moves the additive along with the blood."}],
+ "sources": ["BD Vacutainer order of draw chart VS5729-6; CLSI product page, PRE02", "Bazzano and others, 2021; University of Utah WebPath phlebotomy tutorial"]}

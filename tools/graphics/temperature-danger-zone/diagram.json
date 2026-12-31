@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/temperature-danger-zone/diagram-render.webp",
+ "slug": "study-guides/food-safety/temperature-danger-zone",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Temperature danger zone",
+ "title": "Three official ranges on one scale",
+ "subtitle": "The danger zone depends on who sets the limits. All of them mean food, not air",
+ "blocks": [
+  {
+   "type": "ranges",
+   "min": 0,
+   "max": 212,
+   "unit": "°F",
+   "items": [
+    {
+     "label": "FDA Food Code: restaurants, stores",
+     "lo": 41,
+     "hi": 135,
+     "text": "41-135°F",
+     "tone": "no"
+    },
+    {
+     "label": "USDA: cooking at home",
+     "lo": 40,
+     "hi": 140,
+     "text": "40-140°F",
+     "tone": "warn"
+    },
+    {
+     "label": "New York State food service rule",
+     "lo": 45,
+     "hi": 140,
+     "text": "45-140°F",
+     "tone": "warn"
+    },
+    {
+     "label": "Near ideal for bacteria",
+     "lo": 70,
+     "hi": 125,
+     "text": "70-125°F",
+     "tone": "no"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "135°F",
+     "label": "hot holding limit in the Food Code",
+     "tone": "ok"
+    },
+    {
+     "value": "70°F",
+     "label": "cooling food must pass this within 2 hours",
+     "tone": "teal"
+    },
+    {
+     "value": "165°F",
+     "label": "reheat to this for hot holding, within 2 hours",
+     "tone": "teal"
+    }
+   ]
+  }
+ ],
+ "source": "FDA Food Code 2026, 3-403.11, 3-501.14, 3-501.16 and Annex 3; USDA FSIS Danger Zone fact sheet; 10 NYCRR 14-1.40"
+}

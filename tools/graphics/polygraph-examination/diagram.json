@@ -1,0 +1,22 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/polygraph-examination/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/polygraph-examination",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "POLYGRAPH",
+ "title": "CI scope or full scope: what each exam may ask",
+ "subtitle": "Security Executive Agent Directive 2 sets the topics for federal clearance polygraphs.",
+ "blocks": [
+  {"type": "table", "title": "Topics by exam type",
+   "columns": ["Topic", "Counterintelligence (CI) scope", "Expanded or full scope"],
+   "rows": [
+    ["Spying, sabotage, terrorism", "Yes", "Yes"],
+    ["Leaking or removing classified information", "Yes", "Yes"],
+    ["Unreported foreign contacts", "Yes", "Yes"],
+    ["Damage to government systems", "Yes", "Yes"],
+    ["Criminal conduct", "No", "Yes"],
+    ["Drug involvement", "No", "Yes"],
+    ["False answers on security forms", "No", "Yes"]
+   ]}
+ ],
+ "source": "SEAD 2 (revised), sections D.3 and D.4, effective September 1, 2020"
+}

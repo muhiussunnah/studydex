@@ -1,0 +1,48 @@
+{
+ "kicker": "Cadet creeds",
+ "title": "Three creeds, told apart in seconds",
+ "subtitle": "Look at the first line, the key words and the last line",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Program",
+    "Opens with",
+    "Key words",
+    "Ends with"
+   ],
+   "rows": [
+    [
+     "Army ROTC (college)",
+     "I am an Army Cadet.",
+     "honor, mission, people",
+     "I WILL do my duty."
+    ],
+    [
+     "Army JROTC (high school)",
+     "I am an Army Junior ROTC Cadet.",
+     "citizenship, mind, body",
+     "... live by this creed."
+    ],
+    [
+     "Air Force JROTC",
+     "I am an Air Force Junior ROTC Cadet.",
+     "core values, Wingman",
+     "The first line again"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Quick check:",
+   "text": "Past, present, future means Army ROTC. Mantle of leadership means Army JROTC. Wingman means Air Force JROTC."
+  }
+ ],
+ "source": "Cadet Command handbooks, usarmyjrotc.army.mil, AFJROTC unit guides 2022 to 2026",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cadet-creed/diagram-render.webp",
+ "slug": "study-guides/military-standards/cadet-creed",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

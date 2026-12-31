@@ -1,0 +1,76 @@
+{
+ "kicker": "CDL permit test",
+ "title": "How many questions, and how many you need",
+ "subtitle": "Washington and Connecticut use the same numbers. The 80 percent pass mark is federal.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Knowledge test",
+    "Questions",
+    "Correct to pass",
+    "Class A",
+    "Class B"
+   ],
+   "rows": [
+    [
+     "General knowledge",
+     "50",
+     "40",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Air brakes",
+     "25",
+     "20",
+     "If fitted",
+     "If fitted"
+    ],
+    [
+     "Combination vehicles",
+     "20",
+     "16",
+     "Yes",
+     "No"
+    ],
+    [
+     "Passenger or school bus",
+     "20 each",
+     "16 each",
+     "Only for P or S",
+     "Only for P or S"
+    ],
+    [
+     "Tank, doubles and triples",
+     "20 each",
+     "16 each",
+     "Only for N or T",
+     "Only for N"
+    ],
+    [
+     "Hazardous materials",
+     "30",
+     "24",
+     "After ELDT",
+     "After ELDT"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Typical Class A applicant:",
+   "text": "50 + 25 + 20 = 95 questions in three tests."
+  }
+ ],
+ "source": "Washington State DOL, Connecticut DMV, 49 CFR 383.135(a)",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cdl-permit-test-questions/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/cdl-permit-test-questions",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

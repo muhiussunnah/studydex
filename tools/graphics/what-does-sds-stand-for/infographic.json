@@ -1,0 +1,41 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-does-sds-stand-for/infographic-render.webp",
+ "slug": "study-guides/osha-safety/what-does-sds-stand-for",
+ "kicker": "SDS",
+ "title": "SDS: safety data sheet",
+ "subtitle": "What replaced the MSDS, how to read one in half a minute, and what the 2024 rule adds.",
+ "hero": {"value": "16", "label": "sections, always with the same numbers. Learn four of them and you can use any sheet.", "note": "2 hazards, 4 first aid, 6 spills, 8 protection"},
+ "sections": [
+  {"type": "steps", "title": "Read an SDS in 30 seconds", "icon": "clock",
+   "items": [
+    {"title": "Match the name", "text": "Section 1 and the label show the same product identifier."},
+    {"title": "Read the signal word", "text": "Section 2. Danger is worse than Warning."},
+    {"title": "Find what you must wear", "text": "Section 8 lists ventilation and protective gear."},
+    {"title": "Know the first move", "text": "Section 4, sorted by breathing, skin, eyes and swallowing."},
+    {"title": "Check the date", "text": "Section 16. An old sheet may miss new hazards."}],
+   "note": "Reading order suggested by StudyDex."},
+  {"type": "compare", "title": "Old sheet, new sheet", "icon": "layers",
+   "left": {"title": "MSDS", "icon": "clock", "tone": "amber", "points": ["Material safety data sheet", "No fixed order of sections", "Each maker chose a layout"]},
+   "right": {"title": "SDS", "icon": "check", "tone": "green", "points": ["Safety data sheet", "16 sections in fixed order", "Pictograms and signal words"]},
+   "note": "The 2012 rule made the change; companies had until June 1, 2015."},
+  {"type": "table", "title": "What the 2024 rule adds", "icon": "info",
+   "columns": ["Section", "New on the sheet"],
+   "rows": [
+    ["1", "U.S. address and U.S. phone number"],
+    ["2", "Hazards from reactions in known uses"],
+    ["3", "Set ranges when a percentage is secret"],
+    ["8", "Limits for every listed ingredient"],
+    ["9", "Particle characteristics"],
+    ["11", "Interactive effects, if known"]],
+   "note": "Appendix D, compared with the text in force on January 1, 2024."},
+  {"type": "table", "title": "Dates, after the four-month delay", "icon": "clock",
+   "columns": ["Who", "Substances", "Mixtures"],
+   "rows": [
+    ["Makers, importers, distributors", "May 19, 2026", "Nov 19, 2027"],
+    ["Employers", "Nov 20, 2026", "May 19, 2028"]],
+   "note": "29 CFR 1910.1200(j). Until then, the older format is still allowed."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "Locked in an office does not count", "text": "Workers must be able to reach the sheets during every shift, in their work area. A computer is fine if nothing stands in the way."}
+ ],
+ "sources": ["29 CFR 1910.1200(f), (g), (j) and Appendix D (eCFR, December 29, 2026; 91 FR 562)", "29 CFR 1910.1200 as of January 1, 2024; OSHA Brief 3514"]
+}

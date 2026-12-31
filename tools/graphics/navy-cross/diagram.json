@@ -1,0 +1,52 @@
+{
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide",
+ "slug": "study-guides/military-standards/navy-cross",
+ "kicker": "Valor awards",
+ "title": "Where the Navy Cross sits",
+ "subtitle": "The three highest awards for heroism in combat, by service",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level",
+    "Army",
+    "Navy and Marine Corps",
+    "Air Force and Space Force",
+    "Coast Guard"
+   ],
+   "rows": [
+    [
+     "1. Gallantry beyond the call of duty",
+     "Medal of Honor",
+     "Medal of Honor",
+     "Medal of Honor",
+     "Medal of Honor"
+    ],
+    [
+     "2. Extraordinary heroism",
+     "Distinguished Service Cross",
+     "NAVY CROSS",
+     "Air Force Cross",
+     "Coast Guard Cross"
+    ],
+    [
+     "3. Gallantry in action",
+     "Silver Star",
+     "Silver Star",
+     "Silver Star",
+     "Silver Star"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "label": "Do not mix it up",
+   "text": "The Navy Distinguished Service Medal is for exceptional service, not heroism. It ranks directly below the Navy Cross.",
+   "tone": "warn"
+  }
+ ],
+ "source": "Executive Order 13830 (April 20, 2018); 10 USC 7272, 8292, 9272; 14 USC 2735",
+ "file": "F:/ubersuggest/studydex-cf/public/guides/navy-cross/diagram.webp"
+}

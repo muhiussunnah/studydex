@@ -1,0 +1,61 @@
+{
+ "kicker": "Entry-level driver training",
+ "title": "Who needs ELDT, and when",
+ "subtitle": "It sits between the learner's permit and the skills test. Hazmat is the exception.",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "ELDT needed",
+    "tone": "ok",
+    "points": [
+     "First Class A or Class B CDL",
+     "Upgrade to Class A or B",
+     "First P or S endorsement",
+     "First H endorsement (theory only)"
+    ]
+   },
+   "right": {
+    "title": "ELDT not needed",
+    "tone": "gray",
+    "points": [
+     "Tank (N) or doubles (T)",
+     "Renewal of a CDL",
+     "Removing L, Z or E",
+     "CDL issued before Feb 7, 2022"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Permit",
+     "text": "Knowledge tests, 80%"
+    },
+    {
+     "title": "Theory",
+     "text": "Online or classroom"
+    },
+    {
+     "title": "Range and road",
+     "text": "One provider, in person"
+    },
+    {
+     "title": "Certificate",
+     "text": "In the registry in 2 business days"
+    },
+    {
+     "title": "Skills test",
+     "text": "Permit held 14 days or more"
+    }
+   ]
+  }
+ ],
+ "source": "49 CFR 380.603, 380.609, 380.707, 380.717 and 383.25",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/eldt/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/eldt",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

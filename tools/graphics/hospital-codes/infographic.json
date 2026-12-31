@@ -1,0 +1,140 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hospital-codes/infographic-render.webp",
+ "slug": "study-guides/anatomy-nursing/hospital-codes",
+ "kicker": "Hospital codes",
+ "title": "From color codes to plain words",
+ "subtitle": "Why hospitals are dropping colors, and what you hear instead.",
+ "hero": {
+  "value": "50+",
+  "label": "different hospital codes were in use in Washington State before its 2024 switch to plain words",
+  "note": "Washington State Hospital Association guide, September 2024"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "One list, still mixed use",
+   "icon": "chart",
+   "unit": "%",
+   "columns": [
+    "Color and meaning",
+    "Hospitals using it"
+   ],
+   "items": [
+    {
+     "label": "Red, fire",
+     "value": 99.5,
+     "text": "99.5%"
+    },
+    {
+     "label": "Blue, adult emergency",
+     "value": 99.5,
+     "text": "99.5%"
+    },
+    {
+     "label": "Gray, combative person",
+     "value": 81.0,
+     "text": "81.0%"
+    },
+    {
+     "label": "Orange, hazardous spill",
+     "value": 79.6,
+     "text": "79.6%"
+    },
+    {
+     "label": "Pink, infant abduction",
+     "value": 78.5,
+     "text": "78.5%"
+    },
+    {
+     "label": "Yellow, bomb threat",
+     "value": 75.0,
+     "text": "75.0%"
+    },
+    {
+     "label": "Purple, child abduction",
+     "value": 67.4,
+     "text": "67.4%"
+    },
+    {
+     "label": "White, child emergency",
+     "value": 45.8,
+     "text": "45.8%"
+    }
+   ],
+   "note": "191 California hospitals in a 2014 survey about the recommended color list."
+  },
+  {
+   "type": "table",
+   "title": "Old call, new call",
+   "icon": "refresh",
+   "columns": [
+    "Color code",
+    "Plain words in Southern California"
+   ],
+   "rows": [
+    [
+     "Red",
+     "Hospital Alert, Fire Alarm"
+    ],
+    [
+     "Gray",
+     "Security Alert, Combative Person"
+    ],
+    [
+     "Silver",
+     "Security Alert, Active Shooter"
+    ],
+    [
+     "Pink",
+     "Security Alert, Missing Infant"
+    ],
+    [
+     "Yellow",
+     "Security Alert, Bomb Threat"
+    ],
+    [
+     "White",
+     "Medical Alert, Pediatric Emergency"
+    ],
+    [
+     "Blue",
+     "Code Blue: stays as it is"
+    ]
+   ],
+   "note": "HASC implementation guide, September 2026. The location follows each call."
+  },
+  {
+   "type": "steps",
+   "title": "Visitor? Do this when you hear a code",
+   "icon": "user",
+   "items": [
+    {
+     "title": "Stay calm and listen",
+     "text": "The call usually ends with a place. Keep the hall there clear.",
+     "icon": "check"
+    },
+    {
+     "title": "Ask the nearest staff member",
+     "text": "They know what the code means in that building.",
+     "icon": "check"
+    },
+    {
+     "title": "Follow instructions",
+     "text": "Move or leave when staff or the announcement says so.",
+     "icon": "check"
+    },
+    {
+     "title": "Active shooter? Do not wait",
+     "text": "Run or hide. Fight only as a last resort.",
+     "icon": "alert"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "California Hospital Association, 2014 Hospital Emergency Code Standardization Survey",
+  "Hospital Association of Southern California, Plain Language Implementation Guide, September 2026",
+  "Washington State Hospital Association, implementation guide, September 2024"
+ ]
+}

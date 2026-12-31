@@ -1,0 +1,21 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/information-system-security-officer/infographic-render.webp","slug":"study-guides/it-cybersecurity/information-system-security-officer",
+"kicker":"ISSO","title":"What an information system security officer really does","subtitle":"The ISSO's share of the work, the first person to call, federal grades and certifications.",
+"hero":{"value":"28 of 47","label":"tasks in NIST's risk framework name the system security officer","note":"3 with a share of the lead, 25 as support. Our count from NIST SP 800-37 Rev. 2"},
+"sections":[
+{"type":"bars","title":"Share of tasks in each step","icon":"percent","unit":"%","max":100,"items":[
+{"label":"Prepare, 5 of 18","value":28,"tone":"amber"},{"label":"Categorize, 2 of 3","value":67,"tone":"cyan"},{"label":"Select, 5 of 6","value":83,"tone":"blue"},{"label":"Implement, 2 of 2","value":100,"tone":"blue"},{"label":"Assess, 5 of 6","value":83,"tone":"blue"},{"label":"Authorize, 3 of 5","value":60,"tone":"cyan"},{"label":"Monitor, 6 of 7","value":86,"tone":"blue"}],
+"note":"Tasks that name the officer as lead or support, rounded."},
+{"type":"table","title":"Who to call first","icon":"alert","columns":["What happened","DoD system","Cleared contractor"],"rows":[
+["Classified spill","Security contact","FSO and ISSM"],
+["Lost CAC","Security or sponsor","Sponsor and FSO"],
+["New account","Supervisor, DD 2875","FSO, then ISSM"],
+["New software","ISSO","ISSM"]]},
+{"type":"bars","title":"Federal grades in this work role","icon":"dollar","unit":"%","max":30,"items":[
+{"label":"GS-11","value":9,"tone":"cyan"},{"label":"GS-12","value":25,"tone":"blue"},{"label":"GS-13","value":26,"tone":"blue"},{"label":"GS-14","value":16,"tone":"cyan"},{"label":"GS-15","value":5,"tone":"cyan"}],
+"note":"Work role 722, November 2020. 2026 base pay: GS-12 from $76,463, GS-13 from $90,925."},
+{"type":"table","title":"DoD 8140, work role 722","icon":"check","columns":["Level","Examples from the list"],"rows":[
+["Basic","CC"],
+["Intermediate","Security+, Cloud+, CGRC, SSCP"],
+["Advanced","CISSP, CISM, GSLC"]],
+"note":"Matrix V3.0, October 2026, as listed by training sites. One found no certification for the new role 721."}],
+"sources":["NIST SP 800-37 Rev. 2; 32 CFR 117 and 161.7; OPM Table 2026-GS","Career pathway 722; Matrix V3.0 as listed by two training sites"]}

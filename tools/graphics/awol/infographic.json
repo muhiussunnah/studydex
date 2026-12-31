@@ -1,0 +1,158 @@
+{
+ "kicker": "AWOL",
+ "title": "Absent without leave: the clock, the limits, the costs",
+ "subtitle": "What the rules say when a service member is gone without permission.",
+ "hero": {
+  "value": "30",
+  "label": "days in a row is the line: the maximum punishment jumps, and the Army reports a deserter.",
+  "note": "Manual for Courts-Martial, Part IV, para 10; AR 630-10"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The Army's reporting clock",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "3 hours",
+     "text": "Status becomes absent-unknown. Law enforcement is told.",
+     "icon": "clock"
+    },
+    {
+     "title": "8 hours",
+     "text": "The unit notifies the next of kin.",
+     "icon": "info"
+    },
+    {
+     "title": "48 hours at most",
+     "text": "The commander decides: AWOL or missing.",
+     "icon": "eye"
+    },
+    {
+     "title": "30 days",
+     "text": "Dropped from the rolls, reported on DD Form 553.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Most confinement by offense",
+   "icon": "law",
+   "unit": "",
+   "max": 60,
+   "items": [
+    {
+     "label": "AWOL, up to 3 days",
+     "value": 1,
+     "text": "1 mo",
+     "tone": "green"
+    },
+    {
+     "label": "AWOL, up to 30 days",
+     "value": 6,
+     "text": "6 mo",
+     "tone": "amber"
+    },
+    {
+     "label": "AWOL, over 30 days",
+     "value": 12,
+     "text": "12 mo",
+     "tone": "amber"
+    },
+    {
+     "label": "Same, apprehended",
+     "value": 18,
+     "text": "18 mo",
+     "tone": "red"
+    },
+    {
+     "label": "Desertion, came back",
+     "value": 24,
+     "text": "24 mo",
+     "tone": "red"
+    },
+    {
+     "label": "Desertion, hazardous duty",
+     "value": 60,
+     "text": "60 mo",
+     "tone": "red"
+    }
+   ],
+   "note": "Peacetime maximums, in months."
+  },
+  {
+   "type": "compare",
+   "title": "What is the difference?",
+   "icon": "eye",
+   "left": {
+    "title": "AWOL",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "Art. 86",
+    "caption": "absence without authority",
+    "points": [
+     "No special intent needed",
+     "Length sets the maximum",
+     "Up to 18 months"
+    ]
+   },
+   "right": {
+    "title": "Desertion",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Art. 85",
+    "caption": "absence plus intent",
+    "points": [
+     "Meant to stay away for good",
+     "Or to avoid hazardous duty",
+     "Up to 5 years in peacetime"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Costs outside the courtroom",
+   "icon": "info",
+   "columns": [
+    "What",
+    "Rule",
+    "Law"
+   ],
+   "rows": [
+    [
+     "Pay and allowances",
+     "Stop for the whole absence",
+     "37 U.S.C. 503"
+    ],
+    [
+     "Service time",
+     "Over 1 day must be made up",
+     "10 U.S.C. 972"
+    ],
+    [
+     "VA benefits",
+     "Bar possible from 180 days",
+     "38 U.S.C. 5303"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Need help now?",
+   "icon": "check",
+   "text": "GI Rights Hotline: 877-447-4487. Military Crisis Line: dial 988, then press 1. Military defense counsel is free."
+  }
+ ],
+ "sources": [
+  "Manual for Courts-Martial (2024)",
+  "Army Directive 2025-20",
+  "AR 630-10",
+  "10 U.S.C. 972",
+  "37 U.S.C. 503",
+  "38 U.S.C. 5303"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/awol/infographic-render.webp",
+ "slug": "study-guides/military-standards/awol",
+ "brand": "studydex"
+}

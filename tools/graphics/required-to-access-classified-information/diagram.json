@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/required-to-access-classified-information/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/required-to-access-classified-information",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "ACCESS",
+ "title": "Three conditions, all at the same time",
+ "subtitle": "Executive Order 13526, section 4.1(a), sets the test for access to classified information.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Eligibility",
+     "text": "A favorable decision at the right level"
+    },
+    {
+     "title": "Signed SF 312",
+     "text": "The nondisclosure agreement"
+    },
+    {
+     "title": "Need-to-know",
+     "text": "This information, for an official task"
+    },
+    {
+     "title": "Access",
+     "text": "Only when all three are true"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who settles each condition",
+   "columns": [
+    "Condition",
+    "Who settles it",
+    "How often"
+   ],
+   "rows": [
+    [
+     "Eligibility",
+     "A Government agency decides",
+     "Rechecked while access lasts"
+    ],
+    [
+     "Signed SF 312",
+     "You sign, the Government accepts",
+     "Normally once"
+    ],
+    [
+     "Need-to-know",
+     "The person who holds the information",
+     "Every time it is shared"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  }
+ ],
+ "source": "E.O. 13526 sec. 4.1(a); E.O. 12968 sec. 2.5; 32 CFR 117.10 and 2001.80"
+}

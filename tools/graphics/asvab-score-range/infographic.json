@@ -1,0 +1,177 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/asvab-score-range/infographic-render.webp",
+ "slug": "study-guides/military-standards/asvab-score-range",
+ "kicker": "ASVAB",
+ "title": "ASVAB scores: minimum, average and good",
+ "subtitle": "What the branches print, and what recruits really score.",
+ "hero": {
+  "value": "50",
+  "label": "is the average AFQT. Between 57% and 99% of new recruits reach it, by branch",
+  "note": "Active duty recruits, fiscal year 2025"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Minimum AFQT the branch prints",
+   "icon": "list",
+   "columns": [
+    "Branch",
+    "Diploma",
+    "GED"
+   ],
+   "rows": [
+    [
+     "Army",
+     "31",
+     "No number found"
+    ],
+    [
+     "Navy",
+     "31",
+     "50"
+    ],
+    [
+     "Marine Corps",
+     "31",
+     "50"
+    ],
+    [
+     "Air Force",
+     "31",
+     "50"
+    ],
+    [
+     "Coast Guard",
+     "32",
+     "No number found"
+    ],
+    [
+     "Space Force",
+     "Not printed",
+     "Not printed"
+    ]
+   ],
+   "note": "Checked January 1, 2027. Branches can ask for more."
+  },
+  {
+   "type": "bars",
+   "title": "Recruits with an AFQT of 50 or more",
+   "icon": "chart",
+   "max": 100,
+   "items": [
+    {
+     "label": "Space Force",
+     "value": 98.9,
+     "text": "98.9%",
+     "tone": "blue"
+    },
+    {
+     "label": "Air Force",
+     "value": 79.5,
+     "text": "79.5%",
+     "tone": "navy"
+    },
+    {
+     "label": "Marine Corps",
+     "value": 64.2,
+     "text": "64.2%",
+     "tone": "blue"
+    },
+    {
+     "label": "Navy",
+     "value": 60.5,
+     "text": "60.5%",
+     "tone": "navy"
+    },
+    {
+     "label": "Army",
+     "value": 56.5,
+     "text": "56.5%",
+     "tone": "blue"
+    }
+   ],
+   "note": "The Department's goal is 60%."
+  },
+  {
+   "type": "stats",
+   "title": "Average standard score you need per part",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "45.8",
+     "label": "for an AFQT of 31",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "50.5",
+     "label": "for an AFQT of 50",
+     "icon": "check",
+     "tone": "navy"
+    },
+    {
+     "value": "54",
+     "label": "for an AFQT of 65",
+     "icon": "check",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Our arithmetic from the official conversion table: 2 x VE + AR + MK, divided by 4."
+  },
+  {
+   "type": "table",
+   "title": "GT is not the same sum everywhere",
+   "icon": "list",
+   "columns": [
+    "Service",
+    "Parts added"
+   ],
+   "rows": [
+    [
+     "Army",
+     "AR + VE, average 100"
+    ],
+    [
+     "Marine Corps",
+     "AR + VE + MC, average 100"
+    ],
+    [
+     "Navy",
+     "AR + VE, plain sum"
+    ],
+    [
+     "Air Force (General)",
+     "AR + VE, percentile"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "If the score is too low",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Words first",
+     "text": "The verbal score counts twice in the AFQT.",
+     "icon": "check"
+    },
+    {
+     "title": "Then arithmetic, by hand",
+     "text": "Calculators are not allowed on the test.",
+     "icon": "list"
+    },
+    {
+     "title": "Retest after one month",
+     "text": "One more month before the third try, then six months each time.",
+     "icon": "clock"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "officialasvab.com: scores, composites, retest policy; 1997 score scale report",
+  "Branch pages and Navy Recruiting Manual 1130.8S (August 5, 2026)",
+  "Congressional Research Service, IF11147"
+ ]
+}

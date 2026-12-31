@@ -1,0 +1,170 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fers-retirement-calculator/infographic-render.webp",
+ "slug": "study-guides/government-civics/fers-retirement-calculator",
+ "kicker": "FERS pension",
+ "title": "What moves a FERS pension",
+ "subtitle": "Every step between your salary and the monthly payment.",
+ "hero": {
+  "value": "1%",
+  "label": "of your high-3 for each year of service",
+  "note": "1.1% if you leave at 62 or later with at least 20 years."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Pension as a share of the high-3",
+   "icon": "percent",
+   "max": 50,
+   "items": [
+    {
+     "label": "10 years",
+     "value": 10,
+     "text": "10%",
+     "tone": "blue"
+    },
+    {
+     "label": "20 years",
+     "value": 20,
+     "text": "20%",
+     "tone": "blue"
+    },
+    {
+     "label": "20 years, age 62",
+     "value": 22,
+     "text": "22%",
+     "tone": "green"
+    },
+    {
+     "label": "30 years",
+     "value": 30,
+     "text": "30%",
+     "tone": "blue"
+    },
+    {
+     "label": "30 years, age 62",
+     "value": 33,
+     "text": "33%",
+     "tone": "green"
+    },
+    {
+     "label": "30 years, special job",
+     "value": 44,
+     "text": "44%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Before the MRA+10 cut and the survivor benefit. 5 U.S.C. 8415."
+  },
+  {
+   "type": "table",
+   "title": "What sick leave is worth",
+   "icon": "clock",
+   "columns": [
+    "Unused hours",
+    "Service added",
+    "Per month*"
+   ],
+   "rows": [
+    [
+     "174",
+     "1 month",
+     "$6.25"
+    ],
+    [
+     "522",
+     "3 months",
+     "$18.75"
+    ],
+    [
+     "1,044",
+     "6 months",
+     "$37.50"
+    ],
+    [
+     "2,087",
+     "1 year",
+     "$75.00"
+    ],
+    [
+     "4,174",
+     "2 years",
+     "$150.00"
+    ]
+   ],
+   "note": "*With a high-3 of $90,000 and the 1 percent formula."
+  },
+  {
+   "type": "compare",
+   "title": "Survivor benefit for a spouse",
+   "icon": "shield",
+   "left": {
+    "title": "Full",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "Costs 10% of your pension",
+     "Pays your spouse 50%",
+     "Automatic if you are married"
+    ]
+   },
+   "right": {
+    "title": "Partial",
+    "icon": "info",
+    "tone": "amber",
+    "points": [
+     "Costs 5% of your pension",
+     "Pays your spouse 25%",
+     "Your spouse must agree"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "The supplement until 62",
+   "icon": "spark",
+   "items": [
+    {
+     "title": "Social Security estimate at 62",
+     "text": "Example: $1,600 a month.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Times civilian FERS years",
+     "text": "Example: 25. No military years, no sick leave.",
+     "icon": "clock"
+    },
+    {
+     "title": "Divided by 40",
+     "text": "Example: about $1,000 a month until 62.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Raise for January 2027",
+   "icon": "sun",
+   "items": [
+    {
+     "value": "2.6%",
+     "label": "FERS, from age 62",
+     "icon": "percent",
+     "tone": "green"
+    },
+    {
+     "value": "3.6%",
+     "label": "CSRS, the older system",
+     "icon": "percent",
+     "tone": "navy"
+    }
+   ],
+   "note": "With inflation above 3 percent, FERS pays one point less. 5 U.S.C. 8462."
+  }
+ ],
+ "sources": [
+  "5 U.S.C. 8415, 8419, 8421, 8442, 8462",
+  "OPM CSRS and FERS Handbook, chapters 50 and 51",
+  "OPM COLA page, 2027 rates"
+ ]
+}

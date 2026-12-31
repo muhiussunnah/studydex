@@ -1,0 +1,69 @@
+{
+ "kicker": "Court-martial",
+ "title": "Three courts, three ceilings",
+ "subtitle": "The same offense can end very differently, depending on the court it is sent to",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Summary",
+    "Special",
+    "General"
+   ],
+   "rows": [
+    [
+     "Who decides",
+     "One officer",
+     "Judge and 4 members",
+     "Judge and 8 members"
+    ],
+    [
+     "Who can be tried",
+     "Enlisted only",
+     "Anyone under the UCMJ",
+     "Anyone under the UCMJ"
+    ],
+    [
+     "Votes to convict",
+     "The officer decides",
+     "3 of 4",
+     "6 of 8"
+    ],
+    [
+     "Most confinement",
+     "1 month (none above E-4)",
+     "1 year",
+     "Offense maximum"
+    ],
+    [
+     "Harshest discharge",
+     "None",
+     "Bad-conduct",
+     "Dishonorable, or dismissal"
+    ],
+    [
+     "Criminal conviction",
+     "No",
+     "Yes",
+     "Yes"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Judge alone by referral:",
+   "text": "a special court-martial sent straight to a judge has no discharge and stops at 6 months."
+  }
+ ],
+ "source": "10 U.S.C. 816-820, 829, 852; R.C.M. 1003 and 1301, MCM (2024)",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/court-martial/diagram-render.webp",
+ "slug": "study-guides/military-standards/court-martial",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

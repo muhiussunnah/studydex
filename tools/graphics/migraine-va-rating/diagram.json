@@ -1,0 +1,10 @@
+{"slug":"study-guides/veterans-benefits/migraine-va-rating","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"Diagnostic code 8100","title":"Four levels of the migraine VA rating","subtitle":"Only prostrating attacks count: the ones that leave you unable to do ordinary activities.",
+"blocks":[{"type":"table","columns":["Rating","How often","How bad","Paid alone, a month"],"rows":[
+["0%","Less than once in 2 months","Prostrating","$0"],
+["10%","About once in 2 months","Prostrating","$186.92"],
+["30%","About once a month","Prostrating","$572.36"],
+["50%","More than once a month","Completely prostrating and prolonged, severe effect on earning","$1,173.68"]],"highlight":[3]},
+{"type":"callout","tone":"warn","label":"There is no 20 or 40 percent level","text":"Frequent attacks alone stop at 30. The top level also needs the severity and the effect on work."}],
+"source":"38 CFR 4.124a, code 8100; frequency for 50 percent as read in Johnson v. Wilkie (2018). VA rates effective December 1, 2026.",
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/migraine-va-rating/diagram-render.webp"}

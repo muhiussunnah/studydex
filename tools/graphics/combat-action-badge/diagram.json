@@ -1,0 +1,68 @@
+{
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide",
+ "slug": "study-guides/military-standards/combat-action-badge",
+ "kicker": "AR 600-8-22",
+ "title": "One event, three combat badges: which one fits",
+ "subtitle": "The Combat Action Badge covers Soldiers outside the infantry and medical badges",
+ "blocks": [
+  {
+   "type": "steps",
+   "title": "What the CAB asks for, all five together",
+   "items": [
+    {
+     "title": "Present, under fire",
+     "text": "You engaged or were engaged by the enemy."
+    },
+    {
+     "title": "Conduct",
+     "text": "Satisfactory, within the rules of engagement."
+    },
+    {
+     "title": "Pay area",
+     "text": "Hostile fire or imminent danger pay was authorized."
+    },
+    {
+     "title": "Right unit",
+     "text": "Not one that qualifies you for the CIB or CMB."
+    },
+    {
+     "title": "Right date",
+     "text": "On or after September 18, 2001."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The three badges side by side",
+   "columns": [
+    "Badge",
+    "Who it is for",
+    "Earliest date"
+   ],
+   "rows": [
+    [
+     "Combat Infantryman (CIB)",
+     "Infantry or Special Forces job in such a unit, brigade or smaller",
+     "December 7, 1941"
+    ],
+    [
+     "Combat Medical (CMB)",
+     "Medical staff with a ground combat or combat aviation unit",
+     "December 7, 1941"
+    ],
+    [
+     "Combat Action (CAB)",
+     "Any branch and any job outside those two",
+     "September 18, 2001"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  }
+ ],
+ "source": "AR 600-8-22, May 11, 2026, paragraphs 8-9 to 8-11 and table 8-2",
+ "file": "F:/ubersuggest/studydex-cf/public/guides/combat-action-badge/diagram.webp"
+}

@@ -1,0 +1,147 @@
+{
+ "kicker": "Article 15",
+ "title": "What an Article 15 can cost, and how it runs",
+ "subtitle": "Nonjudicial punishment for enlisted members, from notice to appeal.",
+ "hero": {
+  "value": "5",
+  "label": "days to appeal. The Army and Coast Guard count calendar days, the Navy and Marine Corps count working days.",
+  "note": "AR 27-10, para 3-29; CG-5810A; JAGINST 5800.7G, section 0116"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Most pay forfeited with $3,000 of basic pay",
+   "icon": "info",
+   "unit": "",
+   "max": 3000,
+   "items": [
+    {
+     "label": "Summarized (Army)",
+     "value": 0,
+     "text": "$0",
+     "tone": "green"
+    },
+    {
+     "label": "Company grade",
+     "value": 700,
+     "text": "$700",
+     "tone": "amber"
+    },
+    {
+     "label": "Field grade, two months",
+     "value": 3000,
+     "text": "$3,000",
+     "tone": "red"
+    }
+   ],
+   "note": "Our arithmetic: 3,000 x 7 / 30, and 3,000 / 2 for two months. Example pay, no reduction in grade."
+  },
+  {
+   "type": "steps",
+   "title": "Six steps",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Notice",
+     "text": "Offense, evidence and the maximum punishment.",
+     "icon": "info"
+    },
+    {
+     "title": "Counsel",
+     "text": "Free advice from a military defense counsel before you decide.",
+     "icon": "law"
+    },
+    {
+     "title": "Decision",
+     "text": "Accept the process, or demand trial by court-martial.",
+     "icon": "eye"
+    },
+    {
+     "title": "Hearing",
+     "text": "Stay silent or speak, see the evidence, bring a spokesperson.",
+     "icon": "info"
+    },
+    {
+     "title": "Finding",
+     "text": "More likely than not is enough. The commander decides.",
+     "icon": "alert"
+    },
+    {
+     "title": "Appeal",
+     "text": "One appeal, in writing. The punishment cannot be raised.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The choice in step 3",
+   "icon": "law",
+   "left": {
+    "title": "Accept",
+    "icon": "check",
+    "tone": "green",
+    "value": "No",
+    "caption": "criminal conviction",
+    "points": [
+     "The commander decides",
+     "Lower standard of proof",
+     "No discharge possible"
+    ]
+   },
+   "right": {
+    "title": "Demand trial",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Maybe",
+    "caption": "a criminal conviction",
+    "points": [
+     "An officer, judge or panel decides",
+     "Beyond a reasonable doubt",
+     "Higher maximum punishments"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "One law, different names",
+   "icon": "clock",
+   "columns": [
+    "Service",
+    "Usual name",
+    "Never reduced"
+   ],
+   "rows": [
+    [
+     "Army",
+     "Article 15",
+     "E-7 and above"
+    ],
+    [
+     "Navy",
+     "Captain's mast",
+     "E-7 and above"
+    ],
+    [
+     "Marine Corps",
+     "Office hours",
+     "E-6 and above"
+    ],
+    [
+     "Coast Guard",
+     "Mast",
+     "E-7 and above"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Manual for Courts-Martial (2024), Part V",
+  "AR 27-10 (Jan 8, 2025)",
+  "JAGINST 5800.7G CH-2",
+  "Executive Order 14130"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/article-15/infographic-render.webp",
+ "slug": "study-guides/military-standards/article-15",
+ "brand": "studydex"
+}

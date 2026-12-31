@@ -1,0 +1,151 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/veterans-benefits/yellow-ribbon-program",
+ "kicker": "Veterans benefits",
+ "title": "What Yellow Ribbon schools really offer",
+ "subtitle": "We counted 6,458 agreements at 2,404 campuses in VA's own school finder.",
+ "hero": {
+  "value": "47.7%",
+  "label": "of the agreements set no dollar limit. School and VA together can cover the whole tuition gap.",
+  "note": "VA school finder data, December 7, 2026; our count without repeated lines"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Agreements with no dollar limit",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "Undergraduate",
+     "value": 47.3,
+     "text": "47.3%",
+     "tone": "blue"
+    },
+    {
+     "label": "Graduate",
+     "value": 45.4,
+     "text": "45.4%",
+     "tone": "blue"
+    },
+    {
+     "label": "Doctoral",
+     "value": 51.9,
+     "text": "51.9%",
+     "tone": "navy"
+    }
+   ],
+   "note": "Share of 2,555 undergraduate, 2,269 graduate and 1,529 doctoral agreements"
+  },
+  {
+   "type": "stats",
+   "title": "Where a limit exists",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "$5,000",
+     "label": "middle value of the school's half, before VA doubles it",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "20",
+     "label": "middle number of places when places are limited",
+     "icon": "layers",
+     "tone": "navy"
+    },
+    {
+     "value": "610",
+     "label": "agreements with five places or fewer",
+     "icon": "clock",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "The private school cap, year by year",
+   "icon": "dollar",
+   "unit": "",
+   "max": 32000,
+   "items": [
+    {
+     "label": "2022-23",
+     "value": 26381.37,
+     "text": "$26,381",
+     "tone": "navy"
+    },
+    {
+     "label": "2023-24",
+     "value": 27120.05,
+     "text": "$27,120",
+     "tone": "navy"
+    },
+    {
+     "label": "2024-25",
+     "value": 28937.09,
+     "text": "$28,937",
+     "tone": "navy"
+    },
+    {
+     "label": "2025-26",
+     "value": 29920.95,
+     "text": "$29,921",
+     "tone": "navy"
+    },
+    {
+     "label": "2026-27",
+     "value": 30908.34,
+     "text": "$30,908",
+     "tone": "blue"
+    }
+   ],
+   "note": "VA rates pages. Yellow Ribbon money starts above this line."
+  },
+  {
+   "type": "table",
+   "title": "Who can use it",
+   "icon": "check",
+   "columns": [
+    "You are",
+    "You need"
+   ],
+   "rows": [
+    [
+     "Veteran",
+     "The 100 percent GI Bill level, usually 36 months"
+    ],
+    [
+     "Purple Heart recipient",
+     "Honorable discharge, any length of service"
+    ],
+    [
+     "Child or spouse",
+     "Benefits transferred by someone at 100 percent"
+    ],
+    [
+     "Fry Scholar",
+     "Child or surviving spouse, since August 2018"
+    ],
+    [
+     "Active-duty member or spouse",
+     "36 months served, since August 2022"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Same name, other program",
+   "text": "The Yellow Ribbon Reintegration Program is a DoD program of events for Guard and Reserve families around a deployment. It pays no tuition."
+  }
+ ],
+ "sources": [
+  "VA Find a Yellow Ribbon School data (Dec 7, 2026), counted by StudyDex",
+  "VA Post-9/11 GI Bill rates 2022-23 to 2026-27; VA Yellow Ribbon Program page (Dec 30, 2026)",
+  "38 U.S.C. 3317; 38 CFR 21.9700; Public Law 110-181, section 582"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/yellow-ribbon-program/infographic-render.webp"
+}

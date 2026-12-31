@@ -1,0 +1,20 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/emergency-medical-responder/infographic-render.webp","slug":"study-guides/first-aid-cpr/emergency-medical-responder","kicker":"EMR level","title":"Emergency medical responder in numbers","subtitle":"The class, the exam and the card.",
+"hero":{"value":"48","label":"hours of class and lab is the minimum in the national standards. No hospital or ambulance shifts are required","note":"National EMS Education Standards 2021. States can ask for more. Texas wants 60."},
+"sections":[
+{"type":"stats","title":"The National Registry exam","icon":"check","items":[
+{"value":"1:45","label":"hours for 90 to 110 questions","icon":"clock","tone":"blue"},
+{"value":"$88","label":"for each attempt","icon":"dollar","tone":"navy"},
+{"value":"73%","label":"passed in 2025, of 6,967 tested","icon":"check","tone":"cyan"}],"note":"30 of the questions do not count, and you cannot tell which. Read on January 1, 2027."},
+{"type":"bars","title":"What the exam asks about","icon":"layers","unit":"%","max":45,"items":[
+{"label":"Primary assessment","value":41,"text":"37-41%","tone":"blue"},
+{"label":"Treatment and transport","value":24,"text":"20-24%","tone":"navy"},
+{"label":"Scene size-up, safety","value":23,"text":"19-23%","tone":"navy"},
+{"label":"Operations","value":14,"text":"10-14%","tone":"cyan"},
+{"label":"Secondary assessment","value":8,"text":"4-8%","tone":"cyan"}],"note":"Bars show the top of each range."},
+{"type":"compare","title":"Two cards, two end dates","icon":"clock","left":{"title":"EMR card","icon":"check","tone":"blue","value":"Sept. 30","caption":"always ends on this day","points":["16 credits every two years"]},"right":{"title":"EMT card","icon":"shield","tone":"navy","value":"March 31","caption":"always ends on this day","points":["40 credits every two years"]},"note":"The first card runs two or three years ahead, depending on the half of the year in which you finish."},
+{"type":"steps","title":"Before a team chooses this level","icon":"info","items":[
+{"title":"Does a rule or contract name it?","text":"Then a first aid card will not do."},
+{"title":"Who is the medical director?","text":"EMRs work under medical oversight."},
+{"title":"How far away is the ambulance?","text":"Close by, a first aid and CPR class may be enough."}]}
+],
+"sources":["National EMS Education Standards 2021","National Registry of EMTs: EMR pathway, exam page and data dashboard","25 TAC 157.32","Study material, not medical advice"]}

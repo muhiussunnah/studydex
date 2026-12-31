@@ -1,10 +1,10 @@
-# StudyDex gem batch brief (pages 1-30: `batch.json`, 31-60: `batch2.json`, 61-90: `batch3.json`)
+# StudyDex gem batch brief (pages 1-30: `batch.json`, 31-60: `batch2.json`, 61-90: `batch3.json`, 91-190: `batch4.json`)
 
 You write NEW pages for https://studydex.io, answer-first study guides for US mandatory training (DoD, federal, FEMA, workplace) and, from page 61, for military standards and basic training.
 The readers are employees, service members and contractors who have a course question or a rule to follow at work.
 Bing sends the traffic today; Google has indexed one page, so every page must be clearly better than what ranks now.
 
-Your page specs (keyword, angle, tool, products, links, publish time) are in your batch file: `tools/gems/batch3.json` for pages 61-90 (`batch2.json` for pages 31-60). "The batch file" below means that file. Read only the entries named in your task.
+Your page specs (keyword, angle, tool, products, links, publish time) are in your batch file: `tools/gems/batch4.json` for pages 91-190 (`batch3.json` for pages 61-90). "The batch file" below means that file. It is large: read only the entries named in your task, with a short script. For batch 4 read the section "Batch 4" at the end of this brief too.
 
 Read first, in this order:
 1. `tools/rewrite/REWRITE-BRIEF.md`: frontmatter, meta rules, body rules, figures, sources. It applies here except where this file differs.
@@ -15,7 +15,7 @@ Read first, in this order:
 ## What differs from the rewrite brief
 
 - These are NEW files: `src/content/study-guides/<subject>/<slug>.md`. Use `slug`, `subject`, `volume` and `publishAt` exactly as given in the batch file.
-- `updated` is the date part of `publishAt`. Write "Last checked: December 25, 2026." (or the day you really checked) under Sources.
+- `updated` is the date part of `publishAt`. Write "Last checked: January 1, 2027." (or the day you really checked) under Sources.
 - Length: 1,200-1,900 words. Fewer is fine when the topic is small. Never pad.
 - Write files only in: your .md files, `public/guides/<slug>/`, `tools/graphics/<slug>/`. No other file, no npm install, no git, no build, no deploy, no publishing anywhere.
 - The keyword family in the batch file tells you what people type. The H1 and metaTitle carry the main keyword; the variants belong in H2s and FAQs only where they are real, different questions.
@@ -44,6 +44,8 @@ Each page has one interactive tool in `widget`, `placement: "top"`, built from y
 | `score-calculator` | Events with score tables by sex and age, minimums and a total. Props: `tools/gems/CALCULATORS.md` |
 | `formula-calculator` | Number inputs, a formula or a table, and result bands. Props: `tools/gems/CALCULATORS.md` |
 | `time-converter` | 12-hour and 24-hour time with zone letters. Props: `tools/gems/CALCULATORS.md` |
+| `order-sorter` | Tick what you have, get it back in the official order (ribbon rack, order of draw). Props: `tools/gems/CALCULATORS.md` |
+| `va-ratings`, `zulu-clock`, `password-check`, `signal-flags` | One page each. Props: `tools/gems/CALCULATORS.md` |
 
 Rules for the tool:
 - Every result carries a real source (link or citation) and says something the body does not simply repeat.
@@ -83,3 +85,29 @@ Open each finished figure with the Read tool and look for clipped, overlapping o
 ## Report back (short, this is for the editor)
 
 Per page: file path, word count, the exact answer given, sources that could not be opened (facts resting on search snippets), any note of mine that was wrong, anything you were unsure about. No summary of the content.
+
+## Batch 4 (pages 91-190, February 10 to March 31, 2027)
+
+**The specs.** `angle`, `tool.idea` and `notes_to_verify` were written by keyword researchers from results pages and quick searches. Nobody has opened the regulations yet: treat every rule, number and date in them as unverified. `tool.type` is a suggestion; "writer's choice" means you pick the type that helps the reader most. `second_research` is a second researcher's view of the same page. `products` replaces the list a page would get by default; use 3-4 of these keys.
+
+**Links.** There is no fixed link list. `tools/gems/guide-index.txt` lists every guide with its opening date. Link once to `hub` and to 2-4 guides that open BEFORE your page and that the reader would really want next, inside sentences with descriptive anchors. Pages marked "(batch 4)" may not be written yet: you may link to one that opens before yours (`cluster_siblings_live_before` lists the likely ones). Never link to a page that opens later.
+
+**One intent per page.** `nearest_existing` and the topical map say where the neighbours stop. Read the neighbour before you write, link to it, and do not repeat its table or tool.
+
+**Dates.** These pages open two to three months after you write them. Prefer the rule to the news. Put amounts that change every year (pay, VA rates, per diem, penalties) in one place with the year and the source, so an editor can replace them. If the 2027 table is official on the day you check, use it; if not, use 2026, say so on the page and list it in your report. Never print a proposed rule as law.
+
+**Topics this site never touches**: pork, alcohol, tobacco, adult content, gambling. Leave out examples, table rows, quiz questions and products about them (a food temperature table simply has no pork row; a CDL quiz has no question on drinking). If a rule cannot be explained honestly without one of them, name it in half a sentence with a link to the official page.
+
+**Quizzes** (CDL, hazmat, food handler, GCP): your own questions, written from the public manual or regulation, each with the citation behind the answer. Never copy a real test, a commercial question bank or a paid standard. Say on the page that these are practice questions and not the official test.
+
+**First aid, EMS, nursing pages**: training content only. Follow the current AHA, Red Cross, NHTSA, CDC or CMS source, say "call 911" where the course says so, no diagnosis, dosing or treatment plans. Score tools are for learning; the record is made by trained staff on the facility's form. Some scales are copyrighted (check the owner's terms): explain the scale in your own words, credit the owner and link to it; do not reproduce a protected form.
+
+**Veterans pages**: read 38 CFR on ecfr.gov or law.cornell.edu, quote no more than a phrase, state the effective date of the diagnostic code. General information, not legal or medical advice; say once that an accredited representative helps for free. No firm or paid service is recommended.
+
+**Legal pages** (court-martial, Article 15, AWOL, Good Samaritan law): the statute and the Manual for Courts-Martial in force, neutral tone, and one line on where to get counsel (Trial Defense Service or the service's equivalent). A 50-state table is only as good as its weakest row: open each state's statute or an official or university copy, and leave out a state you could not confirm, saying so.
+
+**Awards and uniform pages**: the service regulation in force (AR 600-8-22, DA PAM 670-1, SECNAV M-1650.1, MCO 1020.34, DAFMAN 36-2806 and later messages). Ribbon colours in `swatches` are simple stripes, not artwork. No commercial ribbon seller as a source for a rule.
+
+**Pay calculators**: every cell from the official table. Load tables with a script, never by hand, and test at least ten people against the source.
+
+**Batch 4 validation.** `node tools/validate_guides.mjs --only <your pages>` reports a "broken internal link" for a batch 4 page that is not written yet: that is fine if it opens before yours. Everything else must be fixed.

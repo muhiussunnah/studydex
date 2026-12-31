@@ -1,28 +1,44 @@
 /**
  * Entry point for the writer tools: tools/validate_guides.mjs asks for the
- * problems in a calculator's data, tools/gems/try_calculator.mjs for the
- * result a reader would get. Never imported by a page.
+ * problems in a widget's data, tools/gems/try_calculator.mjs for the result a
+ * reader would get. Never imported by a page.
  */
 
+import { type SignalFlagsProps, flagProblems } from "./flag-data";
 import { compileFormulas, formulaProblems, formulaText, type FormulaCalculatorProps } from "./formula-logic";
+import { type OrderSorterProps, orderProblems, orderText } from "./order-logic";
+import { type PasswordCheckProps, passwordProblems } from "./password-logic";
 import { ageGroupOf, compileScore, scoreProblems, scoreText, type ScoreCalculatorProps } from "./score-logic";
 import { timeProblems, timeText, type TimeConverterProps } from "./time-logic";
+import { MAX_RATINGS, type VaRatingsProps, vaProblems, vaText } from "./va-logic";
+import { type ZuluClockProps, zuluProblems } from "./zulu-logic";
 
 type Widget = { type?: string; props?: unknown } | undefined | null;
 type Inputs = Record<string, unknown>;
 
-export const CALCULATORS = ["score-calculator", "formula-calculator", "time-converter"];
+/** Widgets that turn inputs into a result, so try_calculator.mjs can run them. */
+export const CALCULATORS = ["score-calculator", "formula-calculator", "time-converter", "order-sorter", "va-ratings"];
+
+/** These show official data, so the page has to link to it. */
+const NEEDS_URL = ["score-calculator", "formula-calculator", "order-sorter", "va-ratings"];
+
+const CHECKS: Record<string, (props: unknown) => string[]> = {
+  "score-calculator": (p) => scoreProblems(p as ScoreCalculatorProps),
+  "formula-calculator": (p) => formulaProblems(p as FormulaCalculatorProps),
+  "time-converter": (p) => timeProblems(p as TimeConverterProps),
+  "order-sorter": (p) => orderProblems(p as OrderSorterProps),
+  "va-ratings": (p) => vaProblems(p as VaRatingsProps),
+  "zulu-clock": (p) => zuluProblems(p as ZuluClockProps),
+  "password-check": (p) => passwordProblems(p as PasswordCheckProps),
+  "signal-flags": (p) => flagProblems(p as SignalFlagsProps),
+};
 
 export function calculatorProblems(widget: Widget): string[] {
-  if (!widget?.type || !CALCULATORS.includes(widget.type)) return [];
+  const check = CHECKS[widget?.type ?? ""];
+  if (!widget?.type || !check) return [];
   const props = (widget.props ?? {}) as { url?: string };
-  const out =
-    widget.type === "score-calculator"
-      ? scoreProblems(props as ScoreCalculatorProps)
-      : widget.type === "formula-calculator"
-        ? formulaProblems(props as FormulaCalculatorProps)
-        : timeProblems(props as TimeConverterProps);
-  if (widget.type !== "time-converter" && !/^https:\/\//.test(props.url ?? "")) out.push("has no source link (url)");
+  const out = check(props);
+  if (NEEDS_URL.includes(widget.type) && !/^https:\/\//.test(props.url ?? "")) out.push("has no source link (url)");
   return out.map((m) => `${widget.type} ${m}`);
 }
 
@@ -47,6 +63,14 @@ export function inputHelp(widget: Widget): string {
       .map((x) => `${x.id}: ${x.options ? x.options.map((o) => o.value).join(" | ") : `${x.label}, ${x.min} to ${x.max}${x.unit ? ` ${x.unit}` : ""}`}`)
       .join("\n");
   }
+  if (widget?.type === "order-sorter") {
+    const lists = (widget.props as OrderSorterProps).lists ?? [];
+    return `list: ${list(lists)}\nitems: names or positions, split by a semicolon\n${lists.map((l) => `${l.id}: ${(l.items ?? []).map((x, i) => `${i + 1} ${x.label}`).join("; ")}`).join("\n")}`;
+  }
+  if (widget?.type === "va-ratings") {
+    const columns = (widget.props as VaRatingsProps | undefined)?.amounts?.columns;
+    return `ratings: "60, 20, 10 left leg, 10 right leg", at most ${MAX_RATINGS}${columns ? `\ncolumn: ${columns.join(" | ")}` : ""}`;
+  }
   return "time: 1800\nfrom, to: zone letters";
 }
 
@@ -60,6 +84,14 @@ export function tryCalculator(widget: Widget, inputs: Inputs): string {
   if (widget?.type === "time-converter") {
     rejectUnknown(inputs, ["time", "from", "to"]);
     return timeText((widget.props ?? {}) as TimeConverterProps, { time: str(inputs.time), from: str(inputs.from), to: str(inputs.to) });
+  }
+  if (widget?.type === "order-sorter") {
+    rejectUnknown(inputs, ["list", "items"]);
+    return orderText(widget.props as OrderSorterProps, { list: str(inputs.list), items: Array.isArray(inputs.items) ? inputs.items.join(";") : str(inputs.items) });
+  }
+  if (widget?.type === "va-ratings") {
+    rejectUnknown(inputs, ["ratings", "column"]);
+    return vaText((widget.props ?? {}) as VaRatingsProps, { ratings: Array.isArray(inputs.ratings) ? inputs.ratings.join(",") : str(inputs.ratings), column: str(inputs.column) });
   }
   if (widget?.type !== "score-calculator") throw new Error(`"${widget?.type}" is not a calculator widget`);
 

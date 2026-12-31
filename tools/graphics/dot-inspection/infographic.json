@@ -1,0 +1,133 @@
+{
+ "kicker": "DOT inspection",
+ "title": "DOT inspection: what to check first",
+ "subtitle": "The numbers behind a pass, the papers to have in reach, and the deadlines after a stop.",
+ "hero": {
+  "value": "19%",
+  "label": "of the vehicles inspected in Roadcheck 2026 were put out of service",
+  "note": "54,575 inspections in three days, May 12 to 14, 2026"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Roadcheck 2026 in four numbers",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "10,350",
+     "label": "vehicles put out of service",
+     "tone": "red"
+    },
+    {
+     "value": "3,184",
+     "label": "drivers put out of service",
+     "tone": "amber"
+    },
+    {
+     "value": "24.3%",
+     "label": "of out-of-service vehicle violations: brake systems",
+     "tone": "blue"
+    },
+    {
+     "value": "27%",
+     "label": "of out-of-service driver violations: no medical card",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Limits you can check yourself",
+   "icon": "tool",
+   "columns": [
+    "Item",
+    "It fails when"
+   ],
+   "rows": [
+    [
+     "Front tires of the truck",
+     "Tread is under 4/32 inch"
+    ],
+    [
+     "All other tires",
+     "Tread is under 2/32 inch"
+    ],
+    [
+     "Any tire",
+     "It is flat or you can hear or feel a leak"
+    ],
+    [
+     "Lights and reflectors",
+     "Any required one does not work"
+    ],
+    [
+     "Windshield",
+     "A crack crosses another in the driver's view"
+    ],
+    [
+     "Wheel fasteners",
+     "Any is loose, missing or broken"
+    ],
+    [
+     "Fuel system",
+     "There is a visible leak or no cap"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Papers and records",
+   "icon": "check",
+   "columns": [
+    "What",
+    "How long or how fast",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Annual inspection",
+     "Good for 12 months",
+     "396.17"
+    ],
+    [
+     "Annual report",
+     "Keep 14 months",
+     "396.21"
+    ],
+    [
+     "Daily defect report",
+     "Keep 3 months",
+     "396.11"
+    ],
+    [
+     "Roadside report to the carrier",
+     "Within 24 hours",
+     "396.9(d)"
+    ],
+    [
+     "Carrier signs off repairs",
+     "Within 15 days",
+     "396.9(d)"
+    ],
+    [
+     "Carrier keeps roadside report",
+     "12 months",
+     "396.9(d)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Next big check",
+   "icon": "clock",
+   "text": "International Roadcheck 2027 runs from May 11 to 13. Brake Safety Week moved to April 18 to 24."
+  }
+ ],
+ "sources": [
+  "49 CFR part 396 and Appendix A (eCFR, December 29, 2026)",
+  "CVSA Roadcheck 2026 results as reported by Lancer Insurance, August 28, 2026"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-inspection/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/dot-inspection",
+ "brand": "studydex"
+}

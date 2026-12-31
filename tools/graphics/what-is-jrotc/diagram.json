@@ -1,0 +1,61 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-jrotc/diagram-render.webp",
+ "slug": "study-guides/military-standards/what-is-jrotc",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "JROTC explained",
+ "title": "JROTC and college ROTC are two different programs",
+ "subtitle": "The names look alike. One is a high school class. The other trains officers.",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "JROTC: high school",
+    "tone": "teal",
+    "points": [
+     "A class on leadership and citizenship",
+     "Students are not in the military",
+     "No duty to serve afterwards",
+     "Uniform and books are provided"
+    ]
+   },
+   "right": {
+    "title": "ROTC: college",
+    "tone": "warn",
+    "points": [
+     "Training to become an officer",
+     "Advanced course needs a contract",
+     "A scholarship brings years of service",
+     "Graduates become lieutenants or ensigns"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Finished JROTC years",
+    "If you never enlist",
+    "If you enlist in the Army, Navy, Air Force or Marine Corps"
+   ],
+   "rows": [
+    [
+     "1 year",
+     "Nothing is owed",
+     "E-1, the normal start"
+    ],
+    [
+     "2 years",
+     "Nothing is owed",
+     "E-2"
+    ],
+    [
+     "3 or 4 years",
+     "Nothing is owed",
+     "E-3 in the Army and Navy, usually in the Air Force. E-2 in the Marine Corps"
+    ]
+   ]
+  }
+ ],
+ "source": "10 U.S.C. 2031, 2104 and 2107; CRS report IF11313 (March 12, 2026); AR 601-210, paragraph 2-18"
+}

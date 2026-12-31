@@ -1,0 +1,175 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/military-ribbons",
+ "kicker": "Ribbon guide",
+ "title": "Military ribbons: find an unknown one and put it in order",
+ "subtitle": "Color clues, devices, and the rules that change from service to service.",
+ "hero": {
+  "value": "1⅜\"",
+  "label": "is the width of a standard ribbon bar",
+  "note": "It is 3/8 inch high. The stripes stay the same; the place on the rack changes."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Name an unknown ribbon in four steps",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Look for a gold frame",
+     "text": "On an Army uniform a frame means a unit award on the right chest."
+    },
+    {
+     "title": "Read the center",
+     "text": "Most ribbons mirror themselves, so the middle stripe is the best clue."
+    },
+    {
+     "title": "Add the edge color",
+     "text": "Center plus edge is usually enough to search the sorter."
+    },
+    {
+     "title": "Check the neighbors",
+     "text": "The ribbons on both sides narrow down the group and the period."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Color clues that settle it fast",
+   "icon": "check",
+   "columns": [
+    "What you see",
+    "Ribbon"
+   ],
+   "rows": [
+    [
+     "Purple, white edges",
+     "Purple Heart"
+    ],
+    [
+     "Red, blue center, thin white lines",
+     "Bronze Star Medal"
+    ],
+    [
+     "Red, wide yellow center",
+     "National Defense Service Medal"
+    ],
+    [
+     "Yellow, green edges, three red stripes",
+     "Vietnam Service Medal"
+    ],
+    [
+     "Light blue, white center",
+     "Korean Service Medal"
+    ],
+    [
+     "Black half, red half, white edges",
+     "Occupation medals after World War II"
+    ],
+    [
+     "Red, orange, yellow, green, blue",
+     "Army Service Ribbon"
+    ],
+    [
+     "Green, yellow center",
+     "Mexican Border Defense Medal"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Where unit awards go",
+   "icon": "shield",
+   "left": {
+    "title": "Army",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Right chest",
+    "points": [
+     "Gold frame around the ribbon",
+     "Own row, up to three across",
+     "Not part of the left rack"
+    ]
+   },
+   "right": {
+    "title": "Navy, Marines, Air Force, Coast Guard",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "In the rack",
+    "points": [
+     "After the personal decorations",
+     "Before the Good Conduct Medal",
+     "Same row as other ribbons"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What the small devices mean",
+   "icon": "info",
+   "columns": [
+    "Device",
+    "Usual meaning"
+   ],
+   "rows": [
+    [
+     "Oak leaf cluster",
+     "One more award, Army and Air Force style; silver stands for five"
+    ],
+    [
+     "Gold star, 5/16 inch",
+     "One more personal decoration, Navy and Marine Corps"
+    ],
+    [
+     "Bronze star, 3/16 inch",
+     "One more campaign, period or unit award"
+    ],
+    [
+     "Number",
+     "Total awards, for example on the Overseas Service Ribbon"
+    ],
+    [
+     "V, C or R",
+     "Valor, combat conditions, or remote impact"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Three dates that changed the usual rack",
+   "icon": "alert",
+   "items": [
+    {
+     "value": "2022",
+     "label": "September 11: the GWOT Service Medal needs direct service in an operation",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "2022",
+     "label": "December 31: last day of service for the National Defense Service Medal",
+     "icon": "alert",
+     "tone": "red"
+    },
+    {
+     "value": "2025",
+     "label": "August 13: the Mexican Border Defense Medal is created",
+     "icon": "check",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "No single list for all",
+   "text": "The services share many medals but each one publishes its own order. Sort with the list of the uniform you wear.",
+   "icon": "info",
+   "tone": "blue"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026; DA PAM 670-1, January 26, 2021; MCO 1020.34H, May 1, 2018",
+  "COMDTINST M1650.25E; ALCOAST 433/22 and 073/26; 32 CFR Part 578 (2008 edition) for stripe colors"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/military-ribbons/infographic.webp"
+}

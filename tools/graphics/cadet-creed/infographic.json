@@ -1,0 +1,135 @@
+{
+ "kicker": "Cadet creeds",
+ "title": "Three cadet creeds, one name",
+ "subtitle": "Which text is yours, what gets mixed up, and how to learn it.",
+ "hero": {
+  "value": "3",
+  "label": "different texts are called the Cadet Creed: Army ROTC, Army JROTC and Air Force JROTC.",
+  "note": "Compiled by StudyDex, January 2027"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "How long each one is",
+   "icon": "layers",
+   "unit": "",
+   "max": 140,
+   "items": [
+    {
+     "label": "Army JROTC, 9 sentences",
+     "value": 109,
+     "text": "109",
+     "tone": "teal"
+    },
+    {
+     "label": "Army ROTC, 9 sentences",
+     "value": 112,
+     "text": "112",
+     "tone": "amber"
+    },
+    {
+     "label": "Air Force JROTC, 11 sentences",
+     "value": 140,
+     "text": "140",
+     "tone": "teal"
+    }
+   ],
+   "note": "Words, our count. About 45 to 60 seconds spoken at a steady pace."
+  },
+  {
+   "type": "table",
+   "title": "Lines that sound alike",
+   "icon": "eye",
+   "columns": [
+    "Idea",
+    "Army JROTC",
+    "Air Force JROTC"
+   ],
+   "rows": [
+    [
+     "Bring credit to",
+     "family, country, school",
+     "family, school, community"
+    ],
+    [
+     "Honesty",
+     "I do not lie, cheat or steal",
+     "I will not lie, cheat, or steal"
+    ],
+    [
+     "Leadership",
+     "seek the mantle",
+     "a Leader and a Wingman"
+    ],
+    [
+     "Last words",
+     "live by this creed",
+     "the first line again"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Learn it in four days",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Day 1",
+     "text": "First three sentences, aloud.",
+     "icon": "check"
+    },
+    {
+     "title": "Day 2",
+     "text": "Next three, then all six.",
+     "icon": "check"
+    },
+    {
+     "title": "Day 3",
+     "text": "The last three.",
+     "icon": "check"
+    },
+    {
+     "title": "Day 4",
+     "text": "The whole creed, standing, at group pace.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The other JROTC programs",
+   "icon": "info",
+   "columns": [
+    "Program",
+    "What we found"
+   ],
+   "rows": [
+    [
+     "Navy",
+     "Field manual has core values, no creed"
+    ],
+    [
+     "Marine Corps",
+     "One unit uses the Army text, changed"
+    ],
+    [
+     "Coast Guard",
+     "Own text, from the Guardsman's creed"
+    ],
+    [
+     "Space Force",
+     "Unit text only, no official source found"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "U.S. Army Cadet Command handbooks 2015 to 2018",
+  "usarmyjrotc.army.mil",
+  "NJROTC Cadet Field Manual, 12th edition",
+  "AFJROTC unit guides"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cadet-creed/infographic-render.webp",
+ "slug": "study-guides/military-standards/cadet-creed",
+ "brand": "studydex"
+}

@@ -1,0 +1,192 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-pcs/infographic-render.webp",
+ "slug": "study-guides/military-standards/what-is-a-pcs",
+ "kicker": "Military moves",
+ "title": "PCS numbers on one page",
+ "subtitle": "Weight, money and time limits of a permanent change of station, by pay grade.",
+ "hero": {
+  "value": "5,000 to 18,000 lb",
+  "label": "of household goods, depending on grade and dependents",
+  "note": "Joint Travel Regulations, Table 5-37"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Weight allowance with dependents",
+   "icon": "layers",
+   "unit": " lb",
+   "max": 18000,
+   "items": [
+    {
+     "label": "E-1 to E-4",
+     "value": 8000,
+     "text": "8,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "E-5",
+     "value": 9000,
+     "text": "9,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "E-6",
+     "value": 11000,
+     "text": "11,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "E-7",
+     "value": 13000,
+     "text": "13,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "E-9",
+     "value": 15000,
+     "text": "15,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "O-3, W-3",
+     "value": 14500,
+     "text": "14,500 lb",
+     "tone": "navy"
+    },
+    {
+     "label": "O-6 and above",
+     "value": 18000,
+     "text": "18,000 lb",
+     "tone": "navy"
+    }
+   ],
+   "note": "Professional gear, up to 2,000 lb, is counted separately when it is declared before packing."
+  },
+  {
+   "type": "compare",
+   "title": "PCS or PCA?",
+   "icon": "info",
+   "left": {
+    "title": "PCS",
+    "icon": "check",
+    "tone": "navy",
+    "value": "New station",
+    "caption": "permanent change of station",
+    "points": [
+     "Orders to a different permanent duty station",
+     "Mileage, per diem, goods, DLA",
+     "Usually two to four years"
+    ]
+   },
+   "right": {
+    "title": "PCA",
+    "icon": "clock",
+    "tone": "blue",
+    "value": "Same station",
+    "caption": "permanent change of assignment",
+    "points": [
+     "New unit or job, same place",
+     "No travel pay and no DLA",
+     "Goods only if a local move is directed"
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Dislocation allowance, 2026 table",
+   "icon": "dollar",
+   "unit": "",
+   "max": 5749.63,
+   "items": [
+    {
+     "label": "E-5 with dependents",
+     "value": 3548.02,
+     "text": "$3,548",
+     "tone": "blue"
+    },
+    {
+     "label": "E-5 without",
+     "value": 2389.42,
+     "text": "$2,389",
+     "tone": "cyan"
+    },
+    {
+     "label": "O-3 with dependents",
+     "value": 4041.88,
+     "text": "$4,042",
+     "tone": "blue"
+    },
+    {
+     "label": "O-3 without",
+     "value": 3404.11,
+     "text": "$3,404",
+     "tone": "cyan"
+    },
+    {
+     "label": "O-6 with dependents",
+     "value": 5749.63,
+     "text": "$5,750",
+     "tone": "blue"
+    },
+    {
+     "label": "O-6 without",
+     "value": 4758.96,
+     "text": "$4,759",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Rounded to the dollar. One payment per fiscal year in most cases. A new table comes out each January."
+  },
+  {
+   "type": "table",
+   "title": "Travel days by official distance",
+   "icon": "clock",
+   "columns": [
+    "Distance",
+    "Travel days",
+    "Per diem, member alone"
+   ],
+   "rows": [
+    [
+     "Up to 400 miles",
+     "1",
+     "$181"
+    ],
+    [
+     "401 to 750 miles",
+     "2",
+     "$362"
+    ],
+    [
+     "751 to 1,100 miles",
+     "3",
+     "$543"
+    ],
+    [
+     "1,101 to 1,450 miles",
+     "4",
+     "$724"
+    ],
+    [
+     "1,451 to 1,800 miles",
+     "5",
+     "$905"
+    ]
+   ],
+   "note": "Our arithmetic from the 350-mile rule and the fiscal year 2027 rate of $181 a day."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Late household goods",
+   "text": "Call the Personal Property Activity at 833-645-6683. Its 2027 rules pay $100 a day, or $200 with dependents, for at most 30 days."
+  }
+ ],
+ "sources": [
+  "Joint Travel Regulations, Chapter 5 and Table 5-37",
+  "DLA table effective January 1, 2026; GSA per diem, fiscal year 2027",
+  "Army.mil, June 18, 2026; Federal News Network, December 2026"
+ ]
+}

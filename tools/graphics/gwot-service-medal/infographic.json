@@ -1,0 +1,136 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/gwot-service-medal",
+ "kicker": "GWOT medals",
+ "title": "GWOT Service Medal: the 2022 change and how to check your claim",
+ "subtitle": "The near-automatic medal is history. This is the test that counts now.",
+ "hero": {
+  "value": "30",
+  "label": "days of direct service in a designated counterterrorism operation are the test since September 11, 2022",
+  "note": "The days may be in a row or spread out."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "One medal, two rule books",
+   "icon": "shield",
+   "left": {
+    "title": "September 11, 2001 to September 10, 2022",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "Nearly all",
+    "points": [
+     "30 days in a row or 60 in total",
+     "Active duty after initial training",
+     "Support work was enough"
+    ]
+   },
+   "right": {
+    "title": "Since September 11, 2022",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Direct",
+    "points": [
+     "30 days, in a row or not",
+     "Deployed for the operation, or full-time direct work for it",
+     "General support is not enough"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Check a claim in four steps",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Name the operation",
+     "text": "It has to be on the approved list of the Defense Department."
+    },
+    {
+     "title": "Count the days",
+     "text": "Days in training and in school do not count."
+    },
+    {
+     "title": "Pick one medal for those days",
+     "text": "The same days never earn two medals."
+    },
+    {
+     "title": "Find the paper",
+     "text": "Orders, evaluation reports or the DD Form 214."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Same war, different medal",
+   "icon": "info",
+   "columns": [
+    "Place and time",
+    "Medal"
+   ],
+   "rows": [
+    [
+     "Afghanistan, September 2001 to August 2021",
+     "Afghanistan Campaign Medal"
+    ],
+    [
+     "Iraq, March 2003 to December 2011",
+     "Iraq Campaign Medal"
+    ],
+    [
+     "Iraq, June 2014 to December 2024",
+     "Inherent Resolve Campaign Medal"
+    ],
+    [
+     "Syria, from June 2014",
+     "Inherent Resolve Campaign Medal"
+    ],
+    [
+     "Other approved areas abroad",
+     "GWOT Expeditionary Medal"
+    ],
+    [
+     "Direct work from home station",
+     "GWOT Service Medal"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Dates worth knowing",
+   "icon": "calendar",
+   "items": [
+    {
+     "value": "2003",
+     "label": "March 12: both medals are created by Executive Order 13289",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "2005",
+     "label": "April 30: Afghanistan and Iraq leave the Expeditionary Medal",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "2022",
+     "label": "September 11: the Service Medal is limited to direct service",
+     "icon": "alert",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Same name, other medal",
+   "text": "New Jersey has its own Global War on Terrorism Medal. It is a state award with its own application.",
+   "icon": "alert",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026: paragraphs 2-16 to 2-20",
+  "ALCOAST 484/22; New Jersey Department of Military Affairs"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/gwot-service-medal/infographic.webp"
+}

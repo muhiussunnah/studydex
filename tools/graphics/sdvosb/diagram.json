@@ -1,0 +1,68 @@
+{
+ "slug": "study-guides/government-civics/sdvosb",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "SDVOSB",
+ "title": "SDVOSB share of federal contract dollars",
+ "subtitle": "Percent of eligible prime contract dollars, by fiscal year, with the amount won",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": "%",
+   "max": 6.8,
+   "items": [
+    {
+     "label": "2019",
+     "value": 4.34,
+     "text": "4.34%, $21.8 billion",
+     "tone": "teal"
+    },
+    {
+     "label": "2020",
+     "value": 4.23,
+     "text": "4.23%, $23.7 billion",
+     "tone": "teal"
+    },
+    {
+     "label": "2021",
+     "value": 4.41,
+     "text": "4.41%, $25.0 billion",
+     "tone": "teal"
+    },
+    {
+     "label": "2022",
+     "value": 4.45,
+     "text": "4.45%, $27.0 billion",
+     "tone": "teal"
+    },
+    {
+     "label": "2023",
+     "value": 5.07,
+     "text": "5.07%, $31.9 billion",
+     "tone": "ok"
+    },
+    {
+     "label": "2024",
+     "value": 5.14,
+     "text": "5.14%, $32.8 billion",
+     "tone": "ok"
+    },
+    {
+     "label": "2025",
+     "value": 5.01,
+     "text": "5.01%, $32.5 billion",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "Goal in the law:",
+   "text": "3 percent until fiscal 2023, 5 percent since fiscal 2024. SBA's agency goal for 2027 is 10 percent for all veteran-owned firms."
+  }
+ ],
+ "source": "SBA scorecards, compiled in CRS In Focus IF13309 (Sept 8, 2026); SBA release of Nov 9, 2026",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/sdvosb/diagram-render.webp"
+}

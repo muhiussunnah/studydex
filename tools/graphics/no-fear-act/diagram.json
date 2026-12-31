@@ -1,0 +1,68 @@
+{
+ "slug": "study-guides/government-civics/no-fear-act",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "No FEAR Act",
+ "title": "How many days you have to file",
+ "subtitle": "Calendar days for federal employees and applicants, from the event named in each row",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": "days",
+   "max": 215,
+   "items": [
+    {
+     "label": "Formal complaint",
+     "value": 15,
+     "text": "15 days after the notice",
+     "tone": "bad"
+    },
+    {
+     "label": "Board appeal",
+     "value": 30,
+     "text": "30 days after the action",
+     "tone": "bad"
+    },
+    {
+     "label": "Appeal to EEOC",
+     "value": 30,
+     "text": "30 days after the decision",
+     "tone": "bad"
+    },
+    {
+     "label": "Start EEO process",
+     "value": 45,
+     "text": "45 days after it happened",
+     "tone": "warn"
+    },
+    {
+     "label": "After OSC closes",
+     "value": 65,
+     "text": "65 days after its letter",
+     "tone": "teal"
+    },
+    {
+     "label": "Federal court",
+     "value": 90,
+     "text": "90 days after the decision",
+     "tone": "teal"
+    },
+    {
+     "label": "Age: tell EEOC",
+     "value": 180,
+     "text": "180 days",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "New first step:",
+   "text": "from April 8, 2027 a written request for resolution replaces contact with an EEO counselor. The 45 days stay the same."
+  }
+ ],
+ "source": "29 CFR part 1614 with 91 FR 80582 (Dec. 9, 2026); 5 CFR 1201.22 and 1209.5",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/no-fear-act/diagram-render.webp"
+}

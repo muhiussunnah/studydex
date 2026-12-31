@@ -1,0 +1,46 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/radiation-safety-officer/infographic-render.webp",
+ "slug": "study-guides/osha-safety/radiation-safety-officer",
+ "kicker": "Radiation safety officer",
+ "title": "How do you qualify as an RSO?",
+ "subtitle": "Training, experience and regulator, by the kind of radiation source.",
+ "hero": {"value": "200", "label": "hours of classroom and lab training, plus one year of full-time supervised experience: the route to a medical license for someone without board certification.", "note": "10 CFR 35.50(b)"},
+ "sections": [
+  {"type": "table", "title": "What the rule asks for", "icon": "law",
+   "columns": ["Setting", "Training", "Experience"],
+   "rows": [
+    ["Medical use", "200 hours", "1 year, full time"],
+    ["Industrial radiography", "Radiographer training plus a program course", "2,000 hours hands-on"],
+    ["Portable gauges", "Maker's course or an equal one", "No hours set"],
+    ["X-ray in a Texas lab", "Degree plus 40 hours", "2 years, supervised"]],
+   "note": "10 CFR 35.50 and 34.42; Wisconsin portable gauge guide; 25 TAC 289.226. Other states write their own X-ray rules."},
+  {"type": "table", "title": "Who checks your RSO", "icon": "shield",
+   "columns": ["Source and place", "Regulator"],
+   "rows": [
+    ["Radioactive material in 41 Agreement States", "The state"],
+    ["The same material in the other 9 states and DC", "NRC"],
+    ["Radioactive material at a federal agency", "NRC"],
+    ["X-ray machines", "Most states, never NRC"]],
+   "note": "NRC list of Agreement States, October 2026. Indiana joined on September 30, 2026."},
+  {"type": "table", "title": "When a worker should call the RSO", "icon": "alert",
+   "columns": ["What happened", "Why it cannot wait"],
+   "rows": [
+    ["A source is missing", "Some losses go to NRC at once"],
+    ["A package came crushed or wet", "It has to be checked for leaks"],
+    ["A spill or a jammed source", "The RSO can stop the work"],
+    ["You lost your badge", "Your dose has to be worked out"],
+    ["You are pregnant and want the lower limit", "It starts with your written note"]],
+   "note": "10 CFR 20.2201, 20.1906, 35.24, 20.1502 and 20.1208."},
+  {"type": "table", "title": "Proposed in 2026, not law yet", "icon": "clock",
+   "columns": ["Topic", "Rule today", "Proposal"],
+   "rows": [
+    ["Temporary RSO", "60 days a year", "120 days a year"],
+    ["User and RSO approved together", "Only on a new license", "On an existing one as well"],
+    ["ALARA duty", "In 10 CFR 20.1101(b)", "ALARA wording removed"],
+    ["Radiography duty list", "In 10 CFR 34.42(c)", "Moved to guidance"]],
+   "note": "Federal Register, July 15 and July 27, 2026. No final rule found on January 1, 2027."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "No personal RSO license", "text": "NRC and the states approve you for one named license. A new employer means a new review."}
+ ],
+ "sources": ["10 CFR Parts 20, 34 and 35 in the eCFR, December 22, 2026", "NRC Agreement States page; Federal Register 2026-14208 and 2026-15080", "Texas DSHS 25 TAC 289.226; Wisconsin DHS P-45025"]
+}

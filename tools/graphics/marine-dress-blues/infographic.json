@@ -1,0 +1,159 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/marine-dress-blues/infographic-render.webp",
+ "slug": "study-guides/military-standards/marine-dress-blues",
+ "brand": "studydex",
+ "kicker": "Marine dress blues",
+ "title": "How to read a set of Marine blues",
+ "subtitle": "The stripe, the belt, the season and the chest tell you who is standing there.",
+ "hero": {
+  "value": "1/8\"",
+  "label": "is the gap between the pocket and the lowest row of ribbons on a men's coat.",
+  "note": "Marine Corps Uniform Regulations, paragraph 5301"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Trouser stripe widths, drawn to scale",
+   "icon": "layers",
+   "unit": " in",
+   "max": 2,
+   "items": [
+    {
+     "label": "Corporal to sergeant major",
+     "value": 1.125,
+     "text": "1 1/8 in",
+     "tone": "red"
+    },
+    {
+     "label": "Warrant officer to colonel",
+     "value": 1.5,
+     "text": "1 1/2 in",
+     "tone": "red"
+    },
+    {
+     "label": "General officers",
+     "value": 2,
+     "text": "2 in",
+     "tone": "red"
+    }
+   ],
+   "note": "Generals wear dark blue trousers. Everybody else wears sky blue."
+  },
+  {
+   "type": "compare",
+   "title": "Enlisted and officer",
+   "icon": "layers",
+   "left": {
+    "title": "Enlisted",
+    "icon": "shield",
+    "tone": "amber",
+    "value": "White",
+    "caption": "web belt with a brass waist plate",
+    "points": [
+     "Plain plate: lance corporal and below",
+     "Emblem on the plate: NCO",
+     "Emblem in a wreath: staff NCO"
+    ]
+   },
+   "right": {
+    "title": "Officer",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Blue",
+    "caption": "cloth belt in the color of the coat",
+    "points": [
+     "Sam Browne belt with the sword",
+     "Metal grade insignia on the shoulders",
+     "Quatrefoil on the white cap crown (men)"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What each season allows",
+   "icon": "clock",
+   "columns": [
+    "Season",
+    "Sergeant and below",
+    "Staff NCO and officer"
+   ],
+   "rows": [
+    [
+     "Summer, from March",
+     "A, B or D",
+     "Blue-White A or B, or D"
+    ],
+    [
+     "Winter, from November",
+     "A, B or C",
+     "A, B or C"
+    ]
+   ],
+   "note": "The change comes on the Monday after the clocks change."
+  },
+  {
+   "type": "steps",
+   "title": "Where the awards go (men's coat)",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Large medals on A",
+     "text": "Over the left pocket, bar midway between the first and second buttons.",
+     "icon": "check"
+    },
+    {
+     "title": "Ribbons without a medal on A",
+     "text": "Over the right pocket, 1/8 inch above it.",
+     "icon": "check"
+    },
+    {
+     "title": "Ribbons on B",
+     "text": "Over the left pocket, 1/8 inch above it.",
+     "icon": "check"
+    },
+    {
+     "title": "Marksmanship badges",
+     "text": "Never on A. Up to three on B, C and D.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What a male recruit is issued",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1",
+     "label": "dress blue coat",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "1",
+     "label": "pair of blue trousers",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "1",
+     "label": "white coat belt and plain waist plate",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "1",
+     "label": "pair of white gloves",
+     "icon": "check",
+     "tone": "blue"
+    }
+   ],
+   "note": "Initial issue list, fiscal year 2024 bulletin."
+  }
+ ],
+ "sources": [
+  "Marine Corps Uniform Regulations",
+  "MARADMIN 596/18",
+  "MCBul 10120 FY-24"
+ ]
+}

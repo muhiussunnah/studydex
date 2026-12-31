@@ -1,0 +1,162 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dod-safe/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/dod-safe",
+ "kicker": "DoD SAFE",
+ "title": "DoD SAFE without the guesswork",
+ "subtitle": "Who can send, which code opens what, and how to spot a copy of the site.",
+ "hero": {
+  "value": "7",
+  "label": "days to pick up a package, then the files are gone",
+  "note": "A drop-off request lasts longer: 14 days."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "What can you do?",
+   "icon": "layers",
+   "left": {
+    "title": "With a CAC",
+    "icon": "check",
+    "tone": "green",
+    "value": "Start",
+    "caption": "any transfer",
+    "points": [
+     "Send to any email address",
+     "Request files from others",
+     "Resend or delete a package"
+    ]
+   },
+   "right": {
+    "title": "As a guest",
+    "icon": "info",
+    "tone": "blue",
+    "value": "Respond",
+    "caption": "to a request",
+    "points": [
+     "Send only after a request",
+     "Pick up files with the codes",
+     "No account and no password"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Which code opens what?",
+   "icon": "check",
+   "columns": [
+    "Code",
+    "What it does",
+    "Who sends it"
+   ],
+   "rows": [
+    [
+     "Request code",
+     "Lets a guest upload",
+     "Automatic email"
+    ],
+    [
+     "Claim ID and passcode",
+     "Lets you download",
+     "Automatic email"
+    ],
+    [
+     "Recipient code",
+     "Goes with the claim ID",
+     "Automatic email"
+    ],
+    [
+     "Passphrase",
+     "Opens encrypted files",
+     "The sender, by phone"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "When must the encryption box be checked?",
+   "icon": "shield",
+   "columns": [
+    "In the file",
+    "Encrypt every file"
+   ],
+   "rows": [
+    [
+     "Social Security numbers, home addresses",
+     "Yes"
+    ],
+    [
+     "Medical records",
+     "Yes"
+    ],
+    [
+     "CUI",
+     "Yes"
+    ],
+    [
+     "Public or ordinary papers",
+     "Your choice"
+    ],
+    [
+     "Classified information",
+     "Do not upload at all"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Before you type a code",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Read the address",
+     "text": "It must be safe.apps.mil. A copy on a .net address was reported in 2023.",
+     "icon": "alert"
+    },
+    {
+     "title": "Ask yourself if you expected it",
+     "text": "If not, call the sender on a number you already have.",
+     "icon": "info"
+    },
+    {
+     "title": "Look for a password box",
+     "text": "DoD SAFE has none. It uses a CAC or a code.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What DISA asked for in a replacement",
+   "items": [
+    {
+     "value": "8 GB",
+     "label": "limit in the current FAQ",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "40 GB",
+     "label": "goal named in DISA's notice to industry",
+     "icon": "clock",
+     "tone": "amber"
+    }
+   ],
+   "note": "The notice also asks for retention that users can set. Neither is a feature of the service today."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "A different service with a similar name",
+   "text": "The DoD Safe Helpline is a support line for people affected by sexual assault, at 877-995-5247. It is not a file service."
+  }
+ ],
+ "sources": [
+  "DISA DoD SAFE FAQ v1.2 and User Guide",
+  "DoD SAFE help page (2020)",
+  "DISA modernization notice (2025, 2026)",
+  "Air Force Materiel Command (2023)",
+  "U.S. Army"
+ ]
+}

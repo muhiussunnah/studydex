@@ -1,0 +1,56 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/tdy-meaning/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/tdy-meaning",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Temporary duty",
+ "title": "TDY day by day: when the status changes",
+ "subtitle": "Days in a row at one location, for a service member. TDY means you go back to your own station",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "Length of one trip",
+   "start": 0,
+   "end": 210,
+   "format": "Day {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 30,
+     "label": "Routine TDY",
+     "tone": "ok"
+    },
+    {
+     "at": 30,
+     "to": 180,
+     "label": "Long-term TDY, same rate",
+     "tone": "teal"
+    },
+    {
+     "at": 180,
+     "to": 210,
+     "label": "Per diem stops without approval",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "A formal course is counted by its scheduled length",
+   "items": [
+    {
+     "value": "139 days or fewer",
+     "label": "TDY, you return to your station",
+     "tone": "ok"
+    },
+    {
+     "value": "140 days or more",
+     "label": "PCS, the school is your station",
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "Joint Travel Regulations 010206, 020312, 032201"
+}

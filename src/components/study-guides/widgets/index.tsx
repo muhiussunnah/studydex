@@ -18,6 +18,16 @@ import { FormulaCalculator } from "./formula-calculator";
 import type { FormulaCalculatorProps } from "./formula-logic";
 import { TimeConverter } from "./time-converter";
 import type { TimeConverterProps } from "./time-logic";
+import { OrderSorter } from "./order-sorter";
+import type { OrderSorterProps } from "./order-logic";
+import { VaRatings } from "./va-ratings";
+import type { VaRatingsProps } from "./va-logic";
+import { ZuluClock } from "./zulu-clock";
+import type { ZuluClockProps } from "./zulu-logic";
+import { PasswordCheck } from "./password-check";
+import type { PasswordCheckProps } from "./password-logic";
+import { SignalFlags } from "./signal-flags";
+import type { SignalFlagsProps } from "./flag-data";
 
 /**
  * Renders a guide's unique-value widget from its frontmatter spec.
@@ -79,6 +89,21 @@ export function GuideWidgetRenderer({ widget, question }: { widget?: GuideWidget
     case "time-converter":
       node = <TimeConverter {...(props as unknown as TimeConverterProps)} />;
       break;
+    case "order-sorter":
+      node = <OrderSorter {...(props as unknown as OrderSorterProps)} />;
+      break;
+    case "va-ratings":
+      node = <VaRatings {...(props as unknown as VaRatingsProps)} />;
+      break;
+    case "zulu-clock":
+      node = <ZuluClock {...(props as unknown as ZuluClockProps)} />;
+      break;
+    case "password-check":
+      node = <PasswordCheck {...(props as unknown as PasswordCheckProps)} />;
+      break;
+    case "signal-flags":
+      node = <SignalFlags {...(props as unknown as SignalFlagsProps)} />;
+      break;
     default:
       return null;
   }
@@ -110,4 +135,9 @@ export const WIDGET_TYPES = [
   "score-calculator",
   "formula-calculator",
   "time-converter",
+  "order-sorter",
+  "va-ratings",
+  "zulu-clock",
+  "password-check",
+  "signal-flags",
 ] as const;

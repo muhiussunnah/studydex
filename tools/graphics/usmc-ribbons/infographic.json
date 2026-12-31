@@ -1,0 +1,146 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/usmc-ribbons",
+ "kicker": "Marine ribbons",
+ "title": "USMC ribbons: how long each one takes to earn",
+ "subtitle": "Clocks, stars and wear rules from the Navy and Marine Corps awards manual and the uniform order.",
+ "hero": {
+  "value": "36",
+  "label": "months of clean active service earn the Marine Corps Good Conduct Medal",
+  "note": "It is for enlisted Marines only. A nonjudicial punishment starts the clock again."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Months of service behind each ribbon",
+   "icon": "calendar",
+   "unit": " mo",
+   "items": [
+    {
+     "label": "Combat Instructor",
+     "value": 36
+    },
+    {
+     "label": "Good Conduct",
+     "value": 36
+    },
+    {
+     "label": "Reserve Medal",
+     "value": 36
+    },
+    {
+     "label": "Drill Instructor (least)",
+     "value": 30
+    },
+    {
+     "label": "Security Guard",
+     "value": 24
+    },
+    {
+     "label": "Overseas Service",
+     "value": 12
+    },
+    {
+     "label": "Sea Service, unit abroad",
+     "value": 12
+    },
+    {
+     "label": "Sea Service, U.S. unit",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Build the rack in four steps",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Check your record",
+     "text": "Wear only what is entered in your official file."
+    },
+    {
+     "title": "Sort by the Marine list",
+     "text": "A Navy or Army chart puts some ribbons in other places."
+    },
+    {
+     "title": "Make rows of three",
+     "text": "Fill the lower rows and center the short row on top."
+    },
+    {
+     "title": "Add the stars last",
+     "text": "Swap five stars of one kind for one silver star."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Coat or khaki shirt?",
+   "icon": "shield",
+   "left": {
+    "title": "Service coat, Dress B coat",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "All",
+    "points": [
+     "Every ribbon you rate",
+     "Centered over the left pocket",
+     "1/8 inch above the pocket"
+    ]
+   },
+   "right": {
+    "title": "Khaki shirt",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "Choice",
+    "points": [
+     "All ribbons, or",
+     "Decorations, unit awards and Good Conduct",
+     "A commander can require them"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Which star means what",
+   "icon": "check",
+   "columns": [
+    "Device",
+    "Used on"
+   ],
+   "rows": [
+    [
+     "Gold star, 5/16 inch",
+     "Personal decorations and the Combat Action Ribbon"
+    ],
+    [
+     "Bronze star, 3/16 inch",
+     "Unit awards, Good Conduct, campaign and service awards"
+    ],
+    [
+     "Silver star",
+     "Replaces five gold or five bronze stars"
+    ],
+    [
+     "Oak leaf cluster",
+     "Joint and Defense awards"
+    ],
+    [
+     "Hourglass, letter M",
+     "Armed Forces Reserve Medal"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Do not copy an old boot camp rack",
+   "text": "National Defense closed at the end of 2022. The GWOT Service Medal needs direct service since September 11, 2022.",
+   "icon": "alert",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "SECNAV M-1650.1, August 16, 2019; MCO 1020.34H, May 1, 2018; ALCOAST 433/22"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/usmc-ribbons/infographic.webp"
+}

@@ -1,0 +1,20 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/rights-of-medication-administration/infographic-render.webp", "slug": "study-guides/anatomy-nursing/rights-of-medication-administration",
+ "kicker": "Medication safety", "title": "Beyond the five rights", "subtitle": "How much time you have, when to check, and what the five rights miss.",
+ "hero": {"value": "5", "label": "rights is the only number CMS asks hospitals to confirm before every dose", "note": "CMS, State Operations Manual, Appendix A, September 18, 2026"},
+ "sections": [
+  {"type": "table", "title": "How early or late counts as right time", "icon": "clock", "columns": ["Scheduled medicine", "Window in CMS guidance"], "rows": [
+    ["Time-critical by hospital policy", "30 minutes before or after"],
+    ["More than once a day, up to every 4 hours", "1 hour before or after"],
+    ["Daily, weekly or monthly", "2 hours before or after"],
+    ["Stat, first, one-time, as needed", "No scheduled window: policy decides"]],
+   "note": "CMS Appendix A, tag A-0405. Your hospital's policy lists which medicine is which."},
+  {"type": "steps", "title": "Check the label three times", "icon": "check", "items": [
+    {"title": "When you take it out", "text": "Label against the medication record.", "icon": "check"},
+    {"title": "When you prepare it", "text": "Again, before it leaves its package.", "icon": "check"},
+    {"title": "At the bedside", "text": "Once more, with the wristband, before the patient takes it.", "icon": "check"}],
+   "note": "OpenStax, Clinical Nursing Skills, section 11.1."},
+  {"type": "table", "title": "Five stages, and the rights guard one", "icon": "layers", "columns": ["Stage", "Do the five rights cover it?"], "rows": [
+    ["Ordering", "No"], ["Transcribing", "No"], ["Dispensing", "No"], ["Administering", "Yes"], ["Monitoring", "No"]],
+   "note": "Stages as CMS names them; CMS says errors can still occur in the others."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "One right fails? Stop.", "text": "Do not give it. Ask the prescriber or pharmacist and settle the question before the dose."}],
+ "sources": ["CMS, State Operations Manual, Appendix A, Rev. 248, tag A-0405", "OpenStax, Clinical Nursing Skills, 11.1; Virginia DBHDS safety alert, July 2023"]}

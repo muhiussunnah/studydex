@@ -1,0 +1,16 @@
+{"brand":"studydex","slug":"study-guides/veterans-benefits/tdiu","kicker":"Veterans benefits","title":"TDIU in numbers","subtitle":"How often it is granted, what goes wrong, and what you may earn.",
+"hero":{"value":"49%","label":"of TDIU decisions in the Inspector General's sample year were grants","note":"Our arithmetic from the estimates in VA OIG report 23-01772-162. VA itself publishes no approval rate."},
+"sections":[
+ {"type":"bars","title":"Decisions, May 2022 to April 2023","icon":"law","max":22000,"items":[
+  {"label":"Granted","value":21104,"text":"21,104","tone":"green"},{"label":"Denied","value":21736,"text":"21,736","tone":"amber"}],"note":"Estimated numbers of completed decisions"},
+ {"type":"bars","title":"Share of decisions with an error","icon":"alert","unit":"%","max":100,"items":[
+  {"label":"Grants: any error","value":74,"tone":"blue"},{"label":"Denials: any error","value":76,"tone":"blue"},{"label":"Grants: wrong effective date","value":34,"tone":"amber"},{"label":"Denials: facts left out","value":50,"tone":"amber"}],"note":"Same report. Read the letter closely, whichever way it went."},
+ {"type":"compare","title":"Two ways to meet the percentages","icon":"percent","left":{"title":"One disability","icon":"check","value":"60%","points":["A single rating, or","A group that counts as one: both legs, one body system, one cause"]},"right":{"title":"Two or more","icon":"layers","value":"40 + 70","points":["One of them at 40 percent or more","Combined rating at 70 percent or more"]}},
+ {"type":"stats","title":"Money lines","icon":"dollar","items":[
+  {"value":"$16,330","label":"poverty threshold for one person, 2025: earnings up to here are generally marginal","icon":"alert","tone":"amber"},{"value":"$4,080","label":"a month for a veteran alone","icon":"dollar","tone":"green"},{"value":"$4,307","label":"a month with a spouse","icon":"dollar","tone":"green"},{"value":"12 months","label":"in a row in a real job before VA may reduce for that reason alone","icon":"clock","tone":"blue"}],"note":"VA rates effective December 1, 2026, cents left off"},
+ {"type":"steps","title":"The paperwork","icon":"check","items":[
+  {"title":"VA Form 21-8940","text":"Your application: jobs, earnings, education and the date work ended.","icon":"info"},
+  {"title":"VA Form 21-4192","text":"Filled in by former employers: dates, duties, concessions.","icon":"info"},
+  {"title":"VA Form 21-4140","text":"Only when VA sends it later to ask about work. Answer it.","icon":"clock"}]}],
+"sources":["38 CFR 4.16, 3.343 (eCFR, December 29, 2026)","VA OIG 23-01772-162 (July 17, 2024)","US Census Bureau poverty thresholds, 2025","VA rates effective December 1, 2026"],
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/tdiu/infographic-render.webp"}

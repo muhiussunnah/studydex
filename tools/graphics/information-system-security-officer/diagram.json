@@ -1,0 +1,14 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/information-system-security-officer/diagram-render.webp","slug":"study-guides/it-cybersecurity/information-system-security-officer","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"Security roles","title":"ISSO, ISSM, FSO or authorizing official?",
+"subtitle":"Who looks after what, and who puts them there.",
+"blocks":[{"type":"table","columns":["Role","Looks after","Named by"],"rows":[
+["ISSO, system security officer","One system, every day","ISSM, or the agency"],
+["ISSM, system security manager","The whole information system program","The contractor or agency"],
+["FSO, facility security officer","All security at a cleared company","Senior management official"],
+["Authorizing official","The decision to accept the risk","The agency"]],"highlight":[0]},
+{"type":"steps","title":"How a weakness travels","items":[
+{"title":"ISSO finds it","text":"Scan, review or report"},
+{"title":"System owner plans the fix","text":"An entry on the POA&M"},
+{"title":"ISSO checks the fix","text":"Test, then close"},
+{"title":"Official decides","text":"Accept what is left, or not"}]}],
+"source":"32 CFR 117.7 and 117.18; NIST SP 800-37 Rev. 2"}

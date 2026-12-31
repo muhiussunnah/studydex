@@ -1,0 +1,141 @@
+{
+ "kicker": "HIPAA basics",
+ "title": "HIPAA: the name, the people, the 2027 changes",
+ "subtitle": "What the letters mean, who has to follow the law, and which deadlines are new.",
+ "hero": {
+  "value": "P",
+  "label": "stands for Portability, not Privacy",
+  "note": "Health Insurance Portability and Accountability Act, Public Law 104-191, August 21, 1996"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Bound by HIPAA, or not?",
+   "icon": "shield",
+   "left": {
+    "title": "Bound",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Yes",
+    "caption": "covered entities and their vendors",
+    "points": [
+     "Hospitals, clinics and pharmacies that bill electronically",
+     "Insurers, Medicare, Medicaid",
+     "TRICARE and VA health care",
+     "Billing, cloud and IT vendors"
+    ]
+   },
+   "right": {
+    "title": "Not bound",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "No",
+    "caption": "other laws may still apply",
+    "points": [
+     "Employers and HR offices",
+     "Gyms and trainers",
+     "Apps you picked yourself",
+     "Life, disability and auto insurers"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "If HIPAA does not apply, what does?",
+   "icon": "law",
+   "columns": [
+    "Who has it",
+    "Look at"
+   ],
+   "rows": [
+    [
+     "Your employer",
+     "ADA rules, 29 CFR 1630.14"
+    ],
+    [
+     "A public school",
+     "FERPA"
+    ],
+    [
+     "A health app you chose",
+     "FTC rule, 16 CFR Part 318"
+    ],
+    [
+     "Workers' compensation",
+     "State law"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The military exception in four points",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Service member only",
+     "text": "A spouse's or child's records are outside it."
+    },
+    {
+     "title": "A commander, or someone the commander names",
+     "text": "Listed in the DoD notice, 68 FR 17357."
+    },
+    {
+     "title": "For the mission",
+     "text": "Fitness for duty, a certain assignment, casualty reports."
+    },
+    {
+     "title": "Allowed, not ordered",
+     "text": "The rule says a clinic may share. It does not say it must."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "New Privacy Rule: the dates and the clock",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "Jan 19",
+     "label": "2027: the rule takes effect",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "July 19",
+     "label": "2027: organizations must comply",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "15",
+     "label": "calendar days to answer a records request",
+     "icon": "check",
+     "tone": "navy"
+    },
+    {
+     "value": "+30",
+     "label": "calendar days at most, one extension",
+     "icon": "info",
+     "tone": "blue"
+    }
+   ],
+   "note": "The old limit is 30 days plus one 30-day extension."
+  },
+  {
+   "type": "fact",
+   "title": "How to spell it",
+   "icon": "spark",
+   "tone": "amber",
+   "text": "One P, two As. H-I-P-A-A. HIPPA is a typo."
+  }
+ ],
+ "sources": [
+  "Public Law 104-191",
+  "45 CFR 160.103 and 164.512(k)",
+  "DoD notice, 68 FR 17357 (2003)",
+  "HHS, 91 FR 74848 (Nov. 19, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hipaa-meaning/infographic-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-meaning",
+ "brand": "studydex"
+}

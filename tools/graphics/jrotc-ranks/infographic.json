@@ -1,0 +1,239 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/jrotc-ranks/infographic-render.webp",
+ "slug": "study-guides/military-standards/jrotc-ranks",
+ "brand": "studydex",
+ "kicker": "Cadet ranks",
+ "title": "JROTC and cadet ranks side by side",
+ "subtitle": "What the same step is called in each program, from new cadet to top officer.",
+ "hero": {
+  "value": "6",
+  "label": "JROTC programs, and each one borrows the rank titles of its own service.",
+  "note": "Army, Air Force, Navy, Marine Corps, Coast Guard, Space Force"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Enlisted cadet ranks",
+   "icon": "layers",
+   "columns": [
+    "Step",
+    "Army",
+    "Air Force",
+    "Navy",
+    "Marines"
+   ],
+   "rows": [
+    [
+     "1",
+     "Basic",
+     "C/AB",
+     "C/SR",
+     "C/Pvt"
+    ],
+    [
+     "2",
+     "C/PVT",
+     "C/Amn",
+     "C/SA",
+     "C/PFC"
+    ],
+    [
+     "3",
+     "C/PFC",
+     "C/A1C",
+     "C/SN",
+     "C/LCpl"
+    ],
+    [
+     "4",
+     "C/CPL",
+     "C/SrA",
+     "C/PO3",
+     "C/Cpl"
+    ],
+    [
+     "5",
+     "C/SGT",
+     "C/SSgt",
+     "C/PO2",
+     "C/Sgt"
+    ],
+    [
+     "6",
+     "C/SSG",
+     "C/TSgt",
+     "C/PO1",
+     "C/SSgt"
+    ],
+    [
+     "7",
+     "C/SFC",
+     "C/MSgt",
+     "C/CPO",
+     "C/GySgt"
+    ],
+    [
+     "8",
+     "C/MSG, 1SG",
+     "C/SMSgt",
+     "C/SCPO",
+     "C/1stSgt"
+    ],
+    [
+     "9",
+     "C/SGM, CSM",
+     "C/CMSgt",
+     "C/MCPO",
+     "C/SgtMaj"
+    ]
+   ],
+   "note": "C/ is short for Cadet. New cadets at step 1 wear no insignia."
+  },
+  {
+   "type": "table",
+   "title": "Officer cadet ranks",
+   "icon": "shield",
+   "columns": [
+    "Step",
+    "Army, Air Force, Marines",
+    "Navy",
+    "Navy collar"
+   ],
+   "rows": [
+    [
+     "1",
+     "Second Lieutenant",
+     "Ensign",
+     "1 gold bar"
+    ],
+    [
+     "2",
+     "First Lieutenant",
+     "Lieutenant JG",
+     "2 gold bars"
+    ],
+    [
+     "3",
+     "Captain",
+     "Lieutenant",
+     "3 gold bars"
+    ],
+    [
+     "4",
+     "Major",
+     "Lieutenant Commander",
+     "4 gold bars"
+    ],
+    [
+     "5",
+     "Lieutenant Colonel",
+     "Commander",
+     "5 gold bars"
+    ],
+    [
+     "6",
+     "Colonel",
+     "Captain",
+     "6 gold bars"
+    ]
+   ],
+   "note": "A Navy cadet Captain is step 6. An Army cadet Captain is only step 3."
+  },
+  {
+   "type": "steps",
+   "title": "Air Force JROTC: the rank you keep for each year",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "First year: Cadet Airman",
+     "text": "New cadets start as Cadet Airman Basic.",
+     "icon": "check"
+    },
+    {
+     "title": "Second year: Cadet Airman First Class",
+     "text": "This permanent rank stays even when a job ends.",
+     "icon": "check"
+    },
+    {
+     "title": "Third year: Cadet Senior Airman",
+     "text": "Higher ranks are tied to jobs in the unit.",
+     "icon": "check"
+    },
+    {
+     "title": "Fourth year: Cadet Staff Sergeant",
+     "text": "Two unit guides print the same four steps.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Similar uniforms, different programs",
+   "icon": "info",
+   "left": {
+    "title": "JROTC",
+    "icon": "check",
+    "tone": "green",
+    "value": "A class",
+    "caption": "in your high school",
+    "points": [
+     "Six service programs",
+     "Taught by certified instructors",
+     "Rank stays in the unit"
+    ]
+   },
+   "right": {
+    "title": "Not JROTC",
+    "icon": "info",
+    "tone": "amber",
+    "value": "Volunteer",
+    "caption": "youth groups outside school",
+    "points": [
+     "Civil Air Patrol cadets",
+     "Naval Sea Cadets",
+     "Own ranks and own tests"
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Civil Air Patrol: fewest months to each award",
+   "icon": "percent",
+   "unit": " mo",
+   "max": 38,
+   "items": [
+    {
+     "label": "Wright Brothers",
+     "value": 6,
+     "text": "6 mo",
+     "tone": "blue"
+    },
+    {
+     "label": "Mitchell",
+     "value": 18,
+     "text": "18 mo",
+     "tone": "blue"
+    },
+    {
+     "label": "Earhart",
+     "value": 26,
+     "text": "26 mo",
+     "tone": "blue"
+    },
+    {
+     "label": "Eaker",
+     "value": 38,
+     "text": "38 mo",
+     "tone": "amber"
+    }
+   ],
+   "note": "The Mitchell Award brings Cadet Second Lieutenant. Cadet Super Chart, May 2025."
+  }
+ ],
+ "sources": [
+  "CCR 670-1",
+  "NJROTC Cadet Field Manual",
+  "Unit cadet guides",
+  "CAP VA 60-100"
+ ]
+}

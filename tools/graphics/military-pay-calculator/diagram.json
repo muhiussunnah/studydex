@@ -1,0 +1,71 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/military-pay-calculator/diagram-render.webp",
+ "slug": "study-guides/military-standards/military-pay-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military pay",
+ "title": "How monthly military pay adds up",
+ "subtitle": "E-5, over 6 years of service, with dependents, Charleston SC, in 2026",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$4,110.00",
+     "label": "Basic pay: grade and years",
+     "tone": "teal"
+    },
+    {
+     "value": "+ $2,385.00",
+     "label": "BAH: housing, by duty ZIP Code",
+     "tone": "gray"
+    },
+    {
+     "value": "+ $476.95",
+     "label": "BAS: food, one flat rate",
+     "tone": "gray"
+    },
+    {
+     "value": "= $6,971.95",
+     "label": "a month before deductions",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What sets each part, and what 2027 brings",
+   "columns": [
+    "Part",
+    "Depends on",
+    "Taxed?",
+    "For 2027"
+   ],
+   "rows": [
+    [
+     "Basic pay",
+     "Grade and years of service",
+     "Yes",
+     "Plan: +7%, +6% or +5% by grade"
+    ],
+    [
+     "BAH",
+     "Grade, duty ZIP Code, dependents",
+     "No",
+     "+2.3% on average"
+    ],
+    [
+     "BAS",
+     "Enlisted, or officer",
+     "No",
+     "$486.80, or $335.38"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "E.O. 14368 (2026 rates), MyArmyBenefits, Military Times (Dec. 10, 2026), House Document 119-189"
+}

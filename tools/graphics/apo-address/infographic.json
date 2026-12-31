@@ -1,0 +1,169 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/apo-address/infographic-render.webp",
+ "slug": "study-guides/military-standards/apo-address",
+ "kicker": "Military mail",
+ "title": "What 560 military ZIP codes accept",
+ "subtitle": "We counted the restriction codes of every active APO, FPO and DPO.",
+ "hero": {
+  "value": "559 of 560",
+  "label": "military ZIP codes ask for a customs form when a box holds goods",
+  "note": "Postal Bulletin 22718, December 24, 2026"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "ZIP codes with each rule",
+   "icon": "alert",
+   "max": 560,
+   "items": [
+    {
+     "label": "Customs form for goods",
+     "value": 559,
+     "text": "559",
+     "tone": "blue"
+    },
+    {
+     "label": "No weapons",
+     "value": 388,
+     "text": "388",
+     "tone": "navy"
+    },
+    {
+     "label": "No fruit, plants, animals",
+     "value": 342,
+     "text": "342",
+     "tone": "blue"
+    },
+    {
+     "label": "No Registered Mail",
+     "value": 272,
+     "text": "272",
+     "tone": "navy"
+    },
+    {
+     "label": "No cash or precious metals",
+     "value": 206,
+     "text": "206",
+     "tone": "blue"
+    },
+    {
+     "label": "No meat or hides",
+     "value": 130,
+     "text": "130",
+     "tone": "navy"
+    },
+    {
+     "label": "No coffee",
+     "value": 66,
+     "text": "66",
+     "tone": "blue"
+    },
+    {
+     "label": "No medicines",
+     "value": 52,
+     "text": "52",
+     "tone": "navy"
+    },
+    {
+     "label": "No lithium batteries",
+     "value": 41,
+     "text": "41",
+     "tone": "blue"
+    }
+   ],
+   "note": "Our count of codes B, F1, M, N, A, H, D, E and I1. The table is reissued with each bulletin."
+  },
+  {
+   "type": "stats",
+   "title": "Where the ZIP codes are",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "334",
+     "label": "AE: Europe, Middle East, Africa, Canada",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "168",
+     "label": "AP: Pacific",
+     "icon": "info",
+     "tone": "navy"
+    },
+    {
+     "value": "58",
+     "label": "AA: the Americas",
+     "icon": "info",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who runs the post office",
+   "icon": "list",
+   "columns": [
+    "Code",
+    "In full",
+    "Used by"
+   ],
+   "rows": [
+    [
+     "APO",
+     "Army or Air Force Post Office",
+     "Soldiers, airmen, families"
+    ],
+    [
+     "FPO",
+     "Fleet Post Office",
+     "Navy, Marine Corps, ships"
+    ],
+    [
+     "DPO",
+     "Diplomatic Post Office",
+     "Embassies and consulates"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Before you mail a box",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Look up the ZIP code",
+     "text": "Use the USPS restrictions tool on the day you mail.",
+     "icon": "check"
+    },
+    {
+     "title": "Describe every item",
+     "text": "What it is, what it is made of, what it is for.",
+     "icon": "list"
+    },
+    {
+     "title": "Measure",
+     "text": "70 pounds at most. DPO boxes: 27 x 14 x 14 inches.",
+     "icon": "layers"
+    },
+    {
+     "title": "Add a slip inside",
+     "text": "Both addresses, in case the label tears.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "shield",
+   "tone": "amber",
+   "title": "Leave the place out",
+   "text": "A base, city or country name does not belong on the label. It can send the box into foreign mail, and it tells others where someone is."
+  }
+ ],
+ "sources": [
+  "Postal Bulletin 22718, December 24, 2026, pages 34 to 39",
+  "Domestic Mail Manual 703; Publication 28",
+  "USPS, military and diplomatic mail"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/eccn/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/eccn",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "ECCN",
+ "title": "How to read an ECCN: 3A001, character by character",
+ "subtitle": "The code tells you what the item is and why it is controlled. The country decides if you need a license.",
+ "blocks": [
+  {"type": "steps", "items": [
+    {"title": "3 = category", "text": "Electronics. Categories run from 0 to 9."},
+    {"title": "A = group", "text": "Equipment. B is test gear, C materials, D software, E technology."},
+    {"title": "0 = reason", "text": "National security. The number range shows the main reason."},
+    {"title": "01 = entry", "text": "The place of this entry on the list."}
+  ]},
+  {"type": "bars", "title": "Destinations that need a license, by Country Chart column (of 197)", "unit": "", "max": 212, "items": [
+    {"label": "NS 1, RS 1, MT 1", "value": 194, "text": "194", "tone": "teal"},
+    {"label": "Crime Control 1", "value": 159, "text": "159", "tone": "teal"},
+    {"label": "NS 2 and RS 2", "value": 157, "text": "157", "tone": "teal"},
+    {"label": "Chem and Bio 2", "value": 155, "text": "155", "tone": "teal"},
+    {"label": "Anti-Terrorism 1", "value": 0, "text": "0", "tone": "gray"}]}
+ ],
+ "source": "15 CFR 738.2; our count of the Commerce Country Chart, December 29, 2026. Cuba, Iran and North Korea have separate rules."
+}

@@ -1,0 +1,209 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/military-pay-calculator/infographic-render.webp",
+ "slug": "study-guides/military-standards/military-pay-calculator",
+ "kicker": "Military pay",
+ "title": "What the pay chart really tells you",
+ "subtitle": "Official 2026 rates, the plan for 2027, and what is taken out.",
+ "hero": {
+  "value": "$4,110.00",
+  "label": "monthly basic pay of an E-5 with over 6 years, in 2026",
+  "note": "Basic pay is the taxable part. Housing and food allowances come on top and are not taxed."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Same years, different grade",
+   "icon": "layers",
+   "max": 7500,
+   "items": [
+    {
+     "label": "E-3, over 4 years",
+     "value": 3198.0,
+     "text": "$3,198.00",
+     "tone": "blue"
+    },
+    {
+     "label": "E-4, over 4 years",
+     "value": 3658.5,
+     "text": "$3,658.50",
+     "tone": "blue"
+    },
+    {
+     "label": "E-5, over 4 years",
+     "value": 3946.8,
+     "text": "$3,946.80",
+     "tone": "blue"
+    },
+    {
+     "label": "E-6, over 4 years",
+     "value": 4068.9,
+     "text": "$4,068.90",
+     "tone": "blue"
+    },
+    {
+     "label": "W-1, over 4 years",
+     "value": 4859.1,
+     "text": "$4,859.10",
+     "tone": "cyan"
+    },
+    {
+     "label": "O-1, over 4 years",
+     "value": 5222.4,
+     "text": "$5,222.40",
+     "tone": "navy"
+    },
+    {
+     "label": "O-3, over 4 years",
+     "value": 7382.7,
+     "text": "$7,382.70",
+     "tone": "navy"
+    }
+   ],
+   "note": "Basic pay per month, 2026. E.O. 14368, Schedule 8."
+  },
+  {
+   "type": "table",
+   "title": "How an E-5 grows with time alone",
+   "icon": "clock",
+   "columns": [
+    "Years of service",
+    "Basic pay 2026",
+    "Step"
+   ],
+   "rows": [
+    [
+     "2 or less",
+     "$3,342.90",
+     "-"
+    ],
+    [
+     "Over 2",
+     "$3,598.20",
+     "+$255.30"
+    ],
+    [
+     "Over 3",
+     "$3,775.80",
+     "+$177.60"
+    ],
+    [
+     "Over 4",
+     "$3,946.80",
+     "+$171.00"
+    ],
+    [
+     "Over 6",
+     "$4,110.00",
+     "+$163.20"
+    ],
+    [
+     "Over 8",
+     "$4,299.90",
+     "+$189.90"
+    ],
+    [
+     "Over 10",
+     "$4,395.30",
+     "+$95.40"
+    ],
+    [
+     "Over 12",
+     "$4,421.70",
+     "+$26.40"
+    ]
+   ],
+   "note": "After over 12 years the E-5 rate stays flat. Steps are our arithmetic."
+  },
+  {
+   "type": "stats",
+   "title": "The plan for January 2027",
+   "icon": "spark",
+   "items": [
+    {
+     "value": "7%",
+     "label": "E-1 to E-5",
+     "icon": "percent",
+     "tone": "green"
+    },
+    {
+     "value": "6%",
+     "label": "E-6 to O-3, all W grades",
+     "icon": "percent",
+     "tone": "blue"
+    },
+    {
+     "value": "5%",
+     "label": "O-4 and above",
+     "icon": "percent",
+     "tone": "navy"
+    }
+   ],
+   "note": "House Document 119-189. Not signed when we checked on January 1, 2027. Without the plan the law gives 3.6% to all."
+  },
+  {
+   "type": "compare",
+   "title": "Taxed or not taxed?",
+   "icon": "law",
+   "left": {
+    "title": "Taxed",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Basic pay",
+     "Drill pay",
+     "Most special pays"
+    ]
+   },
+   "right": {
+    "title": "Not taxed",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "BAH (housing)",
+     "BAS (food)",
+     "Combat zone months, enlisted"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What comes out",
+   "icon": "dollar",
+   "columns": [
+    "Deduction",
+    "Amount"
+   ],
+   "rows": [
+    [
+     "Social Security",
+     "6.2% of basic pay, up to $192,300 a year (2027)"
+    ],
+    [
+     "Medicare",
+     "1.45% of basic pay"
+    ],
+    [
+     "SGLI for $500,000",
+     "$26 a month"
+    ],
+    [
+     "Income tax and TSP",
+     "Depend on your own choices"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "What a drill weekend pays",
+   "text": "One drill weekend is four drills. Each drill pays one thirtieth of monthly basic pay, so an E-5 over 6 earned $548.00 a weekend in 2026.",
+   "icon": "clock",
+   "tone": "blue"
+  }
+ ],
+ "sources": [
+  "Executive Order 14368, Schedule 8 (2026)",
+  "House Document 119-189 (August 26, 2026)",
+  "37 U.S.C. 206; 26 U.S.C. 112, 134, 3121(i)(2); VA SGLI premiums; SSA wage base 2027"
+ ]
+}

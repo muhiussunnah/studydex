@@ -1,0 +1,21 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/password-strength-test/infographic-render.webp","slug":"study-guides/it-cybersecurity/password-strength-test",
+"kicker":"Password strength","title":"Password strength: what the rule books really ask","subtitle":"NIST, DoD and the IRS do not agree. Here is where they differ and what passes all of them.",
+"hero":{"value":"60 to 180","label":"days: how DISA raised the longest password age in October 2026","note":"Windows 11 V2R11, Red Hat 9 V2R10 and the general system guide V3R4"},
+"sections":[
+{"type":"bars","title":"Shortest password allowed","icon":"layers","unit":"","max":16,"items":[
+{"label":"NIST, password only","value":15,"tone":"blue"},{"label":"DoD general guide","value":15,"tone":"blue"},{"label":"Windows 11 STIG","value":14,"tone":"cyan"},{"label":"IRS tax data","value":14,"tone":"cyan"},{"label":"Login.gov","value":12,"tone":"amber"},{"label":"NIST, with second factor","value":8,"tone":"navy"}],
+"note":"Number of characters."},
+{"type":"compare","title":"Must it have a symbol?","icon":"law","left":{"title":"NIST says no","tone":"green","points":["Systems may not demand a mix","No forced change by calendar","A blocklist is required"]},"right":{"title":"DoD and IRS say yes","tone":"amber","points":["Capital, small letter, number, symbol","Change after 180 or 90 days","A blocklist is required too"]}},
+{"type":"table","title":"Which samples pass?","icon":"check","columns":["Sample, do not use","NIST","DoD and IRS"],"rows":[
+["Summer2027!","No","No"],
+["P@ssw0rd1234567","No","No"],
+["lantern gravel otter mosaic","Yes","No"],
+["Lantern-7-gravel-otter","Yes","Yes"],
+["Fluffy&Spot2019","Passes, still bad","Passes, still bad"]],
+"note":"NIST column: password as the only factor. Some DoD systems also refuse whole words. No test can see pet names."},
+{"type":"steps","title":"A password that passes them all","icon":"shield","items":[
+{"title":"Let a manager make it","text":"16 or more random characters, four types.","icon":"spark"},
+{"title":"Use it once","text":"One account, one password.","icon":"check"},
+{"title":"Add a second factor","text":"A password alone does not resist phishing.","icon":"shield"},
+{"title":"Change it after a leak","text":"Do not wait for the calendar.","icon":"alert"}]}],
+"sources":["NIST SP 800-63B-4; IRS Publication 1075; Login.gov","DISA STIGs of October 5, 2026"]}

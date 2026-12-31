@@ -1,0 +1,156 @@
+{
+ "kicker": "Flag folding",
+ "title": "The flag triangle in numbers",
+ "subtitle": "Fold counts, common mistakes and two mix-ups",
+ "hero": {
+  "value": "13",
+  "label": "is where the common sizes end up, but no law asks for it. The number follows from the shape of the flag.",
+  "note": "Fold counts calculated by StudyDex, January 2027"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Triangular folds by flag size",
+   "icon": "layers",
+   "unit": "",
+   "max": 13,
+   "items": [
+    {
+     "label": "3 x 4 ft",
+     "value": 9,
+     "text": "9",
+     "tone": "amber"
+    },
+    {
+     "label": "3 x 5 ft",
+     "value": 11,
+     "text": "11",
+     "tone": "teal"
+    },
+    {
+     "label": "4 x 6 ft",
+     "value": 11,
+     "text": "11",
+     "tone": "teal"
+    },
+    {
+     "label": "5 x 8 ft",
+     "value": 11,
+     "text": "11",
+     "tone": "teal"
+    },
+    {
+     "label": "5 x 9.5 ft, burial flag",
+     "value": 13,
+     "text": "13",
+     "tone": "green"
+    }
+   ],
+   "note": "Add two lengthwise folds to every number."
+  },
+  {
+   "type": "table",
+   "title": "Size of the finished triangle",
+   "icon": "info",
+   "columns": [
+    "Flag",
+    "Short sides",
+    "Long side"
+   ],
+   "rows": [
+    [
+     "3 x 5 ft",
+     "9 in",
+     "13 in"
+    ],
+    [
+     "4 x 6 ft",
+     "12 in",
+     "17 in"
+    ],
+    [
+     "5 x 8 ft",
+     "15 in",
+     "21 in"
+    ],
+    [
+     "5 x 9.5 ft",
+     "15 in",
+     "21 in"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Why red shows, and the fix",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "First fold off center",
+     "text": "Line up the edges again. Blue passes the middle by half a stripe only.",
+     "icon": "eye"
+    },
+    {
+     "title": "Blue inside",
+     "text": "Open the second fold and turn it the other way.",
+     "icon": "eye"
+    },
+    {
+     "title": "Wrong end",
+     "text": "Start with stripes, never with the blue.",
+     "icon": "eye"
+    },
+    {
+     "title": "Drifting edges",
+     "text": "Open the last two folds and square them.",
+     "icon": "eye"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Two honors that get mixed up",
+   "icon": "law",
+   "left": {
+    "title": "Three rifle volleys",
+    "icon": "info",
+    "tone": "teal",
+    "value": "3",
+    "caption": "volleys at a graveside",
+    "points": [
+     "Rifles with blanks",
+     "For the person being buried",
+     "Before Taps and the folding"
+    ]
+   },
+   "right": {
+    "title": "21-gun salute",
+    "icon": "info",
+    "tone": "amber",
+    "value": "21",
+    "caption": "single cannon rounds",
+    "points": [
+     "Cannon, not rifles",
+     "For the nation or a president",
+     "Not part of a normal funeral"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "Meaning of the folds",
+   "icon": "law",
+   "text": "The Flag Code has no folding method and no list of meanings. The recitation is a custom that a family may choose."
+  }
+ ],
+ "sources": [
+  "VA Form 27-2008",
+  "Army TC 3-21.5",
+  "Executive Order 10834",
+  "4 U.S.C. chapter 1",
+  "10 U.S.C. 1491"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/how-to-fold-a-flag/infographic-render.webp",
+ "slug": "study-guides/military-standards/how-to-fold-a-flag",
+ "brand": "studydex"
+}

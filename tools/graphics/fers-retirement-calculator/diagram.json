@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fers-retirement-calculator/diagram-render.webp",
+ "slug": "study-guides/government-civics/fers-retirement-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "FERS calculator",
+ "title": "One FERS pension, step by step",
+ "subtitle": "High-3 of $90,000, 25 years, 1,000 hours of sick leave, age 60, full survivor benefit",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "25 y 5 m",
+     "label": "service with sick leave",
+     "tone": "gray"
+    },
+    {
+     "value": "$22,875",
+     "label": "a year at 1 percent",
+     "tone": "teal"
+    },
+    {
+     "value": "- $2,287.50",
+     "label": "full survivor benefit, 10%",
+     "tone": "warn"
+    },
+    {
+     "value": "$1,715",
+     "label": "a month before tax",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Which rate applies",
+   "columns": [
+    "You leave",
+    "Rate for each year",
+    "Pension after 25 years"
+   ],
+   "rows": [
+    [
+     "Before 62, or with under 20 years",
+     "1% of the high-3",
+     "25% of the high-3"
+    ],
+    [
+     "At 62 or later with 20+ years",
+     "1.1% of the high-3",
+     "27.5% of the high-3"
+    ],
+    [
+     "Special category",
+     "1.7% for 20 years, then 1%",
+     "39% of the high-3"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "5 U.S.C. 8415 and 8419; OPM CSRS and FERS Handbook, chapter 50"
+}

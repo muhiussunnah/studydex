@@ -1,0 +1,18 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/port-and-starboard/infographic-render.webp", "slug": "study-guides/boating-license/port-and-starboard",
+ "kicker": "Boating basics", "title": "Port and starboard: short words, long words", "subtitle": "Which side is which, how to keep it in your head and who has to give way.",
+ "hero": {"value": "4", "label": "letters in port and four in left. That is the whole trick", "note": "Face the bow first. The sides belong to the boat, not to you"},
+ "sections": [
+  {"type": "compare", "title": "The two sides", "icon": "layers",
+   "left": {"title": "Port", "icon": "alert", "tone": "red", "value": "Left", "points": ["Red light", "Short words: port, left, red", "Older name: larboard"]},
+   "right": {"title": "Starboard", "icon": "check", "tone": "green", "value": "Right", "points": ["Green light", "Long words: starboard, right, green", "From the steering side"]}},
+  {"type": "table", "title": "It does not flip when you turn", "icon": "eye", "columns": ["You face", "Port is", "Starboard is"], "rows": [
+   ["The bow", "On your left", "On your right"], ["The stern", "On your right", "On your left"], ["Out over the port side", "In front of you", "Behind you"], ["Out over the starboard side", "Behind you", "In front of you"]]},
+  {"type": "bars", "title": "How far around each light shines", "icon": "sun", "unit": "°", "items": [
+   {"label": "Masthead, white", "value": 225, "tone": "blue"}, {"label": "Stern, white", "value": 135, "tone": "blue"}, {"label": "Port, red", "value": 112.5, "tone": "red"}, {"label": "Starboard, green", "value": 112.5, "tone": "green"}],
+   "note": "Red, green and stern light add up to 360 degrees, a full circle."},
+  {"type": "steps", "title": "Two motorboats meet", "icon": "shield", "items": [
+   {"title": "Head-on", "text": "Both turn to starboard and pass port side to port side.", "icon": "alert"},
+   {"title": "Crossing", "text": "The boat that has the other on its starboard side gives way.", "icon": "eye"},
+   {"title": "Overtaking", "text": "The boat that catches up keeps clear, on either side.", "icon": "clock"}]},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Buoys are a different system", "text": "In the United States, red markers go on your starboard side when you return from the sea: red, right, returning."}],
+ "sources": ["Inland Navigation Rules, 33 CFR 83.13 to 83.15, 83.21 and 83.23; 33 CFR 62.25", "NOAA National Ocean Service, port and starboard; U.S. Coast Guard, Boater's Guide (Nov. 2023)"]}

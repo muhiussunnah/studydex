@@ -1,0 +1,11 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/password-strength-test/diagram-render.webp","slug":"study-guides/it-cybersecurity/password-strength-test","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"Password rules","title":"Four rule books, one password",
+"subtitle":"What each one demands from a password. Checked January 1, 2027.",
+"blocks":[{"type":"table","columns":["Rule","NIST","DoD guide","Windows 11 STIG","IRS tax data"],"rows":[
+["Shortest length","15, or 8 with a 2nd factor","15","14","14"],
+["Capital, number, symbol","May not be demanded","One of each","Three types of five","All four types"],
+["Common password list","Required","Required","Names only","Required"],
+["Must be changed","After a compromise","Every 180 days","Every 180 days","Every 90 days"],
+["Old ones remembered","Not set","Not set","24","24"]],"highlight":[3]},
+{"type":"callout","tone":"warn","label":"New in October 2026","text":"DISA raised the longest password age from 60 days to 180 days."}],
+"source":"NIST SP 800-63B-4; DISA SRG V3R4 and Windows 11 STIG V2R11; IRS Publication 1075"}

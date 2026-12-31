@@ -1,0 +1,107 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/army-good-conduct-medal",
+ "kicker": "Good Conduct",
+ "title": "Good Conduct Medal: read the clasp",
+ "subtitle": "What the bars and loops mean, and which medal fits your status.",
+ "hero": {
+  "value": "3 years",
+  "label": "One qualifying period for the Army Good Conduct Medal",
+  "note": "Continuous enlisted active Federal service. The medal is not automatic: the unit commander approves it."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Clasp by award number",
+   "icon": "layers",
+   "columns": [
+    "Awards",
+    "Clasp",
+    "Years of service"
+   ],
+   "rows": [
+    [
+     "2nd to 5th",
+     "Bronze, 2 to 5 loops",
+     "6 to 15"
+    ],
+    [
+     "6th to 10th",
+     "Silver, 1 to 5 loops",
+     "18 to 30"
+    ],
+    [
+     "11th to 15th",
+     "Gold, 1 to 5 loops",
+     "33 to 45"
+    ]
+   ],
+   "note": "AR 600-8-22, table E-2. The years are our multiplication by three."
+  },
+  {
+   "type": "table",
+   "title": "Which medal fits your status",
+   "icon": "shield",
+   "columns": [
+    "Status",
+    "Medal"
+   ],
+   "rows": [
+    [
+     "Regular Army, enlisted",
+     "Army Good Conduct Medal"
+    ],
+    [
+     "Active Guard Reserve, enlisted",
+     "Army Good Conduct Medal"
+    ],
+    [
+     "Guard or Reserve unit member",
+     "Army Reserve Components Achievement Medal"
+    ],
+    [
+     "Mobilized for 365 days or more",
+     "Good Conduct clock starts with the order"
+    ],
+    [
+     "Officer",
+     "Only for earlier enlisted time"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How the award gets approved",
+   "icon": "check",
+   "items": [
+    {
+     "title": "First day of the month",
+     "text": "The personnel system lists everyone who is due.",
+     "icon": "clock"
+    },
+    {
+     "title": "Company review",
+     "text": "The commander marks approve or disapprove.",
+     "icon": "check"
+    },
+    {
+     "title": "Record and medal",
+     "text": "The roster updates the record and the medal is presented.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Less than three years?",
+   "text": "Only a first award allows it: more than one year when you leave the service, or less after a disability or death in the line of duty.",
+   "icon": "info",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026, chapter 4 and Appendix E",
+  "Executive Order 8809, as amended"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/army-good-conduct-medal/infographic.webp"
+}

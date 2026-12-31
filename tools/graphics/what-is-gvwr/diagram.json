@@ -1,0 +1,74 @@
+{
+ "kicker": "GVWR",
+ "title": "GVWR is the ceiling, not the weight",
+ "subtitle": "Example truck with a 14,000 lb rating. 14,000 - 7,600 - 3,000 = 3,400 lb still free.",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " lb",
+   "max": 14000,
+   "items": [
+    {
+     "label": "GVWR on the label",
+     "value": 14000,
+     "text": "14,000 lb",
+     "tone": "teal"
+    },
+    {
+     "label": "Loaded now (GVW)",
+     "value": 10600,
+     "text": "10,600 lb",
+     "tone": "warn"
+    },
+    {
+     "label": "Empty with fuel",
+     "value": 7600,
+     "text": "7,600 lb",
+     "tone": "gray"
+    },
+    {
+     "label": "Payload left",
+     "value": 3400,
+     "text": "3,400 lb",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Term",
+    "What it is",
+    "Changes with load?"
+   ],
+   "rows": [
+    [
+     "GVWR",
+     "Maker's limit for one vehicle",
+     "No"
+    ],
+    [
+     "GCWR",
+     "Limit for truck and trailer",
+     "No"
+    ],
+    [
+     "GAWR",
+     "Limit for one axle",
+     "No"
+    ],
+    [
+     "GVW",
+     "What it weighs right now",
+     "Yes"
+    ]
+   ]
+  }
+ ],
+ "source": "49 CFR 390.5T, 567.4 and 571.3. Example weights.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-gvwr/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-gvwr",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

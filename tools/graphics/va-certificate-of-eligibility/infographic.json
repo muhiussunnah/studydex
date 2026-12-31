@@ -1,0 +1,148 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/veterans-benefits/va-certificate-of-eligibility",
+ "kicker": "Veterans benefits",
+ "title": "The VA certificate of eligibility on one page",
+ "subtitle": "Two papers share the name. Here is which one you need, what the code means and how to ask for it.",
+ "hero": {
+  "value": "$36,000",
+  "label": "on a home loan COE means full entitlement. It is not the amount you can borrow.",
+  "note": "VA home loan entitlement and limits page, December 2026"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Which certificate do you need?",
+   "icon": "layers",
+   "left": {
+    "title": "Home loan COE",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "For the lender",
+    "caption": "proves service, entitlement and funding fee status",
+    "points": [
+     "Ask on VA.gov, through a lender, or on VA Form 26-1880",
+     "Often instant when VA has the data",
+     "The benefit lasts for life"
+    ]
+   },
+   "right": {
+    "title": "GI Bill COE",
+    "icon": "info",
+    "tone": "blue",
+    "value": "For the school",
+    "caption": "proves which education benefit you have",
+    "points": [
+     "Comes after VA Form 22-1990, 22-1990e or 22-5490",
+     "30 days on average",
+     "The school must let you start while VA's payment is pending"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The 11 entitlement codes",
+   "icon": "info",
+   "columns": [
+    "Code",
+    "What it stands for"
+   ],
+   "rows": [
+    [
+     "01 / 02",
+     "World War II / Korean War"
+    ],
+    [
+     "03 / 04",
+     "Post-Korean period / Vietnam War"
+    ],
+    [
+     "05",
+     "Entitlement restored after an earlier VA loan"
+    ],
+    [
+     "06",
+     "Unremarried surviving spouse"
+    ],
+    [
+     "07",
+     "Spouse of a prisoner of war or missing member"
+    ],
+    [
+     "08 / 09",
+     "Post-World War II / post-Vietnam"
+    ],
+    [
+     "10",
+     "Persian Gulf War, August 2, 1990 to today"
+    ],
+    [
+     "11",
+     "Selected Reserve, including the Guard"
+    ]
+   ],
+   "note": "Meanings as listed by lender guides. VA's public pages do not explain the codes."
+  },
+  {
+   "type": "stats",
+   "title": "Guard and Reserve: one route is enough",
+   "icon": "check",
+   "items": [
+    {
+     "value": "90 days",
+     "label": "activated duty that was not training",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "90 + 30",
+     "label": "Guard only: Title 32 duty with 30 days in a row",
+     "icon": "layers",
+     "tone": "navy"
+    },
+    {
+     "value": "6 years",
+     "label": "creditable service, still serving or honorably discharged",
+     "icon": "shield",
+     "tone": "cyan"
+    }
+   ],
+   "note": "38 U.S.C. 3701(b)(5) and (b)(7); VA eligibility page"
+  },
+  {
+   "type": "steps",
+   "title": "Three ways to request the home loan COE",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Online",
+     "text": "Sign in on VA.gov and submit the request with your service documents.",
+     "icon": "check"
+    },
+    {
+     "title": "Through the lender",
+     "text": "The lender asks VA's Web LGY system. Most checks are instant.",
+     "icon": "spark"
+    },
+    {
+     "title": "By mail",
+     "text": "Send VA Form 26-1880 (December 2025) to the regional loan center on its last page. A surviving spouse on DIC sends VA Form 26-1817.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "dollar",
+   "tone": "green",
+   "title": "Who pays no funding fee",
+   "text": "Veterans who receive or could receive compensation for a service-connected disability, surviving spouses on DIC, and active-duty Purple Heart recipients."
+  }
+ ],
+ "sources": [
+  "VA.gov home loan pages: eligibility, COE, limits, funding fee (December 2026)",
+  "VA Form 26-1880 (Dec 2025), VA Form 26-1817; code list compared across lender guides",
+  "38 U.S.C. 3679(e), 3701, 3702; VA education pages (November 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/va-certificate-of-eligibility/infographic-render.webp"
+}

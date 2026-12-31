@@ -1,0 +1,23 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/morse-fall-scale/infographic-render.webp", "slug": "study-guides/anatomy-nursing/morse-fall-scale",
+ "kicker": "Fall risk score", "title": "Morse Fall Scale at a glance", "subtitle": "What each item adds, when to score again, and what the total misses.",
+ "hero": {"value": "125", "label": "is the highest total. Every total is a multiple of 5, and 5 and 120 can never occur", "note": "Our arithmetic from the item points"},
+ "sections": [
+  {"type": "bars", "title": "Most points each item can add", "icon": "layers", "unit": "", "max": 30, "items": [
+    {"label": "Walking aid", "value": 30, "text": "30", "tone": "blue"},
+    {"label": "Earlier fall", "value": 25, "text": "25", "tone": "blue"},
+    {"label": "IV line or lock", "value": 20, "text": "20", "tone": "blue"},
+    {"label": "Gait", "value": 20, "text": "20", "tone": "blue"},
+    {"label": "Second diagnosis", "value": 15, "text": "15", "tone": "blue"},
+    {"label": "Mental status", "value": 15, "text": "15", "tone": "blue"}],
+   "note": "Points from the VA Morse Fall Scale pocket card. They add up to 125."},
+  {"type": "steps", "title": "When the VA card says to score", "icon": "clock", "items": [
+    {"title": "On admission", "text": "The first score sets the starting plan.", "icon": "check"},
+    {"title": "When the condition changes", "text": "New confusion or a new IV line changes the total.", "icon": "check"},
+    {"title": "After a transfer to a new unit", "text": "The new unit may use another cut-off.", "icon": "check"},
+    {"title": "After a fall", "text": "A first fall adds 25 points at once.", "icon": "alert"}],
+   "note": "One hospital policy we read scores once every shift."},
+  {"type": "compare", "title": "What two 2026 studies found", "icon": "info",
+   "left": {"title": "VA inpatients", "icon": "info", "value": "5,004", "points": ["Those who fell scored higher", "But both groups averaged 45 or more"]},
+   "right": {"title": "One acute hospital", "icon": "info", "value": "4,887", "points": ["343 patients fell", "After matching, scores did not differ"]}},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "The total opens the conversation", "text": "The items that scored are what the team can act on. VA's card says fall risk is more than a total score."}],
+ "sources": ["VA National Center for Patient Safety, Morse Fall Scale pocket card; Bronson policy G-07", "Oppegaard and others, Journal of Hospital Medicine, 2026; Zhang and others, American Journal of Nursing, 2026"]}

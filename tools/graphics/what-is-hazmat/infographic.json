@@ -1,0 +1,147 @@
+{
+ "kicker": "Hazmat basics",
+ "title": "Hazmat on one page: papers, placards and people",
+ "subtitle": "Who has to be trained, when a truck needs placards, and what the rules changed in 2026.",
+ "hero": {
+  "value": "1,001",
+  "label": "pounds of Table 2 hazmat in packages on one truck is where placards start",
+  "note": "Table 1 materials need placards at any amount. 49 CFR 172.504"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two placard tables",
+   "icon": "truck",
+   "left": {
+    "title": "Table 1",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Any amount",
+    "caption": "placard on both sides and both ends",
+    "points": [
+     "Explosives 1.1, 1.2 and 1.3",
+     "Poison gas, Division 2.3",
+     "Dangerous when wet, Division 4.3",
+     "Poison inhalation hazard, 6.1",
+     "Radioactive with a Yellow III label"
+    ]
+   },
+   "right": {
+    "title": "Table 2",
+    "icon": "truck",
+    "tone": "blue",
+    "value": "1,001 lb",
+    "caption": "total gross weight of all Table 2 packages",
+    "points": [
+     "Flammable and non-flammable gas",
+     "Flammable and combustible liquid",
+     "Oxidizer, poison, corrosive",
+     "Explosives 1.4, 1.5 and 1.6",
+     "Class 9: no placard inside the US"
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "title": "Label or placard?",
+   "icon": "layers",
+   "left": {
+    "title": "Label",
+    "icon": "info",
+    "tone": "navy",
+    "value": "About 4 in",
+    "caption": "on the box, drum or cylinder",
+    "points": [
+     "Diamond, 100 mm a side",
+     "Put on by the shipper"
+    ]
+   },
+   "right": {
+    "title": "Placard",
+    "icon": "truck",
+    "tone": "blue",
+    "value": "About 10 in",
+    "caption": "on the truck, tank or container",
+    "points": [
+     "Diamond, 250 mm a side",
+     "Shown on each side and each end"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "The training every hazmat employee needs",
+   "icon": "check",
+   "items": [
+    {
+     "title": "General awareness",
+     "text": "What hazmat is and how to recognize it from labels and papers.",
+     "icon": "info"
+    },
+    {
+     "title": "Function-specific",
+     "text": "The rules for your own task: packing, loading, driving or paperwork.",
+     "icon": "check"
+    },
+    {
+     "title": "Safety",
+     "text": "Emergency information, protection from exposure, accident prevention.",
+     "icon": "shield"
+    },
+    {
+     "title": "Security awareness",
+     "text": "Spotting and reporting threats. New hires: within 90 days.",
+     "icon": "eye"
+    }
+   ],
+   "note": "Repeat at least once every three years, and be tested each time. 49 CFR 172.702 and 172.704."
+  },
+  {
+   "type": "table",
+   "title": "What changed",
+   "icon": "clock",
+   "columns": [
+    "In force",
+    "Change",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Feb 13, 2026",
+     "People who only make, repair or test packagings: no more safety or security awareness training",
+     "172.704(e)"
+    ],
+    [
+     "Sep 3, 2026",
+     "Emergency response information may be electronic",
+     "172.602(b)"
+    ],
+    [
+     "Sep 3, 2026",
+     "Work trucks: batteries up to 66 lb each, 1,102 lb in total",
+     "173.6(a)(7)"
+    ],
+    [
+     "Jan 27, 2027",
+     "New ID numbers for electric vehicles, such as UN3556",
+     "172.101"
+    ]
+   ],
+   "note": "Old vehicle descriptions may be used until December 28, 2027."
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Not every hazard is hazmat",
+   "text": "A person driving a private car with propane or paint for personal use is outside the federal hazmat rules. 49 CFR 171.1(d)(6)."
+  }
+ ],
+ "sources": [
+  "49 CFR 171.1, 171.8, 172.407, 172.504, 172.519, 172.602, 172.702, 172.704, 173.6 (eCFR, December 29, 2026)",
+  "PHMSA final rules: 91 FR 1433 (January 14, 2026), 91 FR 49325 and 91 FR 49345 (August 4, 2026), 91 FR 86744 (December 28, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-hazmat/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-hazmat",
+ "brand": "studydex"
+}

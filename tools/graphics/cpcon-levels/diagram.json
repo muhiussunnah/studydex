@@ -1,0 +1,75 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cpcon-levels/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/cpcon-levels",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Cyberspace Protection Condition",
+ "title": "CPCON 1: the focus is on critical functions only",
+ "subtitle": "The lower the number, the higher the risk and the shorter the list of protected functions.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level",
+    "DoD risk",
+    "Critical",
+    "Essential",
+    "Support",
+    "Everything else"
+   ],
+   "rows": [
+    [
+     "CPCON 1",
+     "Very high",
+     "In focus",
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "CPCON 2",
+     "High",
+     "In focus",
+     "In focus",
+     "-",
+     "-"
+    ],
+    [
+     "CPCON 3",
+     "Medium",
+     "In focus",
+     "In focus",
+     "In focus",
+     "-"
+    ],
+    [
+     "CPCON 4",
+     "Low",
+     "In focus",
+     "In focus",
+     "In focus",
+     "In focus"
+    ],
+    [
+     "CPCON 5",
+     "Very low",
+     "In focus",
+     "In focus",
+     "In focus",
+     "In focus"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "Memory trick:",
+   "text": "count the groups in the question. One group is CPCON 1, two is CPCON 2, three is CPCON 3."
+  }
+ ],
+ "source": "DISA, Cyber Awareness Challenge 2026, Government Facilities and Resources handout"
+}

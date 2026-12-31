@@ -1,0 +1,73 @@
+{
+ "kicker": "TWIC CARD",
+ "title": "Four steps to the card, five possible fees",
+ "subtitle": "Start at least 60 days before you need it",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Pre-enroll",
+     "text": "Online, or at the center"
+    },
+    {
+     "title": "Visit a center",
+     "text": "Documents, fingerprints, photo"
+    },
+    {
+     "title": "TSA check",
+     "text": "Records, status, watch lists"
+    },
+    {
+     "title": "Get the card",
+     "text": "By mail or pickup"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What it costs",
+   "columns": [
+    "Card",
+    "Fee",
+    "Note"
+   ],
+   "highlight": [
+    0
+   ],
+   "rows": [
+    [
+     "New card",
+     "$127.00",
+     "Valid five years"
+    ],
+    [
+     "Renewal in person",
+     "$127.00",
+     "Same steps as a new card"
+    ],
+    [
+     "Renewal online",
+     "$119.00",
+     "Citizens, nationals, green card holders"
+    ],
+    [
+     "Reduced, with hazmat or FAST check",
+     "$93.00",
+     "Ends with the older check"
+    ],
+    [
+     "Replacement",
+     "$60.00",
+     "Lost, stolen or damaged"
+    ]
+   ]
+  }
+ ],
+ "source": "tsa.gov/twic, read January 1, 2027. The fee is not refunded.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-twic-card/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-a-twic-card",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

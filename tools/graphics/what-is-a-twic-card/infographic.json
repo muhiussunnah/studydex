@@ -1,0 +1,135 @@
+{
+ "kicker": "Port and vessel ID",
+ "title": "The TWIC card: who, how much, what blocks it",
+ "subtitle": "Transportation Worker Identification Credential, issued by TSA.",
+ "hero": {
+  "value": "5 yrs",
+  "label": "is how long a card lasts",
+  "note": "$127.00 for a new card on January 1, 2027. That is $25.40 a year."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Do you need one?",
+   "icon": "shield",
+   "left": {
+    "title": "Yes",
+    "icon": "check",
+    "tone": "blue",
+    "value": "TWIC",
+    "caption": "alone in a secure area",
+    "points": [
+     "Dock and terminal workers",
+     "Drivers at marine terminals",
+     "Merchant mariners",
+     "Contractors on site"
+    ]
+   },
+   "right": {
+    "title": "No",
+    "icon": "info",
+    "tone": "navy",
+    "value": "None",
+    "caption": "rule does not ask for it",
+    "points": [
+     "Escorted visitors, if the site agrees",
+     "Federal officials with agency ID",
+     "Police and emergency crews",
+     "Cruise and ferry passengers"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What blocks an application",
+   "icon": "alert",
+   "columns": [
+    "On your record",
+    "Blocked for",
+    "Waiver"
+   ],
+   "rows": [
+    [
+     "Espionage, sedition, treason, terrorism",
+     "Life",
+     "No"
+    ],
+    [
+     "Murder, explosives, bomb threats",
+     "Life",
+     "You can ask"
+    ],
+    [
+     "Robbery, arson, fraud, smuggling and others",
+     "7 years from conviction and 5 from release",
+     "You can ask"
+    ],
+    [
+     "Open warrant or indictment",
+     "Until it is cleared",
+     "No"
+    ]
+   ],
+   "note": "Felonies only. Full lists: 49 CFR 1572.103."
+  },
+  {
+   "type": "steps",
+   "title": "The online renewal window",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "One year before the end date",
+     "text": "Online renewal opens."
+    },
+    {
+     "title": "60 days before",
+     "text": "TSA's advice for everyone: apply by now."
+    },
+    {
+     "title": "The end date",
+     "text": "The card stops working at the gate."
+    },
+    {
+     "title": "One year after",
+     "text": "Online renewal closes. You start again as a new applicant."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Is the $93 reduced fee a better deal?",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "$25.40",
+     "label": "a year for the full card",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "$46.50",
+     "label": "a year for the $93 card with 2 years left",
+     "icon": "alert",
+     "tone": "navy"
+    }
+   ],
+   "note": "The reduced card ends with your hazmat or FAST check. It pays off above about 3 years and 8 months. Our calculation."
+  },
+  {
+   "type": "fact",
+   "title": "Keep it out of your wallet",
+   "icon": "spark",
+   "tone": "amber",
+   "text": "TSA says a wallet bends the card. Use the hard case it comes in, and do not punch a hole."
+  }
+ ],
+ "sources": [
+  "tsa.gov, read January 1, 2027",
+  "33 CFR 101.514",
+  "49 CFR 1572.23 and 1572.103",
+  "49 CFR 1515.7"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-twic-card/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-a-twic-card",
+ "brand": "studydex"
+}

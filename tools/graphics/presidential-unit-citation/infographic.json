@@ -1,0 +1,132 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/presidential-unit-citation",
+ "kicker": "Unit awards",
+ "title": "Presidential Unit Citation: what it equals, and who may wear it",
+ "subtitle": "The highest award for a whole unit, on one page.",
+ "hero": {
+  "value": "#1",
+  "label": "of all unit awards in every service. The Army sets the bar at the Distinguished Service Cross, the Navy at the Navy Cross",
+  "note": "It goes to the unit. Its people wear a ribbon, and there is no medal."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "If the unit were one person",
+   "icon": "star",
+   "columns": [
+    "Unit award",
+    "Same level as this personal award"
+   ],
+   "rows": [
+    [
+     "Presidential Unit Citation",
+     "Distinguished Service Cross or Navy Cross"
+    ],
+    [
+     "Valorous Unit Award (Army)",
+     "Silver Star"
+    ],
+    [
+     "Navy Unit Commendation",
+     "Silver Star or Legion of Merit"
+    ],
+    [
+     "Meritorious Unit Commendation (Army)",
+     "Legion of Merit"
+    ],
+    [
+     "Meritorious Unit Commendation (Navy)",
+     "Bronze Star or Meritorious Service Medal"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The Army rule: keep it or borrow it",
+   "icon": "shield",
+   "left": {
+    "title": "You were there",
+    "icon": "check",
+    "tone": "green",
+    "value": "Permanent",
+    "points": [
+     "Assigned and present on any day of the cited period",
+     "Or attached 30 days in a row, or for the whole period",
+     "You keep it after you leave"
+    ]
+   },
+   "right": {
+    "title": "You joined later",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "Temporary",
+    "points": [
+     "Only while you are assigned to the unit",
+     "Only for four Army unit awards",
+     "Never in official photos or before a board"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Prove it in four steps",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Get the order",
+     "text": "It names the unit and the exact dates."
+    },
+    {
+     "title": "Match your dates",
+     "text": "Use assignment or attachment orders."
+    },
+    {
+     "title": "Check the version",
+     "text": "Army, Navy and Coast Guard ribbons differ."
+    },
+    {
+     "title": "Ask for the record entry",
+     "text": "S-1, administration section or the National Archives."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "From two orders to one name",
+   "icon": "calendar",
+   "items": [
+    {
+     "value": "1942",
+     "label": "Orders in February allow Navy and then Army unit citations",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "1957",
+     "label": "January 10: one executive order covers all services",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "1966",
+     "label": "November 3: the Army drops the name Distinguished Unit Citation",
+     "icon": "info",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Same words, other award",
+   "text": "The Korean, Philippine and Vietnam Presidential Unit Citations come from those governments. They are worn after all U.S. unit awards.",
+   "icon": "alert",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026, chapter 7; DA PAM 670-1, table 22-1",
+  "SECNAV M-1650.1, appendix 3A; Executive Order 10694"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/presidential-unit-citation/infographic.webp"
+}

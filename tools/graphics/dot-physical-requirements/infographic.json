@@ -1,0 +1,132 @@
+{
+ "kicker": "DOT physical",
+ "title": "DOT physical requirements at a glance",
+ "subtitle": "The federal standards, how long a certificate lasts, and who still needs the paper card.",
+ "hero": {
+  "value": "24",
+  "label": "months is the longest a DOT medical certificate can last",
+  "note": "The examiner can choose a shorter period"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The standards with a number",
+   "icon": "eye",
+   "columns": [
+    "Check",
+    "You need"
+   ],
+   "rows": [
+    [
+     "Sharpness of sight",
+     "20/40 in each eye and with both, glasses allowed"
+    ],
+    [
+     "Side vision",
+     "At least 70 degrees in each eye"
+    ],
+    [
+     "Colors",
+     "Tell red, green and amber apart"
+    ],
+    [
+     "Hearing",
+     "Hear a forced whisper at 5 feet, hearing aid allowed"
+    ],
+    [
+     "Hearing by machine",
+     "Average loss of 40 dB or less in the better ear"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Blood pressure: guidance, not law",
+   "icon": "drop",
+   "columns": [
+    "Reading",
+    "Suggested certificate"
+   ],
+   "rows": [
+    [
+     "Below 140/90",
+     "Up to 24 months"
+    ],
+    [
+     "140/90 to 159/99",
+     "12 months"
+    ],
+    [
+     "160/100 to 179/109",
+     "3 months, one time"
+    ],
+    [
+     "180/110 or more",
+     "None until it is 140/90 or less"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "When 24 months does not apply",
+   "icon": "clock",
+   "columns": [
+    "Situation",
+    "New exam"
+   ],
+   "rows": [
+    [
+     "Diabetes treated with insulin",
+     "Every 12 months"
+    ],
+    [
+     "One eye below the standard",
+     "Every 12 months"
+    ],
+    [
+     "Injury or illness that affects driving",
+     "Before you drive again"
+    ],
+    [
+     "Result pending",
+     "Finish within 45 days"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Do you carry the card?",
+   "icon": "check",
+   "left": {
+    "title": "With a CDL or permit",
+    "icon": "check",
+    "tone": "blue",
+    "value": "No",
+    "points": [
+     "The result goes to your state by computer",
+     "Your driving record is the proof",
+     "Alaska licenses still use paper",
+     "Carry any exemption papers"
+    ]
+   },
+   "right": {
+    "title": "Without a CDL",
+    "icon": "info",
+    "tone": "amber",
+    "value": "Yes",
+    "points": [
+     "You get a paper certificate",
+     "Carry it or a copy while on duty",
+     "Your employer keeps a copy"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "49 CFR 391.41 to 391.46 and Appendix A to part 391 (eCFR, December 29, 2026)",
+  "Form MCSA-5875"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-physical-requirements/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/dot-physical-requirements",
+ "brand": "studydex"
+}

@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fers-retirement/diagram-render.webp",
+ "slug": "study-guides/government-civics/fers-retirement",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "FERS retirement",
+ "title": "The first age for each FERS route",
+ "subtitle": "For people born in 1970 or later. Older birth years have a slightly lower minimum age.",
+ "blocks": [
+  {
+   "type": "ranges",
+   "min": 48,
+   "max": 66,
+   "unit": "",
+   "items": [
+    {
+     "label": "Special jobs, 20 years",
+     "lo": 50,
+     "hi": 62,
+     "tone": "teal",
+     "text": "from 50"
+    },
+    {
+     "label": "Early offer or layoff, 20 years",
+     "lo": 50,
+     "hi": 62,
+     "tone": "gray",
+     "text": "from 50"
+    },
+    {
+     "label": "Minimum age, 30 years",
+     "lo": 57,
+     "hi": 62,
+     "tone": "ok",
+     "text": "from 57"
+    },
+    {
+     "label": "Minimum age, 10 years",
+     "lo": 57,
+     "hi": 62,
+     "tone": "warn",
+     "text": "from 57, with a cut"
+    },
+    {
+     "label": "Age 60, 20 years",
+     "lo": 60,
+     "hi": 62,
+     "tone": "ok",
+     "text": "from 60"
+    },
+    {
+     "label": "Age 62, 5 years",
+     "lo": 62,
+     "hi": 62,
+     "tone": "ok",
+     "text": "from 62"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "The cut:",
+   "text": "5 percent for each year under 62, for good. Starting later makes it smaller."
+  }
+ ],
+ "source": "5 U.S.C. 8412, 8414 and 8415; OPM FERS eligibility"
+}

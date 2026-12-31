@@ -1,0 +1,112 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/required-to-access-classified-information/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/required-to-access-classified-information",
+ "kicker": "Access",
+ "title": "Who may see classified information",
+ "subtitle": "The three conditions, what does not count, the extra steps for special material, and the check before you share.",
+ "hero": {
+  "value": "3",
+  "label": "conditions must all be true before anyone gets access",
+  "note": "Executive Order 13526, section 4.1(a)"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "Needed",
+    "icon": "check",
+    "tone": "blue",
+    "value": "All 3",
+    "caption": "at the same time",
+    "points": [
+     "Eligibility at the right level",
+     "A signed SF 312",
+     "A need-to-know"
+    ]
+   },
+   "right": {
+    "title": "Not enough",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "No",
+    "caption": "none of these gives access",
+    "points": [
+     "Rank, title or position",
+     "A supervisor's approval",
+     "A clearance without a need-to-know"
+    ]
+   },
+   "title": "What counts and what does not",
+   "icon": "shield"
+  },
+  {
+   "type": "steps",
+   "title": "Before you share, check",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Who is it?",
+     "text": "Confirm the identity, not only a badge."
+    },
+    {
+     "title": "Eligible at this level?",
+     "text": "Ask the security office or check the system of record."
+    },
+    {
+     "title": "SF 312 on file?",
+     "text": "The security office can confirm this too."
+    },
+    {
+     "title": "Needs this information?",
+     "text": "For an official task, not from curiosity."
+    },
+    {
+     "title": "Right place?",
+     "text": "An approved room or system. Never an open phone line."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Special material adds a step",
+   "icon": "layers",
+   "columns": [
+    "Material",
+    "Extra step (contractor rule)"
+   ],
+   "rows": [
+    [
+     "NATO",
+     "Final eligibility and a NATO briefing"
+    ],
+    [
+     "COMSEC",
+     "Final eligibility as a rule, and a briefing"
+    ],
+    [
+     "Cryptographic",
+     "U.S. citizen, briefing, signed SD 572"
+    ],
+    [
+     "CNWDI",
+     "A briefing before access"
+    ],
+    [
+     "Special access programs",
+     "The program's own rules"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "One emergency exception",
+   "text": "With an imminent threat to life or in defense of the homeland, an agency head or designee may release the minimum. It stays classified."
+  }
+ ],
+ "sources": [
+  "E.O. 13526 sec. 4.1 and 4.2(b); E.O. 12968 sec. 2.5 and 3.1; 32 CFR 117.10, 117.16, 117.19 to 117.23; 32 CFR 2001.41 and 2001.52"
+ ]
+}

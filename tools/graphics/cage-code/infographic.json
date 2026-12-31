@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cage-code/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/cage-code",
+ "kicker": "CAGE code",
+ "title": "CAGE codes on one page",
+ "subtitle": "Who issues the code, how you get it, which addresses count, and which clocks run.",
+ "hero": {
+  "value": "5",
+  "label": "characters, tied to one entity at one physical address",
+  "note": "Issued by the Defense Logistics Agency (DLA) CAGE Branch"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "How a U.S. business gets one",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Go to SAM.gov",
+     "text": "It is free. You receive a Unique Entity ID there."
+    },
+    {
+     "title": "Register the entity",
+     "text": "Say that you have no CAGE code yet."
+    },
+    {
+     "title": "DLA checks name and address",
+     "text": "It must be a real street address. A PO box is refused."
+    },
+    {
+     "title": "The code appears in SAM.gov",
+     "text": "Use it on offers with the word CAGE in front."
+    }
+   ],
+   "note": "No SAM registration needed for the job? Ask DLA directly at cage.dla.mil."
+  },
+  {
+   "type": "stats",
+   "title": "Four clocks to know",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "10",
+     "label": "business days at least for SAM to activate",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30",
+     "label": "days to report a changed code on a contract",
+     "icon": "clock",
+     "tone": "cyan"
+    },
+    {
+     "value": "365",
+     "label": "days until a SAM registration must be renewed",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "5",
+     "label": "years until a U.S. code with no update expires",
+     "icon": "clock",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Which address counts?",
+   "icon": "info",
+   "left": {
+    "title": "Accepted",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Physical",
+    "caption": "where the business really operates",
+    "points": [
+     "Office, plant or shop",
+     "Home office of a small business",
+     "Own suite in a shared building"
+    ]
+   },
+   "right": {
+    "title": "Not accepted",
+    "icon": "alert",
+    "tone": "navy",
+    "value": "Mail only",
+    "caption": "no real place of business",
+    "points": [
+     "Post office box",
+     "Mailbox rental or shipping store",
+     "Short-term virtual office"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "CAGE or UEI?",
+   "icon": "shield",
+   "columns": [
+    "",
+    "CAGE code",
+    "UEI"
+   ],
+   "rows": [
+    [
+     "Length",
+     "5 characters",
+     "12 characters"
+    ],
+    [
+     "Issued by",
+     "DLA",
+     "SAM.gov (GSA)"
+    ],
+    [
+     "Tied to",
+     "Entity and address",
+     "SAM registration"
+    ],
+    [
+     "Expires",
+     "5 years after last update",
+     "Never"
+    ],
+    [
+     "Used for",
+     "Contracts, clearances, CMMC",
+     "Offers, grants, awards"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Do not wait for the solicitation",
+   "text": "The usual SAM provision, FAR 52.204-7, wants an active registration when you submit the offer and again at award."
+  }
+ ],
+ "sources": [
+  "FAR 52.204-7, 52.204-16 and 52.204-18; DFARS PGI 204.203-271 (February 2026 deviation); SAM.gov entity checklist",
+  "Five-year rule: DLA CAGE FAQ as reported by supplierdiversity.com"
+ ]
+}

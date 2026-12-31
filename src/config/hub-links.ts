@@ -109,6 +109,65 @@ export const HUB_LINKS: Record<string, { title: string; groups: HubLinkGroup[] }
           "military-standards/marine-corps-ranks",
           "military-standards/military-time-converter",
           "military-standards/military-alphabet",
+          "military-standards/military-pay-calculator",
+          "military-standards/military-ribbons",
+          "military-standards/court-martial",
+        ],
+      },
+      {
+        heading: "Federal employment and contractors",
+        intro: "Pay tables, retirement, hiring status and the codes a contractor needs.",
+        guides: [
+          "government-civics/gs-pay-calculator",
+          "government-civics/fers-retirement",
+          "government-civics/fers-retirement-calculator",
+          "government-civics/protected-veteran",
+          "government-civics/sdvosb",
+          "government-civics/no-fear-act",
+        ],
+      },
+      {
+        heading: "Cyber awareness and IT security roles",
+        intro: "Social engineering, passwords, action plans and who answers for a system.",
+        guides: [
+          "it-cybersecurity/social-engineering",
+          "it-cybersecurity/call-spoofing",
+          "it-cybersecurity/password-strength-test",
+          "it-cybersecurity/poam",
+          "it-cybersecurity/information-system-security-officer",
+        ],
+      },
+    ],
+  },
+  "veterans-benefits": {
+    title: "More guides for separating and retired service members",
+    groups: [
+      {
+        heading: "Discharge, pay and records",
+        intro: "What a discharge means for benefits, how to have it changed and how to read a pay statement.",
+        guides: [
+          "military-standards/types-of-military-discharge",
+          "government-civics/authority-to-upgrade-a-discharge-is-approved-by-what-authority",
+          "dod-security-training/leave-and-earnings-statement",
+          "government-civics/protected-veteran",
+          "government-civics/sdvosb",
+          "government-civics/sf-50",
+        ],
+      },
+    ],
+  },
+  "transportation-safety": {
+    title: "More driving and hazardous materials guides",
+    groups: [
+      {
+        heading: "Hazard labels, forklifts and driving rules",
+        intro: "The workplace side of hazardous materials and vehicles.",
+        guides: [
+          "osha-safety/ghs-pictograms",
+          "osha-safety/types-of-forklifts",
+          "osha-safety/what-does-sds-stand-for",
+          "dod-security-training/dbids",
+          "dod-security-training/common-access-card",
         ],
       },
     ],

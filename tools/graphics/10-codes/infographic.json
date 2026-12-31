@@ -1,0 +1,173 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/10-codes/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/10-codes",
+ "kicker": "10-codes",
+ "title": "10-codes: what agrees and what does not",
+ "subtitle": "We compared 100 codes on five published lists: APCO, Wisconsin State Patrol, Western Illinois University, Tucson and New York.",
+ "hero": {
+  "value": "1",
+  "label": "of 100 codes is on all five lists with the same meaning: 10-4, message received",
+  "note": "Comparison by StudyDex, January 1, 2027"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Ten codes to learn first",
+   "icon": "layers",
+   "columns": [
+    "Code",
+    "Usual meaning",
+    "In plain language"
+   ],
+   "rows": [
+    [
+     "10-4",
+     "Acknowledgement",
+     "I got your message"
+    ],
+    [
+     "10-7",
+     "Out of service",
+     "I am not available"
+    ],
+    [
+     "10-8",
+     "In service",
+     "I am available"
+    ],
+    [
+     "10-9",
+     "Repeat",
+     "Say that again"
+    ],
+    [
+     "10-20",
+     "Location",
+     "Where are you?"
+    ],
+    [
+     "10-21",
+     "Call by telephone",
+     "Phone this person"
+    ],
+    [
+     "10-23",
+     "Arrived at scene",
+     "I have arrived"
+    ],
+    [
+     "10-24",
+     "Assignment completed",
+     "This job is finished"
+    ],
+    [
+     "10-28",
+     "Vehicle registration",
+     "Check this license plate"
+    ],
+    [
+     "10-50",
+     "Accident",
+     "There has been a crash"
+    ]
+   ],
+   "note": "Four of the five lists agree on all ten. New York gives five of them another meaning."
+  },
+  {
+   "type": "bars",
+   "title": "How many meanings does a code have?",
+   "icon": "info",
+   "unit": "",
+   "items": [
+    {
+     "label": "One meaning",
+     "value": 19,
+     "tone": "green"
+    },
+    {
+     "label": "Two meanings",
+     "value": 46,
+     "tone": "blue"
+    },
+    {
+     "label": "Three meanings",
+     "value": 32,
+     "tone": "blue"
+    },
+    {
+     "label": "Four meanings",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "note": "Codes 10-0 to 10-99, counted across the five lists."
+  },
+  {
+   "type": "compare",
+   "title": "When may you use them?",
+   "icon": "info",
+   "left": {
+    "title": "Your own agency",
+    "icon": "check",
+    "tone": "green",
+    "value": "Local rule",
+    "points": [
+     "NIMS does not ban codes here",
+     "FEMA prefers plain language",
+     "Learn your agency's own list"
+    ]
+   },
+   "right": {
+    "title": "Several agencies",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "No codes",
+    "points": [
+     "NIMS: clear text, not codes",
+     "No acronyms of one agency",
+     "Written and spoken messages"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "How the codes got here",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "1930s",
+     "text": "Radio channels are crowded. APCO starts work on short signals.",
+     "icon": "clock"
+    },
+    {
+     "title": "1967",
+     "text": "APCO prints its Ten Signals in a national operating manual.",
+     "icon": "layers"
+    },
+    {
+     "title": "1973-74",
+     "text": "Project 14 revises the code and proposes a national standard.",
+     "icon": "layers"
+    },
+    {
+     "title": "2017",
+     "text": "NIMS, third edition: plain language and clear text, not codes.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The risky one: 10-99",
+   "text": "In Tucson it means an officer urgently needs help. On the Wisconsin list it means a warrant."
+  }
+ ],
+ "sources": [
+  "APCO manual (1967) and NYPD Explorer guide (1992), both in the U.S. Department of Justice archive",
+  "Tucson Police, Western Illinois University and Wisconsin State Patrol code lists",
+  "FEMA, NIMS third edition (2017), p. 57; APCO project history"
+ ]
+}

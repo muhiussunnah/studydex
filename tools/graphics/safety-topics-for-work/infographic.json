@@ -1,0 +1,42 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/safety-topics-for-work/infographic-render.webp",
+ "slug": "study-guides/osha-safety/safety-topics-for-work",
+ "kicker": "Safety topics",
+ "title": "What to talk about first",
+ "subtitle": "The serious violations OSHA inspectors wrote up most in fiscal year 2026.",
+ "hero": {"value": "3,436", "label": "serious citations for one rule: fall protection in house building. No other rule came close.", "note": "29 CFR 1926.501(b)(13), October 1, 2025 to September 30, 2026"},
+ "sections": [
+  {"type": "bars", "title": "Construction: after falls from houses", "icon": "alert", "unit": "", "max": 1300,
+   "items": [
+    {"label": "Ladder too short at the top", "value": 1249, "text": "1,249", "tone": "amber"},
+    {"label": "No eye protection", "value": 1213, "text": "1,213", "tone": "amber"},
+    {"label": "No fall training", "value": 861, "text": "861", "tone": "amber"},
+    {"label": "No hard hat", "value": 561, "text": "561", "tone": "amber"},
+    {"label": "No site inspection", "value": 504, "text": "504", "tone": "amber"}],
+   "note": "29 CFR 1926.1053(b)(1), .102(a)(1), .503(a)(1), .100(a) and .20(b)(2)"},
+  {"type": "bars", "title": "Shops, plants, warehouses", "icon": "tool", "unit": "", "max": 1300,
+   "items": [
+    {"label": "Machine without a guard", "value": 805, "text": "805", "tone": "blue"},
+    {"label": "No written HazCom program", "value": 726, "text": "726", "tone": "blue"},
+    {"label": "No chemical training", "value": 571, "text": "571", "tone": "blue"},
+    {"label": "No lockout procedure", "value": 448, "text": "448", "tone": "blue"},
+    {"label": "No medical check, respirator", "value": 388, "text": "388", "tone": "blue"}],
+   "note": "29 CFR 1910.212(a)(1), .1200(e)(1), .1200(h)(1), .147(c)(4)(i) and .134(e)(1). Same scale as above."},
+  {"type": "table", "title": "Training that a talk can refresh, not replace", "icon": "law",
+   "columns": ["Subject", "How often", "29 CFR"],
+   "rows": [
+    ["Fire extinguishers", "At hire, then yearly", "1910.157(g)(2)"],
+    ["Respirators", "Yearly", "1910.134(k)(5)"],
+    ["Hearing", "Yearly", "1910.95(k)(2)"],
+    ["Forklift drivers", "Checked every 3 years", "1910.178(l)(4)"],
+    ["Power line crews", "Briefing every shift", "1910.269(c)"]],
+   "note": "Hearing: people at or above 85 dBA. Extinguishers: where staff are expected to use them."},
+  {"type": "compare", "title": "Two ways to start a talk", "icon": "eye",
+   "left": {"title": "Lands", "icon": "check", "tone": "green", "points": ["Held next to the hazard", "About today's work", "The crew does half the talking", "Ends with one fix"]},
+   "right": {"title": "Forgotten by lunch", "icon": "clock", "tone": "red", "points": ["Read from a sheet", "About safety in general", "Nobody is asked anything", "Ends with a signature"]},
+   "note": "Our advice, not an OSHA rule."},
+  {"type": "fact", "icon": "info", "tone": "blue", "title": "Is a daily talk required?", "text": "Not by federal OSHA. California wants a crew meeting at least every 10 working days in construction, Washington at least every week."}
+ ],
+ "sources": ["OSHA, Most Frequently Cited Serious Violations, General Industry and Construction, FY 2026", "29 CFR 1910 and 1926 (eCFR, December 29, 2026); 8 CCR 1509(e); WAC 296-155-110"]
+}

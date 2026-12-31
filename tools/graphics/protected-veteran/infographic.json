@@ -1,0 +1,130 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/government-civics/protected-veteran",
+ "kicker": "Government and civics",
+ "title": "Protected veteran: the short version",
+ "subtitle": "Four categories, two forms and one common mix-up with federal hiring points.",
+ "hero": {
+  "value": "1990",
+  "label": "Any active duty since August 2, 1990 is enough. You need no deployment, disability or medal.",
+  "note": "Period of war in 38 U.S.C. 101, as used by the Labor Department"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The four categories",
+   "icon": "shield",
+   "columns": [
+    "Category",
+    "How long it lasts"
+   ],
+   "rows": [
+    [
+     "Disabled veteran",
+     "While you are entitled to VA compensation; for life after a disability discharge"
+    ],
+    [
+     "Recently separated",
+     "Three years from release"
+    ],
+    [
+     "Wartime or campaign badge",
+     "For life"
+    ],
+    [
+     "Armed Forces Service Medal",
+     "For life"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The employer asks twice",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Before an offer",
+     "text": "One yes-or-no line: do you identify as a protected veteran? No category is asked.",
+     "icon": "info"
+    },
+    {
+     "title": "After an offer",
+     "text": "Four boxes, one for each category. You may also say yes without naming one.",
+     "icon": "check"
+    },
+    {
+     "title": "Both times",
+     "text": "Answering is voluntary and confidential. A refusal may not count against you.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Do not mix these up",
+   "icon": "layers",
+   "left": {
+    "title": "Protected veteran",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Contractors",
+    "caption": "companies with federal contracts of $200,000 or more",
+    "points": [
+     "Any active duty since August 2, 1990 fits",
+     "Armed Forces Service Medal counts",
+     "Equal treatment and outreach, no points"
+    ]
+   },
+   "right": {
+    "title": "Veterans' preference",
+    "icon": "law",
+    "tone": "navy",
+    "value": "Agencies",
+    "caption": "hiring for federal government jobs",
+    "points": [
+     "Set date ranges, campaign medal or disability",
+     "Armed Forces Service Medal does not count",
+     "5 or 10 points, or a higher place"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Numbers behind the law",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "$200,000",
+     "label": "contract size that brings a company under the rule, since October 2025",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "300 days",
+     "label": "to file a complaint with the Labor Department",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "50",
+     "label": "employees from which a written program is required",
+     "icon": "layers",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "\"I am not a protected veteran\"",
+   "text": "This line does not deny your service. It only says that none of the four categories fits you."
+  }
+ ],
+ "sources": [
+  "41 CFR 60-300.2, .4, .40, .42, .61 and Appendix B (eCFR, December 2026)",
+  "91 FR 54234 (August 21, 2026); 38 U.S.C. 101 and 4212",
+  "OPM Vet Guide for HR Professionals; OFCCP infographic (2016)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/protected-veteran/infographic-render.webp"
+}

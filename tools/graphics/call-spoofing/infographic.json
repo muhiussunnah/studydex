@@ -1,0 +1,33 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/call-spoofing/infographic-render.webp","slug":"study-guides/it-cybersecurity/call-spoofing",
+"kicker":"Call spoofing","title":"Call spoofing: why caller ID cannot settle it","subtitle":"What the signature on a call means, how real agencies make contact, and what the law can cost a spoofer.",
+"hero":{"value":"38%","label":"of calls reaching US phones carried a caller ID signature in September 2025","note":"Down from 49% in October 2024. Industry data cited in FCC 26-32"},
+"sections":[
+{"type":"table","title":"What the signature level claims","icon":"layers","columns":["Level","The first phone company says"],"rows":[
+["A, full","We know the customer and the right to this number"],
+["B, partial","We know the customer, not the right to the number"],
+["C, gateway","We have no relationship with the caller"]],
+"note":"FCC 26-32, paragraph 54. One company told the FCC that 48% of illegal calls had level A."},
+{"type":"table","title":"How the real office makes contact","icon":"info","columns":["Office","What it does"],"rows":[
+["DFAS","No unsolicited calls about pay errors or debts"],
+["VA","Reports a debt by letter, never asks for a password"],
+["IRS","Normally writes first, never threatens arrest"],
+["Social Security","Never tells you to move money or keep a secret"],
+["Police","Do not collect payment by phone to stop an arrest"]],
+"note":"Illinois Attorney General, VA, IRS, VSAFE and FTC."},
+{"type":"stats","title":"What the FCC can charge","icon":"law","items":[
+{"value":"$14,432","label":"most for one violation","icon":"dollar","tone":"blue"},
+{"value":"3 times","label":"that amount for each day a violation continues","icon":"clock","tone":"cyan"},
+{"value":"$1,443,275","label":"ceiling for a single act","icon":"law","tone":"navy"}],
+"note":"47 CFR 1.80(b)(4). No inflation adjustment was made for 2026 (DA 26-600)."},
+{"type":"steps","title":"If your own number is spoofed","icon":"shield","items":[
+{"title":"Do not chase it","text":"Let unknown calls go to voicemail.","icon":"clock"},
+{"title":"Change the greeting","text":"Say that your number is being spoofed.","icon":"info"},
+{"title":"File with the FCC","text":"Choose the option for your own number.","icon":"check"}]},
+{"type":"table","title":"Where to report a spoofed call","icon":"check","columns":["What happened","Where"],"rows":[
+["Nothing lost","DoNotCall.gov or the FCC"],
+["Money lost","ReportFraud.ftc.gov"],
+["Fake VA call","VSAFE, 833-388-7233"],
+["Fake IRS call","TIGTA, 800-366-4484"],
+["Fake Social Security call","oig.ssa.gov"],
+["Work information requested","Your security contact"]]}],
+"sources":["FCC 26-32, DA 26-600 and 47 CFR 1.80; FTC","VA; IRS; VSAFE; Illinois Attorney General"]}

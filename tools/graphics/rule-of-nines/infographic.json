@@ -1,0 +1,38 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/rule-of-nines/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/rule-of-nines",
+ "kicker": "Rule of nines",
+ "title": "How to add up a burn, at any age",
+ "subtitle": "The adult numbers, how they shift as a child grows, and what you must not count.",
+ "hero": {"value": "18%", "label": "is an infant's head. In an adult the head and neck are only 9%", "note": "American Burn Association, adult and infant figures."},
+ "sections": [
+  {"type": "bars", "title": "Head and neck: smaller every year", "unit": "%", "max": 20, "icon": "chart", "items": [
+    {"label": "Up to age 1", "value": 18, "text": "18%", "tone": "blue"},
+    {"label": "Age 3", "value": 16, "text": "16%", "tone": "blue"},
+    {"label": "Age 5", "value": 14, "text": "14%", "tone": "blue"},
+    {"label": "Age 7", "value": 12, "text": "12%", "tone": "blue"},
+    {"label": "Age 9", "value": 10, "text": "10%", "tone": "blue"},
+    {"label": "Adult chart", "value": 9, "text": "9%", "tone": "navy"}],
+   "note": "Our arithmetic from the yearly change: 1% off the head for each year over age 1."},
+  {"type": "bars", "title": "Each leg: larger every year", "unit": "%", "max": 20, "icon": "chart", "items": [
+    {"label": "Up to age 1", "value": 14, "text": "14%", "tone": "cyan"},
+    {"label": "Age 3", "value": 15, "text": "15%", "tone": "cyan"},
+    {"label": "Age 5", "value": 16, "text": "16%", "tone": "cyan"},
+    {"label": "Age 7", "value": 17, "text": "17%", "tone": "cyan"},
+    {"label": "Age 9", "value": 18, "text": "18%", "tone": "cyan"},
+    {"label": "Adult chart", "value": 18, "text": "18%", "tone": "navy"}],
+   "note": "Half a percent more for each leg, each year over age 1. Arms stay at 9% each, trunk at 18% front and 18% back."},
+  {"type": "steps", "title": "Four steps to the number", "icon": "check", "items": [
+    {"title": "Pick the chart", "text": "Adult, or the child's age."},
+    {"title": "Cross out red, dry skin", "text": "Superficial burns are not counted."},
+    {"title": "Take half for one side", "text": "The front of an arm is 4.5%, not 9%."},
+    {"title": "Add the spots", "text": "The patient's palm with fingers is about 1%."}]},
+  {"type": "compare", "title": "Which hand is 1%?", "icon": "info",
+   "left": {"title": "Palm with fingers", "icon": "check", "tone": "blue", "value": "about 1%", "points": ["Fingers held together", "The patient's hand, not yours"]},
+   "right": {"title": "Palm alone", "icon": "alert", "tone": "navy", "value": "about 0.5%", "points": ["Without the fingers", "Easy to mix up on a test"]},
+   "note": "American Family Physician, 2020."},
+  {"type": "fact", "icon": "shield", "tone": "amber", "title": "10% is the line to remember", "text": "From 10% partial thickness, the American Burn Association asks clinicians for an immediate consultation with a burn center. Deep burns of the face, hands, feet, groin or a joint count at any size."}
+ ],
+ "sources": ["American Burn Association, referral guidelines", "Eplasty 2023, Burn Size Estimation", "American Family Physician 2020", "Ohio State Burn Center EMS card", "Training aid, not a diagnosis"]
+}

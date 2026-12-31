@@ -1,0 +1,166 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fema-is-classes/infographic-render.webp",
+ "slug": "study-guides/fema-ics-nims/fema-is-classes",
+ "kicker": "FEMA IS classes",
+ "title": "The whole FEMA course list, sorted",
+ "subtitle": "What is in the free online catalog, which four courses most people are asked for, and what comes after.",
+ "hero": {
+  "value": "112",
+  "label": "Independent Study courses are on FEMA's list. All are free and none needs a classroom",
+  "note": "NDEMU course list, counted January 1, 2027"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The four that jobs ask for",
+   "icon": "layers",
+   "columns": [
+    "Course",
+    "What it teaches",
+    "Length",
+    "Version"
+   ],
+   "rows": [
+    [
+     "IS-100",
+     "Incident Command System basics",
+     "2 hours",
+     "c, 2018"
+    ],
+    [
+     "IS-700",
+     "NIMS, the system around it",
+     "3.5 hours",
+     "b, 2018"
+    ],
+    [
+     "IS-200",
+     "Leading the first response",
+     "4 hours",
+     "c, 2019"
+    ],
+    [
+     "IS-800",
+     "National Response Framework",
+     "3 hours",
+     "d, 2020"
+    ]
+   ],
+   "note": "IS-200 asks for IS-100 first. IS-800 recommends IS-700 first."
+  },
+  {
+   "type": "bars",
+   "title": "What the 112 courses are about",
+   "icon": "info",
+   "unit": "",
+   "items": [
+    {
+     "label": "Public Assistance grants",
+     "value": 16,
+     "tone": "blue"
+    },
+    {
+     "label": "ICS and NIMS",
+     "value": 8,
+     "tone": "green"
+    },
+    {
+     "label": "Federal response",
+     "value": 7,
+     "tone": "blue"
+    },
+    {
+     "label": "Hazard mitigation",
+     "value": 6,
+     "tone": "blue"
+    },
+    {
+     "label": "National frameworks",
+     "value": 6,
+     "tone": "blue"
+    },
+    {
+     "label": "Floods and flood maps",
+     "value": 5,
+     "tone": "blue"
+    },
+    {
+     "label": "Active shooter",
+     "value": 4,
+     "tone": "blue"
+    },
+    {
+     "label": "Schools",
+     "value": 3,
+     "tone": "blue"
+    }
+   ],
+   "note": "Selected groups, 55 of the 112 courses. Grouping by StudyDex."
+  },
+  {
+   "type": "compare",
+   "title": "Online or classroom?",
+   "icon": "info",
+   "left": {
+    "title": "IS courses",
+    "icon": "check",
+    "tone": "green",
+    "value": "Online",
+    "points": [
+     "Start any time, alone",
+     "Exam: 75 percent, no limit on tries",
+     "FEMA keeps the record"
+    ]
+   },
+   "right": {
+    "title": "ICS-300 and 400",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "In class",
+    "points": [
+     "3 days and 2 days",
+     "Booked through your state or agency",
+     "The teaching agency keeps the record"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Short courses, long courses",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "19",
+     "label": "courses take an hour or less",
+     "icon": "clock",
+     "tone": "green"
+    },
+    {
+     "value": "16 h",
+     "label": "is the longest: IS-995, new in May 2026",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "7",
+     "label": "courses make up the PDS certificate, 31 hours",
+     "icon": "check",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Which version counts?",
+   "text": "The letter is the edition: IS-100.b is an older IS-100.c. For grant-funded staff, FEMA accepts any version of IS-100, 200, 700 and 800."
+  }
+ ],
+ "sources": [
+  "NDEMU Independent Study course list and all 112 course pages (January 1, 2027)",
+  "NDEMU course brochure (December 29, 2026)",
+  "NDEMU ICS training page and FAQ"
+ ]
+}

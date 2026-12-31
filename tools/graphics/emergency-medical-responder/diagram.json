@@ -1,0 +1,48 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/emergency-medical-responder/diagram-render.webp",
+ "slug": "study-guides/first-aid-cpr/emergency-medical-responder",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "EMR level",
+ "title": "What an EMR may do, and what starts at EMT",
+ "subtitle": "National model. Your state can move the line in either direction",
+ "blocks": [
+  {
+   "type": "compare",
+   "left": {
+    "title": "EMR may do this",
+    "tone": "ok",
+    "points": [
+     "CPR and AED",
+     "Pressure, wound packing, tourniquet",
+     "Oxygen by nasal cannula or non-rebreather",
+     "Breaths with a bag-valve-mask",
+     "Naloxone spray or auto-injector",
+     "Simple splints, cervical collar",
+     "Blood pressure by hand"
+    ]
+   },
+   "right": {
+    "title": "Starts at EMT",
+    "tone": "warn",
+    "points": [
+     "Riding alone with the patient",
+     "Epinephrine auto-injector from the kit",
+     "Aspirin and oral glucose",
+     "Pulse oximeter, automatic blood pressure",
+     "Blood sugar test",
+     "Traction splint, long spine board",
+     "CPAP and inhaled drugs"
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "title": "The EMR's job ends at handover",
+   "text": "Treat what threatens life, then give the ambulance crew a clear report."
+  }
+ ],
+ "source": "National EMS Scope of Practice Model 2019, with Change Notices 1.0 and 2.0 (DOT HS 813 151)"
+}

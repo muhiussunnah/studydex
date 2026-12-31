@@ -1,0 +1,20 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/poam/infographic-render.webp","slug":"study-guides/it-cybersecurity/poam",
+"kicker":"POA&M","title":"POA&M: what may wait, and for how long","subtitle":"Plan of action and milestones: the list of open security gaps and the plan to close each one.",
+"hero":{"value":"180","label":"days to close a gap after a CMMC Conditional status date","note":"If it is not closed, the Conditional status expires. 32 CFR 170.21"},
+"sections":[
+{"type":"compare","title":"CMMC Level 2: may this gap wait?","icon":"law","left":{"title":"May wait, at 88 or more","tone":"green","points":["Requirements worth 1 point","Encryption in use that is not FIPS-validated (3.13.11)"]},"right":{"title":"May not wait","tone":"red","points":["Anything else worth 3 or 5 points","3.1.20, 3.1.22 and 3.12.4","3.10.3, 3.10.4 and 3.10.5"]}},
+{"type":"bars","title":"Days to fix a weakness at CMS","icon":"clock","unit":" days","max":365,"items":[
+{"label":"Critical","value":15,"tone":"red"},{"label":"High","value":30,"tone":"amber"},{"label":"Moderate","value":90,"tone":"cyan"},{"label":"Low","value":365,"tone":"blue"}],
+"note":"One agency's rule. The clock starts when the weakness is identified."},
+{"type":"table","title":"Four documents people mix up","icon":"layers","columns":["Document","The question it answers"],"rows":[
+["System security plan","How is this system protected?"],
+["POA&M","What is missing, and when is it fixed?"],
+["Operational plan of action","What broke after it was working?"],
+["Risk acceptance","What will we live with, and who agreed?"]]},
+{"type":"steps","title":"From finding to closed","icon":"check","items":[
+{"title":"Find it","text":"Scan, assessment, audit or incident.","icon":"alert"},
+{"title":"Write it","text":"Weakness, owner, resources, dates.","icon":"info"},
+{"title":"Get it reviewed","text":"The authorizing official agrees or asks for more.","icon":"law"},
+{"title":"Work the milestones","text":"Record delays. Never overwrite the first date.","icon":"clock"},
+{"title":"Test, then close","text":"Completed means fixed and tested.","icon":"check"}]}],
+"sources":["32 CFR 170.4, 170.16 and 170.21; OMB M-02-01","CMS POA&M Handbook; NIST SP 800-37 Rev. 2 and SP 800-53 Rev. 5"]}

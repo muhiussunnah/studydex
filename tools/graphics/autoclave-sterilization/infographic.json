@@ -1,0 +1,46 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/autoclave-sterilization/infographic-render.webp",
+ "slug": "study-guides/osha-safety/autoclave-sterilization",
+ "kicker": "Autoclave",
+ "title": "Autoclave cycles: which time for which load",
+ "subtitle": "Minimum times, what the tape really proves, and what never goes in.",
+ "hero": {"value": "30", "label": "minutes at 250 °F in a gravity autoclave, or 4 minutes at 270 °F with a prevacuum one: the minimum for wrapped instruments.", "note": "CDC guideline, Table 7"},
+ "sections": [
+  {"type": "table", "title": "Wrapped loads: minimum exposure", "icon": "clock",
+   "columns": ["Load", "Gravity 250 °F", "Gravity 270 °F", "Prevacuum 270 °F"],
+   "rows": [
+    ["Instruments", "30 min", "15 min", "4 min"],
+    ["Textile packs", "30 min", "25 min", "4 min"],
+    ["Utensils", "30 min", "15 min", "4 min"]],
+   "note": "CDC Table 7. Drying comes on top: 15 to 30 minutes for instruments in a gravity machine, 20 to 30 in a prevacuum one."},
+  {"type": "bars", "title": "Biohazard bags: six published times", "icon": "biohazard", "unit": " min", "max": 120,
+   "items": [
+    {"label": "UC San Diego, at least", "value": 30, "text": "30", "tone": "blue"},
+    {"label": "CDC, 10 lb of lab waste, at least", "value": 45, "text": "45", "tone": "blue"},
+    {"label": "Florida International University", "value": 50, "text": "50", "tone": "blue"},
+    {"label": "University of South Carolina, at least", "value": 60, "text": "60", "tone": "amber"},
+    {"label": "CDC, by load size, up to", "value": 90, "text": "90", "tone": "amber"},
+    {"label": "University of Illinois, up to", "value": 120, "text": "120", "tone": "red"}],
+   "note": "Minutes at 250 °F (121 °C); FIU names no temperature. Your state and your own spore tests decide what is enough."},
+  {"type": "table", "title": "What each check proves", "icon": "check",
+   "columns": ["Check", "It tells you", "How often"],
+   "rows": [
+    ["Printout or gauge", "Time, temperature, pressure", "Every cycle"],
+    ["Tape or strip", "The pack was in the heat", "Every pack"],
+    ["Air-removal test", "Prevacuum pump works", "Every day"],
+    ["Spore test", "Tough spores died", "At least weekly"]],
+   "note": "CDC guideline and CDC dental infection control. UC San Diego tests its waste autoclaves monthly."},
+  {"type": "table", "title": "Never put these in", "icon": "warning",
+   "columns": ["Item", "What can happen"],
+   "rows": [
+    ["Bleach and items soaked in it", "Toxic gas or fire"],
+    ["Solvents and other flammables", "Fire or explosion"],
+    ["Sealed bottles", "Burst under pressure"],
+    ["Radioactive material", "Has its own waste route"],
+    ["Bags that are not autoclave-rated", "Melt in the chamber"]],
+   "note": "Safety offices of UC San Diego, Illinois, FIU and Weill Cornell."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Striped tape is no proof", "text": "It changes color when it gets hot. It does not know for how long, or whether steam reached the middle."}
+ ],
+ "sources": ["CDC, Guideline for Disinfection and Sterilization in Healthcare Facilities, reviewed November 2026", "CDC, Environmental Infection Control Guidelines", "FDA reprocessing guidance, Appendix C; university safety offices"]
+}

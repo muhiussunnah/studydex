@@ -1,0 +1,134 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/combat-action-badge",
+ "kicker": "AR 600-8-22",
+ "title": "Combat Action Badge: what counts, what does not, how to ask",
+ "subtitle": "The test, the late request and the Master version on one page.",
+ "hero": {
+  "value": "2001",
+  "label": "September 18, 2001 is the earliest date an event can count for the Combat Action Badge",
+  "note": "The badge itself was approved on May 2, 2005."
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Counts or does not count",
+   "icon": "check",
+   "left": {
+    "title": "Can qualify",
+    "icon": "check",
+    "tone": "green",
+    "value": "In the fight",
+    "points": [
+     "Any branch, any job",
+     "Under hostile fire in person",
+     "An infantry Soldier on a corps staff",
+     "A member of another service assigned to an Army unit"
+    ]
+   },
+   "right": {
+    "title": "Not enough",
+    "icon": "alert",
+    "tone": "red",
+    "value": "In the area",
+    "points": [
+     "Serving in a combat zone",
+     "Campaign or battle credit",
+     "A Purple Heart by itself",
+     "An infantry Soldier in an infantry battalion"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Asking for a missing badge",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "DA Form 4187",
+     "text": "Choose Other in section III and name the badge."
+    },
+    {
+     "title": "Two sworn statements",
+     "text": "Give the date and what happened, with the distance."
+    },
+    {
+     "title": "One-page narrative",
+     "text": "Tie the event to the rule."
+    },
+    {
+     "title": "Orders and record",
+     "text": "Deployment orders and record brief, plus the DD Form 214 for veterans."
+    }
+   ],
+   "note": "Table H-1. Serving Soldiers also need the first general officer's endorsement."
+  },
+  {
+   "type": "table",
+   "title": "Who decides",
+   "icon": "shield",
+   "columns": [
+    "Your case",
+    "Approval authority"
+   ],
+   "rows": [
+    [
+     "Brigade or smaller, wartime authority delegated",
+     "Brigade commander level"
+    ],
+    [
+     "Unit above brigade",
+     "First general officer in the chain"
+    ],
+    [
+     "No delegated authority",
+     "HRC, Awards and Decorations Branch"
+    ],
+    [
+     "Home more than 12 months, or in a new command",
+     "HRC, through command channels"
+    ],
+    [
+     "Veteran or retiree",
+     "HRC, direct request by mail"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The Master Combat Action Badge",
+   "icon": "layers",
+   "items": [
+    {
+     "value": "CAB + 1",
+     "label": "Combat Action Badge and one expert badge: ESB, EIB or EFMB",
+     "icon": "check",
+     "tone": "green"
+    },
+    {
+     "value": "O-5",
+     "label": "lieutenant colonel in command, or higher, approves it",
+     "icon": "shield",
+     "tone": "blue"
+    },
+    {
+     "value": "2",
+     "label": "sets of orders to attach: combat badge and expert badge",
+     "icon": "layers",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "No deadline",
+   "text": "Paragraph 8-55 sets no time limit for Army badges, but the burden of proof stays with the Soldier.",
+   "icon": "info",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026: paragraphs 8-8, 8-11, 8-55; tables 8-2 and H-1"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/combat-action-badge/infographic.webp"
+}

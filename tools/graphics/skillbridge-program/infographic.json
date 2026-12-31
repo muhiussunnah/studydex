@@ -1,0 +1,214 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/skillbridge-program/infographic-render.webp",
+ "slug": "study-guides/veterans-benefits/skillbridge-program",
+ "kicker": "Leaving active duty",
+ "title": "How many days of SkillBridge you can get",
+ "subtitle": "The longest stay by service and rank, on the official chart of September 2026.",
+ "hero": {
+  "value": "180",
+  "label": "days is the most the law allows. Most ranks now get fewer days than that",
+  "note": "The lowest limit on the chart is 60 days."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "E-1 to E-5, days",
+   "icon": "clock",
+   "max": 180,
+   "items": [
+    {
+     "label": "Coast Guard",
+     "value": 180,
+     "text": "180",
+     "tone": "blue"
+    },
+    {
+     "label": "Navy, with leave",
+     "value": 180,
+     "text": "180",
+     "tone": "navy"
+    },
+    {
+     "label": "Army",
+     "value": 120,
+     "text": "120",
+     "tone": "blue"
+    },
+    {
+     "label": "Marines, with leave",
+     "value": 120,
+     "text": "120",
+     "tone": "navy"
+    },
+    {
+     "label": "Air Force",
+     "value": 120,
+     "text": "120",
+     "tone": "blue"
+    },
+    {
+     "label": "Space Force",
+     "value": 120,
+     "text": "120",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "E-8, days",
+   "icon": "clock",
+   "max": 180,
+   "items": [
+    {
+     "label": "Coast Guard",
+     "value": 180,
+     "text": "180",
+     "tone": "blue"
+    },
+    {
+     "label": "Navy, with leave",
+     "value": 120,
+     "text": "120",
+     "tone": "navy"
+    },
+    {
+     "label": "Space Force",
+     "value": 120,
+     "text": "120",
+     "tone": "blue"
+    },
+    {
+     "label": "Marines, with leave",
+     "value": 90,
+     "text": "90",
+     "tone": "navy"
+    },
+    {
+     "label": "Army",
+     "value": 60,
+     "text": "60",
+     "tone": "blue"
+    },
+    {
+     "label": "Air Force",
+     "value": 60,
+     "text": "60",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "O-5, days",
+   "icon": "clock",
+   "max": 180,
+   "items": [
+    {
+     "label": "Coast Guard",
+     "value": 180,
+     "text": "180",
+     "tone": "blue"
+    },
+    {
+     "label": "Navy, with leave",
+     "value": 90,
+     "text": "90",
+     "tone": "navy"
+    },
+    {
+     "label": "Marines, with leave",
+     "value": 90,
+     "text": "90",
+     "tone": "blue"
+    },
+    {
+     "label": "Space Force",
+     "value": 90,
+     "text": "90",
+     "tone": "navy"
+    },
+    {
+     "label": "Army",
+     "value": 60,
+     "text": "60",
+     "tone": "blue"
+    },
+    {
+     "label": "Air Force",
+     "value": 60,
+     "text": "60",
+     "tone": "navy"
+    }
+   ],
+   "note": "With leave: terminal leave and permissive TDY are counted inside the number."
+  },
+  {
+   "type": "table",
+   "title": "Who pays what",
+   "icon": "dollar",
+   "columns": [
+    "Cost",
+    "Who"
+   ],
+   "rows": [
+    [
+     "Pay, housing and food allowance",
+     "The military, as before"
+    ],
+    [
+     "Wages from the employer",
+     "Not allowed until terminal leave"
+    ],
+    [
+     "Travel and rent",
+     "You, unless every participant is covered"
+    ],
+    [
+     "The training itself",
+     "Free or nearly free"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Plan it backwards",
+   "icon": "check",
+   "items": [
+    {
+     "title": "12 months out",
+     "text": "Start transition (TAP) counseling.",
+     "icon": "clock"
+    },
+    {
+     "title": "9 to 12 months out",
+     "text": "Look for an approved employer. Get the acceptance letter.",
+     "icon": "list"
+    },
+    {
+     "title": "Before the start",
+     "text": "Submit in your service's system and wait for approval.",
+     "icon": "check"
+    },
+    {
+     "title": "180 days out",
+     "text": "The first day the law allows you to start.",
+     "icon": "info"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The commander decides",
+   "text": "SkillBridge is not a right. It can be refused, shortened or ended early, and a member who reenlists has to leave the program."
+  }
+ ],
+ "sources": [
+  "DoW SkillBridge rank chart, September 2026",
+  "10 U.S.C. 1143(e); DoD Instruction 1322.29",
+  "AR 600-81; NAVADMIN 064/23; MARADMIN 280/24; AFI 36-2671; SPFI 36-2672; ALCOAST 202/26"
+ ]
+}

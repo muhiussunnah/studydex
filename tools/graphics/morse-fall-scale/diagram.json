@@ -1,0 +1,13 @@
+{"file": "F:/ubersuggest/studydex-cf/tools/graphics/morse-fall-scale/diagram-render.webp", "slug": "study-guides/anatomy-nursing/morse-fall-scale", "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "Fall risk score", "title": "Morse Fall Scale: where high risk starts",
+ "subtitle": "Same scale, 0 to 125 points, six published lines. Each bar shows the totals that count as high risk",
+ "blocks": [
+  {"type": "ranges", "min": 0, "max": 125, "items": [
+   {"label": "Ob-gyn ward study, 2024", "lo": 40, "hi": 125, "tone": "teal", "text": "40+"},
+   {"label": "VA inpatient study, 2026", "lo": 45, "hi": 125, "tone": "teal", "text": "45+"},
+   {"label": "MedStar Good Samaritan flyer", "lo": 46, "hi": 125, "tone": "teal", "text": "46+"},
+   {"label": "Bronson hospitals policy", "lo": 50, "hi": 125, "tone": "warn", "text": "50+"},
+   {"label": "Sample in the scale handout", "lo": 51, "hi": 125, "tone": "warn", "text": "51+"},
+   {"label": "Univ. of Toledo unit, 2026", "lo": 70, "hi": 125, "tone": "bad", "text": "70+, or a red flag"}]},
+  {"type": "callout", "label": "Read it like this:", "text": "A total of 50 is high risk at 40, 45, 46 and 50, but not at 51 or 70. Ask for your unit's line first.", "tone": "gray"}],
+ "source": "PLOS ONE 2024; Journal of Hospital Medicine 2026; hospital policies and flyer named above; scale handout adapted with permission (SAGE)"}

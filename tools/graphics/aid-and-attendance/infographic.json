@@ -1,0 +1,111 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/veterans-benefits/aid-and-attendance",
+ "kicker": "Veterans benefits",
+ "title": "Aid and Attendance, worked out",
+ "subtitle": "The yearly limit, the care costs and the savings rule in one example.",
+ "hero": {
+  "value": "41%",
+  "label": "of veterans on a VA pension receive the Aid and Attendance level",
+  "note": "50,730 of 123,261 veterans in fiscal year 2025, $21,969 a year on average"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Yearly limit with Aid and Attendance",
+   "icon": "dollar",
+   "max": 36000,
+   "items": [
+    {
+     "label": "Veteran, 1 dependent",
+     "value": 35730,
+     "text": "$35,730",
+     "tone": "blue"
+    },
+    {
+     "label": "Veteran alone",
+     "value": 30141,
+     "text": "$30,141",
+     "tone": "blue"
+    },
+    {
+     "label": "Surviving spouse, 1 child",
+     "value": 23107,
+     "text": "$23,107",
+     "tone": "green"
+    },
+    {
+     "label": "Surviving spouse alone",
+     "value": 19371,
+     "text": "$19,371",
+     "tone": "green"
+    }
+   ],
+   "note": "Effective December 1, 2026. VA pays the limit minus countable income."
+  },
+  {
+   "type": "steps",
+   "title": "Example: veteran and spouse with a home aide",
+   "icon": "percent",
+   "items": [
+    {
+     "title": "Income $32,000, care costs $18,000",
+     "text": "Social Security and an old employer's pension; nobody pays the aide back.",
+     "icon": "info"
+    },
+    {
+     "title": "Take off 5 percent of the basic limit",
+     "text": "5 percent of $23,662 is $1,183. So $16,817 of the care costs count.",
+     "icon": "percent"
+    },
+    {
+     "title": "Countable income: $15,183",
+     "text": "$32,000 minus $16,817.",
+     "icon": "layers"
+    },
+    {
+     "title": "Pension: $20,547 a year",
+     "text": "$35,730 minus $15,183, which is $1,712 a month.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "What counts toward the $169,593 limit",
+   "icon": "shield",
+   "left": {
+    "title": "Counts",
+    "icon": "alert",
+    "points": [
+     "Bank accounts, stocks, bonds",
+     "Vacation or rental property",
+     "One year of countable income",
+     "Your spouse's assets too"
+    ]
+   },
+   "right": {
+    "title": "Left out",
+    "icon": "check",
+    "points": [
+     "The home you live in",
+     "Your car",
+     "Ordinary household goods"
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "title": "Gifts before the claim",
+   "icon": "clock",
+   "tone": "amber",
+   "text": "VA looks back 36 months. Only the part of a gift that would have put you over the limit counts. Divided by $2,977, it gives the months without pension, up to five years."
+  }
+ ],
+ "sources": [
+  "VA pension rates effective December 1, 2026",
+  "38 CFR 3.272, 3.274 to 3.276, 3.352 (eCFR, December 29, 2026)",
+  "VBA Annual Benefits Report FY 2025, Pension"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/aid-and-attendance/infographic-render.webp"
+}

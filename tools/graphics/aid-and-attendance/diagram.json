@@ -1,0 +1,12 @@
+{"slug":"study-guides/veterans-benefits/aid-and-attendance","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"VA pension","title":"Four checks for Aid and Attendance","subtitle":"The first two and the last are the pension rules. The third is the care need.",
+"blocks":[{"row":[
+{"type":"steps","title":"All four must fit","items":[
+{"title":"Wartime service","text":"And a discharge that is not dishonorable."},
+{"title":"Age 65 or older, or disabled","text":"Permanently and totally, or on Social Security disability."},
+{"title":"Daily help from another person","text":"Dressing, washing, eating, toilet, safety."},
+{"title":"Net worth up to $169,593","text":"Home and car are left out."}]},
+{"type":"table","title":"Yearly limit, minus your income","columns":["","Basic","Housebound","Aid and Att."],"rows":[["Veteran","$18,069","$22,081","$30,141"],["With 1 dependent","$23,662","$27,672","$35,730"],["Surviving spouse","$12,121","$14,813","$19,371"],["With 1 child","$15,863","$18,547","$23,107"]]}],"widths":[1,1.25]},
+{"type":"callout","tone":"ok","label":"Care costs lower the income VA counts","text":"The part above 5 percent of the basic limit is taken off, so high care bills often mean the full amount."}],
+"source":"VA pension eligibility and rate pages (effective December 1, 2026); 38 CFR 3.272(g) and 3.352.",
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/aid-and-attendance/diagram-render.webp"}

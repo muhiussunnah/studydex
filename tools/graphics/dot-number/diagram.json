@@ -1,0 +1,58 @@
+{
+ "kicker": "USDOT number",
+ "title": "Who needs a DOT number or an MC number",
+ "subtitle": "Seven common operations under the federal rules",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Operation",
+    "USDOT number",
+    "Operating authority (MC)"
+   ],
+   "rows": [
+    [
+     "Paid freight between states, any truck size",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Own goods between states, 10,001 lb or more",
+     "Yes",
+     "No"
+    ],
+    [
+     "Own tools in a pickup under 10,001 lb, no trailer",
+     "No",
+     "No"
+    ],
+    [
+     "Paid livestock or raw farm produce, 10,001 lb or more",
+     "Yes",
+     "No"
+    ],
+    [
+     "Any placarded hazmat between states",
+     "Yes",
+     "Only if for hire"
+    ],
+    [
+     "Work inside one state only",
+     "Depends on the state",
+     "No federal authority"
+    ],
+    [
+     "Freight broker with no trucks",
+     "Yes, as its ID",
+     "Yes, broker authority"
+    ]
+   ]
+  }
+ ],
+ "source": "49 CFR 385.301T, 390.5T, 390.19T and 365.101T; 49 U.S.C. 13506; 91 FR 23144.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-number/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/dot-number",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide"
+}

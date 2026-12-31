@@ -1,0 +1,58 @@
+{
+ "kicker": "Hazmat endorsement",
+ "title": "Five steps to the H on your license",
+ "subtitle": "Some states put the TSA check before the test, others after it",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Hold a CDL",
+     "text": "You cannot get H on a learner permit. Interstate drivers must be 21."
+    },
+    {
+     "title": "Finish training",
+     "text": "Theory course from a provider on the federal registry. First-time H only."
+    },
+    {
+     "title": "Pass the test",
+     "text": "80 percent. Often 30 questions, so 24 right."
+    },
+    {
+     "title": "Clear TSA",
+     "text": "Application, fingerprints and fee, at least 60 days ahead."
+    },
+    {
+     "title": "Get the H",
+     "text": "The state adds it. Renew the check every 5 years or less."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "80%",
+     "label": "to pass the knowledge test",
+     "tone": "ok"
+    },
+    {
+     "value": "$88.25",
+     "label": "standard TSA fee",
+     "tone": "teal"
+    },
+    {
+     "value": "$41.00",
+     "label": "TSA fee with a TWIC, in listed states",
+     "tone": "teal"
+    }
+   ]
+  }
+ ],
+ "source": "49 CFR 380.609, 383.93, 383.135, 383.141, 391.11; TSA hazmat endorsement page (fee from October 1, 2026).",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hazmat-practice-test/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/hazmat-practice-test",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide"
+}

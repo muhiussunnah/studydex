@@ -1,0 +1,63 @@
+{
+ "kicker": "Article 15",
+ "title": "Three levels, three price tags",
+ "subtitle": "Most an enlisted Soldier can receive at each level of an Army Article 15",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Punishment",
+    "Summarized",
+    "Company grade (O-3 or below)",
+    "Field grade (O-4 or above)"
+   ],
+   "rows": [
+    [
+     "Extra duty",
+     "14 days",
+     "14 days",
+     "45 days"
+    ],
+    [
+     "Restriction",
+     "14 days",
+     "14 days",
+     "60 days"
+    ],
+    [
+     "Loss of pay",
+     "None",
+     "7 days' pay",
+     "Half a month's pay, 2 months"
+    ],
+    [
+     "Reduction, E-4 and below",
+     "None",
+     "One grade",
+     "Down to E-1"
+    ],
+    [
+     "Reduction, E-5 and E-6",
+     "None",
+     "None",
+     "One grade"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "They overlap:",
+   "text": "extra duty and restriction run together and stop at the extra duty limit, so 45 days, not 105."
+  }
+ ],
+ "source": "Army Regulation 27-10 (January 8, 2025), para 3-16 and Table 3-1",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/article-15/diagram-render.webp",
+ "slug": "study-guides/military-standards/article-15",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

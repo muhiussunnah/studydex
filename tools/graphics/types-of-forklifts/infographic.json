@@ -1,0 +1,43 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/types-of-forklifts/infographic-render.webp",
+ "slug": "study-guides/osha-safety/types-of-forklifts",
+ "kicker": "Types of forklifts",
+ "title": "Seven classes. One question: may you drive it?",
+ "subtitle": "How OSHA's training rule treats a different truck, and where each truck may go.",
+ "hero": {"value": "3", "label": "years is the longest an operator may go without a new performance evaluation.", "note": "29 CFR 1910.178(l)(4)(iii). Some events call for one sooner."},
+ "sections": [
+  {"type": "compare", "title": "Same type or another type?", "icon": "layers",
+   "left": {"title": "Same type, other maker", "icon": "check", "tone": "green", "points": ["No new training just because the brand changed", "Extra training only if controls, stability or the workplace differ"]},
+   "right": {"title": "Another type of truck", "icon": "alert", "tone": "red", "points": ["Training on that truck comes first", "Then an evaluation on it", "Example: from a sit-down truck to a rough terrain truck"]},
+   "note": "OSHA letters of June 15 and October 8, 1999, and 1910.178(l)(4)(ii)(D)."},
+  {"type": "table", "title": "Which letters may go where", "icon": "law",
+   "columns": ["Place", "Trucks allowed"],
+   "rows": [
+    ["Ordinary warehouse, not hazardous", "D, E, G, LP or a safer type"],
+    ["Flammable liquid in sealed containers", "DS, ES, GS, LPS or safer"],
+    ["Flammable vapor only after a leak", "DY, EE, EX"],
+    ["Flammable vapor in normal work", "EX only"],
+    ["Grain or flour dust in the air", "EX only"],
+    ["Hydrogen or acetylene in the air", "No powered truck"]],
+   "note": "Our summary of 1910.178(c)(2). Your employer classifies the area, not the driver."},
+  {"type": "steps", "title": "Five things that bring you back to training", "icon": "clock",
+   "items": [
+    {"title": "Someone saw you drive unsafely", "text": "One observation is enough."},
+    {"title": "An accident or a near miss", "text": "Damage is not needed. A near miss counts."},
+    {"title": "A poor evaluation", "text": "Whenever it happens, not only in year three."},
+    {"title": "A different type of truck", "text": "Moving from a pallet truck to a reach truck, for example."},
+    {"title": "A changed workplace", "text": "New racks, a new ramp, new loads."}],
+   "note": "1910.178(l)(4)(ii)(A) to (E). Examples by StudyDex."},
+  {"type": "table", "title": "What the training record must show", "icon": "check",
+   "columns": ["Item", "Why it matters to you"],
+   "rows": [
+    ["Your name", "It is about you, not your crew"],
+    ["Date of the training", "Before you drive on your own"],
+    ["Date of the evaluation", "The three years count from here"],
+    ["Who trained or evaluated you", "They need knowledge and experience"]],
+   "note": "1910.178(l)(6). The rule asks the employer to certify. It names no state license."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Under 18", "text": "Federal child labor law bars workers under 18 from operating a high-lift truck such as a forklift: Hazardous Occupations Order 7, 29 CFR 570.58."}
+ ],
+ "sources": ["29 CFR 1910.178 and 29 CFR 570.58, eCFR current to December 29, 2026", "OSHA letters of interpretation, June 15 and October 8, 1999"]
+}

@@ -1,0 +1,56 @@
+{
+ "kicker": "AWOL, Article 86",
+ "title": "Day 4 and day 31 are the two big steps",
+ "subtitle": "Most confinement for one absence offense, in months",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " mo",
+   "max": 18,
+   "items": [
+    {
+     "label": "Up to 3 days away",
+     "value": 1,
+     "text": "1 month",
+     "tone": "teal"
+    },
+    {
+     "label": "Left guard or watch",
+     "value": 3,
+     "text": "3 months",
+     "tone": "teal"
+    },
+    {
+     "label": "More than 3, up to 30 days",
+     "value": 6,
+     "text": "6 months",
+     "tone": "warn"
+    },
+    {
+     "label": "More than 30 days",
+     "value": 12,
+     "text": "12 months",
+     "tone": "bad"
+    },
+    {
+     "label": "More than 30 days, apprehended",
+     "value": 18,
+     "text": "18 months",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "How days count:",
+   "text": "76 hours is four days, because every started block of 24 hours counts as one."
+  }
+ ],
+ "source": "Manual for Courts-Martial (2024 edition), Part IV, paragraph 10",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/awol/diagram-render.webp",
+ "slug": "study-guides/military-standards/awol",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

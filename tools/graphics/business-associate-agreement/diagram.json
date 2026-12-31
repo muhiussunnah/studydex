@@ -1,0 +1,70 @@
+{
+ "kicker": "DO I NEED A BAA?",
+ "title": "Three yes answers mean the agreement comes first",
+ "subtitle": "One no, and no business associate agreement is needed for that company",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Outside your workforce?",
+     "text": "Employees, volunteers and trainees do not sign one"
+    },
+    {
+     "title": "Needs patient information?",
+     "text": "To make, receive, keep or send it"
+    },
+    {
+     "title": "Doing a job for you?",
+     "text": "Treating the patient does not count"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five vendors, run through the test",
+   "columns": [
+    "Vendor",
+    "Where it stops",
+    "BAA?"
+   ],
+   "highlight": [
+    0,
+    1
+   ],
+   "rows": [
+    [
+     "Cloud host that stores patient files",
+     "It does not stop: three yes answers",
+     "Yes"
+    ],
+    [
+     "Shredding company for patient files",
+     "It does not stop",
+     "Yes"
+    ],
+    [
+     "Lab or specialist treating the patient",
+     "Question 3: treatment",
+     "No"
+    ],
+    [
+     "Parcel carrier with a sealed box",
+     "Question 2: only transports it",
+     "No"
+    ],
+    [
+     "Office cleaning crew",
+     "Question 2: usually no patient information",
+     "Usually no"
+    ]
+   ]
+  }
+ ],
+ "source": "45 CFR 160.103; HIPAA Omnibus Rule, 78 FR 5566 (2013); HHS FAQ 243",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/business-associate-agreement/diagram-render.webp",
+ "slug": "study-guides/health-medicine/business-associate-agreement",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

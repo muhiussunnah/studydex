@@ -1,0 +1,63 @@
+{
+ "kicker": "DOT physical",
+ "title": "What happens at a DOT physical",
+ "subtitle": "The five parts of the exam, in the order of the federal form",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Your health history",
+     "text": "32 yes-or-no questions, your medicines and past surgery. You sign it."
+    },
+    {
+     "title": "Measurements",
+     "text": "Pulse, blood pressure, height and weight, and a urine sample."
+    },
+    {
+     "title": "Vision and hearing",
+     "text": "20/40 in each eye, 70 degrees of side vision, a whisper from 5 feet."
+    },
+    {
+     "title": "Body check",
+     "text": "14 body systems, among them heart, lungs, spine, reflexes and gait."
+    },
+    {
+     "title": "The decision",
+     "text": "Qualified, qualified for a shorter time, pending, or not qualified."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Result of the exam",
+    "What it means for you"
+   ],
+   "rows": [
+    [
+     "Qualified",
+     "A certificate for up to 24 months"
+    ],
+    [
+     "Qualified, with monitoring",
+     "A certificate for a shorter time, such as 12, 6 or 3 months"
+    ],
+    [
+     "Determination pending",
+     "45 days to bring the missing information"
+    ],
+    [
+     "Not qualified",
+     "No driving where the card is needed. Earlier certificates are void"
+    ]
+   ]
+  }
+ ],
+ "source": "Medical Examination Report Form MCSA-5875; 49 CFR 391.41 and 391.43.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-physical-requirements/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/dot-physical-requirements",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide"
+}

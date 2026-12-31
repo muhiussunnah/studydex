@@ -1,0 +1,20 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cage-code/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/cage-code",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "CAGE CODE",
+ "title": "CAGE, NCAGE, UEI or DoDAAC? Count the characters",
+ "subtitle": "The length and the first and last characters tell you which identifier you are looking at.",
+ "blocks": [
+  {"type": "table", "title": "What the code looks like and where to check it",
+   "columns": ["Characters", "Pattern", "It is a", "Identifies", "Check it at"],
+   "rows": [
+    ["5", "Number first and last, as in 2A345", "CAGE code", "One entity at one U.S. address", "cage.dla.mil"],
+    ["5", "Letter first or last, as in K2345", "NCAGE code", "An entity outside the U.S.", "NSPA tool"],
+    ["6", "Letters and numbers", "DoDAAC", "A DoD office or unit", "DLA, DAASINQ"],
+    ["12", "Never O, I or a leading zero", "UEI", "An entity in SAM.gov", "sam.gov"],
+    ["13 to 17", "Starts with a 6-character office code", "Contract number", "One contract or order", "sam.gov"]
+   ], "highlight": [0]}
+ ],
+ "source": "FAR 2.101, 4.1603 and 52.204-16; DoD 4100.39-M volume 7; GSA UEI validation code"
+}

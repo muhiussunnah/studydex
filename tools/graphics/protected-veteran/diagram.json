@@ -1,0 +1,76 @@
+{
+ "slug": "study-guides/government-civics/protected-veteran",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Protected veteran",
+ "title": "When service dates alone are enough",
+ "subtitle": "Active duty in a green period makes you a wartime veteran under VEVRAA, with or without a deployment",
+ "blocks": [
+  {
+   "type": "ranges",
+   "unit": "",
+   "min": 1940,
+   "max": 2030,
+   "items": [
+    {
+     "label": "World War II",
+     "lo": 1941.93,
+     "hi": 1947,
+     "text": "Dec 7, 1941 to Dec 31, 1946",
+     "tone": "ok"
+    },
+    {
+     "label": "Gap",
+     "lo": 1947,
+     "hi": 1950.48,
+     "text": "Jan 1, 1947 to June 26, 1950",
+     "tone": "bad"
+    },
+    {
+     "label": "Korean conflict",
+     "lo": 1950.48,
+     "hi": 1955.08,
+     "text": "June 27, 1950 to Jan 31, 1955",
+     "tone": "ok"
+    },
+    {
+     "label": "Gap ",
+     "lo": 1955.08,
+     "hi": 1964.59,
+     "text": "Feb 1, 1955 to Aug 4, 1964*",
+     "tone": "bad"
+    },
+    {
+     "label": "Vietnam era",
+     "lo": 1964.59,
+     "hi": 1975.35,
+     "text": "Aug 5, 1964 to May 7, 1975",
+     "tone": "ok"
+    },
+    {
+     "label": "Gap  ",
+     "lo": 1975.35,
+     "hi": 1990.58,
+     "text": "May 8, 1975 to Aug 1, 1990",
+     "tone": "bad"
+    },
+    {
+     "label": "Persian Gulf War",
+     "lo": 1990.58,
+     "hi": 2027,
+     "text": "Aug 2, 1990 to today",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "bad",
+   "label": "In a red gap:",
+   "text": "you need a campaign badge, an Armed Forces Service Medal, a service-connected disability, or a release within three years."
+  }
+ ],
+ "source": "38 U.S.C. 101; 41 CFR 60-300.2; OFCCP infographic (2016). *Service in Vietnam counts from Nov 1, 1955.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/protected-veteran/diagram-render.webp"
+}

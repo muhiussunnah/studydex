@@ -1,0 +1,106 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/navy-cross",
+ "kicker": "Navy Cross",
+ "title": "Navy Cross: how the law changed",
+ "subtitle": "The award of 1919 is not the award of today. Each step comes from the statute itself.",
+ "hero": {
+  "value": "1919",
+  "label": "Congress created the Navy Cross on February 4, 1919",
+  "note": "Public Law 253, 65th Congress. Until 1942 it could also reward distinguished service without combat."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "One award, five rules",
+   "icon": "law",
+   "columns": [
+    "Date",
+    "What changed"
+   ],
+   "rows": [
+    [
+     "February 4, 1919",
+     "Heroism or distinguished service; listed third, after the Distinguished Service Medal"
+    ],
+    [
+     "August 7, 1942",
+     "Only heroism against an armed enemy; listed second, after the Medal of Honor"
+    ],
+    [
+     "July 25, 1963",
+     "Three situations, including conflict with an opposing foreign force"
+    ],
+    [
+     "April 20, 2018",
+     "The Secretary of the Navy awards it in the name of the President"
+    ],
+    [
+     "February 1, 2019",
+     "Section 6242 of Title 10 becomes section 8292"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The three situations that count",
+   "icon": "shield",
+   "items": [
+    {
+     "title": "Action against an enemy",
+     "text": "An enemy of the United States.",
+     "icon": "shield"
+    },
+    {
+     "title": "Conflict with an opposing foreign force",
+     "text": "Military operations without a declared war count too.",
+     "icon": "shield"
+    },
+    {
+     "title": "Serving with friendly foreign forces",
+     "text": "In an armed conflict in which the United States is not a party.",
+     "icon": "shield"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The clock",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "3 years",
+     "label": "for a superior to submit the recommendation",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "5 years",
+     "label": "for the award to be made",
+     "icon": "clock",
+     "tone": "amber"
+    },
+    {
+     "value": "2 years",
+     "label": "more, if a timely recommendation was lost",
+     "icon": "clock",
+     "tone": "green"
+    }
+   ],
+   "note": "10 USC 8298. After that, a Member of Congress can ask for a review under 10 USC 1130."
+  },
+  {
+   "type": "fact",
+   "title": "One cross per person",
+   "text": "The law allows one Navy Cross. Each later act is marked with a device on the same ribbon, not with a second medal.",
+   "icon": "info",
+   "tone": "blue"
+  }
+ ],
+ "sources": [
+  "40 Stat. 1056 (1919); 56 Stat. 743 (1942)",
+  "10 USC 8292, 8297, 8298 and 1130",
+  "Executive Order 13830, April 20, 2018"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/navy-cross/infographic.webp"
+}

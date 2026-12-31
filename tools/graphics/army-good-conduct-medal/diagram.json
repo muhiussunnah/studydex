@@ -1,0 +1,67 @@
+{
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide",
+ "slug": "study-guides/military-standards/army-good-conduct-medal",
+ "kicker": "Army Good Conduct Medal",
+ "title": "One award for every 3 years",
+ "subtitle": "Earliest dates with unbroken enlisted active duty, and the clasp for each award",
+ "blocks": [
+  {
+   "type": "timeline",
+   "start": 0,
+   "end": 19,
+   "format": "Year {v}",
+   "items": [
+    {
+     "at": 3,
+     "label": "1st: medal, no clasp"
+    },
+    {
+     "at": 6,
+     "label": "2nd: bronze, 2 loops"
+    },
+    {
+     "at": 9,
+     "label": "3rd: bronze, 3 loops"
+    },
+    {
+     "at": 12,
+     "label": "4th: bronze, 4 loops"
+    },
+    {
+     "at": 15,
+     "label": "5th: bronze, 5 loops"
+    },
+    {
+     "at": 18,
+     "label": "6th: silver, 1 loop",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "The clock keeps running",
+    "tone": "ok",
+    "points": [
+     "Discharge for immediate reenlistment",
+     "A flag or an Article 15, unless the commander disqualifies you",
+     "A move to a new unit"
+    ]
+   },
+   "right": {
+    "title": "The clock starts again",
+    "tone": "bad",
+    "points": [
+     "Court-martial conviction: the day after the sentence ends",
+     "Commander's written disqualification",
+     "More than 24 hours between two enlistments"
+    ]
+   }
+  }
+ ],
+ "source": "AR 600-8-22, May 11, 2026, paragraphs 4-5 to 4-8 and table E-2",
+ "file": "F:/ubersuggest/studydex-cf/public/guides/army-good-conduct-medal/diagram.webp"
+}

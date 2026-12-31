@@ -1,0 +1,117 @@
+{
+ "kicker": "HIPAA contracts",
+ "title": "The business associate agreement on one page",
+ "subtitle": "Who signs with whom, what has to be in it, and the dates that matter in 2027.",
+ "hero": {
+  "value": "13",
+  "label": "terms a BAA must contain",
+  "note": "45 CFR 164.504(e)(2) and 164.314(a)(2), overlaps removed. The count is ours."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "The chain: each link signs with the next one",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Covered entity",
+     "text": "A clinic, hospital or health plan. Signs with its vendor."
+    },
+    {
+     "title": "Business associate",
+     "text": "The vendor. Signs with the clinic, and with its own subcontractor."
+    },
+    {
+     "title": "Subcontractor",
+     "text": "Signs with the vendor. The clinic is not a party."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The 13 terms in four groups",
+   "icon": "check",
+   "columns": [
+    "Group",
+    "What the text must cover"
+   ],
+   "rows": [
+    [
+     "Limits (2)",
+     "Permitted uses; no other use"
+    ],
+    [
+     "Protection (4)",
+     "Safeguards; breach reports; security incident reports; subcontractors"
+    ],
+    [
+     "Patients (4)",
+     "Copies; corrections; disclosure log; delegated duties"
+    ],
+    [
+     "Control (3)",
+     "Records open to HHS; return or destroy; right to terminate"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The breach clock",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "60",
+     "label": "calendar days at most: vendor tells you",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "60",
+     "label": "calendar days at most: you tell patients",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "If the vendor acts as your agent, its discovery date can start your clock too. Agree on fewer days."
+  },
+  {
+   "type": "table",
+   "title": "When must an old agreement be updated?",
+   "icon": "info",
+   "columns": [
+    "Agreement",
+    "Deadline"
+   ],
+   "rows": [
+    [
+     "In use before Nov. 19, 2026, left unchanged from Jan. 19 to July 19, 2027",
+     "Next change after that, by Jan. 18, 2028"
+    ],
+    [
+     "Changed between Jan. 19 and July 19, 2027",
+     "July 19, 2027"
+    ],
+    [
+     "Signed on or after Nov. 19, 2026",
+     "July 19, 2027"
+    ]
+   ],
+   "note": "45 CFR 164.532(e). The new 15-day limit for patients' records applies from July 19, 2027 in every case."
+  },
+  {
+   "type": "fact",
+   "title": "No paper, still bound",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "A vendor that handles patient information is a business associate even if nobody signed. The missing agreement is a violation of its own."
+  }
+ ],
+ "sources": [
+  "45 CFR 160.103, 164.314, 164.404, 164.410, 164.504",
+  "HHS sample provisions (Jan. 25, 2013)",
+  "HHS, 91 FR 74848 (Nov. 19, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/business-associate-agreement/infographic-render.webp",
+ "slug": "study-guides/health-medicine/business-associate-agreement",
+ "brand": "studydex"
+}

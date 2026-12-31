@@ -1,0 +1,13 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/social-engineering/diagram-render.webp","slug":"study-guides/it-cybersecurity/social-engineering","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"Social engineering","title":"Name the attack by how it reached you",
+"subtitle":"Two questions sort almost every case: which channel, and was it meant for you?",
+"blocks":[{"type":"table","columns":["How it reached you","Technique","First move"],"rows":[
+["E-mail or pop-up sent to many people","Phishing","Type the address yourself, then report"],
+["E-mail with your name, team or project","Spear phishing","Report to your security POC"],
+["E-mail aimed at a senior official","Whaling","Verify by phone, then report"],
+["Text message with a link","Smishing","Do not reply or tap; delete"],
+["Voice call that wants data or an install","Vishing","Hang up, call the known number"],
+["A stranger with a role and a story","Pretexting","Check with the organization directly"],
+["Someone who follows you through a badge door","Tailgating","Everyone badges in"],
+["A USB drive you found","Baiting","Give it to security or IT"]],"highlight":[]}],
+"source":"DISA Cyber Awareness Challenge 2026; CISA"}

@@ -1,0 +1,13 @@
+{"brand":"studydex","slug":"study-guides/veterans-benefits/gerd-va-rating","kicker":"Veterans benefits","title":"GERD and IBS ratings today","subtitle":"What VA looks for since May 19, 2024, and when the old rules still help.",
+"hero":{"value":"518,630","label":"ratings under the hiatal hernia code, the most common digestive code","note":"VBA Annual Benefits Report, fiscal year 2025: 29 percent of all digestive ratings"},
+"sections":[
+ {"type":"table","title":"GERD, code 7206","icon":"layers","columns":["Rating","Stricture and treatment"],"rows":[["80%","With aspiration, undernutrition or major weight loss, plus surgery or a feeding tube"],["50%","Dilated 3 or more times a year, or with steroids, or a stent"],["30%","Comes back, dilated once or twice a year"],["10%","Daily medicine controls trouble swallowing"],["0%","History only, no daily symptoms or medicine"]],"note":"Must show on a barium swallow, CT or endoscopy. Hiatal hernia uses the same levels."},
+ {"type":"stats","title":"IBS, code 7319: days with pain","icon":"clock","items":[
+  {"value":"30%","label":"at least one day a week in 3 months","icon":"clock","tone":"green"},{"value":"20%","label":"at least three days a month in 3 months","icon":"clock","tone":"blue"},{"value":"10%","label":"at least once in 3 months","icon":"clock","tone":"blue"},{"value":"2 of 6","label":"other signs are needed at every level","icon":"check","tone":"navy"}]},
+ {"type":"steps","title":"Which rules apply to you","icon":"law","items":[
+  {"title":"Filed on or after May 19, 2024","text":"Only the new criteria.","icon":"info"},
+  {"title":"Open on May 19, 2024","text":"Both versions are compared and the better one is used.","icon":"check"},
+  {"title":"Rated before that day","text":"The rating stays unless the condition itself improved.","icon":"shield"}]},
+ {"type":"compare","title":"Can two digestive ratings stand together?","icon":"percent","left":{"title":"GERD 7206 + IBS","icon":"check","value":"Possible","points":["7206 is not on the list of codes that may not be combined","Symptoms must not overlap"]},"right":{"title":"Hernia 7346 + IBS","icon":"alert","value":"One rating","points":["Both codes are on that list","VA rates the main problem and may go one level up"]}}],
+"sources":["38 CFR 4.112 to 4.114 (eCFR, December 29, 2026)","89 FR 19735 (March 20, 2024)","VBA Annual Benefits Report FY 2025"],
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/gerd-va-rating/infographic-render.webp"}

@@ -1,0 +1,33 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-an-aed/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/what-is-an-aed",
+ "kicker": "AED at work",
+ "title": "The AED on the wall: is it ready?",
+ "subtitle": "AED stands for automated external defibrillator. It only helps if somebody looks after it.",
+ "hero": {"value": "10%", "label": "lower chance of survival for every minute without defibrillation", "note": "American Red Cross. Ambulance crews need about six minutes on average."},
+ "sections": [
+  {"type": "steps", "title": "The monthly check", "icon": "check", "items": [
+    {"title": "Place", "text": "Visible, not blocked, sign still up."},
+    {"title": "Status light", "text": "It must show ready."},
+    {"title": "Condition", "text": "No damage and no dirt."},
+    {"title": "Pads", "text": "Plugged in and in date. Check the spare set too."},
+    {"title": "Battery", "text": "Read the expiration date."},
+    {"title": "Log", "text": "Name, date and result."}]},
+  {"type": "table", "title": "When is it time?", "icon": "clock", "columns": ["What", "How often"], "rows": [
+    ["Look at the unit", "Every month (Texas law, ZOLL advice)"],
+    ["Pads and battery", "By the printed date, often 2 to 5 years"],
+    ["Pads after a use", "At once, they are used only once"],
+    ["Practice drill", "Every year (GSA)"],
+    ["Team training", "At least every 2 years (GSA)"],
+    ["The whole AED", "About 5 to 15 years (GSA)"]]},
+  {"type": "table", "title": "Who must be told about your AED?", "icon": "info", "columns": ["State", "Tell"], "rows": [
+    ["California", "Local EMS agency"],
+    ["New York", "State health department"],
+    ["Texas", "Local EMS provider"],
+    ["Washington", "Local EMS organization"]],
+   "note": "Examples only. Look up the rule in your own state."},
+  {"type": "fact", "icon": "shield", "tone": "teal", "title": "Is an AED required?", "text": "Not in federal buildings, where the GSA program is voluntary. Not by the OSHA first aid standard. Yes on large passenger planes. State and city laws can ask for more."}
+ ],
+ "sources": ["FDA", "GSA Bulletin FMR C-2024-01", "American Red Cross", "Texas 779", "California 1797.196", "New York 3000-b", "RCW 70.54.310", "ZOLL"]
+}

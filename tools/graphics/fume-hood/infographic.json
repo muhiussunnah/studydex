@@ -1,0 +1,43 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fume-hood/infographic-render.webp",
+ "slug": "study-guides/osha-safety/fume-hood",
+ "kicker": "Lab safety",
+ "title": "Fume hood: check it, use it, know when it is the wrong box",
+ "subtitle": "The user side of a fume hood, from OSHA and university safety offices.",
+ "hero": {"value": "6", "label": "inches is how far behind the sash opening your work has to stay, at least.", "note": "OSHA QuickFacts 3407"},
+ "sections": [
+  {"type": "steps", "title": "Before you open a bottle", "icon": "check",
+   "items": [
+    {"title": "Look for a sign and a date", "text": "No \"Do Not Use\" tag, and a test sticker that is still current."},
+    {"title": "Read the airflow monitor", "text": "No display? A strip of tissue at the sash should pull inward."},
+    {"title": "Set the sash at the arrow or lower", "text": "Your face stays above the lower edge, never inside."},
+    {"title": "Clear the front and the slots", "text": "Work 6 inches in. Raise large equipment 2 inches."}],
+   "note": "OSHA QuickFacts 3407; Cornell and Weill Cornell EHS."},
+  {"type": "table", "title": "How one school grades a hood", "icon": "gauge",
+   "columns": ["Average air speed", "Grade", "What it means"],
+   "rows": [
+    ["Under 80 fpm", "Fail", "Hood closed until repaired"],
+    ["80 to 120 fpm", "Pass", "Best range"],
+    ["121 to 150 fpm", "Pass", "Faster than ideal"],
+    ["151 to 180 fpm", "Restricted", "No highly toxic chemicals"],
+    ["Over 180 fpm", "Fail", "Hood closed until repaired"]],
+   "note": "Weill Cornell Medicine, July 2026, sash at 18 inches. California requires 100 fpm on average. OSHA sets no number."},
+  {"type": "table", "title": "Wrong box, right box", "icon": "warning",
+   "columns": ["Your work", "Use this instead"],
+   "rows": [
+    ["Germs, blood, cell cultures", "Biological safety cabinet"],
+    ["Hot perchloric acid", "Perchloric acid hood with wash-down"],
+    ["Extremely toxic material", "Glove box, if EHS says so"],
+    ["Keeping a sample clean", "Clean bench, never for hazards"]],
+   "note": "CDC BMBL, 6th edition; UC San Diego; University of Washington."},
+  {"type": "steps", "title": "When the alarm sounds", "icon": "bell",
+   "items": [
+    {"title": "Check the sash", "text": "Bring it down to the arrow. Too wide an opening slows the air."},
+    {"title": "Close it and wait a moment", "text": "Then open it to working height again."},
+    {"title": "Still sounding? Stop", "text": "Close the sash, tag the hood and call EHS."}],
+   "note": "University of Washington EH&S. With very toxic material inside, close the sash and leave at once."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Not a trash can", "text": "Letting chemical waste evaporate in a hood is not disposal. OSHA's lab appendix advises against it, and Cornell calls it illegal."}
+ ],
+ "sources": ["OSHA QuickFacts 3407; 29 CFR 1910.1450, Appendix A", "Cal/OSHA, 8 CCR 5154.1", "Weill Cornell, Cornell, University of Washington and UC San Diego safety offices"]
+}

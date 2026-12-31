@@ -57,3 +57,7 @@ yarn-error.log*
 # kept on the owner's computer only: deleted pages and raw traffic data
 /tools/pruned/
 /tools/data/bing-pages-12m.json
+
+# Intermediate renders: the published copies are in public/guides, the sources next to them.
+tools/graphics/**/*.png
+tools/graphics/**/*-render.webp

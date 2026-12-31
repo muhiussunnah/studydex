@@ -1,0 +1,9 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/avpu/diagram-render.webp","slug":"study-guides/first-aid-cpr/avpu","size":"wide","brand_name":"StudyDex","site":"studydex.io","kicker":"AVPU scale","title":"Four letters, tested from the top down","subtitle":"Stop at the first level that gets a response and write down that letter",
+"blocks":[
+{"type":"table","columns":["Letter","What you do","What you see","Next"],"rows":[
+["A  Alert","Nothing yet, just look","Eyes open, talks to you","Ask the 4 questions"],
+["V  Voice","Speak or shout","Opens eyes, groans or moves","Call 911"],
+["P  Pain","Trained staff: firm pressure","Pulls away or moves","Call 911"],
+["U  Unresponsive","All of the above","No reaction at all","Call 911, check breathing"]]},
+{"type":"callout","tone":"warn","title":"Unresponsive and not breathing, or only gasping?","text":"Start CPR and use an AED."}],
+"source":"American Red Cross first aid steps; Royal College of Physicians, NEWS2 report (2017)"}

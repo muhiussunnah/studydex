@@ -1,0 +1,55 @@
+{
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide",
+ "slug": "study-guides/military-standards/army-achievement-medal",
+ "kicker": "Army Achievement Medal",
+ "title": "How an AAM recommendation moves",
+ "subtitle": "From the first draft to the Soldier's record, in peacetime",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Recommender",
+     "text": "Saw the work or was senior in grade. Never the Soldier."
+    },
+    {
+     "title": "Personnel check",
+     "text": "A flagged Soldier cannot be recommended."
+    },
+    {
+     "title": "Commanders",
+     "text": "Endorse it, or suggest a higher or lower award."
+    },
+    {
+     "title": "LTC or above",
+     "text": "Approves, downgrades or disapproves."
+    },
+    {
+     "title": "Orders",
+     "text": "Order and certificate go into the record."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "60 days",
+     "label": "goal for a decision inside the unit"
+    },
+    {
+     "value": "2 years",
+     "label": "to get the recommendation into channels"
+    },
+    {
+     "value": "1 year",
+     "label": "to ask for reconsideration"
+    }
+   ]
+  }
+ ],
+ "source": "AR 600-8-22, May 11, 2026, paragraphs 1-14, 1-16, 3-5 and 3-21, tables 3-3 and D-1",
+ "file": "F:/ubersuggest/studydex-cf/public/guides/army-achievement-medal/diagram.webp"
+}

@@ -1,0 +1,178 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-jrotc/infographic-render.webp",
+ "slug": "study-guides/military-standards/what-is-jrotc",
+ "brand": "studydex",
+ "kicker": "JROTC explained",
+ "title": "What JROTC is, in one view",
+ "subtitle": "For students and parents: the meaning, the class, the size and the rules.",
+ "hero": {
+  "value": "0",
+  "label": "years of military service are owed after JROTC.",
+  "note": "Congressional Research Service, IF11313, March 12, 2026"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "What the letters mean",
+   "icon": "info",
+   "columns": [
+    "Letter",
+    "Word",
+    "In plain words"
+   ],
+   "rows": [
+    [
+     "J",
+     "Junior",
+     "High school, not college"
+    ],
+    [
+     "R",
+     "Reserve",
+     "Goes back to an Army law of 1916"
+    ],
+    [
+     "O",
+     "Officers'",
+     "History only. No officer rank is earned"
+    ],
+    [
+     "T",
+     "Training",
+     "Lessons, drill and fitness"
+    ],
+    [
+     "C",
+     "Corps",
+     "Said like \"core\": an organized group"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Students in JROTC by service, fiscal year 2025",
+   "icon": "layers",
+   "unit": "",
+   "max": 285000,
+   "items": [
+    {
+     "label": "Army",
+     "value": 285000,
+     "text": "285,000",
+     "tone": "green"
+    },
+    {
+     "label": "Air Force",
+     "value": 91280,
+     "text": "91,280",
+     "tone": "blue"
+    },
+    {
+     "label": "Navy",
+     "value": 81850,
+     "text": "81,850",
+     "tone": "navy"
+    },
+    {
+     "label": "Marine Corps",
+     "value": 29000,
+     "text": "29,000",
+     "tone": "red"
+    },
+    {
+     "label": "Space Force",
+     "value": 1100,
+     "text": "1,100",
+     "tone": "cyan"
+    }
+   ],
+   "note": "3,475 units in all. The Coast Guard has a small program that this count leaves out."
+  },
+  {
+   "type": "steps",
+   "title": "What happens in the course",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Classroom",
+     "text": "Leadership, civics, history, health and a subject from the service, such as aerospace science.",
+     "icon": "info"
+    },
+    {
+     "title": "Drill and uniform",
+     "text": "Marching in step and wearing the uniform, often on one set day a week.",
+     "icon": "shield"
+    },
+    {
+     "title": "Fitness",
+     "text": "Exercise and health lessons.",
+     "icon": "spark"
+    },
+    {
+     "title": "Teams",
+     "text": "Color guard, drill team, marksmanship and field trips are extra activities.",
+     "icon": "layers"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Starting pay grade when a cadet enlists",
+   "icon": "percent",
+   "left": {
+    "title": "2 finished years",
+    "icon": "check",
+    "tone": "blue",
+    "value": "E-2",
+    "caption": "the least a service must give",
+    "points": [
+     "Department of Defense rule",
+     "Proof from the school is needed"
+    ]
+   },
+   "right": {
+    "title": "3 finished years",
+    "icon": "check",
+    "tone": "green",
+    "value": "E-3",
+    "caption": "a service may give it",
+    "points": [
+     "Army and Navy: yes",
+     "Air Force: yes, says a recruiter",
+     "Marine Corps: stays at E-2"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "Rules that protect students",
+   "icon": "law",
+   "items": [
+    {
+     "value": "48 hours",
+     "label": "for a school to report a misconduct claim against an instructor",
+     "icon": "clock",
+     "tone": "red"
+    },
+    {
+     "value": "4 years",
+     "label": "is the longest time between unit inspections",
+     "icon": "eye",
+     "tone": "blue"
+    },
+    {
+     "value": "5 years",
+     "label": "is the longest an instructor certificate lasts",
+     "icon": "shield",
+     "tone": "green"
+    }
+   ],
+   "note": "10 U.S.C. 2031(b)(2)"
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 2031",
+  "CRS IF11313",
+  "AR 601-210"
+ ]
+}

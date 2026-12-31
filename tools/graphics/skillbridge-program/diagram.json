@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/skillbridge-program/diagram-render.webp",
+ "slug": "study-guides/veterans-benefits/skillbridge-program",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Leaving active duty",
+ "title": "SkillBridge and terminal leave: who counts what",
+ "subtitle": "The last 180 days of an E-5 who keeps 30 days of terminal leave. Day 180 is the separation date",
+ "blocks": [
+  {
+   "type": "timeline",
+   "title": "Army: 120 days of SkillBridge, leave comes on top",
+   "start": 0,
+   "end": 180,
+   "format": "Day {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 30,
+     "label": "At work",
+     "tone": "navy"
+    },
+    {
+     "at": 30,
+     "to": 150,
+     "label": "SkillBridge, 120 days",
+     "tone": "ok"
+    },
+    {
+     "at": 150,
+     "to": 180,
+     "label": "30 days of leave",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Marine Corps: 120 days for both together",
+   "start": 0,
+   "end": 180,
+   "format": "Day {v}",
+   "items": [
+    {
+     "at": 0,
+     "to": 60,
+     "label": "At work",
+     "tone": "navy"
+    },
+    {
+     "at": 60,
+     "to": 150,
+     "label": "SkillBridge, 90 days",
+     "tone": "ok"
+    },
+    {
+     "at": 150,
+     "to": 180,
+     "label": "30 days of leave",
+     "tone": "warn"
+    }
+   ]
+  }
+ ],
+ "source": "DoW SkillBridge rank chart, September 2026; AR 600-81; MARADMIN 280/24; 10 U.S.C. 1143(e)"
+}

@@ -1,0 +1,12 @@
+{"slug":"study-guides/veterans-benefits/va-math-calculator","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"VA math","title":"Why 50 percent and 30 percent pay as 70, not 80","subtitle":"Each rating takes its share of what the rating before it left over. One rounding, at the end.",
+"blocks":[{"row":[
+ {"type":"steps","title":"The four steps","items":[
+  {"title":"Highest rating first","text":"50 percent. That leaves 50."},
+  {"title":"Next rating on the rest","text":"30 percent of 50 is 15."},
+  {"title":"Add the share","text":"50 + 15 = 65, the exact value."},
+  {"title":"Round once","text":"65 goes up to 70. VA pays the 70 percent rate."}]},
+ {"type":"table","title":"Five common pairs","columns":["Ratings","Added up","Exact value","VA pays"],"rows":[["10 + 10","20","19","20%"],["40 + 20","60","52","50%"],["50 + 30","80","65","70%"],["70 + 30","100","79","80%"],["70 + 50","120","85","90%"]],"highlight":[2]}],"widths":[1,1.15]},
+ {"type":"callout","tone":"ok","label":"Both arms or both legs rated?","text":"Combine that pair first, add 10 percent of its value, then treat it as one rating."}],
+"source":"38 CFR 4.25 with Table I, and 38 CFR 4.26. Pairs worked out with the same rule.",
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/va-math-calculator/diagram-render.webp"}

@@ -9,7 +9,7 @@ import { loadCalculators } from "./gems/load_calculators.mjs";
 const ROOT = "src/content/study-guides";
 const products = JSON.parse(fs.readFileSync("src/content/products.json", "utf8"));
 const redirects = JSON.parse(fs.readFileSync("src/config/slug-redirects.json", "utf8")).map((r) => r.source);
-const WIDGETS = new Set(["practice-quiz", "comparison-table", "step-flow", "timeline", "stat-slider", "svg-figure", "cui-marking-builder", "checklist-sorter", "lookup-finder", "decision-path", "date-planner", "quiz-set", "fill-builder", "score-calculator", "formula-calculator", "time-converter"]);
+const WIDGETS = new Set(["practice-quiz", "comparison-table", "step-flow", "timeline", "stat-slider", "svg-figure", "cui-marking-builder", "checklist-sorter", "lookup-finder", "decision-path", "date-planner", "quiz-set", "fill-builder", "score-calculator", "formula-calculator", "time-converter", "order-sorter", "va-ratings", "zulu-clock", "password-check", "signal-flags"]);
 const { calculatorProblems } = await loadCalculators();
 const onlyArg = process.argv.indexOf("--only");
 const only = onlyArg > -1 ? new Set(process.argv[onlyArg + 1].split(",")) : null;
@@ -30,8 +30,10 @@ for (const ref of all) {
 
 /** Checks the data of the interactive widgets, so a typo cannot ship a dead end. */
 function widgetProblems(w) {
-  const out = calculatorProblems(w); // tables, formulas, bands and cut-offs of the three calculators
+  const out = calculatorProblems(w); // score, formula, time, order-sorter, va-ratings, zulu-clock, password-check, signal-flags
   const x = w?.props ?? {};
+  // Badge colours: any other word leaves the badge without a colour.
+  if (["decision-path", "lookup-finder", "formula-calculator", "score-calculator"].includes(w?.type)) for (const [, tone] of JSON.stringify(x).matchAll(/"tone":"([^"]*)"/g)) if (!["yes", "no", "maybe"].includes(tone)) out.push(`unknown tone "${tone}"`);
   if (w?.type === "decision-path") {
     const qs = x.questions ?? {};
     const rs = x.results ?? {};

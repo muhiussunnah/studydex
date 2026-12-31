@@ -1,0 +1,147 @@
+{
+ "kicker": "Clinical research",
+ "title": "Good clinical practice in 11 principles",
+ "subtitle": "What ICH E6(R3) asks for, in plain words, and which version counts today.",
+ "hero": {
+  "value": "11",
+  "label": "principles in ICH E6(R3)",
+  "note": "The older E6(R2) had 13. A list of 13 comes from the old version."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "People come first",
+   "icon": "shield",
+   "columns": [
+    "No.",
+    "Principle in plain words"
+   ],
+   "rows": [
+    [
+     "1",
+     "Participants' rights, safety and well-being come first"
+    ],
+    [
+     "2",
+     "Consent is free and informed"
+    ],
+    [
+     "3",
+     "An IRB or ethics committee reviews the trial"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Good science, done by the right people",
+   "icon": "check",
+   "columns": [
+    "No.",
+    "Principle in plain words"
+   ],
+   "rows": [
+    [
+     "4",
+     "The science is sound and up to date"
+    ],
+    [
+     "5",
+     "Qualified people do the work"
+    ],
+    [
+     "6",
+     "Quality is built in from the start"
+    ],
+    [
+     "7",
+     "Effort matches the risk"
+    ],
+    [
+     "8",
+     "The protocol is clear and can be carried out"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Results others can trust",
+   "icon": "layers",
+   "columns": [
+    "No.",
+    "Principle in plain words"
+   ],
+   "rows": [
+    [
+     "9",
+     "Results are reliable and records can be traced"
+    ],
+    [
+     "10",
+     "Roles are clear and written down"
+    ],
+    [
+     "11",
+     "Study products are made and handled correctly"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Which version is current?",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "1996: the first E6 and E6(R1)",
+     "text": "Adopted May 1, corrected text June 10."
+    },
+    {
+     "title": "November 9, 2016: E6(R2)",
+     "text": "Adds risk-based quality management."
+    },
+    {
+     "title": "January 6, 2025: E6(R3)",
+     "text": "New principles and Annex 1. FDA publishes it on September 9, 2025."
+    },
+    {
+     "title": "June 3, 2026: Annex 2",
+     "text": "Remote and pragmatic trials, real-world data. FDA: December 3, 2026."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Training at a glance",
+   "icon": "info",
+   "items": [
+    {
+     "value": "3 yrs",
+     "label": "most time between NIH refreshers",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "80%",
+     "label": "needed on each quiz in the free NIDA course",
+     "icon": "check",
+     "tone": "navy"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "If you remember one rule",
+   "icon": "spark",
+   "tone": "amber",
+   "text": "The interests of science never outrank the safety of the person in the trial."
+  }
+ ],
+ "sources": [
+  "ICH E6(R3), consolidated June 16, 2026",
+  "FDA notices 2025-17311 and 2026-24478",
+  "NIH NOT-OD-16-148",
+  "NIDA Clinical Trials Network"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/good-clinical-practice/infographic-render.webp",
+ "slug": "study-guides/research-ethics-citi/good-clinical-practice",
+ "brand": "studydex"
+}

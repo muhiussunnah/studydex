@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/government-civics/no-fear-act",
+ "kicker": "Government and civics",
+ "title": "The No FEAR Act on one page",
+ "subtitle": "What your agency owes you, and where each problem goes.",
+ "hero": {
+  "value": "45",
+  "label": "days is the time a federal employee has to start an EEO case, counted from the event.",
+  "note": "29 CFR 1614.105"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "Training and notice",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "90 days",
+     "label": "for the notice and first training of a new employee",
+     "icon": "info",
+     "tone": "blue"
+    },
+    {
+     "value": "2 years",
+     "label": "is the longest gap between two trainings",
+     "icon": "clock",
+     "tone": "navy"
+    },
+    {
+     "value": "1 year",
+     "label": "is how often every employee gets the notice",
+     "icon": "check",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Where each problem goes",
+   "icon": "law",
+   "columns": [
+    "Problem",
+    "First office",
+    "Time"
+   ],
+   "rows": [
+    [
+     "Discrimination",
+     "EEO office of the agency",
+     "45 days"
+    ],
+    [
+     "Whistleblower retaliation",
+     "Office of Special Counsel",
+     "3 years"
+    ],
+    [
+     "Marital status or politics",
+     "Office of Special Counsel",
+     "3 years"
+    ],
+    [
+     "Removal or long suspension",
+     "Merit Systems Protection Board",
+     "30 days"
+    ]
+   ],
+   "note": "Three years is the point after which the Special Counsel may close a case."
+  },
+  {
+   "type": "compare",
+   "title": "Starting an EEO case",
+   "icon": "layers",
+   "left": {
+    "title": "Before April 8, 2027",
+    "icon": "info",
+    "tone": "navy",
+    "value": "Counselor",
+    "caption": "contact an EEO counselor first",
+    "points": [
+     "45 days to make contact",
+     "30 days of counseling, up to 90",
+     "You may ask for a hearing"
+    ]
+   },
+   "right": {
+    "title": "From April 8, 2027",
+    "icon": "check",
+    "tone": "blue",
+    "value": "Request",
+    "caption": "file a written request for resolution",
+    "points": [
+     "45 days to file it",
+     "45 days to settle, up to 60",
+     "The agency decides first"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "What agencies must publish or report",
+   "icon": "info",
+   "columns": [
+    "Duty",
+    "When"
+   ],
+   "rows": [
+    [
+     "Complaint numbers on the website",
+     "30 days after each quarter"
+    ],
+    [
+     "Finding of discrimination on the website",
+     "Within 90 days, for a year"
+    ],
+    [
+     "Report on discipline to EEOC",
+     "Within 120 days"
+    ],
+    [
+     "Annual report to Congress and others",
+     "180 days after the fiscal year"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "The Act gives no new right to sue",
+   "text": "It makes agencies inform, train, report and pay. Your claim rests on the older laws."
+  }
+ ],
+ "sources": [
+  "Pub. L. 107-174 as amended; 5 CFR part 724",
+  "29 CFR part 1614 and 91 FR 80582 (Dec. 9, 2026)",
+  "5 U.S.C. 1214; 5 CFR 1201.22"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/no-fear-act/infographic-render.webp"
+}

@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dod-safe/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/dod-safe",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "DoD SAFE drop-off",
+ "title": "No CAC? Your DoD contact has to go first",
+ "subtitle": "The guest route through safe.apps.mil, from the first email to the open file.",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Ask",
+     "text": "Send your exact email address to your DoD contact."
+    },
+    {
+     "title": "Get the code",
+     "text": "They click Request a Drop-off. You get a link and code."
+    },
+    {
+     "title": "Upload",
+     "text": "Add your files. Check Encrypt every file for personal data."
+    },
+    {
+     "title": "Confirm",
+     "text": "Click that nothing is classified, then drop off."
+    },
+    {
+     "title": "Call",
+     "text": "Give the passphrase by phone. DoD SAFE never sends it."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "14 days",
+     "label": "to use the request",
+     "tone": "blue"
+    },
+    {
+     "value": "25 files",
+     "label": "in one package",
+     "tone": "blue"
+    },
+    {
+     "value": "8 GB",
+     "label": "for the whole package",
+     "tone": "blue"
+    },
+    {
+     "value": "7 days",
+     "label": "to pick it up",
+     "tone": "amber"
+    }
+   ]
+  }
+ ],
+ "source": "DISA DoD SAFE User Guide (2019), FAQ v1.2 and help page (2020); Army notice (October 2026)"
+}

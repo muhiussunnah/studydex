@@ -172,12 +172,258 @@ Still open: Army and Navy ranks, Air Force ranks, Army basic training, Navy boot
 
 GTCC travel card benefit page `dod-security-training/which-item-is-a-benefit-of-using-the-travel-card` (scheduled 2026-12-28), Joint Travel Regulations `dod-security-training/joint-travel-regulations` (scheduled 2027-01-12), reading an LES `dod-security-training/leave-and-earnings-statement` (scheduled 2027-01-19), SF 50 `government-civics/sf-50` (scheduled 2027-01-15), FOIA `government-civics/what-is-foia` (scheduled 2027-01-17). Still open: records management, No FEAR Act, ethics, VHA privacy and integrity (VA TMS, strong Bing demand), HIPAA for federal staff.
 
+### Batch 4 (February 10 to March 31, 2027): core additions
+
+Most remaining DoD course questions are under 1,000 searches or SD 20-25, so this batch follows the same reader into pay, awards, justice, federal employment and benefits.
+
+#### Awards and decorations
+
+Military standards, open since Pillar D: official pages rarely rank, shops and forums do. `military-ribbons` is the hub; each medal page answers who qualifies and who approves, not the rack order.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `military-standards/military-ribbons` | Hub of the group | scheduled 2027-02-10 | military ribbons (3,600 / SD 10) |
+| `military-standards/combat-action-badge` | Cluster | scheduled 2027-02-14 | combat action badge (110,000 / SD 17) |
+| `military-standards/presidential-unit-citation` | Cluster | scheduled 2027-02-17 | presidential unit citation (18,100 / SD 14) |
+| `military-standards/gwot-service-medal` | Cluster | scheduled 2027-02-19 | gwot service medal (9,900 / SD 14) |
+| `military-standards/army-service-ribbon` | Cluster | scheduled 2027-02-28 | army service ribbon (6,600 / SD 13) |
+| `military-standards/army-achievement-medal` | Cluster | scheduled 2027-03-05 | army achievement medal (5,400 / SD 13) |
+| `military-standards/purple-heart-award` | Cluster | scheduled 2027-03-07 | purple heart award (12,100 / SD 18) |
+| `military-standards/army-good-conduct-medal` | Cluster | scheduled 2027-03-12 | army good conduct medal (5,400 / SD 16) |
+| `military-standards/usmc-ribbons` | Cluster | scheduled 2027-03-16 | usmc ribbons (4,400 / SD 16) |
+| `military-standards/navy-cross` | Cluster | scheduled 2027-03-26 | navy cross (6,600 / SD 19) |
+
+#### Uniforms
+
+`asu-army-uniform` = which uniform and until when; `agsu-uniform` = where each item goes, in inches.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `military-standards/marine-dress-blues` | Hub of the group | scheduled 2027-02-23 | marine dress blues (27,100 / SD 19) |
+| `military-standards/asu-army-uniform` | Cluster | scheduled 2027-02-25 | asu army uniform (22,200 / SD 19) |
+| `military-standards/agsu-uniform` | Cluster | scheduled 2027-03-22 | agsu (9,900 / SD 17) |
+
+#### Pay, moves and service life
+
+Bridge from `leave-and-earnings-statement` and `joint-travel-regulations`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `military-standards/military-pay-calculator` | Hub of the group | scheduled 2027-02-12 | military pay calculator (60,500 / SD 20) |
+| `veterans-benefits/skillbridge-program` | Cluster | scheduled 2027-03-04 | skillbridge program (3,600 / SD 12) |
+| `dod-security-training/per-diem-calculator` | Cluster | scheduled 2027-03-08 | calculate per diem (4,400 / SD 15) |
+| `military-standards/what-is-a-pcs` | Cluster | scheduled 2027-03-13 | what is a pcs (6,600 / SD 18) |
+| `military-standards/apo-address` | Cluster | scheduled 2027-03-23 | apo address (4,400 / SD 17) |
+| `dod-security-training/tdy-meaning` | Cluster | scheduled 2027-03-30 | military tdy meaning (3,600 / SD 16) |
+
+#### Military justice
+
+Next to `ucmj-article-92` and `types-of-military-discharge`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `military-standards/court-martial` | Hub of the group | scheduled 2027-02-11 | court martial (18,100 / SD 14) |
+| `military-standards/article-15` | Cluster | scheduled 2027-03-18 | article 15 military (4,400 / SD 16) |
+| `military-standards/awol` | Cluster | scheduled 2027-03-31 | awol in the military (1,900 / SD 12) |
+
+#### Shared military knowledge
+
+`zulu-time` owns the live clock and the date-time group; `military-time-converter` keeps the 24-hour chart.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `boating-license/port-and-starboard` | Hub of the group | scheduled 2027-02-25 | port and starboard on a boat (9,900 / SD 14) |
+| `military-standards/asvab-score-range` | Cluster | scheduled 2027-03-03 | asvab score range (8,100 / SD 18) |
+| `military-standards/zulu-time` | Cluster | scheduled 2027-03-10 | zulu time now (22,200 / SD 20) |
+| `military-standards/nautical-flags` | Cluster | scheduled 2027-03-20 | nautical flags (6,600 / SD 16) |
+| `military-standards/how-to-fold-a-flag` | Cluster | scheduled 2027-03-28 | how to fold a flag (4,400 / SD 19) |
+
+#### JROTC and ROTC
+
+High school and college cadets; bridge to `nco-creed` and `oath-of-enlistment`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `military-standards/what-is-jrotc` | Hub of the group | scheduled 2027-03-27 | what does jrotc stand for (3,600 / SD 15) |
+| `military-standards/cadet-creed` | Cluster | scheduled 2027-03-29 | rotc creed (3,600 / SD 14) |
+| `military-standards/jrotc-ranks` | Cluster | scheduled 2027-03-30 | cadet ranks (1,900 / SD 15) |
+
+#### Classified access and clearances
+
+Pillar B and B2.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `dod-security-training/polygraph-examination` | Hub of the group | scheduled 2027-02-22 | polygraph examination (14,800 / SD 15) |
+| `dod-security-training/required-to-access-classified-information` | Cluster | scheduled 2027-03-11 | which of the following is required to access classified information (2,900 / SD 5) |
+
+#### Alert levels
+
+Next to `fpcon-levels`; one system per page.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `dod-security-training/defcon-levels` | Hub of the group | scheduled 2027-02-27 | defcon levels today (5,400 / SD 13) |
+| `dod-security-training/cpcon-levels` | Cluster | scheduled 2027-03-31 | under which cyberspace protection condition (1,900 / SD 16) |
+
+#### Cyber Awareness and IT security
+
+Pillar C.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `it-cybersecurity/social-engineering` | Hub of the group | scheduled 2027-02-16 | social engineering (14,800 / SD 13) |
+| `it-cybersecurity/call-spoofing` | Cluster | scheduled 2027-03-01 | call spoofing (14,800 / SD 15) |
+| `it-cybersecurity/poam` | Cluster | scheduled 2027-03-06 | poam (5,400 / SD 12) |
+| `it-cybersecurity/password-strength-test` | Cluster | scheduled 2027-03-14 | password strength test (5,400 / SD 12) |
+| `dod-security-training/dod-safe` | Cluster | scheduled 2027-03-17 | dod safe drop off (2,900 / SD 18) |
+| `it-cybersecurity/information-system-security-officer` | Cluster | scheduled 2027-03-21 | information system security officer (6,600 / SD 17) |
+
+#### Export control and contractors
+
+Bridge from CUI and `cmmc-level-2-requirements`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `dod-security-training/itar-regulations` | Hub of the group | scheduled 2027-02-13 | itar regulations (22,200 / SD 14) |
+| `dod-security-training/cage-code` | Cluster | scheduled 2027-02-20 | cage code (8,100 / SD 12) |
+| `dod-security-training/eccn` | Cluster | scheduled 2027-03-24 | eccn (3,600 / SD 12) |
+
+#### Federal employment
+
+Pillar E, next to `sf-50`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `government-civics/fers-retirement` | Hub of the group | scheduled 2027-02-15 | fers retirement (12,100 / SD 11) |
+| `government-civics/fers-retirement-calculator` | Cluster | scheduled 2027-02-21 | fers retirement calculator (12,100 / SD 23) |
+| `government-civics/gs-pay-calculator` | Cluster | scheduled 2027-02-26 | gs pay scale 2026 with locality calculator (1,900 / SD 8) |
+| `government-civics/protected-veteran` | Cluster | scheduled 2027-03-02 | what is a protected veteran (8,100 / SD 18) |
+| `government-civics/sdvosb` | Cluster | scheduled 2027-03-27 | sdvosb (2,900 / SD 13) |
+| `government-civics/no-fear-act` | Cluster | scheduled 2027-03-29 | no fear act (1,900 / SD 20) |
+
+#### Veterans benefits
+
+New subject `veterans-benefits`, bridged from `types-of-military-discharge`. `va-math-calculator` is the hub. Rating pages read 38 CFR Part 4; no medical or legal advice.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `veterans-benefits/va-math-calculator` | Hub of the group | scheduled 2027-02-18 | va math calculator (2,900 / SD 14) |
+| `veterans-benefits/tdiu` | Cluster | scheduled 2027-02-24 | tdiu (5,400 / SD 12) |
+| `veterans-benefits/migraine-va-rating` | Cluster | scheduled 2027-03-09 | migraine va rating (8,100 / SD 16) |
+| `veterans-benefits/aid-and-attendance` | Cluster | scheduled 2027-03-15 | aid and attendance (2,900 / SD 11) |
+| `veterans-benefits/gerd-va-rating` | Cluster | scheduled 2027-03-19 | gerd va rating (5,400 / SD 13) |
+| `veterans-benefits/yellow-ribbon-program` | Cluster | scheduled 2027-03-25 | yellow ribbon program (5,400 / SD 16) |
+| `veterans-benefits/va-certificate-of-eligibility` | Cluster | scheduled 2027-03-28 | va certificate of eligibility (5,400 / SD 16) |
+
 ## 3. Outer section
 
 - **FEMA EMI IS courses** (IS-100, 200, 700, 800): low volume per Ubersuggest, but it is a contextual bridge from the core section. Three ICS/NIMS definition pages with real demand: `fema-ics-nims/how-many-nims-management-characteristics-are-there` (scheduled 2027-01-01), `fema-ics-nims/the-incident-command-system-ics-is` (scheduled 2027-01-04), `fema-ics-nims/which-nims-component-includes-the-incident-command-system` (scheduled 2027-01-07). Pillar page `fema-ics-nims/what-is-nims` (scheduled 2027-01-11) and course page `fema-ics-nims/fema-is-100` (scheduled 2027-01-19).
 - **Workplace safety certifications** (OSHA, food handler, first aid and CPR, boating, DMV). New in the January 2027 batch: `osha-safety/osha-300-log` (scheduled 2026-12-29), `osha-safety/what-is-an-emergency-action-plan` (scheduled 2027-01-09), `food-safety/what-is-tcs-food` (scheduled 2027-01-10). Second half of January 2027: `osha-safety/ghs-pictograms` (scheduled 2027-01-12), `osha-safety/what-are-bloodborne-pathogens` (scheduled 2027-01-22), `osha-safety/exposure-control-plan` (scheduled 2027-01-23), `osha-safety/standard-precautions-vs-universal-precautions` (scheduled 2027-01-25), `food-safety/cross-contamination` (scheduled 2027-01-14), `food-safety/haccp-plan` (scheduled 2027-01-20). From late January 2027: `osha-safety/how-to-use-a-fire-extinguisher` (scheduled 2027-01-28), `osha-safety/do-osha-10-and-osha-30-cards-expire` (scheduled 2027-01-31), `osha-safety/fire-extinguisher-inspection` (scheduled 2027-02-05), `osha-safety/trir-calculator` (scheduled 2027-02-07, supportive to `osha-300-log`), and for first aid `first-aid-cpr/how-long-is-cpr-certification-good-for` (scheduled 2027-01-29) and `first-aid-cpr/bls-vs-cpr` (scheduled 2027-02-03).
 - **HIPAA**: `health-medicine/hipaa-training-for-medical-couriers` (scheduled 2027-01-06), `health-medicine/hipaa-violation-examples` (scheduled 2027-01-10), `health-medicine/protected-health-information` (scheduled 2027-01-18).
 - **Academic subjects** (math, sciences, finance and so on): no new pages. Update only, and decide on the Google-only noindex test (AUDIT-AND-PLAN section 6.4).
+
+### Batch 4 (February 10 to March 31, 2027): outer additions
+
+#### HIPAA and research ethics
+
+Mandatory staff training.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `health-medicine/hipaa-meaning` | Hub of the group | scheduled 2027-02-10 | hipaa means (40,500 / SD 16) |
+| `health-medicine/business-associate-agreement` | Cluster | scheduled 2027-02-14 | business associate agreement (27,100 / SD 14) |
+| `research-ethics-citi/good-clinical-practice` | Cluster | scheduled 2027-03-13 | good clinical practice (135,000 / SD 15) |
+
+#### Workplace safety
+
+OSHA training.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `osha-safety/what-is-ppe` | Hub of the group | scheduled 2027-02-23 | what is ppe (14,800 / SD 20) |
+| `osha-safety/types-of-forklifts` | Cluster | scheduled 2027-03-02 | types of forklifts (6,600 / SD 12) |
+| `osha-safety/hierarchy-of-controls` | Cluster | scheduled 2027-03-09 | hierarchy of controls (8,100 / SD 19) |
+| `osha-safety/what-is-an-arc-flash` | Cluster | scheduled 2027-03-14 | what is an arc flash (6,600 / SD 13) |
+| `osha-safety/handrail-height` | Cluster | scheduled 2027-03-21 | deck handrail height (6,600 / SD 12) |
+| `osha-safety/what-does-sds-stand-for` | Cluster | scheduled 2027-03-23 | what does sds stand for (4,400 / SD 14) |
+| `osha-safety/safety-topics-for-work` | Cluster | scheduled 2027-03-25 | safety topics (6,600 / SD 18) |
+
+#### Laboratory and radiation safety
+
+Lives in `osha-safety`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `osha-safety/fume-hood` | Hub of the group | scheduled 2027-02-18 | fume hood (12,100 / SD 12) |
+| `osha-safety/autoclave-sterilization` | Cluster | scheduled 2027-03-07 | autoclave sterilization (8,100 / SD 14) |
+| `osha-safety/radiation-safety-officer` | Cluster | scheduled 2027-03-18 | what is radiation safety officer (18,100 / SD 19) |
+
+#### Transportation safety
+
+New subject `transportation-safety` (49 CFR licence and compliance training).
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `transportation-safety/what-is-hazmat` | Hub of the group | scheduled 2027-02-11 | hazmat (27,100 / SD 14) |
+| `transportation-safety/what-is-a-twic-card` | Cluster | scheduled 2027-02-13 | what is a twic card (14,800 / SD 9) |
+| `transportation-safety/what-is-a-commercial-motor-vehicle` | Cluster | scheduled 2027-02-17 | what is commercial motor vehicle (9,900 / SD 14) |
+| `transportation-safety/dot-number` | Cluster | scheduled 2027-02-22 | dot number (9,900 / SD 13) |
+| `transportation-safety/cdl-permit-test-questions` | Cluster | scheduled 2027-02-24 | questions on cdl permit test (14,800 / SD 14) |
+| `transportation-safety/dot-inspection` | Cluster | scheduled 2027-03-03 | dot inspection (5,400 / SD 12) |
+| `transportation-safety/class-a-vs-class-b-cdl` | Cluster | scheduled 2027-03-05 | class a and class b cdl (14,800 / SD 19) |
+| `transportation-safety/eldt` | Cluster | scheduled 2027-03-11 | eldt (4,400 / SD 12) |
+| `transportation-safety/hazmat-practice-test` | Cluster | scheduled 2027-03-15 | hazmat practice test (6,600 / SD 12) |
+| `transportation-safety/what-is-gvwr` | Cluster | scheduled 2027-03-17 | what does gvwr mean (4,400 / SD 16) |
+| `transportation-safety/dot-physical-requirements` | Cluster | scheduled 2027-03-24 | dot physical requirements (2,900 / SD 12) |
+
+#### EMS and first aid
+
+Course content only, no medical advice.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `first-aid-cpr/good-samaritan-law` | Hub of the group | scheduled 2027-02-12 | good samaritan law (22,200 / SD 13) |
+| `first-aid-cpr/rule-of-nines` | Cluster | scheduled 2027-02-15 | rule of nines (33,100 / SD 20) |
+| `first-aid-cpr/degrees-of-burns` | Cluster | scheduled 2027-02-19 | 4 degree burn (22,200 / SD 15) |
+| `first-aid-cpr/emt-vs-paramedic` | Cluster | scheduled 2027-02-21 | paramedic versus emt (27,100 / SD 16) |
+| `first-aid-cpr/recovery-position` | Cluster | scheduled 2027-02-27 | recovery position (18,100 / SD 15) |
+| `first-aid-cpr/what-is-an-aed` | Cluster | scheduled 2027-03-06 | what is aed defibrillator (14,800 / SD 16) |
+| `first-aid-cpr/avpu` | Cluster | scheduled 2027-03-08 | avpu (8,100 / SD 15) |
+| `first-aid-cpr/how-to-become-an-emt` | Cluster | scheduled 2027-03-12 | how to become an emt (9,900 / SD 15) |
+| `first-aid-cpr/emergency-medical-responder` | Cluster | scheduled 2027-03-16 | emergency medical responder (40,500 / SD 17) |
+| `first-aid-cpr/glasgow-coma-scale-calculator` | Cluster | scheduled 2027-03-22 | glasgow coma scale calculator (3,600 / SD 13) |
+
+#### Healthcare staff training
+
+Annual competencies; lives in `anatomy-nursing`.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `anatomy-nursing/morse-fall-scale` | Hub of the group | scheduled 2027-02-16 | morse fall scale (12,100 / SD 11) |
+| `anatomy-nursing/braden-scale` | Cluster | scheduled 2027-02-28 | braden scale (40,500 / SD 16) |
+| `anatomy-nursing/rights-of-medication-administration` | Cluster | scheduled 2027-03-04 | 5 rights of medication administration (8,100 / SD 14) |
+| `anatomy-nursing/order-of-draw` | Cluster | scheduled 2027-03-19 | order of draw (18,100 / SD 19) |
+| `anatomy-nursing/hospital-codes` | Cluster | scheduled 2027-03-26 | hospital codes (14,800 / SD 20) |
+
+#### Emergency management
+
+FEMA and public safety communication.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `fema-ics-nims/shelter-in-place` | Hub of the group | scheduled 2027-02-20 | shelter in place (9,900 / SD 15) |
+| `fema-ics-nims/10-codes` | Cluster | scheduled 2027-02-26 | 10 codes (9,900 / SD 13) |
+| `fema-ics-nims/fema-is-classes` | Cluster | scheduled 2027-03-20 | fema is classes (6,600 / SD 15) |
+
+#### Food safety
+
+Food handler training.
+
+| Node | Type | Status | Main query |
+|---|---|---|---|
+| `food-safety/temperature-danger-zone` | Hub of the group | scheduled 2027-03-01 | food danger zone (8,100 / SD 20) |
+| `food-safety/servsafe-practice-questions` | Cluster | scheduled 2027-03-10 | servsafe practice questions (14,800 / SD 17) |
 
 ## 4. Internal linking rules
 

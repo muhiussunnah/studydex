@@ -1,0 +1,34 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/social-engineering/infographic-render.webp","slug":"study-guides/it-cybersecurity/social-engineering",
+"kicker":"Social engineering","title":"Social engineering: what it costs and how to spot it","subtitle":"The most reported attack is not the most expensive one, and the cleanest message is the hardest to catch.",
+"hero":{"value":"191,561","label":"phishing and spoofing complaints reached the FBI in 2025, more than any other type","note":"FBI Internet Crime Complaint Center, 2025 annual report"},
+"sections":[
+{"type":"bars","title":"Average reported loss per complaint","icon":"dollar","items":[
+{"label":"Business e-mail compromise","value":123005,"text":"$123,005","tone":"navy"},
+{"label":"Tech or customer support fraud","value":44664,"text":"$44,664","tone":"blue"},
+{"label":"Government impersonation","value":24610,"text":"$24,610","tone":"blue"},
+{"label":"Phishing and spoofing","value":1127,"text":"$1,127","tone":"cyan"}],
+"note":"Our arithmetic: 2025 losses divided by 2025 complaints, FBI IC3."},
+{"type":"table","title":"Five kinds of cue in a phishing e-mail","icon":"eye","columns":["Cue type","What to look for"],"rows":[
+["Errors","Spelling, grammar, details that do not match"],
+["Technical","Hidden sender, hidden link, look-alike domain"],
+["Visual","Missing, old or copied logos, poor layout"],
+["Language","Urgency, threats, generic greeting, no signer"],
+["Common tactics","Poses as a boss, copies a work process, too good to be true"]],
+"note":"NIST Phish Scale, 23 cues in five types, in our words."},
+{"type":"compare","title":"Why a clean message is harder","icon":"alert",
+"left":{"title":"Few cues","icon":"alert","tone":"red","value":"1 to 8","caption":"NIST: more difficult to detect","points":["Few obvious mistakes","Little to warn you at a glance"]},
+"right":{"title":"Many cues","icon":"check","tone":"green","value":"15+","caption":"NIST: less difficult to detect","points":["Several things look wrong","Easier to reject at once"]},
+"note":"NIST TN 2276, Table 3."},
+{"type":"steps","title":"What to do in the moment","icon":"shield","items":[
+{"title":"Stop","text":"Do not click, reply, approve or hold the door.","icon":"alert"},
+{"title":"Verify","text":"Use a number or address you already had.","icon":"eye"},
+{"title":"Write it down","text":"Note the phone number, the time and what was asked.","icon":"layers"},
+{"title":"Report","text":"Tell your security POC or help desk.","icon":"check"}]},
+{"type":"table","title":"Who to tell first","icon":"info","columns":["What happened","Tell"],"rows":[
+["Suspicious e-mail at work","Security POC or help desk"],
+["You typed a password","Help desk, at once"],
+["Suspicious text on your phone","Forward it to 7726"],
+["Phishing in personal e-mail","reportphishing@apwg.org"],
+["Money sent","Your bank, then IC3.gov"],
+["Social Security number given","IdentityTheft.gov"]]}],
+"sources":["FBI IC3 2025 annual report; NIST TN 2276 (2023)","DISA Cyber Awareness Challenge 2026; CISA; FTC"]}

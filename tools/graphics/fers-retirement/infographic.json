@@ -1,0 +1,174 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fers-retirement/infographic-render.webp",
+ "slug": "study-guides/government-civics/fers-retirement",
+ "kicker": "FERS retirement",
+ "title": "Pick the date, keep the pension",
+ "subtitle": "What a few months can change under the federal retirement rules.",
+ "hero": {
+  "value": "-25%",
+  "label": "for good, if you take MRA+10 at 57",
+  "note": "Up to 60 full months under 62, times 5/12 of 1 percent."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "The MRA+10 cut by starting age",
+   "icon": "percent",
+   "max": 30,
+   "items": [
+    {
+     "label": "Start at 57",
+     "value": 25,
+     "text": "25%",
+     "tone": "amber"
+    },
+    {
+     "label": "Start at 58",
+     "value": 20,
+     "text": "20%",
+     "tone": "amber"
+    },
+    {
+     "label": "Start at 59",
+     "value": 15,
+     "text": "15%",
+     "tone": "amber"
+    },
+    {
+     "label": "Start at 60",
+     "value": 10,
+     "text": "10%",
+     "tone": "green"
+    },
+    {
+     "label": "Start at 61",
+     "value": 5,
+     "text": "5%",
+     "tone": "green"
+    },
+    {
+     "label": "Start at 62",
+     "value": 0.3,
+     "text": "0%",
+     "tone": "green"
+    }
+   ],
+   "note": "With 10 to 19 years of service. With 20 years the cut is gone at 60. 5 U.S.C. 8415(h)."
+  },
+  {
+   "type": "compare",
+   "title": "Postponed or deferred?",
+   "icon": "info",
+   "left": {
+    "title": "Postponed",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "You had 10 years at your MRA",
+     "You chose a later start",
+     "Health plan can come back"
+    ]
+   },
+   "right": {
+    "title": "Deferred",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "You left before you qualified",
+     "Pay stays at your last level",
+     "No health plan, no supplement"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "What you pay in",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "0.8%",
+     "label": "first covered before 2013",
+     "icon": "dollar",
+     "tone": "green"
+    },
+    {
+     "value": "3.1%",
+     "label": "first covered in 2013",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "4.4%",
+     "label": "first covered 2014 or later",
+     "icon": "dollar",
+     "tone": "navy"
+    }
+   ],
+   "note": "Share of basic pay. Special jobs pay 0.5 points more. 5 U.S.C. 8422."
+  },
+  {
+   "type": "table",
+   "title": "Does it count toward your years?",
+   "icon": "check",
+   "columns": [
+    "Time",
+    "Counts to qualify?"
+   ],
+   "rows": [
+    [
+     "FERS-covered work",
+     "Yes"
+    ],
+    [
+     "Active duty with the deposit paid",
+     "Yes"
+    ],
+    [
+     "Unpaid leave, up to 6 months a year",
+     "Yes"
+    ],
+    [
+     "Unused sick leave",
+     "No, only for the amount"
+    ],
+    [
+     "Service you took a refund for",
+     "Yes, if covered on or after Oct. 28, 2009"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Before you pick a date",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Find your retirement service date",
+     "text": "The leave date on the SF-50 can be different.",
+     "icon": "info"
+    },
+    {
+     "title": "Pay any military deposit",
+     "text": "It has to be paid before you leave.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Check five years of health coverage",
+     "text": "You need it to keep the plan in retirement.",
+     "icon": "shield"
+    },
+    {
+     "title": "Ask for an estimate in writing",
+     "text": "Your HR office has the full record.",
+     "icon": "check"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "5 U.S.C. 8411 to 8415, 8421, 8422",
+  "5 CFR part 842",
+  "OPM, FERS information and types of retirement"
+ ]
+}

@@ -1,0 +1,19 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/emt-vs-paramedic/infographic-render.webp","slug":"study-guides/first-aid-cpr/emt-vs-paramedic","kicker":"EMT or paramedic","title":"Where the EMT stops and the paramedic starts","subtitle":"The skills that divide them, the two exams and the way up.",
+"hero":{"value":"7x","label":"the training: 150 hours for an EMT, at least 1,094 more for a paramedic in California","note":"Our arithmetic: 1,094 divided by 150 is 7.3."},
+"sections":[
+{"type":"table","title":"Same patient, two different jobs","icon":"layers","columns":["The task","EMT","Paramedic"],"rows":[
+["Airway","Bag-valve-mask, CPAP","Also a breathing tube"],
+["12-lead ECG","Record and send","Also read it"],
+["Shock","AED","Also by hand"],
+["IV line","No","Yes"],
+["Needle in the chest","No","Yes"],
+["Nitroglycerin","Patient's own only","From the ambulance"]],"note":"National EMS Scope of Practice Model 2019 with its 2021 changes. States can differ."},
+{"type":"compare","title":"The National Registry exams","icon":"check","left":{"title":"EMT","icon":"check","tone":"blue","value":"2 h","caption":"70 to 120 questions","points":["$104 per attempt","State skills check as well","40 credits to renew"]},"right":{"title":"Paramedic","icon":"shield","tone":"navy","value":"3.5 h","caption":"110 to 150 questions","points":["$175 per attempt","Skills checked in the program","60 credits to renew"]},"note":"Fees as read on January 1, 2027. Renewal is every two years."},
+{"type":"steps","title":"The way up","icon":"layers","items":[
+{"title":"Finish an EMT class","text":"State-approved, about 150 hours."},
+{"title":"Pass the exam, get the state license","text":"The certificate alone does not let you work."},
+{"title":"Enter a paramedic program","text":"Accredited by CAAHEP, or with a CoAEMSP Letter of Review."},
+{"title":"Pass the paramedic exam","text":"Then apply to the state for the higher license."}]},
+{"type":"fact","icon":"info","tone":"amber","title":"The state has the last word","text":"Colorado lets trained EMTs start IVs. The national model says no. Check the scope of practice of the state where you will work."}
+],
+"sources":["National EMS Scope of Practice Model 2019 (DOT HS 813 151)","National EMS Education Standards 2021","National Registry of EMTs, certification pathways","22 CCR 100092.06; 6 CCR 1015-3-2-6","Study material, not medical advice"]}

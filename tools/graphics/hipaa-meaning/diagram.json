@@ -1,0 +1,66 @@
+{
+ "kicker": "HIPAA MEANING",
+ "title": "Who HIPAA binds: ask who holds the information",
+ "subtitle": "The same test result is covered at a clinic and not covered at your job",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Health plan, clearinghouse or provider that bills electronically?",
+     "text": "Yes: covered entity. HIPAA applies."
+    },
+    {
+     "title": "Handles patient data for one of them?",
+     "text": "Yes: business associate. HIPAA applies."
+    },
+    {
+     "title": "Anyone else?",
+     "text": "Employer, gym, app, police: HIPAA does not apply."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The four HIPAA rules",
+   "columns": [
+    "Rule",
+    "Covers",
+    "45 CFR",
+    "Since"
+   ],
+   "rows": [
+    [
+     "Privacy",
+     "Who may use and share the information",
+     "164 Subpart E",
+     "April 14, 2003"
+    ],
+    [
+     "Security",
+     "Safeguards for electronic records",
+     "164 Subpart C",
+     "April 20, 2005"
+    ],
+    [
+     "Breach Notification",
+     "Notices after a breach",
+     "164 Subpart D",
+     "Sept. 23, 2009"
+    ],
+    [
+     "Enforcement",
+     "Investigations and penalties",
+     "160 Subparts C to E",
+     "2006"
+    ]
+   ]
+  }
+ ],
+ "source": "45 CFR 160.103, 164.318, 164.400 and 164.534 (eCFR, December 2026)",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hipaa-meaning/diagram-render.webp",
+ "slug": "study-guides/health-medicine/hipaa-meaning",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

@@ -1,0 +1,39 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hierarchy-of-controls/infographic-render.webp",
+ "slug": "study-guides/osha-safety/hierarchy-of-controls",
+ "kicker": "Hierarchy of controls",
+ "title": "The hierarchy of controls, tested against real rules",
+ "subtitle": "What a quieter tool can do, and what OSHA wants tried first.",
+ "hero": {"value": "5th", "label": "of five is where PPE sits. It protects one person, and only while that person wears it.", "note": "NIOSH and OSHA use the same five levels in the same order"},
+ "sections": [
+  {"type": "bars", "title": "One swap, a day of landscaping", "icon": "check", "unit": " dBA", "max": 110,
+   "items": [
+    {"label": "Crew with gas tools", "value": 99, "text": "92-99", "tone": "red"},
+    {"label": "Crew with battery tools", "value": 82, "text": "78-82", "tone": "green"}],
+   "note": "Average noise in dBA, from NIOSH. Bars run to the top of each range. OSHA's action level is 85."},
+  {"type": "table", "title": "What the OSHA rule wants first", "icon": "law",
+   "columns": ["Hazard", "First", "29 CFR"],
+   "rows": [
+    ["Noise", "Engineering or administrative", "1910.95(b)(1)"],
+    ["Silica dust", "Engineering and work practices", "1910.1053(f)(1)"],
+    ["Blood, needles", "Engineering and work practices", "1910.1030(d)(2)"],
+    ["Live electrical parts", "Turn the power off", "1910.333(a)(1)"],
+    ["Open edge, 4 feet up", "Your employer's choice", "1910.28(b)(1)(i)"]],
+   "note": "Fall rules list guardrails, nets and harness systems without ranking them. The hierarchy still does."},
+  {"type": "compare", "title": "Two fixes for a noisy saw", "icon": "layers",
+   "left": {"title": "Enclose the saw", "icon": "shield", "tone": "green", "points": ["Works for everyone nearby", "Works when nobody thinks about it", "Checked once in a while"]},
+   "right": {"title": "Hand out earplugs", "icon": "alert", "tone": "amber", "points": ["Works for the person wearing them", "Fails if they are pushed in badly", "Needs training and supervision daily"]},
+   "note": "Many workplaces need both: OSHA says a combination often protects best."},
+  {"type": "steps", "title": "How to use it on Monday morning", "icon": "tool",
+   "items": [
+    {"title": "Name one hazard", "text": "Take the one that could hurt someone worst, not the easiest one."},
+    {"title": "Ask the people who do the job", "text": "Write down an idea for every level, even the silly ones."},
+    {"title": "Pick the highest one that is feasible", "text": "Check that it does not create a new hazard."},
+    {"title": "Cover the gap", "text": "Use lower levels while the real fix is being built."},
+    {"title": "Look again", "text": "Measure or watch the job, then adjust."}],
+   "note": "Our summary of OSHA's hierarchy worksheet and hazard prevention guide."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Easy to get wrong on a test", "text": "Signs, backup alarms, lockout and training are administrative controls in OSHA's worksheet. A guardrail is an engineering control. A harness is PPE."}
+ ],
+ "sources": ["NIOSH, About Hierarchy of Controls (updated October 28, 2026) and Eliminate or Reduce Noise", "OSHA, Identifying Hazard Control Options (2023); 29 CFR 1910, eCFR current to December 29, 2026"]
+}

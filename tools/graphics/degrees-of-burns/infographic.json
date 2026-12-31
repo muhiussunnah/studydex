@@ -1,0 +1,34 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/degrees-of-burns/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/degrees-of-burns",
+ "kicker": "Burn first aid",
+ "title": "Cool it, cover it, and know when to call",
+ "subtitle": "What five US sources say about cooling, and what never belongs on a burn.",
+ "hero": {"value": "5-20 min", "label": "of cool, clean running water on a heat burn. That is the course answer", "note": "2024 AHA and American Red Cross first aid guidelines."},
+ "sections": [
+  {"type": "table", "title": "How long to cool, by source", "icon": "clock", "columns": ["Source", "Minutes"], "rows": [
+    ["AHA and Red Cross guidelines, 2024", "5 to 20"],
+    ["American Burn Association, minor burns", "At least 5"],
+    ["MedlinePlus, 2026", "5 to 30"],
+    ["HHS, small burns", "At least 20"],
+    ["Sacramento County EMS, children, 2025", "20"]],
+   "note": "Twenty minutes satisfies every row. Stop earlier if the person starts to shiver."},
+  {"type": "steps", "title": "A heat burn, step by step", "icon": "check", "items": [
+    {"title": "Stop the heat", "text": "Move away from the source. Put out flames."},
+    {"title": "Free the skin", "text": "Take off rings, watch and clothing that is not stuck."},
+    {"title": "Cool", "text": "Clean, cool running water. Lukewarm is fine, ice is not."},
+    {"title": "Cover", "text": "Loose, clean, dry and non-stick."}]},
+  {"type": "compare", "title": "On the skin, off the skin", "icon": "info",
+   "left": {"title": "Do", "icon": "check", "tone": "green", "points": ["Cool only the burned part", "Keep the rest of the body warm", "Leave blisters closed", "Leave stuck cloth where it is"]},
+   "right": {"title": "Do not", "icon": "alert", "tone": "red", "points": ["Put ice or ice water on it", "Use butter or cooking oil", "Pop blisters", "Use a sticky bandage on it"]}},
+  {"type": "table", "title": "Call 911 for", "icon": "alert", "columns": ["What you see", "Why"], "rows": [
+    ["White, black or leathery skin", "All layers of the skin are destroyed"],
+    ["Soot at the nose, hoarse voice", "The airway may swell"],
+    ["Electricity or lightning", "Damage is deeper than the mark"],
+    ["A chemical", "It can keep burning"],
+    ["A large area, or around a limb", "Swelling and shock"]]},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Two ways to count above three", "text": "Most US texts call a burn into muscle or bone fourth degree. One NIH glossary counts to six: fat is fourth, muscle fifth, bone sixth. Courses use the short count."}
+ ],
+ "sources": ["AHA and Red Cross 2024", "American Red Cross", "American Burn Association", "MedlinePlus 2026", "HHS REMM", "NIH glossary", "Study material, not medical advice"]
+}

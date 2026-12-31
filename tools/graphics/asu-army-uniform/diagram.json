@@ -1,0 +1,69 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/asu-army-uniform/diagram-render.webp",
+ "slug": "study-guides/military-standards/asu-army-uniform",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Army service uniforms",
+ "title": "Blue ASU or green AGSU: what changes on October 1, 2027",
+ "subtitle": "Both are service uniforms today. After that date one is required and the other is optional.",
+ "blocks": [
+  {
+   "type": "timeline",
+   "start": 2015,
+   "end": 2030.5,
+   "format": "{v}",
+   "items": [
+    {
+     "at": 2015.75,
+     "to": 2018.8,
+     "label": "Blue ASU is the only service uniform",
+     "tone": "teal"
+    },
+    {
+     "at": 2018.86,
+     "to": 2027.75,
+     "label": "Both worn, green issued to new Soldiers",
+     "tone": "warn"
+    },
+    {
+     "at": 2027.75,
+     "to": 2030.5,
+     "label": "Green required, blue optional",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Blue ASU",
+    "Green AGSU"
+   ],
+   "rows": [
+    [
+     "Shirt and tie",
+     "White shirt, black tie",
+     "Tan shirt, green tie"
+    ],
+    [
+     "Usual headgear",
+     "Beret",
+     "Garrison cap"
+    ],
+    [
+     "Black tie event",
+     "Bow tie allowed",
+     "Green tie stays on"
+    ],
+    [
+     "Status after the date",
+     "Optional, formal and ceremonial",
+     "Every Soldier must own it"
+    ]
+   ]
+  }
+ ],
+ "source": "DA PAM 670-1 (January 26, 2021), appendix D and chapters 11, 14 and 20; army.mil/uniforms"
+}

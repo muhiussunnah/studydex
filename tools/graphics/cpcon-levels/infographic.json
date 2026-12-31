@@ -1,0 +1,154 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cpcon-levels/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/cpcon-levels",
+ "kicker": "CPCON",
+ "title": "Which CPCON is it? Count the groups",
+ "subtitle": "The course question changes by one word. The number of groups it names gives you the level.",
+ "hero": {
+  "value": "5",
+  "label": "levels that count down: CPCON 1 is the most serious",
+  "note": "One group named is CPCON 1, two is CPCON 2, three is CPCON 3. All functions is 4 or 5."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Risk level behind each number",
+   "icon": "alert",
+   "unit": "",
+   "max": 5,
+   "note": "Bar length is the place in the official order of five risk levels, not a measured value.",
+   "items": [
+    {
+     "label": "CPCON 5",
+     "value": 1,
+     "text": "Very low",
+     "tone": "green"
+    },
+    {
+     "label": "CPCON 4",
+     "value": 2,
+     "text": "Low",
+     "tone": "green"
+    },
+    {
+     "label": "CPCON 3",
+     "value": 3,
+     "text": "Medium",
+     "tone": "amber"
+    },
+    {
+     "label": "CPCON 2",
+     "value": 4,
+     "text": "High",
+     "tone": "red"
+    },
+    {
+     "label": "CPCON 1",
+     "value": 5,
+     "text": "Very high",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Match the wording",
+   "icon": "check",
+   "columns": [
+    "The question says",
+    "Groups",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Critical functions only",
+     "1",
+     "CPCON 1"
+    ],
+    [
+     "Critical and essential functions",
+     "2",
+     "CPCON 2"
+    ],
+    [
+     "Critical, essential and support",
+     "3",
+     "CPCON 3"
+    ],
+    [
+     "All functions",
+     "All",
+     "CPCON 4 or 5"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "What may change for you?",
+   "icon": "info",
+   "left": {
+    "title": "You may notice",
+    "icon": "alert",
+    "tone": "amber",
+    "value": "Outages",
+    "caption": "the two effects named in the course",
+    "points": [
+     "Disruptions in service",
+     "Disruptions in access to physical spaces"
+    ]
+   },
+   "right": {
+    "title": "You can do",
+    "icon": "check",
+    "tone": "green",
+    "value": "Report it",
+    "caption": "and stay inside the rules",
+    "points": [
+     "Read the notice before you call",
+     "Tell your security officer about a system that was cut off",
+     "No personal e-mail as a workaround"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Number or letter?",
+   "icon": "layers",
+   "columns": [
+    "You see",
+    "System",
+    "About"
+   ],
+   "rows": [
+    [
+     "5 to 1, in cyber training",
+     "CPCON",
+     "Defense networks"
+    ],
+    [
+     "Alpha to Delta, at a gate",
+     "FPCON",
+     "Base security"
+    ],
+    [
+     "5 to 1, in the news",
+     "DEFCON",
+     "Readiness for war"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "blue",
+   "title": "Same table for years",
+   "text": "The 2022, 2025 and 2026 course handouts print the same five levels, the same risk words and the same focus. An older answer on this topic is still good if it matches the table."
+  }
+ ],
+ "sources": [
+  "DISA, Cyber Awareness Challenge handouts (2022, 2025, 2026)",
+  "Joint Base San Antonio CPCON card (2023)",
+  "U.S. Army guide to FPCON"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/per-diem-calculator/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/per-diem-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Per diem",
+ "title": "A five-day trip, day by day",
+ "subtitle": "Washington DC in March 2027: lodging limit $295, meals $92 a day, hotel at $310 a night",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$1,180",
+     "label": "lodging, 4 nights at the limit",
+     "tone": "teal"
+    },
+    {
+     "value": "+ $138",
+     "label": "first and last day, $69 each",
+     "tone": "gray"
+    },
+    {
+     "value": "+ $276",
+     "label": "three full days at $92",
+     "tone": "gray"
+    },
+    {
+     "value": "= $1,594",
+     "label": "plus hotel tax",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What each kind of day pays for meals",
+   "columns": [
+    "Day",
+    "Civilian agency",
+    "DoD",
+    "In this example"
+   ],
+   "rows": [
+    [
+     "First and last day",
+     "75%, minus provided meals",
+     "75%, always",
+     "$69"
+    ],
+    [
+     "Full day, you buy all meals",
+     "100%",
+     "100%",
+     "$92"
+    ],
+    [
+     "Full day, lunch provided",
+     "100% minus the lunch price",
+     "One lower flat rate",
+     "$66 or $58"
+    ],
+    [
+     "Full day, all meals provided",
+     "$5",
+     "$5",
+     "$5"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  }
+ ],
+ "source": "GSA fiscal year 2027 rates; 41 CFR 301-11.20 and 301-11.21; JTR 020304 and 020310"
+}

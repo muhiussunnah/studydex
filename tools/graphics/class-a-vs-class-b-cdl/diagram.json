@@ -1,0 +1,63 @@
+{
+ "kicker": "CDL classes",
+ "title": "Class A, B or C: the trailer decides",
+ "subtitle": "Both heavy classes start at 26,001 lb. Class A begins when the trailer passes 10,000 lb.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Class A",
+    "Class B",
+    "Class C"
+   ],
+   "rows": [
+    [
+     "Weight",
+     "26,001 lb or more together",
+     "26,001 lb or more, one vehicle",
+     "Below both lines"
+    ],
+    [
+     "Trailer",
+     "Over 10,000 lb",
+     "None, or 10,000 lb or less",
+     "None, or a light one"
+    ],
+    [
+     "Why a CDL",
+     "Weight",
+     "Weight",
+     "16+ seats or placarded hazmat"
+    ],
+    [
+     "Typical vehicle",
+     "Tractor-trailer",
+     "Dump truck, city bus",
+     "Small shuttle bus"
+    ],
+    [
+     "Also covers",
+     "Class B and C",
+     "Class C",
+     "Class C only"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Ratings count:",
+   "text": "an empty trailer rated 12,000 lb is still a 12,000 lb trailer."
+  }
+ ],
+ "source": "49 CFR 383.5 and 383.91, eCFR text current to December 29, 2026",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/class-a-vs-class-b-cdl/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/class-a-vs-class-b-cdl",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

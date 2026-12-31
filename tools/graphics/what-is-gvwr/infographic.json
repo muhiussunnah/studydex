@@ -1,0 +1,151 @@
+{
+ "kicker": "Truck weight",
+ "title": "GVWR classes and the lines that matter",
+ "subtitle": "Two federal lines sit exactly where a weight class begins.",
+ "hero": {
+  "value": "26,001",
+  "label": "pounds is where Class 7 starts, and where a single vehicle used in commerce needs a CDL driver.",
+  "note": "49 CFR 565.15, Table II, and 49 CFR 383.5."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Weight classes by GVWR",
+   "icon": "layers",
+   "columns": [
+    "Class",
+    "GVWR",
+    "Federal line"
+   ],
+   "rows": [
+    [
+     "3",
+     "10,001 to 14,000 lb",
+     "Safety rules start"
+    ],
+    [
+     "4",
+     "14,001 to 16,000 lb",
+     "Safety rules"
+    ],
+    [
+     "5",
+     "16,001 to 19,500 lb",
+     "Safety rules"
+    ],
+    [
+     "6",
+     "19,501 to 26,000 lb",
+     "Safety rules, no CDL by weight"
+    ],
+    [
+     "7",
+     "26,001 to 33,000 lb",
+     "CDL starts"
+    ],
+    [
+     "8",
+     "33,001 lb and over",
+     "CDL"
+    ]
+   ],
+   "note": "Single vehicles used in commerce. Vehicles of 10,000 lb or less have letters, A to H, in the same table."
+  },
+  {
+   "type": "bars",
+   "title": "What an axle group may weigh on the Interstate",
+   "icon": "law",
+   "unit": " lb",
+   "max": 80000,
+   "items": [
+    {
+     "label": "Single axle",
+     "value": 20000,
+     "text": "20,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "Tandem axle",
+     "value": 34000,
+     "text": "34,000 lb",
+     "tone": "blue"
+    },
+    {
+     "label": "3 axles, 20 feet",
+     "value": 51000,
+     "text": "51,000 lb",
+     "tone": "cyan"
+    },
+    {
+     "label": "4 axles, 35 feet",
+     "value": 65500,
+     "text": "65,500 lb",
+     "tone": "amber"
+    },
+    {
+     "label": "5 axles, 51 feet",
+     "value": 80000,
+     "text": "80,000 lb",
+     "tone": "red"
+    }
+   ],
+   "note": "23 CFR 658.17 and FHWA Bridge Formula Weights. Feet are measured from first to last axle."
+  },
+  {
+   "type": "table",
+   "title": "Rating or real weight?",
+   "icon": "info",
+   "columns": [
+    "Question",
+    "What counts"
+   ],
+   "rows": [
+    [
+     "Safety rules and CDL",
+     "The higher of the two"
+    ],
+    [
+     "Interstate weight check",
+     "Real weight only"
+    ],
+    [
+     "Vehicle for the CDL skills test",
+     "Rating only"
+    ],
+    [
+     "Am I overloaded?",
+     "Real weight against the rating"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Where the label is",
+   "icon": "eye",
+   "items": [
+    {
+     "title": "Truck, van or car",
+     "text": "Driver's door hinge pillar, latch post or door edge.",
+     "icon": "car"
+    },
+    {
+     "title": "Trailer",
+     "text": "Forward half of the left side, readable from outside.",
+     "icon": "tool"
+    },
+    {
+     "title": "No label",
+     "text": "Ask the maker with the VIN. Do not guess from the model name.",
+     "icon": "alert"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "49 CFR 565.15, 567.4, 383.5, 383.133 and 390.5T; 23 CFR 658.17 (eCFR, December 29, 2026)",
+  "FHWA, Bridge Formula Weights, FHWA-HOP-19-028"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-gvwr/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-gvwr",
+ "brand": "studydex"
+}

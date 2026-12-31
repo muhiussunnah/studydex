@@ -1,0 +1,144 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/purple-heart-award",
+ "kicker": "Purple Heart",
+ "title": "Purple Heart: dates, papers and benefits",
+ "subtitle": "What the diagram leaves out: since when each cause counts, what to send and what comes with it.",
+ "hero": {
+  "value": "No limit",
+  "label": "There is no deadline to ask for a Purple Heart you were never given",
+  "note": "AR 600-8-22, paragraph 2-7i: it may be awarded at any time once the proof is in."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Since when each cause counts",
+   "icon": "clock",
+   "columns": [
+    "Cause of the wound",
+    "Counts for events"
+   ],
+   "rows": [
+    [
+     "Action against an enemy",
+     "after April 5, 1917"
+    ],
+    [
+     "Friendly weapon fire during armed conflict",
+     "after December 6, 1941"
+    ],
+    [
+     "International terrorist attack",
+     "after March 28, 1973"
+    ],
+    [
+     "Peacekeeping duty outside the US",
+     "after March 28, 1973"
+    ],
+    [
+     "Attack inspired by a foreign terrorist organization",
+     "from September 11, 2001"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The file for an Army request",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "One-page narrative",
+     "text": "What happened, when, and how you were wounded.",
+     "icon": "layers"
+    },
+    {
+     "title": "Two witness statements",
+     "text": "From people who were there, or other official records that confirm it.",
+     "icon": "layers"
+    },
+    {
+     "title": "Medical record",
+     "text": "SF 600, SF 502 or an equivalent military medical document.",
+     "icon": "layers"
+    },
+    {
+     "title": "Service papers",
+     "text": "Deployment orders, record brief, DD Form 214, casualty report if there is one.",
+     "icon": "layers"
+    }
+   ],
+   "note": "AR 600-8-22, paragraph C-3e. Serving Soldiers add DA Form 4187 and command endorsements."
+  },
+  {
+   "type": "stats",
+   "title": "The concussion rule",
+   "icon": "info",
+   "items": [
+    {
+     "value": "> 48 h",
+     "label": "not fit for full duty, decided by a medical officer",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "Knocked out",
+     "label": "loss of consciousness after an enemy explosion also meets it",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "Not enough",
+     "label": "a rest period ordered for everyone, or pain medicine alone",
+     "icon": "info",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What federal rules attach to it",
+   "icon": "shield",
+   "columns": [
+    "Benefit",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "VA health care",
+     "Priority group 3, no inpatient or outpatient copay"
+    ],
+    [
+     "Post-9/11 GI Bill",
+     "Any length of service, honorable discharge"
+    ],
+    [
+     "VA home loan",
+     "No funding fee for active-duty recipients"
+    ],
+    [
+     "Arlington burial",
+     "Eligible after an honorable discharge"
+    ],
+    [
+     "Commissary and exchange",
+     "Open to recipients"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "No payment, no full list",
+   "text": "The medal carries no monthly payment, and no complete public list of recipients exists. The Hall of Honor roll is voluntary.",
+   "icon": "info",
+   "tone": "amber"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026",
+  "32 CFR 553.12; 38 CFR 17.108",
+  "VA.gov (checked January 1, 2027)",
+  "CRS R42704, October 2, 2024",
+  "National Purple Heart Hall of Honor"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/purple-heart-award/infographic.webp"
+}

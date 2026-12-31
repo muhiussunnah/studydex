@@ -1,0 +1,81 @@
+{
+ "kicker": "DOT inspection",
+ "title": "The eight roadside inspection levels",
+ "subtitle": "What each North American Standard level looks at",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level",
+    "Name",
+    "Driver",
+    "Vehicle",
+    "In short"
+   ],
+   "rows": [
+    [
+     "I",
+     "Standard inspection",
+     "Yes",
+     "Yes",
+     "The full check, under the truck too"
+    ],
+    [
+     "II",
+     "Walk-around",
+     "Yes",
+     "Yes",
+     "What can be seen without going under"
+    ],
+    [
+     "III",
+     "Driver and papers",
+     "Yes",
+     "No",
+     "License, hours, medical status"
+    ],
+    [
+     "IV",
+     "Special",
+     "Sometimes",
+     "Sometimes",
+     "One item, often for a study"
+    ],
+    [
+     "V",
+     "Vehicle only",
+     "No",
+     "Yes",
+     "Often at the carrier's terminal"
+    ],
+    [
+     "VI",
+     "Radioactive loads",
+     "Yes",
+     "Yes",
+     "Extra checks for certain shipments"
+    ],
+    [
+     "VII",
+     "Set by the state",
+     "Varies",
+     "Varies",
+     "Fits none of the other levels"
+    ],
+    [
+     "VIII",
+     "Electronic",
+     "Data",
+     "Data",
+     "Wireless, while the truck is moving"
+    ]
+   ]
+  }
+ ],
+ "source": "CVSA level names; California Highway Patrol manual HPM 82.6, chapter 3 (July 2025).",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-inspection/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/dot-inspection",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide"
+}

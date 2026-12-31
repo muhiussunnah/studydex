@@ -1,0 +1,78 @@
+{
+ "kicker": "Hazmat",
+ "title": "The nine DOT hazard classes",
+ "subtitle": "With an everyday example and the placard rule for a truckload of packages",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Class",
+    "What it covers",
+    "Everyday example",
+    "Placard starts at"
+   ],
+   "rows": [
+    [
+     "1",
+     "Explosives",
+     "Fireworks (1.4G)",
+     "1.1 to 1.3 any amount, 1.4 to 1.6 at 1,001 lb"
+    ],
+    [
+     "2",
+     "Gases",
+     "Propane, oxygen",
+     "Poison gas any amount, others 1,001 lb"
+    ],
+    [
+     "3",
+     "Flammable liquids",
+     "Gasoline, oil paint",
+     "1,001 lb"
+    ],
+    [
+     "4",
+     "Flammable solids",
+     "Matches, charcoal",
+     "4.3 any amount, others 1,001 lb"
+    ],
+    [
+     "5",
+     "Oxidizers, peroxides",
+     "Pool shock",
+     "1,001 lb (one peroxide type: any amount)"
+    ],
+    [
+     "6",
+     "Poisons, infectious",
+     "Pesticide, medical waste",
+     "6.1 at 1,001 lb, 6.2 has none"
+    ],
+    [
+     "7",
+     "Radioactive",
+     "Yellow III package",
+     "Any amount with Yellow III label"
+    ],
+    [
+     "8",
+     "Corrosives",
+     "Car battery, bleach",
+     "1,001 lb"
+    ],
+    [
+     "9",
+     "Miscellaneous",
+     "Lithium-ion battery",
+     "None inside the US"
+    ]
+   ]
+  }
+ ],
+ "source": "49 CFR 173.2, 172.101 and 172.504 (eCFR, December 29, 2026). Bulk tanks need placards at any amount.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-hazmat/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-hazmat",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide"
+}

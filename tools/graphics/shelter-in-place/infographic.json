@@ -1,0 +1,21 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/shelter-in-place/infographic-render.webp", "slug": "study-guides/fema-ics-nims/shelter-in-place",
+ "kicker": "Shelter in place", "title": "The order came. Now what?", "subtitle": "What to do first, how long it lasts, and how it differs from a lockdown.",
+ "hero": {"value": "24\u00a0h", "label": "is how long FEMA says to stay inside after nuclear fallout, unless officials say otherwise", "note": "FEMA pictogram guidance (2021); Ready.gov, radiation emergencies"},
+ "sections": [
+  {"type": "steps", "title": "Toxic fumes outside: the first minutes", "icon": "alert", "items": [
+    {"title": "Get in", "text": "Bring family and pets inside as quickly as you can.", "icon": "check"},
+    {"title": "Close up", "text": "Lock doors and windows. Close vents and the fireplace damper.", "icon": "shield"},
+    {"title": "Stop the air", "text": "Turn off fans, heating and air conditioning.", "icon": "wiper"},
+    {"title": "Pick the room", "text": "An inner room above ground with few openings.", "icon": "layers"},
+    {"title": "Seal it if told to", "text": "Tape and plastic sheeting over doors, windows, vents and outlets.", "icon": "tool"},
+    {"title": "Listen", "text": "Radio or phone alerts, until officials say it is over.", "icon": "info"}]},
+  {"type": "table", "title": "How long you stay", "icon": "clock", "columns": ["Hazard", "FEMA says"], "rows": [
+    ["Earthquake", "Until the shaking stops"], ["Thunderstorm", "The length of the storm"], ["Chemical release", "A few hours at most"], ["Tornado", "Until forecasters and officials say it is safe"], ["Nuclear fallout", "24 hours, unless told otherwise"], ["Hurricane, flood", "Until local officials say so"]],
+    "note": "Chemical: November 2021 edition. The May 2021 edition said about 12 hours or less."},
+  {"type": "compare", "title": "Shelter or lockdown?", "icon": "shield",
+   "left": {"title": "Shelter", "icon": "shield", "tone": "green", "value": "A hazard", "points": ["Storm, fumes or fallout", "Choose the spot by the hazard", "Keep listening for updates"]},
+   "right": {"title": "Lockdown", "icon": "alert", "tone": "amber", "value": "A person", "points": ["A violent threat in the building", "Locks, lights, out of sight", "Stay silent, phones too"]}},
+  {"type": "table", "title": "What the alert is called", "icon": "alert", "columns": ["Alert", "Code", "What it asks"], "rows": [
+    ["Shelter in Place Warning", "SPW", "Go in, close up, air systems off"], ["Evacuation Immediate", "EVI", "Leave now"], ["Hazardous Materials Warning", "HMW", "Leave or shelter: read the text"], ["Civil Danger Warning", "CDW", "The text names the action"]]},
+  {"type": "fact", "icon": "info", "tone": "blue", "title": "Looking for a public shelter?", "text": "Text SHELTER and your ZIP code to 43362. Example: SHELTER 01234. That finds open public shelters, which is not the same as sheltering in place."}],
+ "sources": ["FEMA shelter-in-place pictogram guidance (May and November 2021)", "Ready.gov (2025-2026)", "NWS non-weather message descriptions", "47 CFR 11.31", "I Love U Guys Foundation, Standard Response Protocol"]}

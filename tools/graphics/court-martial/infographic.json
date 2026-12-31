@@ -1,0 +1,138 @@
+{
+ "kicker": "Court-martial",
+ "title": "What the choice of court changes",
+ "subtitle": "One offense in three courts, the path of a case, and the rules that older guides still get wrong.",
+ "hero": {
+  "value": "3/4",
+  "label": "of the members have to agree to convict: three of four in a special court-martial, six of eight in a general one.",
+  "note": "10 U.S.C. 852, counted on the members present"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "One false official statement, most confinement in months",
+   "icon": "law",
+   "unit": " mo",
+   "max": 60,
+   "items": [
+    {
+     "label": "Summary (E-4 and below)",
+     "value": 1,
+     "text": "1 mo",
+     "tone": "green"
+    },
+    {
+     "label": "Special, judge alone by referral",
+     "value": 6,
+     "text": "6 mo",
+     "tone": "cyan"
+    },
+    {
+     "label": "Special",
+     "value": 12,
+     "text": "12 mo",
+     "tone": "amber"
+    },
+    {
+     "label": "General",
+     "value": 60,
+     "text": "60 mo",
+     "tone": "red"
+    }
+   ],
+   "note": "The offense allows 5 years. The first three courts have to stop earlier."
+  },
+  {
+   "type": "steps",
+   "title": "The path of a case",
+   "icon": "layers",
+   "items": [
+    {
+     "title": "Investigation",
+     "text": "A report reaches the commander or a military investigative agency.",
+     "icon": "eye"
+    },
+    {
+     "title": "Charges sworn",
+     "text": "A 120-day speedy trial clock starts here, or earlier if the accused is restrained.",
+     "icon": "clock"
+    },
+    {
+     "title": "Hearing and referral",
+     "text": "A general court-martial needs a preliminary hearing first, unless waived.",
+     "icon": "info"
+    },
+    {
+     "title": "Trial and sentence",
+     "text": "Members or a judge decide on guilt. The judge sets the sentence.",
+     "icon": "law"
+    },
+    {
+     "title": "Review",
+     "text": "Automatic with a punitive discharge or 2 years or more. Otherwise 90 days to appeal.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Is it a criminal conviction?",
+   "icon": "info",
+   "left": {
+    "title": "Summary",
+    "icon": "check",
+    "tone": "green",
+    "value": "No",
+    "caption": "a non-criminal forum",
+    "points": [
+     "Enlisted members only",
+     "The accused can object",
+     "The sentence still counts"
+    ]
+   },
+   "right": {
+    "title": "Special or general",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Yes",
+    "caption": "a criminal conviction",
+    "points": [
+     "A judge presides",
+     "Punitive discharge possible",
+     "Reviewed by an appeals court"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Changed since 2023",
+   "icon": "clock",
+   "columns": [
+    "Older guides say",
+    "The rule now"
+   ],
+   "rows": [
+    [
+     "No lawyer at a summary court",
+     "Free military defense counsel, unless waived"
+    ],
+    [
+     "Members set the sentence",
+     "The judge does, except in capital cases"
+    ],
+    [
+     "A special court cannot confine officers",
+     "It can, up to one year"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "10 U.S.C. 816-820, 825, 852, 866",
+  "Manual for Courts-Martial (2024 edition)",
+  "Executive Order 14130 (Dec 20, 2024)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/court-martial/infographic-render.webp",
+ "slug": "study-guides/military-standards/court-martial",
+ "brand": "studydex"
+}

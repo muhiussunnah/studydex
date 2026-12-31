@@ -1,0 +1,155 @@
+{
+ "kicker": "ELDT",
+ "title": "What is inside entry-level driver training",
+ "subtitle": "Six courses, no minimum hours, and one public registry that decides whether your training counts.",
+ "hero": {
+  "value": "0",
+  "label": "hours is the federal minimum. Your instructor must cover every topic and confirm that you are proficient.",
+  "note": "49 CFR part 380, appendices A to E."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Theory topics in each course",
+   "icon": "layers",
+   "unit": "",
+   "max": 30,
+   "items": [
+    {
+     "label": "Class A",
+     "value": 30,
+     "text": "30",
+     "tone": "navy"
+    },
+    {
+     "label": "Class B",
+     "value": 29,
+     "text": "29",
+     "tone": "blue"
+    },
+    {
+     "label": "Class B to A upgrade",
+     "value": 22,
+     "text": "22",
+     "tone": "blue"
+    },
+    {
+     "label": "Passenger (P)",
+     "value": 18,
+     "text": "18",
+     "tone": "cyan"
+    },
+    {
+     "label": "Hazmat (H)",
+     "value": 13,
+     "text": "13",
+     "tone": "amber"
+    },
+    {
+     "label": "School bus (S)",
+     "value": 11,
+     "text": "11",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Units counted by StudyDex in appendices A to E of 49 CFR part 380."
+  },
+  {
+   "type": "compare",
+   "title": "Online or in person?",
+   "icon": "info",
+   "left": {
+    "title": "Can be online",
+    "tone": "green",
+    "points": [
+     "All theory courses",
+     "The complete hazmat course",
+     "Theory with a second provider"
+    ]
+   },
+   "right": {
+    "title": "Must be in a vehicle",
+    "tone": "red",
+    "points": [
+     "Range training",
+     "Public road training",
+     "No simulator in place of driving"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The numbers in the rule",
+   "icon": "clock",
+   "columns": [
+    "What",
+    "Limit"
+   ],
+   "rows": [
+    [
+     "Pass mark for the theory assessment",
+     "80%"
+    ],
+    [
+     "Time to finish all parts",
+     "1 year"
+    ],
+    [
+     "Provider reports your training",
+     "2 business days"
+    ],
+    [
+     "Experience of the instructor",
+     "2 years"
+    ],
+    [
+     "Provider answers a removal notice",
+     "30 days"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Six checks before you pay a school",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Listed today",
+     "text": "Find the exact location on tpr.fmcsa.dot.gov.",
+     "icon": "check"
+    },
+    {
+     "title": "No removal notice",
+     "text": "The registry marks providers with a proposed removal.",
+     "icon": "alert"
+    },
+    {
+     "title": "Right course",
+     "text": "Your class or endorsement, theory and driving.",
+     "icon": "layers"
+    },
+    {
+     "title": "Right vehicle",
+     "text": "Same class, brakes and transmission as your future job.",
+     "icon": "car"
+    },
+    {
+     "title": "State license",
+     "text": "Ask for the license number for in-person training.",
+     "icon": "law"
+    },
+    {
+     "title": "Terms in writing",
+     "text": "Price, refund, retest and driving hours.",
+     "icon": "dollar"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "49 CFR 380.603, 380.605, 380.703 to 380.723 and appendices A to E to part 380 (eCFR, December 29, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/eldt/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/eldt",
+ "brand": "studydex"
+}

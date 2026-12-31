@@ -1,0 +1,68 @@
+{
+ "slug": "study-guides/veterans-benefits/va-certificate-of-eligibility",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "VA home loan COE",
+ "title": "Minimum active duty by period of service",
+ "subtitle": "Days needed for a home loan certificate. A service-connected disability discharge has no minimum.",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " days",
+   "max": 730,
+   "items": [
+    {
+     "label": "World War II (1940-47)",
+     "value": 90,
+     "text": "90 total days",
+     "tone": "ok"
+    },
+    {
+     "label": "Post-World War II (1947-50)",
+     "value": 181,
+     "text": "181 days in a row",
+     "tone": "warn"
+    },
+    {
+     "label": "Korean War (1950-55)",
+     "value": 90,
+     "text": "90 total days",
+     "tone": "ok"
+    },
+    {
+     "label": "Post-Korean (1955-64)",
+     "value": 181,
+     "text": "181 total days",
+     "tone": "warn"
+    },
+    {
+     "label": "Vietnam War (1964-75)",
+     "value": 90,
+     "text": "90 total days",
+     "tone": "ok"
+    },
+    {
+     "label": "Post-Vietnam (1975-80)",
+     "value": 181,
+     "text": "181 days in a row",
+     "tone": "warn"
+    },
+    {
+     "label": "Since Sept 8, 1980",
+     "value": 730,
+     "text": "24 months in a row*",
+     "tone": "teal"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "*Or the full call-up:",
+   "text": "at least 181 days until August 1, 1990, and at least 90 days since August 2, 1990. Guard and Reserve: 90 activated days, or 6 creditable years."
+  }
+ ],
+ "source": "VA home loan eligibility page (Dec 21, 2026); 38 U.S.C. 3701, 3702. 24 months drawn as 730 days.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/va-certificate-of-eligibility/diagram-render.webp"
+}

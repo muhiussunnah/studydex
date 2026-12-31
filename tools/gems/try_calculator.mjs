@@ -2,6 +2,8 @@
 // Usage: node tools/gems/try_calculator.mjs <subject/slug | file.md | widget.json> ['<json inputs>' | key=value ...]
 //   node tools/gems/try_calculator.mjs workplace-safety/trir '{"cases":3,"hours":250000}'
 //   node tools/gems/try_calculator.mjs workplace-safety/trir cases=3 hours=250000     (no JSON quoting, handy in PowerShell)
+//   node tools/gems/try_calculator.mjs <order-sorter page> list=army "items=Purple Heart; Bronze Star Medal"
+//   node tools/gems/try_calculator.mjs <va-ratings page> "ratings=60, 20, 10 left leg, 10 right leg" "column=Veteran alone"
 // Without inputs it lists the input ids. Exit code 1 when the data has a problem or the inputs are not understood.
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";

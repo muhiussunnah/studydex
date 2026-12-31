@@ -1,0 +1,174 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/asu-army-uniform/infographic-render.webp",
+ "slug": "study-guides/military-standards/asu-army-uniform",
+ "brand": "studydex",
+ "kicker": "Army service uniforms",
+ "title": "The ASU and the AGSU in one view",
+ "subtitle": "Dates, parts and sleeve marks from the Army uniform regulation and pamphlet.",
+ "hero": {
+  "value": "Sep 30, 2027",
+  "label": "is the last day of the blue ASU as a clothing bag uniform.",
+  "note": "DA PAM 670-1, table D-2"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "How to tell them apart",
+   "icon": "eye",
+   "left": {
+    "title": "ASU",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "Blue",
+    "caption": "coat with light blue trousers",
+    "points": [
+     "White shirt and black tie",
+     "Black oxford shoes",
+     "Gold trouser braid from corporal up",
+     "Beret as standard headgear"
+    ]
+   },
+   "right": {
+    "title": "AGSU",
+    "icon": "shield",
+    "tone": "green",
+    "value": "Green",
+    "caption": "belted coat with taupe trousers",
+    "points": [
+     "Tan shirt and green tie",
+     "Walnut brown oxford shoes",
+     "No trouser braid",
+     "Garrison cap as standard headgear"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Class A, Class B and dress",
+   "icon": "layers",
+   "columns": [
+    "Version",
+    "ASU",
+    "AGSU"
+   ],
+   "rows": [
+    [
+     "Class A",
+     "Coat and tie",
+     "Coat and tie"
+    ],
+    [
+     "Class B",
+     "White shirt, no coat",
+     "Tan shirt, no coat"
+    ],
+    [
+     "Tropical",
+     "Class B with ribbons",
+     "Class B with ribbons"
+    ],
+    [
+     "Dress, evening",
+     "Bow tie",
+     "Green four-in-hand tie"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Years of service behind the stripes",
+   "icon": "clock",
+   "unit": " yr",
+   "max": 30,
+   "items": [
+    {
+     "label": "1 stripe",
+     "value": 3,
+     "text": "3 yr",
+     "tone": "blue"
+    },
+    {
+     "label": "3 stripes",
+     "value": 9,
+     "text": "9 yr",
+     "tone": "blue"
+    },
+    {
+     "label": "5 stripes",
+     "value": 15,
+     "text": "15 yr",
+     "tone": "blue"
+    },
+    {
+     "label": "7 stripes",
+     "value": 21,
+     "text": "21 yr",
+     "tone": "blue"
+    },
+    {
+     "label": "10 stripes",
+     "value": 29.5,
+     "text": "29.5 yr",
+     "tone": "amber"
+    }
+   ],
+   "note": "One stripe per 3 years of honorable service. The 10th comes at 29 1/2 years. Enlisted Soldiers only."
+  },
+  {
+   "type": "compare",
+   "title": "Stripes and bars sit on different sleeves",
+   "icon": "info",
+   "left": {
+    "title": "Service stripes",
+    "icon": "clock",
+    "tone": "amber",
+    "value": "3 years",
+    "caption": "for each stripe",
+    "points": [
+     "ASU: left sleeve, 45 degrees",
+     "AGSU: both sleeves, 30 degrees",
+     "Enlisted only"
+    ]
+   },
+   "right": {
+    "title": "Overseas bars",
+    "icon": "layers",
+    "tone": "cyan",
+    "value": "6 months",
+    "caption": "for each bar",
+    "points": [
+     "Right sleeve on both uniforms",
+     "Bars run level with the cuff",
+     "Only listed areas count"
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "title": "What to do before the change",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Check the AGSU",
+     "text": "Coat, trousers, garrison cap, both shirts, belts and walnut oxfords are on the required list.",
+     "icon": "check"
+    },
+    {
+     "title": "Decide about the ASU",
+     "text": "Keep it if you attend formal evenings. It becomes optional, not banned.",
+     "icon": "info"
+    },
+    {
+     "title": "Have the stripes sewn on again",
+     "text": "ASU stripes are gold on blue. The AGSU needs tan on green.",
+     "icon": "alert"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "AR 670-1",
+  "DA PAM 670-1",
+  "army.mil/uniforms"
+ ]
+}

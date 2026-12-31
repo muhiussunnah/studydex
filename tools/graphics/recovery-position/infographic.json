@@ -1,0 +1,32 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/recovery-position/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/recovery-position",
+ "kicker": "Recovery position",
+ "title": "On the side, on the back or as found?",
+ "subtitle": "Breathing decides first, injury second. Then come the seven steps.",
+ "hero": {"value": "10 sec", "label": "is the longest you look for normal breathing before you act", "note": "American Red Cross."},
+ "sections": [
+  {"type": "table", "title": "Three actions for a person who does not respond", "icon": "layers", "columns": ["What you find", "What you do"], "rows": [
+    ["Normal breathing, no injury", "Recovery position"],
+    ["Normal breathing, neck, back, hip or pelvis may be hurt", "Leave as found"],
+    ["No breathing, or only gasps", "On the back, start CPR"]],
+   "note": "2024 AHA and American Red Cross first aid guidelines. Call 911 in all three cases."},
+  {"type": "steps", "title": "Seven steps", "icon": "check", "items": [
+    {"title": "Check", "text": "Shout, tap, look at the chest. Call 911."},
+    {"title": "Kneel beside the person", "text": "They lie on the back."},
+    {"title": "Near arm out", "text": "Right angle, elbow bent, palm up."},
+    {"title": "Far hand to the near cheek", "text": "Hold it there."},
+    {"title": "Far knee up", "text": "Foot flat on the floor."},
+    {"title": "Roll toward you", "text": "Pull the knee, guide the head."},
+    {"title": "Tilt the head and watch", "text": "Mouth down. Look at every breath."}]},
+  {"type": "table", "title": "Four special cases", "icon": "info", "columns": ["Who", "What changes"], "rows": [
+    ["Baby under 1 year", "Held on the side, head a little lower"],
+    ["Later pregnancy", "Left side"],
+    ["During a seizure", "On the side only if nobody gets hurt"],
+    ["Spinal injury and vomiting", "Whole body at one time, head in line"]],
+   "note": "Cleveland Clinic 2026, 2024 guidelines, American Red Cross, MedlinePlus."},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "The weak point of the position", "text": "It is harder to notice that someone on the side has stopped breathing. Stay close. If you cannot tell, turn the person onto the back and check again."}
+ ],
+ "sources": ["AHA and Red Cross 2024", "ILCOR 2025", "American Red Cross", "Cleveland Clinic 2026", "MedlinePlus", "TCCC skill card 2021", "Not medical advice"]
+}

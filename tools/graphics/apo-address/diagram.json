@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/apo-address/diagram-render.webp",
+ "slug": "study-guides/military-standards/apo-address",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Military mail",
+ "title": "How to write an APO, FPO or DPO address",
+ "subtitle": "Three lines, no base name, no city, no country. The name and numbers are made up",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The label, line by line",
+   "columns": [
+    "Line",
+    "Write",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "1",
+     "PFC JANE SAMPLE",
+     "Full name of one person"
+    ],
+    [
+     "2",
+     "PSC 0000 BOX 0000",
+     "Type, number and box. Types: PSC, UNIT, CPR, UPR, OPC"
+    ],
+    [
+     "3",
+     "APO AE 09000",
+     "APO, FPO or DPO is the city; AA, AE or AP is the state"
+    ]
+   ],
+   "highlight": [
+    2
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "The state must fit the ZIP code",
+   "items": [
+    {
+     "value": "AE",
+     "label": "ZIP starts with 09: Europe, Middle East, Africa, Canada",
+     "tone": "teal"
+    },
+    {
+     "value": "AP",
+     "label": "ZIP starts with 962 to 966: Pacific",
+     "tone": "teal"
+    },
+    {
+     "value": "AA",
+     "label": "ZIP starts with 340: the Americas, except Canada",
+     "tone": "teal"
+    }
+   ]
+  }
+ ],
+ "source": "Domestic Mail Manual 703.2.3; Publication 28, section 238; Postal Bulletin 22718 (December 24, 2026)"
+}

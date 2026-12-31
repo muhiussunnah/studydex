@@ -1,0 +1,10 @@
+{"file": "F:/ubersuggest/studydex-cf/tools/graphics/10-codes/diagram-render.webp", "slug": "study-guides/fema-ics-nims/10-codes", "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "10-codes", "title": "Same number, different meaning", "subtitle": "Six codes on three published lists. Only 10-4 means the same everywhere",
+ "blocks": [{"type": "table", "highlight": [0], "columns": ["Code", "APCO manual (1967)", "Tucson Police", "New York Police (1992)"], "rows": [
+  ["10-4", "Acknowledgement", "Message received, OK", "Message acknowledged"],
+  ["10-13", "Weather and road report", "Not on the list", "Assist police officer"],
+  ["10-20", "Location", "Location", "Past robbery"],
+  ["10-33", "Emergency", "Disturbance", "Explosive device or threat"],
+  ["10-50", "Accident", "Accident, no injury", "Disorderly person or noise"],
+  ["10-99", "Records: wanted or stolen", "Officer urgently needs help", "Other final disposition"]]}],
+ "source": "APCO operating manual (1967, DOJ archive); City of Tucson web page (read January 1, 2027); NYPD Explorer training guide (October 1992, DOJ archive)"}

@@ -1,0 +1,144 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/tdy-meaning/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/tdy-meaning",
+ "kicker": "Military travel",
+ "title": "TDY, TAD, PTDY, TCS: what each one means",
+ "subtitle": "The words on travel orders, who uses them, and what they do to your pay.",
+ "hero": {
+  "value": "180 days",
+  "label": "is the most a TDY may last in a row at one location without higher approval",
+  "note": "Joint Travel Regulations, paragraph 010206"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "The words on the order",
+   "icon": "list",
+   "columns": [
+    "Term",
+    "In full",
+    "Travel pay"
+   ],
+   "rows": [
+    [
+     "TDY",
+     "Temporary duty",
+     "Yes"
+    ],
+    [
+     "TAD, TEMADD",
+     "Temporary additional duty (Navy, Marine Corps)",
+     "Yes, same as TDY"
+    ],
+    [
+     "PTDY",
+     "Permissive TDY",
+     "No"
+    ],
+    [
+     "ITDY",
+     "Indeterminate TDY, no return date",
+     "Depends on the order"
+    ],
+    [
+     "TCS",
+     "Temporary change of station (civilians)",
+     "A paid move there and back"
+    ],
+    [
+     "PCS",
+     "Permanent change of station",
+     "Yes, under moving rules"
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What a standard-rate day pays",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "$113",
+     "label": "lodging, at most, per night",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "$68",
+     "label": "meals and incidentals, full day",
+     "icon": "check",
+     "tone": "navy"
+    },
+    {
+     "value": "$51",
+     "label": "meals on the first and last day",
+     "icon": "info",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Standard rate in the continental US, October 1, 2026 to September 30, 2027. Many cities have higher limits."
+  },
+  {
+   "type": "bars",
+   "title": "A five-day trip at the standard rate",
+   "icon": "chart",
+   "max": 452,
+   "items": [
+    {
+     "label": "Lodging, 4 nights",
+     "value": 452,
+     "text": "$452",
+     "tone": "blue"
+    },
+    {
+     "label": "Meals, 5 days",
+     "value": 306,
+     "text": "$306",
+     "tone": "navy"
+    },
+    {
+     "label": "Own car, 300 miles",
+     "value": 229.5,
+     "text": "$229.50",
+     "tone": "cyan"
+    }
+   ],
+   "note": "Our arithmetic: 4 x $113, then $51 + 3 x $68 + $51, then 300 x $0.765. The car must be authorized."
+  },
+  {
+   "type": "steps",
+   "title": "From order to voucher",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Approval",
+     "text": "Get the authorization before you leave. It cannot be raised afterwards.",
+     "icon": "check"
+    },
+    {
+     "title": "Receipts",
+     "text": "Keep every lodging receipt and any single receipt of $75 or more.",
+     "icon": "list"
+    },
+    {
+     "title": "Voucher",
+     "text": "File it within five working days of coming back.",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Old rule, still repeated",
+   "text": "The 75% and 55% flat rates for long trips ended in August 2018. Today a long TDY pays the normal daily rate, unless the order sets a reduced one."
+  }
+ ],
+ "sources": [
+  "Joint Travel Regulations: Appendix A, 010206, 020308, 020312, 032201",
+  "GSA per diem, fiscal year 2027, and mileage rates from January 1, 2027",
+  "Public Law 115-232, section 603"
+ ]
+}

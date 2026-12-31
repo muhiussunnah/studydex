@@ -1,0 +1,53 @@
+{
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "size": "wide",
+ "slug": "study-guides/military-standards/purple-heart-award",
+ "kicker": "Purple Heart criteria",
+ "title": "Three facts every Purple Heart must show",
+ "subtitle": "The award is an entitlement: meet all three and no recommendation is needed",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Hostile cause",
+     "text": "Enemy or hostile act, certain terrorist attacks or friendly fire in a fight."
+    },
+    {
+     "title": "Treatment",
+     "text": "So severe that a medical officer had to treat it, not just examine it."
+    },
+    {
+     "title": "Official record",
+     "text": "The treatment is written down in the medical record."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "left": {
+    "title": "Listed as qualifying",
+    "tone": "ok",
+    "points": [
+     "Bullet, shrapnel, mine or IED wounds",
+     "Crash caused by enemy fire",
+     "Burns to the airways from enemy smoke",
+     "Concussion: knocked out, or off full duty for over 48 hours"
+    ]
+   },
+   "right": {
+    "title": "Listed as not qualifying",
+    "tone": "bad",
+    "points": [
+     "Heat stroke, trench foot, most frostbite",
+     "Post-traumatic stress",
+     "Hearing loss and tinnitus alone",
+     "Accidents the enemy did not cause"
+    ]
+   }
+  }
+ ],
+ "source": "AR 600-8-22, May 11, 2026, paragraphs 2-7 and C-3",
+ "file": "F:/ubersuggest/studydex-cf/public/guides/purple-heart-award/diagram.webp"
+}

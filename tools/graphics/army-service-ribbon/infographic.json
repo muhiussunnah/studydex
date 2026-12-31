@@ -1,0 +1,135 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/army-service-ribbon",
+ "kicker": "AR 600-8-22",
+ "title": "Army Service Ribbon: who gets it, when, and what comes next",
+ "subtitle": "The training ribbon of the Army on one page.",
+ "hero": {
+  "value": "1",
+  "label": "award in a lifetime, even for a Soldier who finishes enlisted and officer training",
+  "note": "No number and no star is ever worn on it."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "When may you put it on?",
+   "icon": "calendar",
+   "columns": [
+    "Your path",
+    "The ribbon is yours"
+   ],
+   "rows": [
+    [
+     "Enlisted, basic plus AIT",
+     "At the end of AIT, not of basic training"
+    ],
+    [
+     "Enlisted, OSUT",
+     "At the end of the combined course"
+    ],
+    [
+     "Commissioned officer",
+     "At the end of the branch officer course"
+    ],
+    [
+     "Civilian or other-service skills",
+     "After 4 months of honorable active service"
+    ],
+    [
+     "Guard and Reserve",
+     "Same rule as the Regular Army"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "What a new Soldier wears",
+   "icon": "shield",
+   "left": {
+    "title": "Service until the end of 2022",
+    "icon": "layers",
+    "tone": "amber",
+    "value": "2 ribbons",
+    "points": [
+     "National Defense Service Medal",
+     "Army Service Ribbon"
+    ]
+   },
+   "right": {
+    "title": "Service from 2023",
+    "icon": "check",
+    "tone": "green",
+    "value": "1 ribbon",
+    "points": [
+     "Army Service Ribbon",
+     "National Defense has closed"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "The next ribbons and their earliest date",
+   "icon": "layers",
+   "columns": [
+    "Ribbon",
+    "Earliest"
+   ],
+   "rows": [
+    [
+     "Army Recruiting Ribbon",
+     "Your referral ships to training"
+    ],
+    [
+     "Korea Defense Service Medal",
+     "30 days in Korea"
+    ],
+    [
+     "Overseas Service Ribbon",
+     "First credited overseas tour"
+    ],
+    [
+     "NCO Professional Development",
+     "After the Basic Leader Course"
+    ],
+    [
+     "Army Good Conduct Medal",
+     "After 3 years of active duty"
+    ],
+    [
+     "Reserve Components Achievement",
+     "After 3 qualifying years"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The three training and tour ribbons in order",
+   "icon": "check",
+   "items": [
+    {
+     "title": "NCO Professional Development Ribbon",
+     "text": "Goes first of the three."
+    },
+    {
+     "title": "Army Service Ribbon",
+     "text": "Right after it, or first if you have no NCO course."
+    },
+    {
+     "title": "Overseas Service Ribbon",
+     "text": "After the Army Service Ribbon."
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Not a medal",
+   "text": "The Army Service Ribbon has no medal, no orders and no promotion points. It shows that initial training is done.",
+   "icon": "info",
+   "tone": "blue"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026: paragraphs 2-10, 2-21, 2-25, 4-15, 5-3 to 5-6 and appendix B"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/army-service-ribbon/infographic.webp"
+}

@@ -1,0 +1,11 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/glasgow-coma-scale-calculator/diagram-render.webp","slug":"study-guides/first-aid-cpr/glasgow-coma-scale-calculator","size":"wide","brand_name":"StudyDex","site":"studydex.io","kicker":"Glasgow Coma Scale","title":"Eyes, voice, movement: 3 to 15","subtitle":"Take the best response in each column, then add the three numbers",
+"blocks":[
+{"type":"table","columns":["Score","Eyes","Voice","Movement"],"rows":[
+["6","","","Obeys commands"],
+["5","","Orientated","Localising"],
+["4","Spontaneous","Confused","Normal flexion"],
+["3","To sound","Words","Abnormal flexion"],
+["2","To pressure","Sounds","Extension"],
+["1","None","None","None"]]},
+{"type":"callout","tone":"warn","title":"One part cannot be tested?","text":"Write NT for it and give no total. Never put in a 1 or a 0."}],
+"source":"glasgowcomascale.org. Glasgow Coma Scale: copyright University of Glasgow. Training aid"}

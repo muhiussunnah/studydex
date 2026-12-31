@@ -1,0 +1,41 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-an-arc-flash/infographic-render.webp",
+ "slug": "study-guides/osha-safety/what-is-an-arc-flash",
+ "kicker": "Arc flash",
+ "title": "Arc flash: an explosion you do not have to touch",
+ "subtitle": "What it does, how it differs from shock, and what to do at a labeled panel.",
+ "hero": {"value": "35,000°", "label": "Fahrenheit and more: the temperature of an electric arc, nearly four times the heat of the sun's surface.", "note": "OSHA 4472 (2024)"},
+ "sections": [
+  {"type": "table", "title": "One event, three ways to get hurt", "icon": "spark",
+   "columns": ["Hazard", "What reaches you", "Contact needed?"],
+   "rows": [
+    ["Arc flash", "Heat, light, burning clothes", "No"],
+    ["Arc blast", "Pressure, noise, shrapnel, molten metal", "No"],
+    ["Electric shock", "Current through the body", "Yes, or very close"]],
+   "note": "OSHA 4472 and NIOSH 2007-116D. Arc flash and arc blast come from the same event."},
+  {"type": "bars", "title": "What kills in electrical accidents at work", "icon": "alert", "unit": "%", "max": 50,
+   "items": [
+    {"label": "Contact with an overhead line", "value": 42.8, "text": "42.8%", "tone": "red"},
+    {"label": "Unexpected contact with electricity", "value": 19.3, "text": "19.3%", "tone": "amber"},
+    {"label": "Contact with equipment nearby", "value": 12.7, "text": "12.7%", "tone": "amber"},
+    {"label": "Arc flash", "value": 2, "text": "2%", "tone": "blue"}],
+   "note": "Four of the causes ESFI lists for 1,654 deaths, 2011 to 2024, from OSHA and BLS data."},
+  {"type": "steps", "title": "At a panel, if you are not the electrician", "icon": "shield",
+   "items": [
+    {"title": "Leave the door closed", "text": "The label describes the danger with the parts exposed."},
+    {"title": "Read the larger boundary", "text": "Arc flash or limited approach, whichever reaches further."},
+    {"title": "Stay outside it while others work", "text": "Tape or barriers mark the line. Do not step over to ask a question."},
+    {"title": "Report what looks wrong", "text": "A missing label, heat, buzzing, a burnt smell, an open cover."}],
+   "note": "Our summary of OSHA FS-4474 and 29 CFR 1910.335(b). Warning signs in step 4 are by StudyDex."},
+  {"type": "table", "title": "Who asks for the label?", "icon": "law",
+   "columns": ["Source", "What it says"],
+   "rows": [
+    ["OSHA", "Warn of electrical hazards; no special arc flash marking"],
+    ["2026 NEC, 110.16", "Label with real values and a date, where adopted"],
+    ["NFPA 70E, 130.5(H)", "Label on equipment that may be worked on live"]],
+   "note": "OSHA letter of November 14, 2006; Minnesota DLI, 2026 NEC FAQ; NFPA second draft report for the 2027 edition."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Low voltage is not a safe voltage", "text": "OSHA says an arc flash can happen below 240 volts. Do not judge a panel by its voltage alone."}
+ ],
+ "sources": ["OSHA 4472, FS-4474 and FS-4475 (November 2024)", "ESFI, Workplace Electrical Fatalities 2011-2024", "NIOSH 2007-116D; 29 CFR 1910.335"]
+}

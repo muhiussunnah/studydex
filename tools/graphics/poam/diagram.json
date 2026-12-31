@@ -1,0 +1,13 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/poam/diagram-render.webp","slug":"study-guides/it-cybersecurity/poam","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"POA&M","title":"One POA&M entry, field by field",
+"subtitle":"What each part should say. The sample is fictional.",
+"blocks":[{"type":"table","columns":["Field","Sample text","Can it change later?"],"rows":[
+["Weakness and control","Audit logs are not reviewed on a schedule (AU-6)","No"],
+["Responsible office","System owner, logistics branch","Yes, if the owner changes"],
+["Resources","30 staff hours from the current budget","Yes"],
+["Milestones with dates","Schedule Mar 22, training Apr 9, first check May 7","No, the first set stays"],
+["Scheduled completion","May 14, 2027","No, the first date stays"],
+["Milestone changes","New dates and the reason go here","Yes, this is the place"],
+["Status","Ongoing, then completed with a date","Yes"]],"highlight":[4]},
+{"type":"callout","tone":"warn","label":"Completed","text":"means fixed and tested, not just fixed."}],
+"source":"OMB Memorandum M-02-01; NIST SP 800-37 Rev. 2, Task A-6"}

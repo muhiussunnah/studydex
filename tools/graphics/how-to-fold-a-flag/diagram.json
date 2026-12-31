@@ -1,0 +1,42 @@
+{
+ "kicker": "Flag folding",
+ "title": "Six steps from flat flag to blue triangle",
+ "subtitle": "Two people, waist high, blue field at one end and stripes at the other",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "slug": "study-guides/military-standards/how-to-fold-a-flag",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/how-to-fold-a-flag/diagram-render.webp",
+ "blocks": [
+  {
+   "type": "flagsteps",
+   "items": [
+    {
+     "title": "Hold it flat",
+     "text": "Fold along the middle, marked with dashes."
+    },
+    {
+     "title": "Stripes over the blue",
+     "text": "The blue field is now underneath."
+    },
+    {
+     "title": "Fold lengthwise again",
+     "text": "This time the blue stays outside."
+    },
+    {
+     "title": "Start at the striped end",
+     "text": "Bring the corner of the folded edge up to the open edge."
+    },
+    {
+     "title": "Turn the point inward",
+     "text": "Fold it parallel with the open edge. Then repeat steps 4 and 5."
+    },
+    {
+     "title": "Tuck in what is left",
+     "text": "Push the last cloth into the pocket. Only blue and stars show."
+    }
+   ]
+  }
+ ],
+ "source": "steps from VA Form 27-2008 (May 2024) and Army TC 3-21.5 (May 2021), Appendix I. Drawing by StudyDex, not to scale."
+}

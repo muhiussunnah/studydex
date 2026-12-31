@@ -1,0 +1,40 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/handrail-height/infographic-render.webp",
+ "slug": "study-guides/osha-safety/handrail-height",
+ "kicker": "Handrail height",
+ "title": "How high should the rail be?",
+ "subtitle": "Handrail and guard heights by place, how to measure, and what OSHA said in 2026.",
+ "hero": {"value": "36", "label": "inches above the front edge of the step fits every handrail range in the table below.", "note": "Home and ADA 34 to 38, workplace 30 to 38, construction 30 to 37"},
+ "sections": [
+  {"type": "table", "title": "Heights by place, in inches", "icon": "layers",
+   "columns": ["Place", "Handrail", "Guard, level edge"],
+   "rows": [
+    ["House or deck, most codes", "34-38", "36 or higher"],
+    ["House or deck, California", "34-38", "42 or higher"],
+    ["Public building", "34-38", "42 or higher"],
+    ["Workplace", "30-38", "39-45"],
+    ["Construction site", "30-37", "39-45"]],
+   "note": "Guards on the open side of home stairs may be lower: 34 inches or more."},
+  {"type": "compare", "title": "Two different jobs", "icon": "shield",
+   "left": {"title": "Handrail", "icon": "check", "tone": "green", "points": ["Something to hold", "On stairs and ramps", "Round, about 1.25 to 2 inches", "Hand fits behind it"]},
+   "right": {"title": "Guard", "icon": "alert", "tone": "blue", "points": ["Stops a fall", "On open edges", "Balusters or panels", "Small gaps only"]},
+   "note": "On stairs one rail can be both, if its height fits both rules."},
+  {"type": "steps", "title": "Measure it right", "icon": "tool",
+   "items": [
+    {"title": "Put a level on the steps", "text": "Lay a straight board on the front edges of the treads."},
+    {"title": "Go straight up", "text": "Measure vertically from that line, not at a right angle to it."},
+    {"title": "Stop at the top", "text": "The number is to the top of the rail you hold."},
+    {"title": "Repeat at both ends", "text": "Thicker decking or a new floor changes the first and last step."}],
+   "note": "On a ramp or level deck, measure from the walking surface."},
+  {"type": "table", "title": "OSHA stair rails since February 2026", "icon": "law",
+   "columns": ["Rail on the open side", "What OSHA accepts for now"],
+   "rows": [
+    ["Lower than 30 inches", "Not accepted"],
+    ["30 to 38 inches", "Can also be the handrail"],
+    ["Higher than 38 inches", "Separate handrail at 30-38"]],
+   "note": "Enforcement memo, February 26, 2026. The written rule still says 42 inches for stair rails installed since January 17, 2017."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Before you build", "text": "Codes are adopted city by city. Ask your building department for its deck handout and the code year it uses."}
+ ],
+ "sources": ["29 CFR 1910.29, 1926.502, 1926.1052 (eCFR, December 29, 2026); OSHA memo, February 26, 2026; ADA Standards 505", "Washington WAC 51-51-0312; building handouts of Fairfax County, Va., and Alameda, Dublin and Santa Cruz County, Calif."]
+}

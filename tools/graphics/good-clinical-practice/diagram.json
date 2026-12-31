@@ -1,0 +1,57 @@
+{
+ "kicker": "GCP TRAINING",
+ "title": "Who asks for GCP training, and how often",
+ "subtitle": "The funder or sponsor sets the rule. FDA regulations name no GCP course.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "",
+   "columns": [
+    "Your clinical trial",
+    "GCP training?",
+    "Refresher"
+   ],
+   "highlight": [
+    0
+   ],
+   "rows": [
+    [
+     "Funded by NIH",
+     "Yes, by NIH policy",
+     "At least every 3 years"
+    ],
+    [
+     "Run for a drug or device company",
+     "The sponsor decides, almost always yes",
+     "Usually about 3 years"
+    ],
+    [
+     "NIDA Clinical Trials Network",
+     "Yes, by network rule",
+     "Certificate ends after 3 years"
+    ],
+    [
+     "VA research",
+     "Not required nationally; facility may offer it",
+     "Human subjects course: 3 years"
+    ],
+    [
+     "Only university or foundation money",
+     "The institution decides",
+     "Set by the institution"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "title": "Not a clinical trial?",
+   "text": "Surveys, interviews and chart reviews need human subjects training. GCP is written for trials that assign people to an intervention."
+  }
+ ],
+ "source": "NIH NOT-OD-16-148 and NIDCD; 21 CFR 312.53(a); VA Office of Research and Development; TransCelerate",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/good-clinical-practice/diagram-render.webp",
+ "slug": "study-guides/research-ethics-citi/good-clinical-practice",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

@@ -1,0 +1,54 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/itar-regulations/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/itar-regulations",
+ "kicker": "ITAR",
+ "title": "ITAR on one page: people, rules and dates",
+ "subtitle": "Who may see controlled data, how ITAR differs from the EAR, and what changed in 2025 and 2026.",
+ "hero": {"value": "5", "label": "groups count as U.S. persons, not only citizens", "note": "U.S. Department of Justice fact sheet, March 2024; 22 CFR 120.62"},
+ "sections": [
+  {"type": "compare", "title": "U.S. person or foreign person?", "icon": "check",
+   "left": {"title": "U.S. person", "icon": "check", "tone": "green", "value": "Access", "caption": "without a license, inside the United States",
+    "points": ["U.S. citizens and U.S. nationals", "Lawful permanent residents", "People granted refugee status or asylum", "Companies incorporated to do business in the U.S."]},
+   "right": {"title": "Foreign person", "icon": "shield", "tone": "amber", "value": "Approval", "caption": "needed first, even inside the United States",
+    "points": ["People on work or student visas", "Foreign companies and governments", "International organizations", "Embassies and consulates"]}},
+  {"type": "table", "title": "ITAR and EAR side by side", "icon": "law",
+   "columns": ["", "ITAR", "EAR"],
+   "rows": [
+    ["Agency", "State Department", "Commerce Department"],
+    ["Rules", "22 CFR 120 to 130", "15 CFR 730 to 774"],
+    ["List", "U.S. Munitions List", "Commerce Control List"],
+    ["Code", "Category, such as XI(b)", "ECCN or EAR99"],
+    ["Citizenship test", "Every country held", "Most recent country"]
+   ], "note": "Citizenship test for releases inside the United States: 22 CFR 120.50(b) and 15 CFR 734.13(b)."},
+  {"type": "table", "title": "Old section number, new section number", "icon": "info",
+   "columns": ["Definition", "Before", "Now"],
+   "rows": [
+    ["Defense article", "120.6", "120.31"],
+    ["Defense service", "120.9", "120.32"],
+    ["Technical data", "120.10", "120.33"],
+    ["Public domain", "120.11", "120.34"],
+    ["Export", "120.17", "120.50"],
+    ["U.S. person", "120.15", "120.62"],
+    ["Foreign person", "120.16", "120.63"]
+   ], "note": "Moved by 87 FR 16396, in effect since September 2022. Many handouts still use the old numbers."},
+  {"type": "table", "title": "Munitions List changes by date", "icon": "clock",
+   "columns": ["Date", "Change"],
+   "rows": [
+    ["Sep. 15, 2025", "Targeted revisions to 15 categories"],
+    ["Oct. 13, 2026", "Some protected civil aircraft removed"],
+    ["Oct. 19, 2026", "Some underwater drones removed"],
+    ["Nov. 20, 2026", "Suppressors for non-automatic and semi-automatic firearms moved to Commerce"],
+    ["June 1, 2027", "Categories IV and XV rewritten"]
+   ], "note": "Federal Register final and interim final rules. The October 2026 omnibus rule was only a proposal on January 1, 2027."},
+  {"type": "stats", "title": "Largest penalties for one violation", "icon": "alert",
+   "items": [
+    {"value": "$1 million", "label": "criminal fine", "icon": "law", "tone": "navy"},
+    {"value": "20 years", "label": "in prison", "icon": "alert", "tone": "red"},
+    {"value": "$1,271,078", "label": "civil penalty, or twice the deal's value if higher", "icon": "info", "tone": "amber"}
+   ], "note": "22 U.S.C. 2778(c) and 22 CFR 127.10. Civil figure in the eCFR on December 29, 2026."},
+  {"type": "fact", "icon": "eye", "tone": "blue", "title": "Looking counts",
+   "text": "A visitor who inspects a controlled part and learns technical data from it has received a release. Nothing has to leave the building."}
+ ],
+ "sources": ["22 CFR parts 120 to 127, eCFR, December 29, 2026; 15 CFR 734.13", "90 FR 41778; 91 FR 46279, 55457, 59063 and 84354; 87 FR 16396", "U.S. Department of Justice, Civil Rights Division fact sheet, March 2024"]
+}

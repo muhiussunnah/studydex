@@ -1,0 +1,205 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/per-diem-calculator/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/per-diem-calculator",
+ "kicker": "Per diem",
+ "title": "Federal per diem on one page",
+ "subtitle": "Rates from October 1, 2026 to September 30, 2027, for the 48 states and DC.",
+ "hero": {
+  "value": "$181",
+  "label": "a day is the standard rate",
+  "note": "$113 for lodging and $68 for meals and incidentals."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Highest lodging limits, peak month",
+   "icon": "dollar",
+   "max": 520,
+   "items": [
+    {
+     "label": "Park City, UT",
+     "value": 499,
+     "text": "$499",
+     "tone": "blue"
+    },
+    {
+     "label": "Nantucket, MA",
+     "value": 487,
+     "text": "$487",
+     "tone": "blue"
+    },
+    {
+     "label": "Key West, FL",
+     "value": 452,
+     "text": "$452",
+     "tone": "blue"
+    },
+    {
+     "label": "Jackson, WY",
+     "value": 441,
+     "text": "$441",
+     "tone": "blue"
+    },
+    {
+     "label": "Aspen, CO",
+     "value": 419,
+     "text": "$419",
+     "tone": "blue"
+    },
+    {
+     "label": "Boston, MA",
+     "value": 365,
+     "text": "$365",
+     "tone": "blue"
+    },
+    {
+     "label": "New York City",
+     "value": 358,
+     "text": "$358",
+     "tone": "blue"
+    },
+    {
+     "label": "San Francisco, CA",
+     "value": 325,
+     "text": "$325",
+     "tone": "blue"
+    },
+    {
+     "label": "Washington DC",
+     "value": 295,
+     "text": "$295",
+     "tone": "blue"
+    },
+    {
+     "label": "Standard rate",
+     "value": 113,
+     "text": "$113",
+     "tone": "green"
+    }
+   ],
+   "note": "A selection from the GSA file. The limit changes by month in 149 of 295 listed areas."
+  },
+  {
+   "type": "table",
+   "title": "Meal rates by tier",
+   "icon": "layers",
+   "columns": [
+    "Full day",
+    "Travel day",
+    "Listed areas"
+   ],
+   "rows": [
+    [
+     "$68",
+     "$51.00",
+     "17"
+    ],
+    [
+     "$74",
+     "$55.50",
+     "70"
+    ],
+    [
+     "$80",
+     "$60.00",
+     "104"
+    ],
+    [
+     "$86",
+     "$64.50",
+     "71"
+    ],
+    [
+     "$92",
+     "$69.00",
+     "33"
+    ]
+   ],
+   "note": "A travel day is the first or the last day of the trip."
+  },
+  {
+   "type": "compare",
+   "title": "When a meal is provided",
+   "icon": "info",
+   "left": {
+    "title": "Civilian agency",
+    "icon": "info",
+    "tone": "green",
+    "points": [
+     "Takes off the exact meal",
+     "Also on travel days",
+     "Never below $5"
+    ]
+   },
+   "right": {
+    "title": "DoD",
+    "icon": "shield",
+    "tone": "amber",
+    "points": [
+     "One lower flat rate",
+     "Not on travel days",
+     "$5 if all three are provided"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "PCS move in your own car, per day",
+   "icon": "car",
+   "items": [
+    {
+     "value": "$181",
+     "label": "service member",
+     "icon": "dollar",
+     "tone": "green"
+    },
+    {
+     "value": "$135.75",
+     "label": "family, 12 or older",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "$90.50",
+     "label": "family, under 12",
+     "icon": "dollar",
+     "tone": "navy"
+    }
+   ],
+   "note": "For family members who travel with the service member."
+  },
+  {
+   "type": "steps",
+   "title": "Before you file",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Check the month",
+     "text": "Many lodging limits change by season.",
+     "icon": "clock"
+    },
+    {
+     "title": "Split room and tax",
+     "text": "In the United States tax is its own line.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Mark provided meals",
+     "text": "Conference meals count, free hotel breakfast does not.",
+     "icon": "info"
+    },
+    {
+     "title": "Attach the hotel bill",
+     "text": "Lodging needs a receipt at any amount.",
+     "icon": "check"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "GSA fiscal year 2027 per diem file",
+  "41 CFR part 301-11",
+  "JTR chapters 2 and 5"
+ ]
+}

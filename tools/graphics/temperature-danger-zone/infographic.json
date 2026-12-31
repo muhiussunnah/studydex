@@ -1,0 +1,147 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/temperature-danger-zone/infographic-render.webp",
+ "slug": "study-guides/food-safety/temperature-danger-zone",
+ "kicker": "Food safety",
+ "title": "Temperature danger zone: time is the other half",
+ "subtitle": "The limits for food that needs temperature control, in a business and at home.",
+ "hero": {
+  "value": "3",
+  "label": "hours is all Salmonella needs to grow tenfold at 95°F. At 45°F it needs more than 6 days",
+  "note": "Growth model printed in the FDA Food Code 2026, Annex 3"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "Two sets of numbers",
+   "icon": "thermo",
+   "left": {
+    "title": "Food business",
+    "icon": "layers",
+    "tone": "blue",
+    "value": "41-135°F",
+    "points": [
+     "FDA Food Code 2026",
+     "Cold: 41°F or below",
+     "Hot: 135°F or above"
+    ]
+   },
+   "right": {
+    "title": "Your home",
+    "icon": "info",
+    "tone": "amber",
+    "value": "40-140°F",
+    "points": [
+     "USDA advice",
+     "Cold: 40°F or below",
+     "Hot: 140°F or above"
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Hours until bacteria grow tenfold",
+   "icon": "clock",
+   "unit": " h",
+   "items": [
+    {
+     "label": "At 45°F (Listeria)",
+     "value": 81.8,
+     "tone": "green"
+    },
+    {
+     "label": "At 50°F (Listeria)",
+     "value": 49,
+     "tone": "green"
+    },
+    {
+     "label": "At 62°F (Salmonella)",
+     "value": 17,
+     "tone": "blue"
+    },
+    {
+     "label": "At 70°F (Salmonella)",
+     "value": 8.8,
+     "tone": "red"
+    },
+    {
+     "label": "At 95°F (Salmonella)",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "note": "The faster of the two germs at each temperature, under ideal growth conditions."
+  },
+  {
+   "type": "steps",
+   "title": "Cooling cooked food",
+   "icon": "drop",
+   "items": [
+    {
+     "title": "Hour 0: 135°F",
+     "text": "The clock starts here. Split the food into shallow pans.",
+     "icon": "clock"
+    },
+    {
+     "title": "By hour 2: 70°F",
+     "text": "Too warm at 2 hours? Throw it away.",
+     "icon": "thermo"
+    },
+    {
+     "title": "By hour 6: 41°F",
+     "text": "Six hours in total, not six more.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Time limits to remember",
+   "icon": "clock",
+   "columns": [
+    "Situation",
+    "Limit",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Business, no temperature control",
+     "4 hours",
+     "Food Code"
+    ],
+    [
+     "Same, starts cold, stays at 70°F or less",
+     "6 hours",
+     "Food Code"
+    ],
+    [
+     "Reheating to 165°F",
+     "2 hours",
+     "Food Code"
+    ],
+    [
+     "Left out at home",
+     "2 hours",
+     "USDA"
+    ],
+    [
+     "Left out above 90°F",
+     "1 hour",
+     "USDA"
+    ]
+   ],
+   "note": "The 4 and 6 hour limits need a written plan and a time mark on the food."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Heat does not fix everything",
+   "text": "Some germs leave a toxin that reheating cannot destroy. Time and cold prevent it."
+  }
+ ],
+ "sources": [
+  "FDA Food Code 2026: 3-403.11, 3-501.14, 3-501.16, 3-501.19, Annex 3 and Annex 5",
+  "USDA Food Safety and Inspection Service, Danger Zone fact sheet (July 2011)"
+ ]
+}

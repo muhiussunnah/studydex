@@ -1,0 +1,146 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/defcon-levels/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/defcon-levels",
+ "kicker": "DEFCON on the record",
+ "title": "How the public really learned about DEFCON changes",
+ "subtitle": "Every documented raise became known through a leak, a press question or a later release of records. None was posted as a live number.",
+ "hero": {
+  "value": "1973",
+  "label": "The worldwide DEFCON 3 of October 24 leaked at about 3 a.m., a few hours after it was ordered",
+  "note": "Admiral Moorer's notes, State Department history series"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Six changes on public record",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "May 1960: DEFCON 3, all commands",
+     "text": "The Pentagon told reporters about a communications test.",
+     "icon": "info"
+    },
+    {
+     "title": "October 22, 1962: DEFCON 3, worldwide",
+     "text": "Timed to President Kennedy's speech on Cuba. The level was in a secret message.",
+     "icon": "alert"
+    },
+    {
+     "title": "October 24, 1962: DEFCON 2, one command",
+     "text": "Strategic Air Command only. It is the highest level on public record.",
+     "icon": "alert"
+    },
+    {
+     "title": "October 24, 1973: DEFCON 3, worldwide",
+     "text": "Ordered late at night during the Arab-Israeli war and leaked by morning.",
+     "icon": "alert"
+    },
+    {
+     "title": "August 1976: DEFCON 3, Korea only",
+     "text": "Officials agreed to admit it if asked, in a low key.",
+     "icon": "info"
+    },
+    {
+     "title": "September 11, 2001: DEFCON 3",
+     "text": "Announced on a conference call, published in the 9/11 report in 2004.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Who could raise it in the 1960s?",
+   "icon": "law",
+   "left": {
+    "title": "If there was time",
+    "icon": "clock",
+    "tone": "navy",
+    "value": "Ask first",
+    "caption": "the commander of a major command",
+    "points": [
+     "Joint Chiefs approve DEFCON 3, 2 or 1",
+     "The change can cover one command only"
+    ]
+   },
+   "right": {
+    "title": "If there was no time",
+    "icon": "alert",
+    "tone": "blue",
+    "value": "Act, then report",
+    "caption": "the same commander",
+    "points": [
+     "Forces are moved up at once",
+     "The Joint Chiefs are told the fastest way possible"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "title": "The count so far",
+   "items": [
+    {
+     "value": "4",
+     "label": "worldwide raises to DEFCON 3",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "1",
+     "label": "command at DEFCON 2, in 1962",
+     "icon": "alert",
+     "tone": "amber"
+    },
+    {
+     "value": "0",
+     "label": "public records of DEFCON 1",
+     "icon": "check",
+     "tone": "green"
+    }
+   ],
+   "note": "Our count from the records listed below. Classified events would not show up here."
+  },
+  {
+   "type": "table",
+   "title": "Alerts that are meant for you",
+   "icon": "info",
+   "columns": [
+    "Channel",
+    "Where it reaches you"
+   ],
+   "rows": [
+    [
+     "Wireless Emergency Alerts",
+     "Your phone, with a special sound"
+    ],
+    [
+     "Emergency Alert System",
+     "Radio, TV, cable and satellite"
+    ],
+    [
+     "NOAA Weather Radio",
+     "A receiver at home, also for security threats"
+    ],
+    [
+     "NTAS",
+     "dhs.gov and the news, for terrorism"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "eye",
+   "tone": "amber",
+   "title": "Before you share a DEFCON story",
+   "text": "Look for a named official and for the words \"estimate\" or \"not affiliated\" at the bottom of the page. Lower numbers are worse, so a story that calls DEFCON 5 an emergency has it backwards."
+  }
+ ],
+ "sources": [
+  "JCS memo SM-833-59 (1959, revised 1961 to 1964)",
+  "National Security Archive, DEFCON collections (2021)",
+  "State Department, FRUS 1961-63 and 1969-76",
+  "9/11 Commission Report (2004)",
+  "Ready.gov",
+  "DHS NTAS"
+ ]
+}

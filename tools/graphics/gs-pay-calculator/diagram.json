@@ -1,0 +1,67 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/gs-pay-calculator/diagram-render.webp",
+ "slug": "study-guides/government-civics/gs-pay-calculator",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "GS pay",
+ "title": "From grade and step to one paycheck",
+ "subtitle": "GS-9, step 1 in Houston, 2026 rates (planned to stay the same in 2027)",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$52,727",
+     "label": "Base pay, GS-9 step 1",
+     "tone": "gray"
+    },
+    {
+     "value": "$71,181",
+     "label": "a year with 35% locality",
+     "tone": "ok"
+    },
+    {
+     "value": "$34.11",
+     "label": "an hour (divide by 2,087)",
+     "tone": "teal"
+    },
+    {
+     "value": "$2,728.80",
+     "label": "per pay period (x 80 hours)",
+     "tone": "teal"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How long until the next step",
+   "columns": [
+    "You are in",
+    "You wait",
+    "Time since step 1"
+   ],
+   "rows": [
+    [
+     "Steps 1 to 3",
+     "52 weeks for each step",
+     "Step 4 after 3 years"
+    ],
+    [
+     "Steps 4 to 6",
+     "104 weeks for each step",
+     "Step 7 after 9 years"
+    ],
+    [
+     "Steps 7 to 9",
+     "156 weeks for each step",
+     "Step 10 after 18 years"
+    ]
+   ],
+   "highlight": [
+    0
+   ]
+  }
+ ],
+ "source": "OPM salary tables 2026-GS and 2026-HOU; 5 CFR 531.405, 531.604 and 531.607"
+}

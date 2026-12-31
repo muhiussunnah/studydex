@@ -1,0 +1,205 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/gs-pay-calculator/infographic-render.webp",
+ "slug": "study-guides/government-civics/gs-pay-calculator",
+ "kicker": "GS pay",
+ "title": "Same grade, different paycheck",
+ "subtitle": "How locality, steps and promotions change a General Schedule salary.",
+ "hero": {
+  "value": "58",
+  "label": "locality pay areas, from 17.06% to 46.34%",
+  "note": "2026 percentages. The plan for 2027 leaves them unchanged."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Locality pay in ten areas",
+   "icon": "percent",
+   "max": 50,
+   "items": [
+    {
+     "label": "San Jose-San Francisco-Oakland",
+     "value": 46.34,
+     "text": "46.34%",
+     "tone": "blue"
+    },
+    {
+     "label": "New York-Newark",
+     "value": 37.95,
+     "text": "37.95%",
+     "tone": "blue"
+    },
+    {
+     "label": "Los Angeles-Long Beach",
+     "value": 36.47,
+     "text": "36.47%",
+     "tone": "blue"
+    },
+    {
+     "label": "Houston-The Woodlands",
+     "value": 35.0,
+     "text": "35.00%",
+     "tone": "blue"
+    },
+    {
+     "label": "Washington-Baltimore-Arlington",
+     "value": 33.94,
+     "text": "33.94%",
+     "tone": "blue"
+    },
+    {
+     "label": "Seattle-Tacoma",
+     "value": 31.57,
+     "text": "31.57%",
+     "tone": "blue"
+    },
+    {
+     "label": "Dallas-Fort Worth",
+     "value": 27.26,
+     "text": "27.26%",
+     "tone": "blue"
+    },
+    {
+     "label": "Atlanta",
+     "value": 23.79,
+     "text": "23.79%",
+     "tone": "blue"
+    },
+    {
+     "label": "San Antonio",
+     "value": 18.78,
+     "text": "18.78%",
+     "tone": "blue"
+    },
+    {
+     "label": "Rest of U.S.",
+     "value": 17.06,
+     "text": "17.06%",
+     "tone": "cyan"
+    }
+   ],
+   "note": "OPM 2026 tables. The percentage is added to base pay."
+  },
+  {
+   "type": "table",
+   "title": "One job, five places",
+   "icon": "dollar",
+   "columns": [
+    "GS-12, step 1",
+    "Per year",
+    "Per hour"
+   ],
+   "rows": [
+    [
+     "San Jose-San Francisco-Oakland",
+     "$111,896",
+     "$53.62"
+    ],
+    [
+     "Washington-Baltimore-Arlington",
+     "$102,415",
+     "$49.07"
+    ],
+    [
+     "Dallas-Fort Worth",
+     "$97,307",
+     "$46.63"
+    ],
+    [
+     "San Antonio",
+     "$90,823",
+     "$43.52"
+    ],
+    [
+     "Rest of U.S.",
+     "$89,508",
+     "$42.89"
+    ]
+   ],
+   "note": "Base pay is $76,463 in all five."
+  },
+  {
+   "type": "stats",
+   "title": "The wait for the next step",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "52 wk",
+     "label": "in steps 1 to 3",
+     "icon": "clock",
+     "tone": "green"
+    },
+    {
+     "value": "104 wk",
+     "label": "in steps 4 to 6",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "156 wk",
+     "label": "in steps 7 to 9",
+     "icon": "clock",
+     "tone": "navy"
+    }
+   ],
+   "note": "Step 1 to step 10 takes 18 years. 5 CFR 531.405."
+  },
+  {
+   "type": "steps",
+   "title": "A promotion, step by step",
+   "icon": "spark",
+   "items": [
+    {
+     "title": "Start: GS-11, step 5, $97,609",
+     "text": "Houston, 2026 rates.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Add two GS-11 steps: $103,352",
+     "text": "This is the amount the new rate has to reach.",
+     "icon": "layers"
+    },
+    {
+     "title": "Lowest GS-12 step that fits: step 2, $106,666",
+     "text": "Step 1 pays $103,225, a little too low.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "The ceiling",
+   "icon": "alert",
+   "tone": "amber",
+   "text": "No locality rate goes above $197,200. In 37 of 58 areas that cuts off at least one step of GS-15."
+  },
+  {
+   "type": "compare",
+   "title": "Teleworking? Check your area",
+   "icon": "info",
+   "left": {
+    "title": "Office area",
+    "icon": "check",
+    "tone": "green",
+    "points": [
+     "2 or more office days per pay period",
+     "Short exceptions, such as an injury"
+    ]
+   },
+   "right": {
+    "title": "Home area",
+    "icon": "alert",
+    "tone": "amber",
+    "points": [
+     "Fully remote workers",
+     "Fewer than two office days"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "OPM salary tables 2026",
+  "5 CFR 531.214, 531.405, 531.605 and 531.606",
+  "House Document 119-189 (August 26, 2026)"
+ ]
+}

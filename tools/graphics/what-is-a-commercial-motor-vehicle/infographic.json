@@ -1,0 +1,162 @@
+{
+ "kicker": "Commercial motor vehicle",
+ "title": "Is it a CMV? Two lines, two answers",
+ "subtitle": "The same truck can be commercial for the safety rules and not for the CDL rules.",
+ "hero": {
+  "value": "10,001",
+  "label": "pounds is where the federal safety rules start in interstate commerce. The CDL line is 16,000 lb higher.",
+  "note": "49 CFR 390.5T and 383.5. 26,001 minus 10,001 = 16,000."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Example ratings against the two lines",
+   "icon": "car",
+   "unit": " lb",
+   "max": 34000,
+   "items": [
+    {
+     "label": "Cargo van: neither",
+     "value": 9000,
+     "text": "9,000 lb",
+     "tone": "green"
+    },
+    {
+     "label": "Pickup and trailer: safety rules",
+     "value": 17000,
+     "text": "17,000 lb",
+     "tone": "amber"
+    },
+    {
+     "label": "Box truck: safety rules",
+     "value": 26000,
+     "text": "26,000 lb",
+     "tone": "amber"
+    },
+    {
+     "label": "Hotshot rig: both",
+     "value": 28000,
+     "text": "28,000 lb",
+     "tone": "red"
+    },
+    {
+     "label": "Dump truck: both",
+     "value": 33000,
+     "text": "33,000 lb",
+     "tone": "red"
+    }
+   ],
+   "note": "Example ratings chosen for this chart, interstate business trips. Hotshot: 14,000 lb truck and 14,000 lb trailer."
+  },
+  {
+   "type": "table",
+   "title": "What each definition switches on",
+   "icon": "law",
+   "columns": [
+    "Rule",
+    "Follows"
+   ],
+   "rows": [
+    [
+     "USDOT number and marking",
+     "390.5T"
+    ],
+    [
+     "Driver file and medical card (part 391)",
+     "390.5T"
+    ],
+    [
+     "Hours of service (part 395)",
+     "390.5T"
+    ],
+    [
+     "Inspection and repair (part 396)",
+     "390.5T"
+    ],
+    [
+     "CDL and learner's permit (part 383)",
+     "383.5"
+    ],
+    [
+     "Drug testing program (part 382)",
+     "383.5"
+    ],
+    [
+     "Entry-level driver training (part 380)",
+     "383.5"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Everyday cases",
+   "icon": "check",
+   "columns": [
+    "Vehicle and use",
+    "Safety rules",
+    "CDL"
+   ],
+   "rows": [
+    [
+     "15-seat church van, no pay, under 10,001 lb",
+     "No",
+     "No"
+    ],
+    [
+     "25-seat church bus, no pay, across state lines",
+     "Yes",
+     "Yes, with P"
+    ],
+    [
+     "12-seat paid shuttle across state lines",
+     "Yes",
+     "No"
+    ],
+    [
+     "Van with a placarded hazmat load",
+     "Yes",
+     "Yes, with H"
+    ],
+    [
+     "Motorhome on a family trip",
+     "No",
+     "Ask the state"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Exceptions worth knowing",
+   "icon": "info",
+   "items": [
+    {
+     "title": "Personal use",
+     "text": "Occasional transport of your own property, no pay and no business: outside the safety rules (390.3T).",
+     "icon": "car"
+    },
+    {
+     "title": "Government vehicles",
+     "text": "Outside most safety rules, but the driver still needs the CDL.",
+     "icon": "law"
+    },
+    {
+     "title": "Covered farm vehicles",
+     "text": "Free of CDL, medical card, hours and inspection rules within the limits of 390.39.",
+     "icon": "check"
+    },
+    {
+     "title": "Military drivers",
+     "text": "States must exempt military personnel driving for military purposes from the CDL.",
+     "icon": "shield"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "49 CFR 382.103, 383.3, 383.5, 390.3T, 390.5T and 390.39 (eCFR, December 29, 2026)",
+  "Regulatory guidance on parts 383 and 390, 62 FR 16370 (April 4, 1997)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-commercial-motor-vehicle/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-a-commercial-motor-vehicle",
+ "brand": "studydex"
+}

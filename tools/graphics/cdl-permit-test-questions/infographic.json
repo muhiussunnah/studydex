@@ -1,0 +1,172 @@
+{
+ "kicker": "CDL study sheet",
+ "title": "Numbers to know for the CDL permit test",
+ "subtitle": "Every figure is in the manual you study from. The section number is next to it.",
+ "hero": {
+  "value": "419",
+  "label": "feet is the total stopping distance at 55 mph: 142 to see the hazard, 61 to react, 216 to brake.",
+  "note": "Section 2.6.1, dry road and good brakes. Air brake lag adds about 32 feet (5.4.4)."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Stopping distance at 55 mph",
+   "icon": "car",
+   "unit": " ft",
+   "max": 216,
+   "items": [
+    {
+     "label": "Perception",
+     "value": 142,
+     "text": "142 ft",
+     "tone": "amber"
+    },
+    {
+     "label": "Reaction",
+     "value": 61,
+     "text": "61 ft",
+     "tone": "blue"
+    },
+    {
+     "label": "Braking",
+     "value": 216,
+     "text": "216 ft",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Driving numbers",
+   "icon": "eye",
+   "columns": [
+    "Rule",
+    "Number",
+    "Section"
+   ],
+   "rows": [
+    [
+     "Look ahead",
+     "12 to 15 seconds",
+     "2.4.1"
+    ],
+    [
+     "Following distance",
+     "1 second per 10 feet",
+     "2.7.1"
+    ],
+    [
+     "Above 40 mph",
+     "Add 1 second",
+     "2.7.1"
+    ],
+    [
+     "Wet road",
+     "One-third slower",
+     "2.6.2"
+    ],
+    [
+     "Packed snow",
+     "Half the speed or less",
+     "2.6.2"
+    ],
+    [
+     "Dim high beams",
+     "Within 500 feet",
+     "2.11.5"
+    ],
+    [
+     "Clear a single rail track",
+     "14 seconds",
+     "2.15.5"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Vehicle and cargo numbers",
+   "icon": "tool",
+   "columns": [
+    "Rule",
+    "Number",
+    "Section"
+   ],
+   "rows": [
+    [
+     "Front tire tread",
+     "4/32 inch",
+     "2.1.3"
+    ],
+    [
+     "Other tires",
+     "2/32 inch",
+     "2.1.3"
+    ],
+    [
+     "Steering wheel play",
+     "10 degrees at most",
+     "2.1.3"
+    ],
+    [
+     "Tie-downs",
+     "1 per 10 feet, at least 2",
+     "3.3.2"
+    ],
+    [
+     "First cargo check",
+     "Within 50 miles",
+     "3.1"
+    ],
+    [
+     "Warning devices, divided road",
+     "10, 100, 200 feet",
+     "2.5.2"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Air brake numbers",
+   "icon": "alert",
+   "columns": [
+    "Rule",
+    "Number",
+    "Section"
+   ],
+   "rows": [
+    [
+     "Low air warning",
+     "Before 55 psi",
+     "5.1.11"
+    ],
+    [
+     "Spring brakes come on",
+     "20 to 45 psi",
+     "5.1.14"
+    ],
+    [
+     "Leak test, brakes released",
+     "2 psi (single), 3 psi (combination)",
+     "5.3.3"
+    ],
+    [
+     "Leak test, brakes applied",
+     "3 psi (single), 4 psi (combination)",
+     "5.3.3"
+    ],
+    [
+     "Pressure build-up, dual system",
+     "85 to 100 psi in 45 seconds",
+     "5.3.3"
+    ]
+   ],
+   "note": "Leak limits are per minute."
+  }
+ ],
+ "sources": [
+  "Model CDL manual text in the Indiana CDL Manual and the Minnesota Commercial Driver's Manual, sections 2, 3 and 5"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/cdl-permit-test-questions/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/cdl-permit-test-questions",
+ "brand": "studydex"
+}

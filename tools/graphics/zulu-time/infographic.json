@@ -1,0 +1,166 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/zulu-time/infographic-render.webp",
+ "slug": "study-guides/military-standards/zulu-time",
+ "kicker": "Zulu time",
+ "title": "One time for everyone, one date to watch",
+ "subtitle": "Zulu is UTC. It never changes for summer, but your distance to it does.",
+ "hero": {
+  "value": "Z",
+  "label": "is the zone at zero longitude, the same clock as UTC",
+  "note": "The letter has been used at sea since the 1920s, says NIST. Zulu is the word for Z."
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "Local time to Zulu in three steps",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Find the offset for that day",
+     "text": "New York is 5 hours behind in winter and 4 in summer.",
+     "icon": "info"
+    },
+    {
+     "title": "Add or take away",
+     "text": "West of London add the hours. East of London subtract them.",
+     "icon": "clock"
+    },
+    {
+     "title": "Fix the date",
+     "text": "At 2400 or more, take off 2400 and go to the next day. Below zero, add 2400 and go back a day.",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "2000 in New York, one day apart",
+   "icon": "clock",
+   "left": {
+    "title": "Saturday, March 13, 2027",
+    "icon": "clock",
+    "tone": "navy",
+    "value": "0100Z",
+    "caption": "on March 14",
+    "points": [
+     "Standard time, letter R",
+     "Add 5 hours"
+    ]
+   },
+   "right": {
+    "title": "Sunday, March 14, 2027",
+    "icon": "clock",
+    "tone": "blue",
+    "value": "0000Z",
+    "caption": "on March 15",
+    "points": [
+     "Daylight time, letter Q",
+     "Add 4 hours"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Clock changes in 2027",
+   "icon": "alert",
+   "columns": [
+    "Place",
+    "Forward",
+    "Back"
+   ],
+   "rows": [
+    [
+     "Most of the United States",
+     "March 14",
+     "November 7"
+    ],
+    [
+     "Germany, Italy, United Kingdom",
+     "March 28",
+     "October 31"
+    ],
+    [
+     "Hawaii, most of Arizona, Guam",
+     "None",
+     "None"
+    ],
+    [
+     "Bahrain, Korea, Japan",
+     "None",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Zone letters you will see most",
+   "icon": "layers",
+   "columns": [
+    "Place",
+    "Winter",
+    "Summer"
+   ],
+   "rows": [
+    [
+     "New York",
+     "R (5 behind)",
+     "Q (4 behind)"
+    ],
+    [
+     "Chicago",
+     "S (6 behind)",
+     "R (5 behind)"
+    ],
+    [
+     "Denver",
+     "T (7 behind)",
+     "S (6 behind)"
+    ],
+    [
+     "Los Angeles",
+     "U (8 behind)",
+     "T (7 behind)"
+    ],
+    [
+     "Honolulu",
+     "W (10 behind)",
+     "W (10 behind)"
+    ],
+    [
+     "Germany",
+     "A (1 ahead)",
+     "B (2 ahead)"
+    ],
+    [
+     "Bahrain",
+     "C (3 ahead)",
+     "C (3 ahead)"
+    ],
+    [
+     "Korea, Japan",
+     "I (9 ahead)",
+     "I (9 ahead)"
+    ],
+    [
+     "Guam",
+     "K (10 ahead)",
+     "K (10 ahead)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Two letters that cause mistakes",
+   "text": "J has no fixed offset. It means the local time of the person writing. L is not \"local\": it is Lima, 11 hours ahead of Zulu."
+  }
+ ],
+ "sources": [
+  "ACP 121(I), Annex A (2010)",
+  "NIST time FAQs",
+  "ATP 6-02.70 (2015)",
+  "IANA time zone data"
+ ]
+}

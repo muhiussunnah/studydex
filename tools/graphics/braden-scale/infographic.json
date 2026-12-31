@@ -1,0 +1,26 @@
+{"brand": "studydex", "file": "F:/ubersuggest/studydex-cf/tools/graphics/braden-scale/infographic-render.webp", "slug": "study-guides/anatomy-nursing/braden-scale",
+ "kicker": "Pressure injury risk", "title": "Braden Scale at a glance", "subtitle": "How a total can mislead, and when staff score again.",
+ "hero": {"value": "3,072", "label": "different answer patterns exist on the six subscales, but only 18 possible totals", "note": "Our arithmetic: 4 x 4 x 4 x 4 x 4 x 3 patterns"},
+ "sections": [
+  {"type": "bars", "title": "One total, many answer patterns", "icon": "layers", "unit": "", "max": 445, "items": [
+    {"label": "Total of 23", "value": 1, "text": "1", "tone": "green"},
+    {"label": "Total of 20", "value": 55, "text": "55", "tone": "green"},
+    {"label": "Total of 18", "value": 201, "text": "201", "tone": "blue"},
+    {"label": "Total of 14", "value": 445, "text": "445", "tone": "amber"},
+    {"label": "Total of 9", "value": 55, "text": "55", "tone": "red"}],
+   "note": "Number of subscale patterns that add up to each total. Our arithmetic from the scoring ranges."},
+  {"type": "stats", "title": "How the cut-off moved", "icon": "clock", "items": [
+    {"value": "16", "label": "cut-off with 100% sensitivity in both 1987 studies", "icon": "check", "tone": "blue"},
+    {"value": "18", "label": "overall cut-off in the 1998 study of 843 patients", "icon": "check", "tone": "green"}],
+   "note": "Nursing Research, 1987 and 1998. The scale's owner also gives 18 today."},
+  {"type": "table", "title": "When the scale's owner says to score", "icon": "clock", "columns": ["Setting", "Suggested timing (Braden Scale II)"], "rows": [
+    ["Acute care", "On admission, at shift change, and when the condition changes"],
+    ["Skilled nursing", "On admission, then weekly"],
+    ["Long-term residents", "On admission, weekly for a month, then monthly"],
+    ["Home care", "At each RN visit"]],
+   "note": "bradenscale.com FAQ. Your facility's policy decides."},
+  {"type": "compare", "title": "Which way does the score run?", "icon": "info",
+   "left": {"title": "Braden Scale", "icon": "drop", "value": "Low = risk", "points": ["Skin: pressure injury", "Total from 6 to 23"]},
+   "right": {"title": "Morse Fall Scale", "icon": "alert", "value": "High = risk", "points": ["Falls", "Total from 0 to 125"]}},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "A total of 21 can still hide a 1", "text": "Five 4s and a 1 for friction and shear add up to 21. Read the six lines, not only the sum."}],
+ "sources": ["Braden form (1988), Indiana Department of Health copy; bradenscale.com FAQ, read January 1, 2027", "Bergstrom and others, Nursing Research, 1987 and 1998; VA Morse Fall Scale pocket card"]}

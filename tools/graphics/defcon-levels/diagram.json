@@ -1,0 +1,63 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/defcon-levels/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/defcon-levels",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Defense readiness condition",
+ "title": "DEFCON counts down: 5 is normal, 1 is maximum",
+ "subtitle": "Meaning from the declassified Joint Chiefs memo of 1959. The current level is never published.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level",
+    "Exercise term",
+    "What it meant for the forces",
+    "On public record"
+   ],
+   "rows": [
+    [
+     "DEFCON 5",
+     "Fade Out",
+     "Normal readiness, can last indefinitely",
+     "Everyday end of the scale"
+    ],
+    [
+     "DEFCON 4",
+     "Double Take",
+     "More intelligence watch, plans reviewed",
+     "Common in the Cold War"
+    ],
+    [
+     "DEFCON 3",
+     "Round House",
+     "Some forces go above normal",
+     "1960, 1962, 1973, 1976, 2001"
+    ],
+    [
+     "DEFCON 2",
+     "Fast Pace",
+     "Further increase, below maximum",
+     "1962, Strategic Air Command only"
+    ],
+    [
+     "DEFCON 1",
+     "Cocked Pistol",
+     "Highest readiness, war is imminent",
+     "No record that it was ever used"
+    ]
+   ],
+   "highlight": [
+    3
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "Live numbers online:",
+   "text": "private estimates. The Defense Department does not discuss DEFCON changes."
+  }
+ ],
+ "source": "JCS memo SM-833-59 (1959, rev. 1961); National Security Archive (2021); 9/11 Commission Report (2004)"
+}

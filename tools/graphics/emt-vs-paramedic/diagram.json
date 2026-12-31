@@ -1,0 +1,14 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/emt-vs-paramedic/diagram-render.webp","slug":"study-guides/first-aid-cpr/emt-vs-paramedic","size":"wide","brand_name":"StudyDex","site":"studydex.io","kicker":"EMS levels","title":"Four levels, and what each step adds","subtitle":"National model. Your state license sets the exact limits",
+"blocks":[
+{"type":"steps","title":"What each level adds","items":[
+{"title":"EMR","text":"First care until the ambulance is there."},
+{"title":"EMT","text":"Basic care, simple drugs and transport."},
+{"title":"AEMT","text":"IV lines and a few IV drugs."},
+{"title":"Paramedic","text":"Breathing tubes, ECG reading, manual shocks."}]},
+{"type":"bars","title":"Minimum hours of training","unit":" h","max":1100,"items":[
+{"label":"EMR","value":48,"text":"48 hours","tone":"gray"},
+{"label":"EMT","value":150,"text":"150 hours","tone":"teal"},
+{"label":"AEMT","value":350,"text":"350 (150 + 200)","tone":"teal"},
+{"label":"Paramedic, California","value":1094,"text":"1,094 after EMT","tone":"ok"}]}
+],
+"source":"National EMS Scope of Practice Model 2019; National EMS Education Standards 2021; 22 CCR 100092.06"}

@@ -1,0 +1,14 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/how-to-become-an-emt/diagram-render.webp","slug":"study-guides/first-aid-cpr/how-to-become-an-emt","size":"wide","brand_name":"StudyDex","site":"studydex.io","kicker":"Becoming an EMT","title":"Five steps, and how long the class takes","subtitle":"150 class hours is the national minimum estimate. Your pace sets the weeks",
+"blocks":[
+{"type":"steps","title":"The route","items":[
+{"title":"State rules","text":"Age, diploma, background check."},
+{"title":"EMT course","text":"State-approved, 150 hours or more."},
+{"title":"Skills check","text":"Approved by your state."},
+{"title":"Exam","text":"70 to 120 questions, 2 hours."},
+{"title":"State license","text":"Only now may you work."}]},
+{"type":"bars","title":"Weeks for a 150-hour course","unit":" weeks","max":26,"items":[
+{"label":"40 hours a week","value":4,"text":"4 weeks","tone":"warn"},
+{"label":"20 hours a week","value":8,"text":"8 weeks","tone":"teal"},
+{"label":"12 hours a week","value":13,"text":"13 weeks","tone":"teal"},
+{"label":"8 hours a week","value":19,"text":"19 weeks","tone":"teal"}]}],
+"source":"National EMS Education Standards 2021; National Registry of EMTs. Weeks are our own arithmetic"}

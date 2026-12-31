@@ -1,0 +1,62 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/fema-is-classes/diagram-render.webp",
+ "slug": "study-guides/fema-ics-nims/fema-is-classes",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "FEMA IS classes",
+ "title": "How many online hours does your role need?",
+ "subtitle": "Course lengths added up by role, before any classroom course. Sums by StudyDex",
+ "blocks": [
+  {
+   "type": "bars",
+   "unit": " h",
+   "max": 52,
+   "items": [
+    {
+     "label": "Field responder: IS-100, 700",
+     "value": 5.5,
+     "text": "5.5 h",
+     "tone": "ok"
+    },
+    {
+     "label": "CERT volunteer: IS-317, 100, 315",
+     "value": 6,
+     "text": "6 h",
+     "tone": "ok"
+    },
+    {
+     "label": "First leader on scene: IS-100, 700, 200, 800",
+     "value": 12.5,
+     "text": "12.5 h",
+     "tone": "teal"
+    },
+    {
+     "label": "EOC leader: IS-100, 700, 2200, 800",
+     "value": 12.5,
+     "text": "12.5 h",
+     "tone": "teal"
+    },
+    {
+     "label": "Public information: IS-100, 700, 29",
+     "value": 12.5,
+     "text": "12.5 h",
+     "tone": "teal"
+    },
+    {
+     "label": "EMPG grant staff: core four and PDS",
+     "value": 43.5,
+     "text": "43.5 h",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Classroom courses come after",
+   "text": "ICS-300 (3 days) and ICS-400 (2 days) are for supervisors and command staff. Usually your state or agency teaches them."
+  }
+ ],
+ "source": "NDEMU course pages (January 1, 2027); FEMA 2020 NIMS training matrix; CERT course prerequisites; FY 2026 Preparedness Grants Manual"
+}

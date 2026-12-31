@@ -1,0 +1,153 @@
+{
+ "kicker": "Exam guide",
+ "title": "ServSafe Manager exam: what counts and what changed",
+ "subtitle": "Independent study guide. Not made or approved by ServSafe.",
+ "hero": {
+  "value": "70%",
+  "label": "to pass: 56 of 80 correct",
+  "note": "Ten more questions on the exam are pilots and do not count."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Where the 80 scored questions come from",
+   "icon": "layers",
+   "items": [
+    {
+     "label": "Preparation and cooking",
+     "value": 15,
+     "display": "15"
+    },
+    {
+     "label": "Receiving, storage, disposal",
+     "value": 13,
+     "display": "13"
+    },
+    {
+     "label": "Hygiene and health",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "Cleaning and sanitizing",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "Facilities and equipment",
+     "value": 12,
+     "display": "12"
+    },
+    {
+     "label": "Managing food safety",
+     "value": 8,
+     "display": "8"
+    },
+    {
+     "label": "Service and display",
+     "value": 8,
+     "display": "8"
+    }
+   ],
+   "note": "ServSafe's 2021 job analysis. The weights may shift a little."
+  },
+  {
+   "type": "compare",
+   "title": "Food handler or manager?",
+   "icon": "info",
+   "left": {
+    "title": "Food handler",
+    "icon": "check",
+    "tone": "blue",
+    "value": "40",
+    "caption": "questions",
+    "points": [
+     "No proctor",
+     "No time limit",
+     "75% to pass online",
+     "Recognized for 3 years"
+    ]
+   },
+   "right": {
+    "title": "Manager",
+    "icon": "shield",
+    "tone": "navy",
+    "value": "90",
+    "caption": "questions, 80 scored",
+    "points": [
+     "Proctor required",
+     "2 hours",
+     "70% to pass",
+     "Recognized for 5 years"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Is your flashcard out of date?",
+   "icon": "alert",
+   "columns": [
+    "Rule",
+    "Old card",
+    "Now"
+   ],
+   "rows": [
+    [
+     "Ground beef at 155°F",
+     "15 seconds",
+     "17 seconds"
+    ],
+    [
+     "Poultry at 165°F",
+     "15 seconds",
+     "Less than 1 second"
+    ],
+    [
+     "Major food allergens",
+     "8",
+     "9, with sesame"
+    ],
+    [
+     "Passing score, manager",
+     "75%",
+     "70%"
+    ]
+   ],
+   "note": "Cooking times changed in the 2017 Food Code, sesame in the 2022 edition."
+  },
+  {
+   "type": "steps",
+   "title": "One pot of rice, two deadlines",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "2:00 p.m. at 135°F",
+     "text": "The clock starts."
+    },
+    {
+     "title": "4:00 p.m. at 70°F or colder",
+     "text": "First deadline: 2 hours."
+    },
+    {
+     "title": "8:00 p.m. at 41°F or colder",
+     "text": "Second deadline: 6 hours in total."
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Failed twice?",
+   "icon": "spark",
+   "tone": "amber",
+   "text": "You wait 60 days from your last attempt. ServSafe allows four attempts in 12 months."
+  }
+ ],
+ "sources": [
+  "servsafe.com, read January 1, 2027",
+  "ServSafe Exam Development FAQs, 2022",
+  "FDA Food Code 2017, 2022 and 2026"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/servsafe-practice-questions/infographic-render.webp",
+ "slug": "study-guides/food-safety/servsafe-practice-questions",
+ "brand": "studydex"
+}

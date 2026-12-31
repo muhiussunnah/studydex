@@ -1,0 +1,11 @@
+{"slug":"study-guides/veterans-benefits/gerd-va-rating","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"GERD VA rating","title":"GERD: from symptoms to a stricture","subtitle":"The digestive criteria changed on May 19, 2024. The claim date decides which column you are in.",
+"blocks":[{"type":"table","columns":["Rating","Until May 18, 2024 (code 7346)","Since May 19, 2024 (code 7206)"],"rows":[
+["80%","No such level","Stricture, plus surgery or a feeding tube"],
+["60%","Severe harm to health","No such level"],
+["50%","No such level","Dilated 3 or more times a year, steroids, or a stent"],
+["30%","Lasting heartburn, regurgitation, chest pain","Stricture that returns, dilated once or twice a year"],
+["10%","Two or more of these, less severe","Stricture controlled with daily medicine"]],"highlight":[3]},
+{"type":"callout","tone":"ok","label":"Claim open on May 19, 2024?","text":"VA compares both columns and uses the better one. An older rating is not cut because the rule changed."}],
+"source":"89 FR 19735 (March 20, 2024); 38 CFR 4.114 and 3.951(a). Shortened wording.",
+"file":"F:/ubersuggest/studydex-cf/tools/graphics/gerd-va-rating/diagram-render.webp"}

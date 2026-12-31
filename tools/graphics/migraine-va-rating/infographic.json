@@ -1,0 +1,141 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/veterans-benefits/migraine-va-rating",
+ "kicker": "Veterans benefits",
+ "title": "30 or 50 percent for migraines?",
+ "subtitle": "The words that decide it, four real decisions and the notes that help.",
+ "hero": {
+  "value": "1.3M",
+  "label": "migraine ratings are held by veterans, one of the most common VA ratings",
+  "note": "1,300,172 in the Annual Benefits Report for fiscal year 2025"
+ },
+ "sections": [
+  {
+   "type": "stats",
+   "title": "What each level pays on its own",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "$186",
+     "label": "10 percent: one prostrating attack in 2 months",
+     "icon": "drop",
+     "tone": "blue"
+    },
+    {
+     "value": "$572",
+     "label": "30 percent: one a month",
+     "icon": "drop",
+     "tone": "blue"
+    },
+    {
+     "value": "$1,173",
+     "label": "50 percent: the highest level",
+     "icon": "spark",
+     "tone": "green"
+    },
+    {
+     "value": "$0",
+     "label": "0 percent: less often, but service connected",
+     "icon": "info",
+     "tone": "navy"
+    }
+   ],
+   "note": "A month, veteran alone, cents left off, effective December 1, 2026"
+  },
+  {
+   "type": "table",
+   "title": "The words behind 50 percent",
+   "icon": "law",
+   "columns": [
+    "Words in the rule",
+    "What they mean"
+   ],
+   "rows": [
+    [
+     "Very frequent",
+     "At the least, more than once a month"
+    ],
+    [
+     "Completely prostrating",
+     "Entirely without power to function"
+    ],
+    [
+     "Prolonged",
+     "Extended in time"
+    ],
+    [
+     "Severe economic inadaptability",
+     "Serious harm to earning, not the same as being unable to work"
+    ]
+   ],
+   "note": "Johnson v. Wilkie (2018) and Pierce v. Principi (2004), as quoted in Board decisions"
+  },
+  {
+   "type": "table",
+   "title": "Four Board decisions side by side",
+   "icon": "layers",
+   "columns": [
+    "Attacks on record",
+    "What the decision noted",
+    "Result"
+   ],
+   "rows": [
+    [
+     "About 2 a month",
+     "Judge: not very frequent",
+     "30%"
+    ],
+    [
+     "A couple a month, over 12 hours",
+     "At least a week of work missed",
+     "30%"
+    ],
+    [
+     "1 to 3 a month, some into the next day",
+     "Unable to work during them",
+     "50%"
+    ],
+    [
+     "3 to 4 a week",
+     "Expert: could not hold a job",
+     "50%"
+    ]
+   ],
+   "note": "A25035673, A25035282, 24026529, 1808307. Board decisions do not bind later cases."
+  },
+  {
+   "type": "steps",
+   "title": "Write this down after each attack",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Start and end",
+     "text": "Date and hours, so that frequency and length can be counted.",
+     "icon": "clock"
+    },
+    {
+     "title": "What you could not do",
+     "text": "Read, drive, cook, talk, stand up.",
+     "icon": "moon"
+    },
+    {
+     "title": "What it cost",
+     "text": "Hours of work, shifts, tasks others took over.",
+     "icon": "dollar"
+    },
+    {
+     "title": "Who saw it",
+     "text": "One written statement from that person supports the log.",
+     "icon": "eye"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "38 CFR 4.124a, code 8100 (eCFR, December 29, 2026)",
+  "VA headache questionnaire (July 9, 2024)",
+  "Board of Veterans' Appeals decisions",
+  "VBA Annual Benefits Report FY 2025"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/migraine-va-rating/infographic-render.webp"
+}

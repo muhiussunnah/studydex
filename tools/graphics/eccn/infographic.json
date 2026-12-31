@@ -1,0 +1,51 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/eccn/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/eccn",
+ "kicker": "ECCN",
+ "title": "The Commerce Control List, counted",
+ "subtitle": "How many entries each category holds, what the letters and numbers mean, and where military items went.",
+ "hero": {"value": "641", "label": "ECCN entries on the Commerce Control List", "note": "Our count of 15 CFR part 774, supplement no. 1, as of December 29, 2026"},
+ "sections": [
+  {"type": "bars", "title": "Entries in each category", "icon": "layers", "unit": "", "max": 140, "items": [
+    {"label": "1 Materials and chemicals", "value": 136, "text": "136", "tone": "blue"},
+    {"label": "9 Aerospace and propulsion", "value": 96, "text": "96", "tone": "blue"},
+    {"label": "2 Materials processing", "value": 89, "text": "89", "tone": "blue"},
+    {"label": "3 Electronics", "value": 82, "text": "82", "tone": "blue"},
+    {"label": "0 Nuclear and miscellaneous", "value": 62, "text": "62", "tone": "blue"},
+    {"label": "6 Lasers and sensors", "value": 60, "text": "60", "tone": "blue"},
+    {"label": "7 Navigation and avionics", "value": 46, "text": "46", "tone": "blue"},
+    {"label": "5 Telecom and info security", "value": 25, "text": "25", "tone": "blue"},
+    {"label": "4 Computers", "value": 23, "text": "23", "tone": "blue"},
+    {"label": "8 Marine", "value": 22, "text": "22", "tone": "blue"}]},
+  {"type": "table", "title": "The five product groups", "icon": "info",
+   "columns": ["Letter", "Covers", "Entries"],
+   "rows": [
+    ["A", "Equipment, assemblies, components", "199"],
+    ["B", "Test, inspection, production equipment", "130"],
+    ["C", "Materials", "84"],
+    ["D", "Software", "116"],
+    ["E", "Technology", "112"]
+   ]},
+  {"type": "table", "title": "Where military items sit on both lists", "icon": "shield",
+   "columns": ["Item", "ITAR category", "EAR entry"],
+   "rows": [
+    ["Ground vehicles", "VII", "0A606"],
+    ["Aircraft", "VIII", "9A610"],
+    ["Protective equipment", "X", "1A613"],
+    ["Electronics", "XI", "3A611"],
+    ["Spacecraft", "XV", "9A515"],
+    ["Gas turbine engines", "XIX", "9A619"],
+    ["Submersible vessels", "XX", "8A620"]
+   ], "note": "Check the ITAR category first. The EAR entry covers what the ITAR leaves out."},
+  {"type": "steps", "title": "Order of review", "icon": "check", "items": [
+    {"title": "Check the Munitions List", "text": "If the item is described there, it is ITAR. Stop."},
+    {"title": "Pick the category and group", "text": "Use the item's general characteristics."},
+    {"title": "Check the 600 series and 9x515", "text": "These entries win over the others."},
+    {"title": "Read the other entries in the group", "text": "Match the technical limits, not the product name."},
+    {"title": "Nothing fits", "text": "The item is EAR99."}]},
+  {"type": "fact", "icon": "alert", "tone": "amber", "title": "EAR99 is not a free pass",
+   "text": "An EAR99 item can still need a license for a restricted person, a restricted end use or an embargoed destination."}
+ ],
+ "sources": ["15 CFR 738.2 and 734.3(c); 15 CFR part 774, supplements no. 1 and no. 4, eCFR, December 29, 2026", "Counts by StudyDex"]
+}

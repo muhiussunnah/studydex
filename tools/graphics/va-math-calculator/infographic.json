@@ -1,0 +1,164 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/veterans-benefits/va-math-calculator",
+ "kicker": "Veterans benefits",
+ "title": "VA math on one page",
+ "subtitle": "Why ratings do not add up, what reaches the next ten and what each step pays.",
+ "hero": {
+  "value": "95",
+  "label": "is the exact value that is rounded up to a 100 percent rating",
+  "note": "38 CFR 4.25: values ending in 5 go up to the next ten"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Ten ratings of 10 percent do not make 100",
+   "icon": "percent",
+   "unit": "%",
+   "max": 100,
+   "note": "Exact combined value after each rating, by the Table I rule (our arithmetic)",
+   "items": [
+    {
+     "label": "2 ratings of 10%: paid as 20",
+     "value": 19,
+     "text": "19",
+     "tone": "blue"
+    },
+    {
+     "label": "4 ratings of 10%: paid as 30",
+     "value": 34,
+     "text": "34",
+     "tone": "blue"
+    },
+    {
+     "label": "6 ratings of 10%: paid as 50",
+     "value": 47,
+     "text": "47",
+     "tone": "blue"
+    },
+    {
+     "label": "8 ratings of 10%: paid as 60",
+     "value": 57,
+     "text": "57",
+     "tone": "blue"
+    },
+    {
+     "label": "10 ratings of 10%: paid as 70",
+     "value": 65,
+     "text": "65",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "One more rating that reaches the next ten",
+   "icon": "layers",
+   "columns": [
+    "Paid at",
+    "Lowest exact value needs",
+    "Highest exact value needs"
+   ],
+   "rows": [
+    [
+     "50%",
+     "20 (from 45)",
+     "10 (from 54)"
+    ],
+    [
+     "60%",
+     "30 (from 55)",
+     "10 (from 64)"
+    ],
+    [
+     "70%",
+     "30 (from 65)",
+     "10 (from 74)"
+    ],
+    [
+     "80%",
+     "40 (from 75)",
+     "10 (from 84)"
+    ],
+    [
+     "90%",
+     "70 (from 85)",
+     "10 (from 94)"
+    ]
+   ],
+   "note": "Outside the bilateral group. Our arithmetic from 38 CFR 4.25."
+  },
+  {
+   "type": "steps",
+   "title": "The bilateral factor, with VA's own example",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Ratings: 60, 20, 10 and 10",
+     "text": "The two tens are on opposite sides, for example the left and the right leg.",
+     "icon": "info"
+    },
+    {
+     "title": "Combine the pair and add 10 percent",
+     "text": "10 and 10 make 19. Ten percent of 19 is 1.9, so the pair counts as 21.",
+     "icon": "percent"
+    },
+    {
+     "title": "Put them in order: 60, 21, 20",
+     "text": "60 and 21 make 68. 68 and 20 make 74. The rating is 70 percent.",
+     "icon": "check"
+    },
+    {
+     "title": "Since April 16, 2023",
+     "text": "VA leaves a rating out of the pair when that gives a higher result, 38 CFR 4.26(d).",
+     "icon": "law"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "What the last steps pay a month",
+   "icon": "dollar",
+   "items": [
+    {
+     "value": "$1,873",
+     "label": "at 70 percent",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "$2,177",
+     "label": "at 80 percent",
+     "icon": "dollar",
+     "tone": "blue"
+    },
+    {
+     "value": "$2,447",
+     "label": "at 90 percent",
+     "icon": "dollar",
+     "tone": "navy"
+    },
+    {
+     "value": "$4,080",
+     "label": "at 100 percent",
+     "icon": "dollar",
+     "tone": "green"
+    }
+   ],
+   "note": "Veteran alone, cents left off, effective December 1, 2026. Dependents add money from 30 percent."
+  },
+  {
+   "type": "fact",
+   "title": "Ratings that count as zero",
+   "icon": "info",
+   "tone": "amber",
+   "text": "A 0 percent rating changes nothing in the sum and cannot start the bilateral factor. The factor needs a rating of at least 10 percent on each side."
+  }
+ ],
+ "sources": [
+  "38 CFR 4.25, 4.26 (eCFR, December 29, 2026)",
+  "88 FR 89307 (December 27, 2023)",
+  "VA disability compensation rates effective December 1, 2026"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/va-math-calculator/infographic-render.webp"
+}

@@ -1,0 +1,198 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/agsu-uniform/infographic-render.webp",
+ "slug": "study-guides/military-standards/agsu-uniform",
+ "brand": "studydex",
+ "kicker": "AGSU setup",
+ "title": "AGSU measurements on one page",
+ "subtitle": "Coat, shirt, cap and sleeves. Every number is from DA PAM 670-1 or Army Directive 2025-18.",
+ "hero": {
+  "value": "1/8\"",
+  "label": "above the left breast pocket is where the lowest ribbon row sits on the coat.",
+  "note": "DA PAM 670-1, paragraph 22-6a(2)(c)"
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Gaps to set with a ruler (to scale)",
+   "icon": "layers",
+   "unit": " in",
+   "max": 1.25,
+   "items": [
+    {
+     "label": "Ribbons above pocket",
+     "value": 0.125,
+     "text": "1/8 in",
+     "tone": "blue"
+    },
+    {
+     "label": "Badge above ribbons",
+     "value": 0.25,
+     "text": "1/4 in",
+     "tone": "blue"
+    },
+    {
+     "label": "Patch below seam",
+     "value": 0.5,
+     "text": "1/2 in",
+     "tone": "blue"
+    },
+    {
+     "label": "Officer rank from seam",
+     "value": 0.625,
+     "text": "5/8 in",
+     "tone": "amber"
+    },
+    {
+     "label": "Disk above collar notch",
+     "value": 1,
+     "text": "1 in",
+     "tone": "blue"
+    },
+    {
+     "label": "Officer branch below U.S.",
+     "value": 1.25,
+     "text": "1 1/4 in",
+     "tone": "amber"
+    }
+   ],
+   "note": "Rows that say officer are for officers only. The collar disk is for enlisted Soldiers."
+  },
+  {
+   "type": "compare",
+   "title": "Officer coat and enlisted coat",
+   "icon": "eye",
+   "left": {
+    "title": "Officer",
+    "icon": "shield",
+    "tone": "amber",
+    "value": "5/8 in",
+    "caption": "U.S. letters above the notch, both collars",
+    "points": [
+     "Branch on both lapels",
+     "Rank pinned on the shoulder loops",
+     "1/2-inch braid on each sleeve",
+     "No service stripes"
+    ]
+   },
+   "right": {
+    "title": "Enlisted",
+    "icon": "shield",
+    "tone": "green",
+    "value": "1 in",
+    "caption": "U.S. disk above the notch, right collar",
+    "points": [
+     "Branch disk on the left collar",
+     "Rank sewn on both sleeves",
+     "Unit crest on the shoulder loops",
+     "Service stripes on both sleeves"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Coat rule and shirt rule are not the same",
+   "icon": "alert",
+   "columns": [
+    "Item",
+    "Class A coat",
+    "Class B shirt"
+   ],
+   "rows": [
+    [
+     "Ribbons",
+     "All, 1/8 in above pocket",
+     "6 at most, 1/4 in above"
+    ],
+    [
+     "Badges",
+     "4 in total",
+     "1"
+    ],
+    [
+     "Unit awards",
+     "Yes, right side",
+     "No"
+    ],
+    [
+     "ID badges",
+     "1 per pocket",
+     "No"
+    ],
+    [
+     "Nameplate",
+     "Required",
+     "Required"
+    ]
+   ],
+   "note": "Shirt column: men's shirt, Army Directive 2025-18, enclosure 2."
+  },
+  {
+   "type": "steps",
+   "title": "Setup order that saves rework",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Sew first",
+     "text": "Patches, tabs, rank, service stripes, overseas bars.",
+     "icon": "check"
+    },
+    {
+     "title": "Pin the collar",
+     "text": "U.S. and branch insignia, level on both sides.",
+     "icon": "check"
+    },
+    {
+     "title": "Right pocket",
+     "text": "Nameplate on the flap, then unit awards, then the crest.",
+     "icon": "check"
+    },
+    {
+     "title": "Left pocket",
+     "text": "Ribbons, then badges above and on the flap.",
+     "icon": "check"
+    },
+    {
+     "title": "Cap last",
+     "text": "Crest or rank on the left side, 1 inch from the front crease.",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Fit numbers",
+   "icon": "info",
+   "items": [
+    {
+     "value": "1 in",
+     "label": "sleeve below the bottom of the wrist bone",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "1 in",
+     "label": "coat hem below the crotch",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "2 in",
+     "label": "most the tie may end above the belt buckle",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "1 in",
+     "label": "cap above the eyebrows",
+     "icon": "check",
+     "tone": "blue"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "DA PAM 670-1",
+  "AR 670-1",
+  "Army Directive 2025-18"
+ ]
+}

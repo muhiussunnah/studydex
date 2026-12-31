@@ -1,0 +1,26 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/itar-regulations/diagram-render.webp",
+ "slug": "study-guides/dod-security-training/itar-regulations",
+ "size": "wide", "brand_name": "StudyDex", "site": "studydex.io",
+ "kicker": "ITAR",
+ "title": "Is it an ITAR export? Ask in this order",
+ "subtitle": "Work through the item first, then the person, then the place.",
+ "blocks": [
+  {"type": "steps", "items": [
+    {"title": "What is it?", "text": "Hardware, technical data, or help and training"},
+    {"title": "Is it listed?", "text": "Match it to one of 21 U.S. Munitions List categories"},
+    {"title": "Who gets it?", "text": "A U.S. person or a foreign person"},
+    {"title": "Where?", "text": "Inside the United States, abroad, or a 126.1 country"},
+    {"title": "What covers it?", "text": "A license, an agreement or an exemption"}
+  ]},
+  {"type": "table", "title": "The same drawing, four recipients",
+   "columns": ["Who receives the controlled drawing", "Export?", "ITAR section"],
+   "rows": [
+    ["U.S. person, in the United States", "No", "120.54(a)(2)"],
+    ["Foreign person, in the United States", "Yes, a deemed export", "120.50(a)(2)"],
+    ["Anyone, sent out of the United States", "Yes", "120.50(a)(1)"],
+    ["Cloud storage abroad, unclassified, end-to-end encrypted", "No, if every condition is met", "120.54(a)(5)"]
+   ], "highlight": [1]}
+ ],
+ "source": "22 CFR 120.50, 120.54, 120.62, 120.63 and 121.1, eCFR, December 29, 2026"
+}

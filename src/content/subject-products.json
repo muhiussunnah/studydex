@@ -177,6 +177,20 @@
   "resistance-bands",
   "jump-rope"
  ],
+ "transportation-safety": [
+  "dash-cam",
+  "tire-gauge",
+  "roadside-kit",
+  "hi-vis-vest",
+  "index-cards"
+ ],
+ "veterans-benefits": [
+  "fireproof-box",
+  "micro-cut-shredder",
+  "highlighters",
+  "index-cards",
+  "desk-lamp"
+ ],
  "_default": [
   "index-cards",
   "highlighters",

@@ -1,0 +1,18 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/how-to-become-an-emt/infographic-render.webp","slug":"study-guides/first-aid-cpr/how-to-become-an-emt","kicker":"EMT course done","title":"The clocks that start when EMT class ends","subtitle":"Miss one and you pay again, or take the class again.",
+"hero":{"value":"24","label":"months: how long a finished EMT course counts for the National Registry exam. After that you need a new one","note":"To the last day of that month. EMT Candidate Handbook."},
+"sections":[
+{"type":"stats","title":"Three numbers for the exam","icon":"clock","items":[
+{"value":"90 days","label":"to use your Authorization to Test","icon":"clock","tone":"blue"},
+{"value":"15 days","label":"wait after a failed exam","icon":"alert","tone":"navy"},
+{"value":"6 tries","label":"in total, with extra training after three","icon":"check","tone":"cyan"}],"note":"Each attempt costs $104 (January 2027)."},
+{"type":"compare","title":"One day can change your first card","icon":"spark","left":{"title":"Finish June 30, 2027","icon":"clock","tone":"blue","value":"21 months","caption":"card ends March 31, 2029","points":["40 credits to renew"]},"right":{"title":"Finish July 1, 2027","icon":"check","tone":"navy","value":"33 months","caption":"card ends March 31, 2030","points":["The same 40 credits"]},"note":"Months are our own count from the National Registry's expiration rule."},
+{"type":"table","title":"What some states add","icon":"law","columns":["State","The extra to plan for"],"rows":[
+["Ohio","FEMA courses IS-100 and IS-700"],
+["Washington","Join a licensed service first"],
+["Texas","Diploma or GED, and a state law exam"],
+["Virginia","CPR card on the first day"],
+["North Carolina","State exam within 90 days"],
+["Pennsylvania","CPR card. Minimum age 16"]],"note":"State rules as published on January 1, 2027. Ask your state EMS office."},
+{"type":"fact","icon":"shield","tone":"amber","title":"The card is not the license","text":"The National Registry certifies. The state licenses. You may treat patients only when the state has issued its document."}
+],
+"sources":["National Registry of EMTs, EMT Candidate Handbook and pathway page","Ohio 4765-8-01; WAC 246-976-141; 25 TAC 157.33; 12VAC5-31-1503; 10A NCAC 13P .0502; 28 Pa. Code 1023.25"]}

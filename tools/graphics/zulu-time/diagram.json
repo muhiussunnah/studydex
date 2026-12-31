@@ -1,0 +1,75 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/zulu-time/diagram-render.webp",
+ "slug": "study-guides/military-standards/zulu-time",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Zulu date",
+ "title": "When is the Zulu date not your date?",
+ "subtitle": "Hours on your own clock (0 to 24) when Zulu already has tomorrow's date, or still has yesterday's.",
+ "blocks": [
+  {
+   "type": "ranges",
+   "min": 0,
+   "max": 24,
+   "items": [
+    {
+     "label": "Honolulu",
+     "lo": 14,
+     "hi": 24,
+     "text": "from 1400: tomorrow in Zulu",
+     "tone": "blue"
+    },
+    {
+     "label": "Los Angeles",
+     "lo": 16,
+     "hi": 24,
+     "text": "from 1600: tomorrow in Zulu",
+     "tone": "blue"
+    },
+    {
+     "label": "Chicago",
+     "lo": 18,
+     "hi": 24,
+     "text": "from 1800: tomorrow in Zulu",
+     "tone": "blue"
+    },
+    {
+     "label": "New York",
+     "lo": 19,
+     "hi": 24,
+     "text": "from 1900: tomorrow in Zulu",
+     "tone": "blue"
+    },
+    {
+     "label": "Germany, Italy",
+     "lo": 0,
+     "hi": 1,
+     "text": "until 0100: yesterday in Zulu",
+     "tone": "amber"
+    },
+    {
+     "label": "Bahrain, Qatar",
+     "lo": 0,
+     "hi": 3,
+     "text": "until 0300: yesterday in Zulu",
+     "tone": "amber"
+    },
+    {
+     "label": "Korea, Japan",
+     "lo": 0,
+     "hi": 9,
+     "text": "until 0900: yesterday in Zulu",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "label": "In summer:",
+   "text": "add one hour for most of the US mainland, Alaska, Germany and Italy. Hawaii, the Gulf, Korea and Japan stay the same."
+  }
+ ],
+ "source": "StudyDex calculation from IANA time zone data, standard time; letters and method per ACP 121(I)"
+}

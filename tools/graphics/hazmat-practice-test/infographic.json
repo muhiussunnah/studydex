@@ -1,0 +1,134 @@
+{
+ "kicker": "Hazmat test",
+ "title": "Hazmat test cheat sheet: numbers and pairs",
+ "subtitle": "The figures drivers mix up most, each with the federal rule it comes from.",
+ "hero": {
+  "value": "80%",
+  "label": "is the federal pass mark for every CDL knowledge test, hazmat included",
+  "note": "On a 30-question test that is 24 right answers. 49 CFR 383.135(a)"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Numbers to know by heart",
+   "icon": "info",
+   "columns": [
+    "Number",
+    "What it is for",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "1,001 lb",
+     "Table 2 packages: placards start here",
+     "172.504(c)"
+    ],
+    [
+     "2,205 lb",
+     "One Table 2 class from one dock: its own placard, not DANGEROUS",
+     "172.504(b)"
+    ],
+    [
+     "15 to 50 ft",
+     "Where to stop before railroad tracks",
+     "392.10"
+    ],
+    [
+     "5 ft",
+     "Keep parked hazmat this far from the traveled road",
+     "397.7"
+    ],
+    [
+     "100 ft",
+     "Farthest you may stand and still attend the truck",
+     "397.5(d)"
+    ],
+    [
+     "300 ft",
+     "Explosives 1.1 to 1.3: distance from bridges, tunnels, homes",
+     "397.7(a)"
+    ],
+    [
+     "12 hours",
+     "Latest call to the National Response Center",
+     "171.15"
+    ],
+    [
+     "1 year",
+     "Carrier keeps shipping papers (hazardous waste: 3 years)",
+     "177.817(f)"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Reading the segregation table",
+   "icon": "layers",
+   "left": {
+    "title": "X",
+    "icon": "alert",
+    "tone": "red",
+    "value": "Never",
+    "caption": "not on the same vehicle",
+    "points": [
+     "4.2 with corrosive liquid",
+     "Poison gas Zone A with flammable liquid",
+     "Explosives 1.1 with almost anything"
+    ]
+   },
+   "right": {
+    "title": "O",
+    "icon": "info",
+    "tone": "amber",
+    "value": "Apart",
+    "caption": "only if leaks cannot mix",
+    "points": [
+     "Flammable liquid with oxidizer",
+     "Corrosive liquid with 4.1, 4.3 or 5.1",
+     "Explosives 1.4 with flammable gas"
+    ]
+   },
+   "note": "A blank box means no restriction between the two. 49 CFR 177.848."
+  },
+  {
+   "type": "steps",
+   "title": "Shipping description, in this order",
+   "icon": "check",
+   "items": [
+    {
+     "title": "ID number",
+     "text": "UN1203",
+     "icon": "info"
+    },
+    {
+     "title": "Proper shipping name",
+     "text": "Gasoline",
+     "icon": "info"
+    },
+    {
+     "title": "Hazard class",
+     "text": "3",
+     "icon": "info"
+    },
+    {
+     "title": "Packing group",
+     "text": "PG II",
+     "icon": "info"
+    }
+   ],
+   "note": "49 CFR 172.202(b)."
+  },
+  {
+   "type": "fact",
+   "title": "Papers in the cab",
+   "icon": "eye",
+   "text": "Driving: within reach and in view, or in the door holder. Out of the cab: in the door holder or on the driver seat. 49 CFR 177.817(e)."
+  }
+ ],
+ "sources": [
+  "49 CFR parts 171, 172, 177, 383, 392 and 397 (eCFR, December 29, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/hazmat-practice-test/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/hazmat-practice-test",
+ "brand": "studydex"
+}

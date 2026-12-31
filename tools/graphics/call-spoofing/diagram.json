@@ -1,0 +1,14 @@
+{"file":"F:/ubersuggest/studydex-cf/tools/graphics/call-spoofing/diagram-render.webp","slug":"study-guides/it-cybersecurity/call-spoofing","size":"wide","brand_name":"StudyDex","site":"studydex.io",
+"kicker":"Call spoofing","title":"The screen cannot tell you if a call is spoofed",
+"subtitle":"What each display proves, and the four steps that work on every call.",
+"blocks":[{"type":"steps","items":[
+{"title":"Hang up","text":"No proof needed, press no keys"},
+{"title":"Look it up","text":"Official site, card or statement"},
+{"title":"Call back","text":"On the number you found"},
+{"title":"Report","text":"FTC, FCC or your security contact"}]},
+{"type":"table","columns":["Your phone shows","What it proves","What it does not prove"],"rows":[
+["A name or number you know","Nothing","That the call came from there"],
+["A check mark or \"verified\"","A carrier vouches for the number","Who is calling, or why"],
+["No check mark","Nothing","That the call is fake"],
+["\"Spam likely\"","The carrier's own estimate","That every unlabeled call is safe"]]}],
+"source":"FCC 25-76 (2025), FCC 26-32 (2026); FTC, Phone Scams"}

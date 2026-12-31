@@ -1,0 +1,30 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/good-samaritan-law/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/good-samaritan-law",
+ "kicker": "Good Samaritan law",
+ "title": "49 Good Samaritan laws, compared",
+ "subtitle": "48 states and DC. Who is protected, what ends the protection, and where you must help.",
+ "hero": {"value": "44", "label": "of 49 laws protect any person who helps, with or without training", "note": "In CT, IL and KY the general rule names trained or licensed people. MI and OK cover only some kinds of care."},
+ "sections": [
+  {"type": "bars", "title": "What ends the protection?", "icon": "shield", "items": [
+    {"label": "Gross negligence or worse", "value": 30, "display": "30 laws"},
+    {"label": "No limit named besides good faith or free help", "value": 8, "display": "8 laws"},
+    {"label": "Only willful, wanton or reckless conduct", "value": 7, "display": "7 laws"},
+    {"label": "Care below that of a reasonable person", "value": 4, "display": "4 laws"}],
+   "note": "Our own count. New Hampshire and South Carolina are not included."},
+  {"type": "steps", "title": "Five steps that keep you inside the law", "icon": "check", "items": [
+    {"title": "Safe scene, then 911", "text": "Do not become the second victim."},
+    {"title": "Ask first", "text": "A person who can answer may say no."},
+    {"title": "Do what you were taught", "text": "Nothing more."},
+    {"title": "Stay and hand over", "text": "EMS takes charge when it arrives."},
+    {"title": "Take no money", "text": "Most of the laws cover free help only."}]},
+  {"type": "table", "title": "Where the law says you must help", "icon": "alert", "columns": ["State", "Penalty for not helping"], "rows": [
+    ["Minnesota", "Petty misdemeanor"],
+    ["Rhode Island", "Up to 6 months, up to $500, or both"],
+    ["Vermont", "Fine up to $100"]],
+   "note": "Only when a person faces grave physical harm and helping is safe for you."},
+  {"type": "fact", "icon": "info", "tone": "teal", "title": "Using an AED", "text": "All 49 laws have an AED rule, in the same section or in one of its own. Where a state rule leaves a group out, federal law (42 U.S.C. 238q) protects the user, except for gross negligence or worse."}
+ ],
+ "sources": ["49 state statutes, read December 31, 2026 to January 1, 2027", "42 U.S.C. 238q", "Not legal advice"]
+}

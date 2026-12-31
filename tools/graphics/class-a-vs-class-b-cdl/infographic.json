@@ -1,0 +1,161 @@
+{
+ "kicker": "CDL codes",
+ "title": "Endorsements add, restrictions take away",
+ "subtitle": "Your class is only the first letter. These codes decide what you may really drive.",
+ "hero": {
+  "value": "80%",
+  "label": "is the federal pass mark for every CDL knowledge test, including each endorsement test.",
+  "note": "49 CFR 383.135(a)."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Endorsements",
+   "icon": "check",
+   "columns": [
+    "Letter",
+    "Lets you drive",
+    "Tests"
+   ],
+   "rows": [
+    [
+     "T",
+     "Double and triple trailers",
+     "Knowledge"
+    ],
+    [
+     "P",
+     "Vehicles with 16 or more seats",
+     "Knowledge and skills"
+    ],
+    [
+     "S",
+     "School buses, with P",
+     "Knowledge and skills"
+    ],
+    [
+     "N",
+     "Tank vehicles, 1,000 gallons or more",
+     "Knowledge"
+    ],
+    [
+     "H",
+     "Placarded hazmat",
+     "Knowledge and TSA check"
+    ],
+    [
+     "X",
+     "N and H together",
+     "Both of the above"
+    ]
+   ],
+   "note": "Only P, S and N can go on a learner's permit."
+  },
+  {
+   "type": "table",
+   "title": "Restrictions from your test vehicle",
+   "icon": "alert",
+   "columns": [
+    "Code",
+    "You tested in",
+    "You may not drive"
+   ],
+   "rows": [
+    [
+     "L",
+     "No air brakes",
+     "Any air brakes"
+    ],
+    [
+     "Z",
+     "Air over hydraulic",
+     "Full air brakes"
+    ],
+    [
+     "E",
+     "Automatic",
+     "Manual transmission"
+    ],
+    [
+     "O",
+     "Non-fifth-wheel trailer",
+     "Fifth-wheel tractor-trailer"
+    ],
+    [
+     "M",
+     "Class B bus, for P",
+     "Class A bus"
+    ],
+    [
+     "N",
+     "Class C bus, for P",
+     "Class A and B bus"
+    ]
+   ],
+   "note": "N is both an endorsement (tank) and a restriction (bus). The place on the card tells you which."
+  },
+  {
+   "type": "table",
+   "title": "Six vehicles, six answers",
+   "icon": "car",
+   "columns": [
+    "Example vehicle",
+    "Class"
+   ],
+   "rows": [
+    [
+     "Tractor-trailer, 80,000 lb",
+     "A"
+    ],
+    [
+     "Dump truck, 33,000 lb",
+     "B"
+    ],
+    [
+     "Dump truck, 33,000 lb, with 14,000 lb trailer",
+     "A"
+    ],
+    [
+     "City bus, 40 seats",
+     "B with P"
+    ],
+    [
+     "Shuttle, 14,000 lb, 20 seats",
+     "C with P"
+    ],
+    [
+     "Box truck, 26,000 lb",
+     "No CDL"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How to remove a code",
+   "icon": "tool",
+   "items": [
+    {
+     "title": "Code E",
+     "text": "Modified skills test in a manual vehicle.",
+     "icon": "tool"
+    },
+    {
+     "title": "Code L or Z",
+     "text": "Modified skills test, air brake pre-trip inspection and the air brake knowledge test.",
+     "icon": "wiper"
+    },
+    {
+     "title": "Code O",
+     "text": "All three skills tests again, in a tractor-trailer.",
+     "icon": "car"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "49 CFR 383.91, 383.93, 383.95, 383.135 and 383.153 (eCFR, December 29, 2026)"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/class-a-vs-class-b-cdl/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/class-a-vs-class-b-cdl",
+ "brand": "studydex"
+}

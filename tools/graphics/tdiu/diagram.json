@@ -1,0 +1,54 @@
+{
+ "slug": "study-guides/veterans-benefits/tdiu",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "TDIU",
+ "title": "Two routes to TDIU, one question about work",
+ "subtitle": "The percentages decide who handles the case. The proof about work decides the result.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "",
+    "Schedular route, 4.16(a)",
+    "Extra-schedular route, 4.16(b)"
+   ],
+   "rows": [
+    [
+     "Percentages",
+     "One disability at 60, or one at 40 and 70 combined",
+     "Below those percentages"
+    ],
+    [
+     "What counts as one",
+     "Both legs or arms, one body system, one cause",
+     "Same grouping, still not enough"
+    ],
+    [
+     "Proof about work",
+     "Service-connected conditions prevent steady work",
+     "The same proof"
+    ],
+    [
+     "Who decides",
+     "VA regional office",
+     "Director of Compensation Service"
+    ],
+    [
+     "What it pays",
+     "The 100 percent rate",
+     "The 100 percent rate"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "ok",
+   "label": "The rate both routes pay",
+   "text": "$4,080.37 a month for a veteran alone, $4,307.87 with a spouse, effective December 1, 2026."
+  }
+ ],
+ "source": "38 CFR 4.16 (eCFR, December 29, 2026); VA compensation rates effective December 1, 2026.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/tdiu/diagram-render.webp"
+}

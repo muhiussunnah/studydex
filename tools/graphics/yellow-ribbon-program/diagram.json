@@ -1,0 +1,71 @@
+{
+ "slug": "study-guides/veterans-benefits/yellow-ribbon-program",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Yellow Ribbon Program",
+ "title": "One $60,000 bill, two agreements",
+ "subtitle": "Private school, 2026-27 academic year, student at the 100 percent GI Bill level",
+ "blocks": [
+  {
+   "type": "bars",
+   "title": "School sets no dollar limit: nothing left to pay",
+   "unit": "",
+   "max": 60000,
+   "items": [
+    {
+     "label": "GI Bill, up to the cap",
+     "value": 30908.34,
+     "text": "$30,908",
+     "tone": "teal"
+    },
+    {
+     "label": "School",
+     "value": 14545.83,
+     "text": "$14,546",
+     "tone": "ok"
+    },
+    {
+     "label": "VA match",
+     "value": 14545.83,
+     "text": "$14,546",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "School limit of $5,000: $19,092 left to pay",
+   "unit": "",
+   "max": 60000,
+   "items": [
+    {
+     "label": "GI Bill, up to the cap",
+     "value": 30908.34,
+     "text": "$30,908",
+     "tone": "teal"
+    },
+    {
+     "label": "School",
+     "value": 5000,
+     "text": "$5,000",
+     "tone": "ok"
+    },
+    {
+     "label": "VA match",
+     "value": 5000,
+     "text": "$5,000",
+     "tone": "ok"
+    },
+    {
+     "label": "Left for you",
+     "value": 19091.66,
+     "text": "$19,092",
+     "tone": "bad"
+    }
+   ]
+  }
+ ],
+ "source": "VA rates for Aug 1, 2026 to July 31, 2027; 38 U.S.C. 3317(d). Our arithmetic, rounded to dollars.",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/yellow-ribbon-program/diagram-render.webp"
+}

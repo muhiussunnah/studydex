@@ -1,0 +1,145 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/glasgow-coma-scale-calculator/infographic-render.webp",
+ "slug": "study-guides/first-aid-cpr/glasgow-coma-scale-calculator",
+ "kicker": "GCS total",
+ "title": "One total, many different patients",
+ "subtitle": "Why the three parts belong next to the number.",
+ "hero": {
+  "value": "120",
+  "label": "combinations of eyes, voice and movement share only 13 totals, from 3 to 15",
+  "note": "4 steps x 5 steps x 6 steps. Our own count."
+ },
+ "sections": [
+  {
+   "type": "bars",
+   "title": "Combinations behind each total",
+   "icon": "layers",
+   "unit": "",
+   "max": 18,
+   "items": [
+    {
+     "label": "Total 15",
+     "value": 1,
+     "text": "1",
+     "tone": "green"
+    },
+    {
+     "label": "Total 14",
+     "value": 3,
+     "text": "3",
+     "tone": "green"
+    },
+    {
+     "label": "Total 13",
+     "value": 6,
+     "text": "6",
+     "tone": "green"
+    },
+    {
+     "label": "Total 12",
+     "value": 10,
+     "text": "10",
+     "tone": "amber"
+    },
+    {
+     "label": "Total 11",
+     "value": 14,
+     "text": "14",
+     "tone": "amber"
+    },
+    {
+     "label": "Total 10",
+     "value": 17,
+     "text": "17",
+     "tone": "amber"
+    },
+    {
+     "label": "Total 9",
+     "value": 18,
+     "text": "18",
+     "tone": "amber"
+    },
+    {
+     "label": "Total 8",
+     "value": 17,
+     "text": "17",
+     "tone": "red"
+    },
+    {
+     "label": "Total 7",
+     "value": 14,
+     "text": "14",
+     "tone": "red"
+    },
+    {
+     "label": "Total 6",
+     "value": 10,
+     "text": "10",
+     "tone": "red"
+    },
+    {
+     "label": "Total 5",
+     "value": 6,
+     "text": "6",
+     "tone": "red"
+    },
+    {
+     "label": "Total 4",
+     "value": 3,
+     "text": "3",
+     "tone": "red"
+    },
+    {
+     "label": "Total 3",
+     "value": 1,
+     "text": "1",
+     "tone": "red"
+    }
+   ],
+   "note": "Red: 3 to 8. Amber: 9 to 12. Green: 13 to 15, the three ranges used for head injuries."
+  },
+  {
+   "type": "compare",
+   "title": "Two patients with a total of 8",
+   "icon": "info",
+   "left": {
+    "title": "Patient one",
+    "icon": "eye",
+    "tone": "blue",
+    "value": "E2 V2 M4",
+    "caption": "a little response everywhere",
+    "points": [
+     "Eyes open to pressure",
+     "Moans",
+     "Pulls the arm away"
+    ]
+   },
+   "right": {
+    "title": "Patient two",
+    "icon": "check",
+    "tone": "navy",
+    "value": "E1 V1 M6",
+    "caption": "follows commands",
+    "points": [
+     "Eyes stay closed",
+     "No sound",
+     "Squeezes and lets go"
+    ]
+   },
+   "note": "Example totals from glasgowcomascale.org."
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "Not testable means no total",
+   "text": "Breathing tube, swollen eye, drugs that paralyze: write NT for that part. A 1 would make the patient look worse than they are."
+  }
+ ],
+ "sources": [
+  "glasgowcomascale.org. Glasgow Coma Scale: copyright University of Glasgow",
+  "Merck Manual, traumatic brain injury",
+  "Study material, not medical advice"
+ ]
+}

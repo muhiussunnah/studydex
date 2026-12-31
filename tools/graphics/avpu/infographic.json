@@ -1,0 +1,17 @@
+{"brand":"studydex","file":"F:/ubersuggest/studydex-cf/tools/graphics/avpu/infographic-render.webp","slug":"study-guides/first-aid-cpr/avpu","kicker":"AVPU and A&O x4","title":"Awake is not the same as oriented","subtitle":"Four questions find what one letter misses.",
+"hero":{"value":"4","label":"questions make alert and oriented x4: who are you, where are you, when is it, what happened","note":"Person, place, time and event."},
+"sections":[
+{"type":"table","title":"Ask open questions","icon":"info","columns":["Part","Ask this","Not this"],"rows":[
+["Person","What is your full name?","Are you Maria?"],
+["Place","Where are we right now?","You know you are at work?"],
+["Time","What day is it today?","You know what time it is?"],
+["Event","What happened?","Did you fall off the ladder?"]],"note":"A yes-or-no question gives the answer away."},
+{"type":"compare","title":"Two notes about the same person","icon":"law","left":{"title":"Says too little","icon":"alert","tone":"red","value":"A&O x2","caption":"which two?","points":["Nobody can compare it later"]},"right":{"title":"Says enough","icon":"check","tone":"green","value":"2 of 4","caption":"knows name and place","points":["Says it is 1998","Does not recall the crash"]},"note":"Write what the person said, not only the number."},
+{"type":"bars","title":"AVPU next to the Glasgow scale","icon":"layers","unit":"","max":15,"items":[
+{"label":"Alert","value":15,"text":"14-15","tone":"green"},
+{"label":"Voice","value":13,"text":"11-13","tone":"blue"},
+{"label":"Pain","value":10,"text":"7-10","tone":"amber"},
+{"label":"Unresponsive","value":6,"text":"3-6","tone":"red"}],"note":"Best-fitting ranges in 4.3 million US ambulance records of children. The match was weak for voice and pain, so do not convert one patient's letter into a score."},
+{"type":"fact","icon":"shield","tone":"amber","title":"Do not rub the breastbone","text":"The Glasgow Coma Scale team strongly discourages it: it can bruise, and the reaction is hard to read. A lay first aid check has no pain test."}
+],
+"sources":["Ramgopal and others, Pediatrics 2024","glasgowcomascale.org","Oxford University Press, The NeuroExam Video","American Red Cross. Study material, not medical advice"]}

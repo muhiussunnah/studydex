@@ -1,0 +1,125 @@
+{
+ "kicker": "USDOT number",
+ "title": "The DOT number on one page",
+ "subtitle": "What it costs, when to update it, and how it differs from an MC number.",
+ "hero": {
+  "value": "$0",
+  "label": "is what the government charges for a USDOT number",
+  "note": "Operating authority is separate: $300 for each type. 49 CFR 360.3T"
+ },
+ "sections": [
+  {
+   "type": "compare",
+   "title": "USDOT number or MC number?",
+   "icon": "layers",
+   "left": {
+    "title": "USDOT number",
+    "icon": "info",
+    "tone": "blue",
+    "value": "Who you are",
+    "caption": "the ID for your safety record",
+    "points": [
+     "Vehicles of 10,001 lb or more, and others",
+     "Inspections, crashes and audits go on it",
+     "Shown on both sides of the truck"
+    ]
+   },
+   "right": {
+    "title": "MC number",
+    "icon": "law",
+    "tone": "amber",
+    "value": "What you may do",
+    "caption": "permission to work for hire",
+    "points": [
+     "Paid freight or passengers between states",
+     "Needs insurance on file and an agent",
+     "Not asked for on the truck by federal rule"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Update month: look at the last digit",
+   "icon": "clock",
+   "columns": [
+    "Last digit",
+    "File by the end of",
+    "Last digit",
+    "File by the end of"
+   ],
+   "rows": [
+    [
+     "1",
+     "January",
+     "6",
+     "June"
+    ],
+    [
+     "2",
+     "February",
+     "7",
+     "July"
+    ],
+    [
+     "3",
+     "March",
+     "8",
+     "August"
+    ],
+    [
+     "4",
+     "April",
+     "9",
+     "September"
+    ],
+    [
+     "5",
+     "May",
+     "0",
+     "October"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "Update year: look at the digit before it",
+   "icon": "info",
+   "text": "Odd digit: file in odd years. Even digit: file in even years. A number ending in 67 files in July of every even year. 49 CFR 390.19T(b)."
+  },
+  {
+   "type": "steps",
+   "title": "Marking the truck",
+   "icon": "check",
+   "items": [
+    {
+     "title": "Legal or trade name",
+     "text": "The same name as in the registration.",
+     "icon": "info"
+    },
+    {
+     "title": "USDOT and the number",
+     "text": "The letters go in front of the number.",
+     "icon": "info"
+    },
+    {
+     "title": "Both sides, strong contrast",
+     "text": "Readable in daylight from 50 feet.",
+     "icon": "eye"
+    }
+   ],
+   "note": "Paint or a removable sign both work. 49 CFR 390.21T."
+  },
+  {
+   "type": "fact",
+   "title": "Look a number up for free",
+   "icon": "eye",
+   "text": "The SAFER Company Snapshot shows the status, the operating authority, and the inspections and crashes of the last 24 months. No account needed."
+  }
+ ],
+ "sources": [
+  "49 CFR 360.3T, 390.19T and 390.21T (eCFR, December 29, 2026); FMCSA SAFER Company Snapshot"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/dot-number/infographic-render.webp",
+ "slug": "study-guides/transportation-safety/dot-number",
+ "brand": "studydex"
+}

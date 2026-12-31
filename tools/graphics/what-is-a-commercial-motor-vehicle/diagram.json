@@ -1,0 +1,62 @@
+{
+ "kicker": "Commercial motor vehicle",
+ "title": "One phrase, two federal definitions",
+ "subtitle": "The safety rules start at 10,001 lb. The CDL starts at 26,001 lb.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Question",
+    "Safety rules (49 CFR 390.5T)",
+    "CDL rules (49 CFR 383.5)"
+   ],
+   "rows": [
+    [
+     "Which trips",
+     "Interstate commerce",
+     "Interstate and one-state trips"
+    ],
+    [
+     "One vehicle",
+     "10,001 lb or more",
+     "26,001 lb or more"
+    ],
+    [
+     "Truck and trailer",
+     "10,001 lb or more together",
+     "26,001 lb together, trailer over 10,000 lb"
+    ],
+    [
+     "Passengers for pay",
+     "9 or more seats",
+     "16 or more seats"
+    ],
+    [
+     "Passengers, no pay",
+     "16 or more seats",
+     "16 or more seats"
+    ],
+    [
+     "Placarded hazmat",
+     "Any size of vehicle",
+     "Any size of vehicle"
+    ]
+   ],
+   "highlight": [
+    1
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "teal",
+   "label": "Count:",
+   "text": "seats include the driver, and the higher of rating and actual weight decides."
+  }
+ ],
+ "source": "49 CFR 390.5T and 383.5, eCFR text current to December 29, 2026",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-commercial-motor-vehicle/diagram-render.webp",
+ "slug": "study-guides/transportation-safety/what-is-a-commercial-motor-vehicle",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

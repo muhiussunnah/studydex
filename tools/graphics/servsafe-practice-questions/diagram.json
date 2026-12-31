@@ -1,0 +1,73 @@
+{
+ "kicker": "FOOD SAFETY NUMBERS",
+ "title": "The numbers behind these practice questions",
+ "subtitle": "Cook hot enough, cool fast, then hold it hot or cold",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Cook",
+     "text": "145, 155 or 165°F by food"
+    },
+    {
+     "title": "Cool",
+     "text": "70°F in 2 hours, 41°F in 6"
+    },
+    {
+     "title": "Reheat",
+     "text": "165°F within 2 hours"
+    },
+    {
+     "title": "Hold",
+     "text": "41°F or colder, 135°F or hotter"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Match the food or tool to its number",
+   "columns": [
+    "Food or tool",
+    "Number",
+    "Time"
+   ],
+   "highlight": [
+    1
+   ],
+   "rows": [
+    [
+     "Fish, beef steaks",
+     "145°F",
+     "15 seconds"
+    ],
+    [
+     "Ground beef",
+     "155°F",
+     "17 seconds"
+    ],
+    [
+     "Poultry, stuffed food",
+     "165°F",
+     "Less than 1 second"
+    ],
+    [
+     "Leftovers for hot holding",
+     "165°F",
+     "15 seconds"
+    ],
+    [
+     "Slicer in constant use",
+     "Clean it",
+     "At least every 4 hours"
+    ]
+   ]
+  }
+ ],
+ "source": "FDA Food Code 3-401.11, 3-403.11, 3-501.14, 3-501.16, 4-602.11",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/servsafe-practice-questions/diagram-render.webp",
+ "slug": "study-guides/food-safety/servsafe-practice-questions",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io"
+}

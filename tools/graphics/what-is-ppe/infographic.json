@@ -1,0 +1,40 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-ppe/infographic-render.webp",
+ "slug": "study-guides/osha-safety/what-is-ppe",
+ "kicker": "What is PPE",
+ "title": "PPE: who pays, who checks and what the levels mean",
+ "subtitle": "The rules behind the hard hat, the gloves and the suit, for US workplaces.",
+ "hero": {"value": "$0", "label": "is what required PPE should cost you, apart from a short list of exceptions", "note": "29 CFR 1910.132(h)(1) for general industry, 1926.95(d)(1) for construction"},
+ "sections": [
+  {"type": "compare", "title": "Who pays", "icon": "dollar",
+   "left": {"title": "Your employer", "icon": "shield", "tone": "green", "points": ["Goggles, face shields, hard hats", "Gloves chosen for a hazard", "Earplugs from an 85 dBA average", "Respirators and the medical check", "Replacements for worn-out PPE"]},
+   "right": {"title": "It may be you", "icon": "info", "tone": "amber", "points": ["Ordinary safety-toe boots", "Ordinary prescription safety glasses", "Everyday work clothes", "Coats and rubber boots for weather", "PPE you lost or broke on purpose"]},
+   "note": "29 CFR 1910.132(h)(2) to (h)(6), 1910.95(i)(1), 1910.134(c)(4)."},
+  {"type": "steps", "title": "From hazard to PPE in five steps", "icon": "check",
+   "items": [
+    {"title": "Walk through", "text": "Look for impact, sharp points, crushing, chemicals, heat, dust and harmful light.", "icon": "eye"},
+    {"title": "Fix what you can", "text": "Guards and ventilation come before gear people wear.", "icon": "tool"},
+    {"title": "Select and fit", "text": "Pick PPE for the hazard found, in a size that fits each worker.", "icon": "shield"},
+    {"title": "Train, then check", "text": "Workers show they can put it on, wear it and take it off.", "icon": "check"},
+    {"title": "Sign the paper", "text": "Workplace, name, date, and the words certification of hazard assessment.", "icon": "layers"}],
+   "note": "29 CFR 1910.132(d) and (f); Appendix B to Subpart I."},
+  {"type": "table", "title": "Levels A to D for hazardous material work", "icon": "layers",
+   "columns": ["Level", "Your air", "Your skin"],
+   "rows": [
+    ["A", "Supplied or carried in a tank", "Sealed in a gas-tight suit"],
+    ["B", "Supplied or carried in a tank", "Hooded splash clothing"],
+    ["C", "Filtered by a respirator", "Hooded splash clothing"],
+    ["D", "No respirator", "Coveralls, boots, glasses"]],
+   "note": "Our short version of 29 CFR 1910.120, Appendix B. A site nobody has identified yet starts at Level B or higher."},
+  {"type": "bars", "title": "Hard hats: volts in the proof test", "icon": "alert", "max": 20000,
+   "items": [
+    {"label": "Class E, electrical", "value": 20000, "text": "20,000 V", "tone": "blue"},
+    {"label": "Class G, general", "value": 2200, "text": "2,200 V", "tone": "amber"},
+    {"label": "Class C, conductive", "value": 0, "text": "None", "tone": "red"}],
+   "note": "OSHA bulletin SHIB 3-6-2024. Vented hats are not for electrical work, whatever the class."},
+  {"type": "fact", "icon": "info", "tone": "amber", "title": "Construction PPE has to fit you",
+   "text": "Since January 13, 2025, the construction standard says so in plain words: 29 CFR 1926.95(c)(2)."}
+ ],
+ "sources": ["29 CFR 1910.95, 1910.120, 1910.132, 1910.134 and 1926.95, eCFR current to December 29, 2026", "OSHA SHIB 3-6-2024, Head Protection; 89 FR 100321 (December 12, 2024)"]
+}

@@ -1,0 +1,122 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/military-standards/army-achievement-medal",
+ "kicker": "AAM, ARCOM, MSM",
+ "title": "Three medals, one ladder",
+ "subtitle": "What separates the Army Achievement Medal from the two awards above it.",
+ "hero": {
+  "value": "LTC",
+  "label": "A lieutenant colonel in command can approve an Army Achievement Medal",
+  "note": "AR 600-8-22, table 3-3. An ARCOM needs a colonel, an MSM a brigadier general."
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Side by side",
+   "icon": "layers",
+   "columns": [
+    "",
+    "AAM",
+    "ARCOM",
+    "MSM"
+   ],
+   "rows": [
+    [
+     "Since",
+     "1981",
+     "1945",
+     "1969"
+    ],
+    [
+     "Heroism",
+     "No",
+     "Yes",
+     "No"
+    ],
+    [
+     "Devices",
+     "C, R",
+     "V, C, R",
+     "R"
+    ],
+    [
+     "Approved by",
+     "LTC and above",
+     "COL and above",
+     "BG and above"
+    ],
+    [
+     "Promotion points",
+     "10",
+     "20",
+     "25"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What must not earn an AAM",
+   "icon": "alert",
+   "items": [
+    {
+     "title": "A school result on its own",
+     "text": "No automatic award for making the Commandant's list.",
+     "icon": "alert"
+    },
+    {
+     "title": "A contest prize",
+     "text": "Medals are not prizes.",
+     "icon": "alert"
+    },
+    {
+     "title": "A rank or a number of years",
+     "text": "No fixed award per grade or per tour.",
+     "icon": "alert"
+    },
+    {
+     "title": "Leaving the unit",
+     "text": "Nobody is entitled to an award on departure.",
+     "icon": "alert"
+    }
+   ],
+   "note": "AR 600-8-22, paragraph 3-1."
+  },
+  {
+   "type": "stats",
+   "title": "Size of the paperwork",
+   "icon": "percent",
+   "items": [
+    {
+     "value": "4",
+     "label": "achievements at most in block 20 of DA Form 638",
+     "icon": "layers",
+     "tone": "blue"
+    },
+    {
+     "value": "6",
+     "label": "lines at most for the citation",
+     "icon": "layers",
+     "tone": "green"
+    },
+    {
+     "value": "1",
+     "label": "decoration for one act or period",
+     "icon": "info",
+     "tone": "amber"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "title": "DA Form 638 or IPPS-A?",
+   "text": "Most awards now start as a request in IPPS-A. The paper form stays for interim, retroactive, posthumous and valor awards.",
+   "icon": "info",
+   "tone": "blue"
+  }
+ ],
+ "sources": [
+  "AR 600-8-22, May 11, 2026, chapters 1 and 3, Appendix D",
+  "AR 600-8-19, March 6, 2026, promotion points for SGT and SSG"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/public/guides/army-achievement-medal/infographic.webp"
+}

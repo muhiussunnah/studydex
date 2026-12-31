@@ -1,0 +1,149 @@
+{
+ "brand": "studydex",
+ "slug": "study-guides/government-civics/sdvosb",
+ "kicker": "Government and civics",
+ "title": "SDVOSB certification on one page",
+ "subtitle": "What SBA checks, what the status is worth and which dates to keep.",
+ "hero": {
+  "value": "51%",
+  "label": "is the smallest share service-disabled veterans must own, directly and without conditions.",
+  "note": "13 CFR 128.202"
+ },
+ "sections": [
+  {
+   "type": "table",
+   "title": "Six conditions SBA checks",
+   "icon": "check",
+   "columns": [
+    "Condition",
+    "The short test"
+   ],
+   "rows": [
+    [
+     "Status",
+     "VA lists the owner as a service-disabled veteran"
+    ],
+    [
+     "Ownership",
+     "51 percent or more, held directly"
+    ],
+    [
+     "Control",
+     "The veteran holds the top position and runs daily business"
+    ],
+    [
+     "No veto",
+     "No one else can block normal decisions"
+    ],
+    [
+     "Size",
+     "Small for one NAICS code in the SAM profile"
+    ],
+    [
+     "Clean record",
+     "No SAM exclusion and no unpaid federal debt"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "SDVOSB or VOSB?",
+   "icon": "layers",
+   "left": {
+    "title": "SDVOSB",
+    "icon": "shield",
+    "tone": "blue",
+    "value": "All agencies",
+    "caption": "reserved contracts across the government",
+    "points": [
+     "Service-disabled veteran owner",
+     "First in line at VA",
+     "5 percent goal in the law"
+    ]
+   },
+   "right": {
+    "title": "VOSB",
+    "icon": "info",
+    "tone": "navy",
+    "value": "VA only",
+    "caption": "reserved contracts at Veterans Affairs",
+    "points": [
+     "Any veteran owner",
+     "Second in line at VA",
+     "No separate goal in the law"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "title": "Sole source ceilings",
+   "icon": "dollar",
+   "columns": [
+    "Text",
+    "Manufacturing",
+    "Other"
+   ],
+   "rows": [
+    [
+     "Small Business Act",
+     "$7 million",
+     "$3 million"
+    ],
+    [
+     "SBA rule",
+     "$7 million",
+     "$4 million"
+    ],
+    [
+     "Acquisition regulation",
+     "$8.5 million",
+     "$5 million"
+    ],
+    [
+     "VA purchases",
+     "$5 million",
+     "$5 million"
+    ]
+   ],
+   "note": "Contracting officers use the acquisition regulation, last adjusted October 1, 2025."
+  },
+  {
+   "type": "stats",
+   "title": "Dates to keep",
+   "icon": "clock",
+   "items": [
+    {
+     "value": "3 years",
+     "label": "until you must recertify",
+     "icon": "clock",
+     "tone": "blue"
+    },
+    {
+     "value": "30 days",
+     "label": "to report a change in ownership or control",
+     "icon": "alert",
+     "tone": "navy"
+    },
+    {
+     "value": "90 days",
+     "label": "to wait after a denial before applying again",
+     "icon": "info",
+     "tone": "cyan"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "info",
+   "tone": "amber",
+   "title": "Self-certification has ended",
+   "text": "Since January 1, 2024 only firms certified by SBA can win a contract reserved for SDVOSBs."
+  }
+ ],
+ "sources": [
+  "13 CFR part 128; 13 CFR 121.201 (eCFR, December 29, 2026)",
+  "15 U.S.C. 657f; FAR 19.1406; 48 CFR 819.7008",
+  "SBA and Congressional Research Service, 2025 and 2026"
+ ],
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/sdvosb/infographic-render.webp"
+}

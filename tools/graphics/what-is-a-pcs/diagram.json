@@ -1,0 +1,87 @@
+{
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/what-is-a-pcs/diagram-render.webp",
+ "slug": "study-guides/military-standards/what-is-a-pcs",
+ "size": "wide",
+ "brand_name": "StudyDex",
+ "site": "studydex.io",
+ "kicker": "Permanent change of station",
+ "title": "A PCS from orders to the new duty station",
+ "subtitle": "The order of work, and what one family receives. Example: E-5, spouse, child of eight, one car, 1,000 miles",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    {
+     "title": "Orders",
+     "text": "Check the report date and the dependents listed."
+    },
+    {
+     "title": "Shipment",
+     "text": "Book in DPS or at the personal property office."
+    },
+    {
+     "title": "Finance",
+     "text": "Ask about a DLA advance 10 to 15 days before the move."
+    },
+    {
+     "title": "Travel",
+     "text": "350 miles a day. Keep the lodging receipts."
+    },
+    {
+     "title": "Voucher",
+     "text": "Report in, then file DD Form 1351-2."
+    }
+   ]
+  },
+  {
+   "row": [
+    {
+     "title": "What the example family is paid",
+     "type": "bars",
+     "max": 3548.02,
+     "items": [
+      {
+       "label": "Dislocation allowance",
+       "value": 3548.02,
+       "text": "$3,548.02",
+       "tone": "teal"
+      },
+      {
+       "label": "Per diem, 3 travel days",
+       "value": 1221.75,
+       "text": "$1,221.75",
+       "tone": "teal"
+      },
+      {
+       "label": "Mileage, one car",
+       "value": 225,
+       "text": "$225.00",
+       "tone": "teal"
+      }
+     ]
+    },
+    {
+     "title": "What they may move and use",
+     "type": "stats",
+     "items": [
+      {
+       "value": "9,000 lb",
+       "label": "household goods",
+       "tone": "gray"
+      },
+      {
+       "value": "21 days",
+       "label": "of temporary lodging",
+       "tone": "gray"
+      }
+     ]
+    }
+   ],
+   "widths": [
+    3,
+    2
+   ]
+  }
+ ],
+ "source": "JTR 050205, 0505, 0506 and Table 5-37; 2026 DLA table; GSA rates for 2027. Total $4,994.77 is our arithmetic"
+}

@@ -1,0 +1,151 @@
+{
+ "brand": "studydex",
+ "file": "F:/ubersuggest/studydex-cf/tools/graphics/polygraph-examination/infographic-render.webp",
+ "slug": "study-guides/dod-security-training/polygraph-examination",
+ "kicker": "Polygraph",
+ "title": "A federal polygraph, start to finish",
+ "subtitle": "What happens, how many applicants pass, what the science says, and what a result can do.",
+ "hero": {
+  "value": "2",
+  "label": "main types of clearance polygraph: CI scope and full scope",
+  "note": "NSA says its test takes 2 to 4 hours on average"
+ },
+ "sections": [
+  {
+   "type": "steps",
+   "title": "What happens",
+   "icon": "clock",
+   "items": [
+    {
+     "title": "Consent",
+     "text": "You sign a form that explains the purpose and the use."
+    },
+    {
+     "title": "Questions reviewed",
+     "text": "The examiner goes through the questions with you first."
+    },
+    {
+     "title": "Sensors on",
+     "text": "They record breathing, heart activity and skin response."
+    },
+    {
+     "title": "Questions asked",
+     "text": "You answer. You can stop the test at any time."
+    },
+    {
+     "title": "Review",
+     "text": "The charts are checked and the agency decides the next step."
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Applicants who passed",
+   "icon": "check",
+   "unit": "%",
+   "max": 100,
+   "items": [
+    {
+     "label": "FBI",
+     "value": 66,
+     "text": "66%",
+     "tone": "blue"
+    },
+    {
+     "label": "DEA",
+     "value": 56,
+     "text": "56%",
+     "tone": "blue"
+    },
+    {
+     "label": "CBP, best year",
+     "value": 40,
+     "text": "40%",
+     "tone": "blue"
+    },
+    {
+     "label": "Secret Service",
+     "value": 36,
+     "text": "36%",
+     "tone": "blue"
+    },
+    {
+     "label": "CBP, lowest year",
+     "value": 28,
+     "text": "28%",
+     "tone": "blue"
+    }
+   ],
+   "note": "Averages for law enforcement applicants, fiscal years 2018 to 2023. CBP figures are yearly rates to early 2024. Source: GAO-24-107029."
+  },
+  {
+   "type": "stats",
+   "title": "Screening 10,000 people with 10 spies among them",
+   "icon": "eye",
+   "items": [
+    {
+     "value": "8",
+     "label": "spies flagged",
+     "icon": "check",
+     "tone": "blue"
+    },
+    {
+     "value": "2",
+     "label": "spies who pass",
+     "icon": "alert",
+     "tone": "cyan"
+    },
+    {
+     "value": "1,600",
+     "label": "innocent people flagged, about",
+     "icon": "alert",
+     "tone": "navy"
+    },
+    {
+     "value": "1 in 200",
+     "label": "flagged people is a spy, by our arithmetic",
+     "icon": "info",
+     "tone": "blue"
+    }
+   ],
+   "note": "National Academy of Sciences example from 2003, as described in a Senate hearing that year."
+  },
+  {
+   "type": "table",
+   "title": "What can a result or a refusal do?",
+   "icon": "law",
+   "columns": [
+    "Setting",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Clearance decision",
+     "Not on the chart alone (SEAD 4)"
+    ],
+    [
+     "Energy Department access",
+     "Not on the result alone (10 CFR 709.25)"
+    ],
+    [
+     "Refusing without good cause",
+     "Can lead to a review and a denial (SEAD 2)"
+    ],
+    [
+     "Private employer",
+     "Test banned in most cases (29 CFR 801.4)"
+    ]
+   ]
+  },
+  {
+   "type": "fact",
+   "icon": "alert",
+   "tone": "amber",
+   "title": "What you say counts",
+   "text": "Admissions made during the interview are information like any other. They can be used and shared as the consent form explains."
+  }
+ ],
+ "sources": [
+  "SEAD 2 and SEAD 4; 10 CFR part 709; 29 CFR part 801; NSA polygraph card; GAO-24-107029; Senate Hearing 108-170"
+ ]
+}
