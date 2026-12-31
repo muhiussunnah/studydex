@@ -411,13 +411,16 @@ describe("Zulu clock", () => {
     expect(bad).toMatch(/needs a label/);
   });
 
+  // The reader's own clock shows the same digits on a machine set to UTC, so look at the Zulu face only.
+  const zuluFace = () => screen.getByText("Zulu time (UTC)").parentElement!;
+
   it("starts with placeholders, then ticks every second", () => {
     vi.setSystemTime(Date.UTC(2027, 0, 1, 18, 42, 7, 400));
     expect(renderToString(<ZuluClock />)).not.toMatch(/18:42|2027/);
     render(<ZuluClock />);
-    expect(screen.getByText("18:42:07")).toBeTruthy();
+    expect(zuluFace()).toHaveTextContent("18:42:07");
     act(() => void vi.advanceTimersByTime(600));
-    expect(screen.getByText("18:42:08")).toBeTruthy();
+    expect(zuluFace()).toHaveTextContent("18:42:08");
     expect(screen.getByText("011842Z JAN 27")).toBeTruthy();
     expect(screen.getAllByText("13:42").length).toBeGreaterThan(0);
     expect(screen.getByText("R Romeo, UTC-5")).toBeTruthy();
@@ -431,7 +434,7 @@ describe("Zulu clock", () => {
     document.body.append(box);
     vi.setSystemTime(Date.UTC(2027, 0, 1, 18, 45, 0));
     render(<ZuluClock />, { container: box, hydrate: true });
-    expect(within(box).getByText("18:45:00")).toBeTruthy();
+    expect(zuluFace()).toHaveTextContent("18:45:00");
     expect(error).not.toHaveBeenCalled();
     error.mockRestore();
     box.remove();
